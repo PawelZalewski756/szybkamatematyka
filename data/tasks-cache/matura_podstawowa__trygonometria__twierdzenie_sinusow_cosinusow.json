@@ -346,7 +346,45 @@
       "id": "8a607def-1edc-5420-aa29-4ebf20bd41b7",
       "generatedAt": "2026-11-14T11:41:48.573Z",
       "model": "coverage-v1"
+    },
+    {
+      "content": "W trójkącie boki $5$ i $7$ tworzą kąt $60^\\circ$. Oblicz $c^2$, gdzie $c$ jest trzecim bokiem.",
+      "correct_answer": "39",
+      "options": [
+        "35",
+        "39",
+        "49",
+        "74"
+      ],
+      "answer_type": "choice",
+      "difficulty": 2,
+      "xp_reward": 17,
+      "explanation": "Z twierdzenia cosinusów: $c^2=5^2+7^2-2\\cdot5\\cdot7\\cdot\\cos60^\\circ=25+49-35=39$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "83765a97-c4af-5896-aac2-0cc2afe874f9",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "W trójkącie $a=8$, $\\alpha=30^\\circ$, $\\beta=90^\\circ$. Oblicz $b$.",
+      "correct_answer": "16",
+      "options": [
+        "4",
+        "8",
+        "16",
+        "16\\sqrt{3}"
+      ],
+      "answer_type": "choice",
+      "difficulty": 2,
+      "xp_reward": 17,
+      "explanation": "Z twierdzenia sinusów: $\\frac{a}{\\sin\\alpha}=\\frac{b}{\\sin\\beta}$. Zatem $\\frac{8}{0,5}=\\frac{b}{1}$, czyli $b=16$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "4521eaa3-f148-5ac7-8837-cca5ce5670a6",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
     }
   ],
-  "updatedAt": "2026-11-14T11:41:48.573Z"
+  "updatedAt": "2026-12-18T00:00:00.000Z"
 }

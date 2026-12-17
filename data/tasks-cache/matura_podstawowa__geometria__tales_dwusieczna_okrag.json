@@ -25,7 +25,7 @@
       "model": "coverage-v1"
     },
     {
-      "content": "W trójkącie $|AB|=4$, $|AC|=6$, $|BC|=20$. Dwusieczna z wierzchołka $A$ dzieli $BC$. Oblicz $|BD|$.",
+      "content": "W trójkącie $|AB|=10$, $|AC|=15$, $|BC|=20$. Dwusieczna z wierzchołka $A$ dzieli $BC$. Oblicz $|BD|$.",
       "correct_answer": "8",
       "options": [
         "8",
@@ -36,7 +36,7 @@
       "answer_type": "choice",
       "difficulty": 1,
       "xp_reward": 14,
-      "explanation": "Z twierdzenia o dwusiecznej $\\frac{|BD|}{|DC|}=\\frac{4}{6}$. Stąd $|BD|=8$.",
+      "explanation": "Z twierdzenia o dwusiecznej $\\frac{|BD|}{|DC|}=\\frac{10}{15}$. Stąd $|BD|=20\\cdot\\frac{10}{25}=8$.",
       "figure_svg": null,
       "figure_caption": null,
       "id": "c4cb6159-c162-509c-acb4-a5e315716d1e",
@@ -215,7 +215,7 @@
       "model": "coverage-v1"
     },
     {
-      "content": "W trójkącie $|AB|=6$, $|AC|=15$, $|BC|=42$. Dwusieczna z wierzchołka $A$ dzieli $BC$. Oblicz $|BD|$.",
+      "content": "W trójkącie $|AB|=14$, $|AC|=35$, $|BC|=42$. Dwusieczna z wierzchołka $A$ dzieli $BC$. Oblicz $|BD|$.",
       "correct_answer": "12",
       "options": [
         "30",
@@ -226,7 +226,7 @@
       "answer_type": "choice",
       "difficulty": 2,
       "xp_reward": 18,
-      "explanation": "Z twierdzenia o dwusiecznej $\\frac{|BD|}{|DC|}=\\frac{6}{15}$. Stąd $|BD|=12$.",
+      "explanation": "Z twierdzenia o dwusiecznej $\\frac{|BD|}{|DC|}=\\frac{14}{35}$. Stąd $|BD|=42\\cdot\\frac{14}{49}=12$.",
       "figure_svg": null,
       "figure_caption": null,
       "id": "17ee3db9-fca6-5d1e-afd0-344631907b54",
@@ -329,7 +329,7 @@
       "model": "coverage-v1"
     },
     {
-      "content": "W trójkącie $|AB|=10$, $|AC|=9$, $|BC|=38$. Dwusieczna z wierzchołka $A$ dzieli $BC$. Oblicz $|BD|$.",
+      "content": "W trójkącie $|AB|=40$, $|AC|=36$, $|BC|=38$. Dwusieczna z wierzchołka $A$ dzieli $BC$. Oblicz $|BD|$.",
       "correct_answer": "20",
       "options": [
         "10",
@@ -340,13 +340,51 @@
       "answer_type": "choice",
       "difficulty": 3,
       "xp_reward": 22,
-      "explanation": "Z twierdzenia o dwusiecznej $\\frac{|BD|}{|DC|}=\\frac{10}{9}$. Stąd $|BD|=20$.",
+      "explanation": "Z twierdzenia o dwusiecznej $\\frac{|BD|}{|DC|}=\\frac{40}{36}$. Stąd $|BD|=38\\cdot\\frac{40}{76}=20$.",
       "figure_svg": null,
       "figure_caption": null,
       "id": "40e5c194-c9ec-5842-aae8-97d88a1f48f6",
       "generatedAt": "2026-11-14T11:41:48.574Z",
       "model": "coverage-v1"
+    },
+    {
+      "content": "Kąt środkowy ma $140^\\circ$. Oblicz kąt wpisany oparty na tym samym łuku.",
+      "correct_answer": "70°",
+      "options": [
+        "35°",
+        "70°",
+        "140°",
+        "280°"
+      ],
+      "answer_type": "choice",
+      "difficulty": 2,
+      "xp_reward": 17,
+      "explanation": "Kąt wpisany oparty na tym samym łuku jest dwa razy mniejszy od kąta środkowego: $140^\\circ:2=70^\\circ$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "bf26b7a4-651e-5afe-ab0a-3ae5d9a8429c",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Kąt wpisany ma $41^\\circ$. Oblicz kąt środkowy oparty na tym samym łuku.",
+      "correct_answer": "82°",
+      "options": [
+        "20,5°",
+        "41°",
+        "82°",
+        "123°"
+      ],
+      "answer_type": "choice",
+      "difficulty": 2,
+      "xp_reward": 17,
+      "explanation": "Kąt środkowy jest dwa razy większy od kąta wpisanego opartego na tym samym łuku: $2\\cdot41^\\circ=82^\\circ$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "eb4cedaf-80b4-556e-8464-7d3e3b81cbd3",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
     }
   ],
-  "updatedAt": "2026-11-14T11:41:48.574Z"
+  "updatedAt": "2026-12-18T00:00:00.000Z"
 }

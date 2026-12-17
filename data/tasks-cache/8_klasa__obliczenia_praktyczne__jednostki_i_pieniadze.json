@@ -365,7 +365,26 @@
       "id": "203ad4a1-988f-53d1-a67d-463e92625b44",
       "generatedAt": "2026-11-14T11:41:48.578Z",
       "model": "coverage-v1"
+    },
+    {
+      "content": "Zamień $3,2$ kg na gramy.",
+      "correct_answer": "3 200 g",
+      "options": [
+        "32 g",
+        "320 g",
+        "3 200 g",
+        "32 000 g"
+      ],
+      "answer_type": "choice",
+      "difficulty": 1,
+      "xp_reward": 14,
+      "explanation": "W $1$ kg jest $1000$ g, więc $3,2\\cdot1000=3200$ g.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "0e4eedd4-2063-5b81-a5f6-048353900b8f",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
     }
   ],
-  "updatedAt": "2026-11-14T11:41:48.578Z"
+  "updatedAt": "2026-12-18T00:00:00.000Z"
 }

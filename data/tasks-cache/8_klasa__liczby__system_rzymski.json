@@ -365,7 +365,26 @@
       "id": "a484fc15-082f-51e1-a735-e022af7bfcb2",
       "generatedAt": "2026-11-14T11:41:48.581Z",
       "model": "coverage-v1"
+    },
+    {
+      "content": "Zapisz liczbę $2026$ cyframi rzymskimi.",
+      "correct_answer": "MMXXVI",
+      "options": [
+        "MMXXVI",
+        "MMXXIV",
+        "MCMXXVI",
+        "MMXVI"
+      ],
+      "answer_type": "choice",
+      "difficulty": 2,
+      "xp_reward": 17,
+      "explanation": "$2026=2000+20+6$, czyli $MM+XX+VI=MMXXVI$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "0072e7b9-f6a5-5267-9639-f0bbaf934a26",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
     }
   ],
-  "updatedAt": "2026-11-14T11:41:48.581Z"
+  "updatedAt": "2026-12-18T00:00:00.000Z"
 }

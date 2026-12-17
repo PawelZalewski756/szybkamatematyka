@@ -289,7 +289,102 @@
       "id": "7a9ab63e-df63-5a06-a3d2-4e1895f548a1",
       "generatedAt": "2026-11-14T11:41:48.576Z",
       "model": "coverage-v1"
+    },
+    {
+      "content": "Wielkości są odwrotnie proporcjonalne i $y=\\frac{24}{x}$. Oblicz $y$ dla $x=8$.",
+      "correct_answer": "3",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "192"
+      ],
+      "answer_type": "choice",
+      "difficulty": 1,
+      "xp_reward": 14,
+      "explanation": "Podstawiamy $x=8$: $y=\\frac{24}{8}=3$. Zatem $y=3$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "afa1c397-6eca-543c-a087-d67f77a43f9f",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Wielkości są odwrotnie proporcjonalne i $y=\\frac{24}{x}$. Oblicz $x$ dla $y=6$.",
+      "correct_answer": "4",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "18"
+      ],
+      "answer_type": "choice",
+      "difficulty": 1,
+      "xp_reward": 14,
+      "explanation": "Mamy $6=\\frac{24}{x}$, więc $x=\\frac{24}{6}=4$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "e06aa18f-8ecc-5cef-946f-9ac6e4b9f10c",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Wielkości są odwrotnie proporcjonalne. Dla $x=4$ mamy $y=6$. Oblicz $y$ dla $x=12$.",
+      "correct_answer": "2",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "18"
+      ],
+      "answer_type": "choice",
+      "difficulty": 2,
+      "xp_reward": 17,
+      "explanation": "Iloczyn $x\\cdot y$ jest stały: $4\\cdot6=24$. Dla $x=12$: $y=\\frac{24}{12}=2$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "525decdb-a758-5523-8103-d348ffb9d5f4",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "$8$ pracowników wykona pracę w $6$ dni. W ilu dniach wykona ją $12$ pracowników, jeśli tempo pracy jest takie samo?",
+      "correct_answer": "4 dni",
+      "options": [
+        "2 dni",
+        "4 dni",
+        "9 dni",
+        "16 dni"
+      ],
+      "answer_type": "choice",
+      "difficulty": 2,
+      "xp_reward": 17,
+      "explanation": "Liczba pracowników i czas są odwrotnie proporcjonalne: $8\\cdot6=12\\cdot x$, więc $x=4$ dni.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "0b8c0d58-dbc2-5a8d-892f-9ba4aaf8befa",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Podaj dziedzinę funkcji $f(x)=\\frac{3}{x}$.",
+      "correct_answer": "$x\\ne0$",
+      "options": [
+        "$x\\ne3$",
+        "$x\\ne0$",
+        "$x>0$",
+        "$x\\ge0$"
+      ],
+      "answer_type": "choice",
+      "difficulty": 1,
+      "xp_reward": 14,
+      "explanation": "Mianownik nie może być zerem, więc $x\\ne0$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "e2043d29-8a42-5cbf-a794-2010e6de76a5",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
     }
   ],
-  "updatedAt": "2026-11-14T11:41:48.576Z"
+  "updatedAt": "2026-12-18T00:00:00.000Z"
 }

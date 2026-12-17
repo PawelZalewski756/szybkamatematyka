@@ -1,7 +1,7 @@
 # STATUS - Szybka Matematyka
 
 > Plik generowany przez `npm run status`. Nie edytuj ręcznie.
-> Ostatnia aktualizacja: 2026-11-27 14:04 UTC · branch `feature/google-ads-zakup-pro` · commit `da7155c`
+> Ostatnia aktualizacja: 2026-12-17 23:49 UTC · branch `content/zadania-i-poprawki-2026-12-18` · commit `9f93840`
 
 Liczby poniżej pochodzą z kodu i danych w repo. Stan bazy Supabase,
 płatności i ruchu nie jest tutaj mierzony - to sprawdza się w panelach.

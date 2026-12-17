@@ -63,18 +63,18 @@
       "model": "coverage-v1"
     },
     {
-      "content": "Która liczba jest większa: $-6$ czy $-6$?",
-      "correct_answer": "-6",
+      "content": "Która liczba jest większa: $-6$ czy $-2$?",
+      "correct_answer": "-2",
       "options": [
         "-12",
         "-5",
         "0",
-        "-6"
+        "-2"
       ],
       "answer_type": "choice",
       "difficulty": 1,
       "xp_reward": 14,
-      "explanation": "Na osi większa liczba leży bardziej po prawej stronie.",
+      "explanation": "Na osi liczbowej większa liczba leży bardziej po prawej stronie. Z liczb $-6$ i $-2$ większa jest $-2$.",
       "figure_svg": null,
       "figure_caption": null,
       "id": "17403900-4413-532f-ab84-228717b51b1f",
@@ -365,7 +365,26 @@
       "id": "fb598ba2-259c-563a-a735-63e54ea95add",
       "generatedAt": "2026-11-14T11:41:48.581Z",
       "model": "coverage-v1"
+    },
+    {
+      "content": "Oblicz odległość między liczbami $-7$ i $5$ na osi liczbowej.",
+      "correct_answer": "12",
+      "options": [
+        "2",
+        "7",
+        "12",
+        "35"
+      ],
+      "answer_type": "choice",
+      "difficulty": 2,
+      "xp_reward": 17,
+      "explanation": "Odległość to różnica większej i mniejszej liczby: $5-(-7)=5+7=12$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "75610f47-ecce-505a-825d-74316907a7a1",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
     }
   ],
-  "updatedAt": "2026-11-14T11:41:48.581Z"
+  "updatedAt": "2026-12-18T00:00:00.000Z"
 }

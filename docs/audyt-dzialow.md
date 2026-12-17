@@ -289,3 +289,17 @@ Layout teorii z live (szybkamatematyka.pl) został przeniesiony z PR #79, branch
 Efekt: lekcja pokazuje najpierw kartę podsumowania dopasowaną do tematu, a dopiero potem rozwijane sekcje pełnej lekcji. Sekcja `## Diagram` jest ukrywana, bo jej rolę przejmuje karta podsumowania.
 
 Test `tests/topic-summaries.test.ts` pilnuje, że każdy temat z drzewa CKE ma podsumowanie. Zrzuty nowego layoutu są w `docs/preview/nowy-layout-optymalizacja.png`, `nowy-layout-czas.png`, `nowy-layout-wielokaty.png` i `nowy-layout-statystyka.png`.
+
+---
+
+## Aktualizacja 18.12.2026
+
+- Wszystkie **134 tematy** w `data/tasks-cache` mają po **20 zadań** (łącznie 2 680).
+  Uzupełniono 16 tematów, które miały 10-19 zadań - dodano 45 zadań.
+- Poprawiono **6 zadań z twierdzenia o dwusiecznej**, w których boki trójkąta
+  łamały nierówność trójkąta (np. $4, 6, 20$). Zmieniono długości boków tak, by
+  trójkąt był możliwy, a odpowiedź i Twierdzenie o dwusiecznej pozostały spójne.
+- Poprawiono zadanie z osią liczbową: „Która liczba jest większa: $-6$ czy $-6$?"
+  (porównanie tej samej liczby) na „$-6$ czy $-2$" z poprawną odpowiedzią $-2$.
+- Audyty `audit:tasks-cache`, `audit:render` i `audit:placement` przechodzą bez
+  problemów.
