@@ -68,6 +68,37 @@ async function main() {
       }
     }
 
+    // geometria: trójkąt o bokach, które łamią nierówność trójkąta
+    const plainContent = task.content.replace(/\$/g, "");
+    if (/trójką/i.test(plainContent)) {
+      const sides = [
+        ...plainContent.matchAll(/\|(AB|AC|BC)\|\s*=\s*(\d+(?:[.,]\d+)?)/g),
+      ].map((match) => Number(match[2].replace(",", ".")));
+      if (sides.length === 3 && Number.isFinite(sides[0]) && Number.isFinite(sides[1]) && Number.isFinite(sides[2])) {
+        const largest = Math.max(...sides);
+        const rest = sides[0] + sides[1] + sides[2] - largest;
+        if (largest >= rest) {
+          issues.push({
+            id: task.id,
+            topic,
+            detail: `geometry: impossible triangle (${sides.join(", ")})`,
+          });
+        }
+      }
+    }
+
+    // bezsensowne porównanie tej samej liczby: "większa: -6 czy -6"
+    const comparison = plainContent.match(
+      /Która liczba jest (?:większa|mniejsza):\s*(-?[\d,]+)\s+czy\s+(-?[\d,]+)/,
+    );
+    if (comparison && comparison[1] === comparison[2]) {
+      issues.push({
+        id: task.id,
+        topic,
+        detail: `trivial comparison: ${comparison[1]} vs ${comparison[2]}`,
+      });
+    }
+
     // opcje zadań zamkniętych: dokładnie 4 unikalne odpowiedzi
     if (task.answer_type === "choice") {
       if (task.options.length !== 4) {
@@ -204,6 +235,20 @@ function auditSemanticAnswer(
     const expected = price * (1 + percent / 100);
     if (!answersEquivalent(answer, fmtNum(expected))) {
       add(`semantic mismatch: price increase should be ${fmtNum(expected)}`);
+    }
+  }
+
+  // twierdzenie o dwusiecznej: |BD| = |BC| * |AB| / (|AB| + |AC|)
+  const bisector = content.replace(/\$/g, "").match(
+    /\|AB\|\s*=\s*(\d+(?:[.,]\d+)?).*?\|AC\|\s*=\s*(\d+(?:[.,]\d+)?).*?\|BC\|\s*=\s*(\d+(?:[.,]\d+)?).*?\|BD\|/,
+  );
+  if (bisector) {
+    const ab = Number(bisector[1]!.replace(",", "."));
+    const ac = Number(bisector[2]!.replace(",", "."));
+    const bc = Number(bisector[3]!.replace(",", "."));
+    const expected = (bc * ab) / (ab + ac);
+    if (!answersEquivalent(answer, fmtNum(expected))) {
+      add(`semantic mismatch: angle bisector |BD| should be ${fmtNum(expected)}`);
     }
   }
 
