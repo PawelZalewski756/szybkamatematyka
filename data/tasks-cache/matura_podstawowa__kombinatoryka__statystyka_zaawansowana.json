@@ -346,7 +346,45 @@
       "id": "83ec59ad-c463-5866-a691-d96204fa97bf",
       "generatedAt": "2026-11-14T11:41:48.575Z",
       "model": "coverage-v1"
+    },
+    {
+      "content": "Oblicz średnią ważoną: $4$ (waga $2$), $6$ (waga $3$).",
+      "correct_answer": "5,2",
+      "options": [
+        "4,8",
+        "5,2",
+        "5,6",
+        "6,0"
+      ],
+      "answer_type": "choice",
+      "difficulty": 2,
+      "xp_reward": 17,
+      "explanation": "Suma iloczynów wartości i wag to $4\\cdot2+6\\cdot3=8+18=26$. Suma wag to $2+3=5$. Średnia ważona: $26:5=5,2$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "19f752d0-5c9f-5342-87a4-a0813a557867",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Oblicz medianę danych $8,2,5,5,1$.",
+      "correct_answer": "5",
+      "options": [
+        "2",
+        "5",
+        "5,5",
+        "8"
+      ],
+      "answer_type": "choice",
+      "difficulty": 2,
+      "xp_reward": 17,
+      "explanation": "Po uporządkowaniu: $1,2,5,5,8$. Środkowa wartość to $5$, więc mediana wynosi $5$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "576f2719-eaca-5697-9951-7dbe853c40ae",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
     }
   ],
-  "updatedAt": "2026-11-14T11:41:48.575Z"
+  "updatedAt": "2026-12-18T00:00:00.000Z"
 }

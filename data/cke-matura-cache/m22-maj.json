@@ -53,10 +53,10 @@
       "numer": 6,
       "dzial": "Algebra",
       "tresc": "Rozwiązaniem układu równań ![Rysunek do zadania](/cke-matura/m22-maj/z06-1.png) jest para liczb: x = x 0 , y = y 0 . Wtedy A) x 0 > 0 i y 0 > 0 B) x 0 > 0 i y 0 C) x 0 0 > 0 D) x 0 0",
-      "rozwiazanie": "1. $x-y=\\frac1{11}$, $x+y=-\\frac1{22}$.\n2. $x=\\frac1{44}>0$, $y=\\frac3{44}>0$.\n\nOdpowiedź: A.",
+      "rozwiazanie": "**Krok 1.** Dzielimy pierwsze równanie przez $11$: $x-y=\\frac{1}{11}$.\n**Krok 2.** Dzielimy drugie równanie przez $22$: $x+y=-\\frac{1}{22}$.\n**Krok 3.** Dodajemy równania: $2x=\\frac{1}{11}-\\frac{1}{22}=\\frac{1}{22}$, więc $x=\\frac{1}{44}>0$.\n**Krok 4.** Z drugiego równania: $y=-\\frac{1}{22}-x=-\\frac{1}{22}-\\frac{1}{44}=-\\frac{3}{44}<0$.\n**Krok 5.** Zatem $x_0>0$ i $y_0<0$.\n\n**Odpowiedź:** B, czyli $x_0>0$ i $y_0<0$",
       "tekst": "Rozwiązaniem układu równań\n\n$$11x-11y=1 \\qquad 22x+22y=-1$$\n\njest para liczb: $x=x_0$, $y=y_0$. Wtedy\n\nA) $x_0>0$ i $y_0>0$\nB) $x_0>0$ i $y_0<0$\nC) $x_0<0$ i $y_0<0$\nD) $x_0<0$ i $y_0>0$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 1
     },
     {
       "numer": 7,

@@ -346,7 +346,45 @@
       "id": "4cd3e532-6773-54d6-a261-a22066cc4ad6",
       "generatedAt": "2026-11-14T11:41:48.573Z",
       "model": "coverage-v1"
+    },
+    {
+      "content": "Oblicz $\\log_5 25$.",
+      "correct_answer": "2",
+      "options": [
+        "1",
+        "2",
+        "5",
+        "25"
+      ],
+      "answer_type": "choice",
+      "difficulty": 2,
+      "xp_reward": 17,
+      "explanation": "Szukamy wykładnika, dla którego $5^x=25$. Ponieważ $5^2=25$, więc $\\log_5 25=2$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "564ca2fb-17dd-517c-8699-29cf97455113",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Podaj dziedzinę funkcji $f(x)=\\log_3(x+2)$.",
+      "correct_answer": "$x>-2$",
+      "options": [
+        "$x>-2$",
+        "$x\\ge-2$",
+        "$x>2$",
+        "$x\\ne-2$"
+      ],
+      "answer_type": "choice",
+      "difficulty": 2,
+      "xp_reward": 17,
+      "explanation": "Argument logarytmu musi być dodatni: $x+2>0$, więc $x>-2$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "4f1e563b-4a6a-5cc9-8e87-65b262e7599e",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
     }
   ],
-  "updatedAt": "2026-11-14T11:41:48.573Z"
+  "updatedAt": "2026-12-18T00:00:00.000Z"
 }

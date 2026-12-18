@@ -63,7 +63,7 @@
       "model": "coverage-v1"
     },
     {
-      "content": "W trójkącie $|AB|=10$, $|AC|=6$, $|BC|=32$. Dwusieczna z $A$ dzieli $BC$. Oblicz $|BD|$.",
+      "content": "W trójkącie $|AB|=30$, $|AC|=18$, $|BC|=32$. Dwusieczna z $A$ dzieli $BC$. Oblicz $|BD|$.",
       "correct_answer": "20",
       "options": [
         "10",
@@ -74,7 +74,7 @@
       "answer_type": "choice",
       "difficulty": 1,
       "xp_reward": 14,
-      "explanation": "$\\frac{|BD|}{|DC|}=\\frac{10}{6}$, więc $|BD|=20$.",
+      "explanation": "$\\frac{|BD|}{|DC|}=\\frac{30}{18}$, więc $|BD|=32\\cdot\\frac{30}{48}=20$.",
       "figure_svg": null,
       "figure_caption": null,
       "id": "b4317115-1ba5-53c3-ae69-ff2c914e932c",
@@ -158,7 +158,7 @@
       "model": "coverage-v1"
     },
     {
-      "content": "W trójkącie $|AB|=10$, $|AC|=9$, $|BC|=38$. Dwusieczna z $A$ dzieli $BC$. Oblicz $|BD|$.",
+      "content": "W trójkącie $|AB|=40$, $|AC|=36$, $|BC|=38$. Dwusieczna z $A$ dzieli $BC$. Oblicz $|BD|$.",
       "correct_answer": "20",
       "options": [
         "10",
@@ -169,7 +169,7 @@
       "answer_type": "choice",
       "difficulty": 2,
       "xp_reward": 18,
-      "explanation": "$\\frac{|BD|}{|DC|}=\\frac{10}{9}$, więc $|BD|=20$.",
+      "explanation": "$\\frac{|BD|}{|DC|}=\\frac{40}{36}$, więc $|BD|=38\\cdot\\frac{40}{76}=20$.",
       "figure_svg": null,
       "figure_caption": null,
       "id": "58c59d1a-214c-5863-a477-bf0b25a083ad",
@@ -215,7 +215,7 @@
       "model": "coverage-v1"
     },
     {
-      "content": "W trójkącie $|AB|=6$, $|AC|=9$, $|BC|=30$. Dwusieczna z $A$ dzieli $BC$. Oblicz $|BD|$.",
+      "content": "W trójkącie $|AB|=18$, $|AC|=27$, $|BC|=30$. Dwusieczna z $A$ dzieli $BC$. Oblicz $|BD|$.",
       "correct_answer": "12",
       "options": [
         "6",
@@ -226,7 +226,7 @@
       "answer_type": "choice",
       "difficulty": 3,
       "xp_reward": 22,
-      "explanation": "$\\frac{|BD|}{|DC|}=\\frac{6}{9}$, więc $|BD|=12$.",
+      "explanation": "$\\frac{|BD|}{|DC|}=\\frac{18}{27}$, więc $|BD|=30\\cdot\\frac{18}{45}=12$.",
       "figure_svg": null,
       "figure_caption": null,
       "id": "c0e7cc19-7cc4-5782-a2f6-a6285b64d961",
@@ -251,7 +251,140 @@
       "id": "486a7a4e-1779-589a-af0a-89c0cdd319e6",
       "generatedAt": "2026-11-14T11:41:48.579Z",
       "model": "coverage-v1"
+    },
+    {
+      "content": "Symetralna odcinka to prosta:",
+      "correct_answer": "prostopadła do odcinka i przechodząca przez jego środek",
+      "options": [
+        "przechodząca przez jeden z końców odcinka",
+        "prostopadła do odcinka i przechodząca przez jego środek",
+        "równoległa do odcinka i przechodząca przez jego środek",
+        "dzieląca odcinek na trzy równe części"
+      ],
+      "answer_type": "choice",
+      "difficulty": 1,
+      "xp_reward": 14,
+      "explanation": "Symetralna jest prostopadła do odcinka i przechodzi przez jego środek, więc każdy jej punkt jest równie odległy od obu końców.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "3d75e7fb-fcf2-51fb-a6b0-60bec80e0770",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Punkt $P$ leży na symetralnej odcinka $AB$ i $|PA|=7$ cm. Ile wynosi $|PB|$?",
+      "correct_answer": "7 cm",
+      "options": [
+        "3,5 cm",
+        "7 cm",
+        "14 cm",
+        "nie da się ustalić"
+      ],
+      "answer_type": "choice",
+      "difficulty": 1,
+      "xp_reward": 14,
+      "explanation": "Każdy punkt symetralnej jest równie odległy od końców odcinka, więc $|PB|=|PA|=7$ cm.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "5a3bcd0f-d768-5149-963b-736631b9b8ec",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Dwusieczna kąta $84^\\circ$ dzieli go na dwa kąty o mierze:",
+      "correct_answer": "42°",
+      "options": [
+        "21°",
+        "42°",
+        "84°",
+        "168°"
+      ],
+      "answer_type": "choice",
+      "difficulty": 1,
+      "xp_reward": 14,
+      "explanation": "Dwusieczna dzieli kąt na połowy: $84^\\circ : 2 = 42^\\circ$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "4f5f8984-60a5-53f6-86c4-06e43b7c1a61",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Każdy punkt leżący na dwusiecznej kąta jest:",
+      "correct_answer": "równie odległy od obu ramion kąta",
+      "options": [
+        "równie odległy od obu ramion kąta",
+        "bliżej jednego ramienia",
+        "równie odległy od wierzchołka i ramion",
+        "zawsze środkiem okręgu wpisanego"
+      ],
+      "answer_type": "choice",
+      "difficulty": 1,
+      "xp_reward": 14,
+      "explanation": "Punkty dwusiecznej mają jednakową odległość od obu ramion kąta - to własność dwusiecznej.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "915e1079-7ad5-56f8-b132-a33179d06496",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Środek okręgu wpisanego w trójkąt to punkt przecięcia:",
+      "correct_answer": "dwusiecznych kątów",
+      "options": [
+        "symetralnych boków",
+        "dwusiecznych kątów",
+        "wysokości",
+        "środkowych"
+      ],
+      "answer_type": "choice",
+      "difficulty": 1,
+      "xp_reward": 14,
+      "explanation": "Środek okręgu wpisanego jest równo odległy od wszystkich boków, więc leży na przecięciu dwusiecznych kątów.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "57e01c42-25e2-53bc-9de3-fc5a8af27df5",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Odcinek $AB$ ma $18$ cm. Symetralna przecina go w punkcie $M$. Ile wynosi $|AM|$?",
+      "correct_answer": "9 cm",
+      "options": [
+        "4,5 cm",
+        "9 cm",
+        "18 cm",
+        "36 cm"
+      ],
+      "answer_type": "choice",
+      "difficulty": 1,
+      "xp_reward": 14,
+      "explanation": "Symetralna przechodzi przez środek odcinka, więc dzieli go na połowy: $18 : 2 = 9$ cm.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "f73b7503-fdb9-5aae-8374-840f6ef5e032",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Dwusieczna kąta $130^\\circ$ dzieli go na dwa kąty o mierze:",
+      "correct_answer": "65°",
+      "options": [
+        "65°",
+        "130°",
+        "260°",
+        "32,5°"
+      ],
+      "answer_type": "choice",
+      "difficulty": 1,
+      "xp_reward": 14,
+      "explanation": "Dwusieczna dzieli kąt na dwie równe części: $130^\\circ : 2 = 65^\\circ$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "81e9fe7a-cf62-52ad-a57a-4fe93c03add8",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
     }
   ],
-  "updatedAt": "2026-11-14T11:41:48.579Z"
+  "updatedAt": "2026-12-18T00:00:00.000Z"
 }

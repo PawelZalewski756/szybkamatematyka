@@ -22,7 +22,12 @@ const CACHE_DIR = path.resolve(process.cwd(), "data/cke-matura-cache");
 type CacheSheet = {
   sessionId: string;
   nazwa: string;
-  tasks: { numer: number; rozwiazanie: string; kroki?: string[] }[];
+  tasks: {
+    numer: number;
+    rozwiazanie: string;
+    kroki?: string[];
+    correctIndex?: number | null;
+  }[];
 };
 
 /** Zdania, które zdradzają, że model poprawiał sam siebie w treści. */
@@ -35,6 +40,10 @@ const SELF_CORRECTION = [
   /\(ponownie\)/i,
   /nie jestem pewien/i,
   /żadna z (podanych )?opcji nie/i,
+  /\bpoprawka\b/i,
+  /jeszcze raz/i,
+  /to nie jest poprawne/i,
+  /nadal nie pasuje/i,
 ];
 
 const MAX_STEPS = 12;
@@ -84,6 +93,37 @@ function auditCache() {
           task: String(task.numer),
           detail: artifact,
         });
+      }
+
+      // Ostatnia litera z "Odpowiedź: X" musi zgadzać się z correctIndex.
+      const correctIndex = task.correctIndex;
+      if (
+        typeof correctIndex === "number" &&
+        correctIndex >= 0 &&
+        correctIndex < 4
+      ) {
+        const letters = [
+          ...(task.rozwiazanie ?? "").matchAll(
+            /Odpowied[źz]\s*:?\s*\**\s*([A-D])\b/gi,
+          ),
+        ];
+        if (letters.length > 0) {
+          const finalLetter = (letters[letters.length - 1][1] ?? "").toUpperCase();
+          const expected = "ABCD"[correctIndex];
+          if (finalLetter !== expected) {
+            issues.push({
+              where: sheet.sessionId,
+              task: String(task.numer),
+              detail: `solution final ${finalLetter} != correctIndex ${expected}`,
+            });
+          }
+        } else {
+          issues.push({
+            where: sheet.sessionId,
+            task: String(task.numer),
+            detail: `brak litery odpowiedzi (correctIndex ${"ABCD"[correctIndex]})`,
+          });
+        }
       }
     }
     total += sheet.tasks.length;

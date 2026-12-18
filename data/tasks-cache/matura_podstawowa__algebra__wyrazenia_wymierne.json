@@ -346,7 +346,45 @@
       "id": "b78b9fb2-2325-50fc-a6dd-a1e8aec55c92",
       "generatedAt": "2026-11-14T11:41:48.572Z",
       "model": "coverage-v1"
+    },
+    {
+      "content": "Podaj dziedzinę wyrażenia $\\frac{1}{x+6}$.",
+      "correct_answer": "$x\\ne-6$",
+      "options": [
+        "$x\\ne6$",
+        "$x\\ne-6$",
+        "$x>6$",
+        "$x\\ne0$"
+      ],
+      "answer_type": "choice",
+      "difficulty": 2,
+      "xp_reward": 17,
+      "explanation": "Mianownik nie może być zerem: $x+6\\ne0$, czyli $x\\ne-6$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "1f61e9db-a527-549f-9e87-b119a8c6faec",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Uprość $\\frac{x^2-1}{x-1}$ dla $x\\ne1$.",
+      "correct_answer": "$x+1$",
+      "options": [
+        "$x-1$",
+        "$x+1$",
+        "$x$",
+        "$1$"
+      ],
+      "answer_type": "choice",
+      "difficulty": 2,
+      "xp_reward": 17,
+      "explanation": "Licznik rozkładamy ze wzoru skróconego mnożenia: $x^2-1=(x-1)(x+1)$. Po skróceniu zostaje $x+1$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "74dd8ef6-a725-537d-ae0f-162a992914ab",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
     }
   ],
-  "updatedAt": "2026-11-14T11:41:48.572Z"
+  "updatedAt": "2026-12-18T00:00:00.000Z"
 }

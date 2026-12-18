@@ -346,7 +346,45 @@
       "id": "634386be-ad62-5bdb-ac9f-95b344b5fd4c",
       "generatedAt": "2026-11-14T11:41:48.571Z",
       "model": "coverage-v1"
+    },
+    {
+      "content": "Oblicz $W(2)$ dla $W(x)=x^3-3x^2+2$.",
+      "correct_answer": "-2",
+      "options": [
+        "-2",
+        "0",
+        "2",
+        "6"
+      ],
+      "answer_type": "choice",
+      "difficulty": 2,
+      "xp_reward": 17,
+      "explanation": "Podstawiamy $x=2$: $2^3-3\\cdot2^2+2=8-12+2=-2$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "7053a81c-b45c-5e36-81d0-36b50f79b1b2",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Iloczyn $(x-3)(x+3)$ jest równy:",
+      "correct_answer": "$x^2-9$",
+      "options": [
+        "$x^2-9$",
+        "$x^2+9$",
+        "$x^2-6x+9$",
+        "$x^2+6x+9$"
+      ],
+      "answer_type": "choice",
+      "difficulty": 2,
+      "xp_reward": 17,
+      "explanation": "Korzystamy ze wzoru skróconego mnożenia: $(a-b)(a+b)=a^2-b^2$, więc $(x-3)(x+3)=x^2-9$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "ed3a9783-7b2c-54c2-bc4b-45a3241b9fcc",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
     }
   ],
-  "updatedAt": "2026-11-14T11:41:48.571Z"
+  "updatedAt": "2026-12-18T00:00:00.000Z"
 }

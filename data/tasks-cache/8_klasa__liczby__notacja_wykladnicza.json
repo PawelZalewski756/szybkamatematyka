@@ -365,7 +365,26 @@
       "id": "3e332b8c-ac16-5084-a405-81a62c5babe8",
       "generatedAt": "2026-11-14T11:41:48.577Z",
       "model": "coverage-v1"
+    },
+    {
+      "content": "Zapisz liczbę $0,00042$ w notacji wykładniczej.",
+      "correct_answer": "$4,2\\cdot10^{-4}$",
+      "options": [
+        "$4,2\\cdot10^{-4}$",
+        "$4,2\\cdot10^{-5}$",
+        "$4,2\\cdot10^{-3}$",
+        "$42\\cdot10^{-3}$"
+      ],
+      "answer_type": "choice",
+      "difficulty": 2,
+      "xp_reward": 17,
+      "explanation": "Przesuwamy przecinek o $4$ miejsca w prawo: $0,00042=4,2\\cdot10^{-4}$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "ba540a2b-456d-57ee-984a-1be97272efae",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
     }
   ],
-  "updatedAt": "2026-11-14T11:41:48.577Z"
+  "updatedAt": "2026-12-18T00:00:00.000Z"
 }

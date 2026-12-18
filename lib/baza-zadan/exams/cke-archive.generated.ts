@@ -686,7 +686,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "$8^2\\left(\\frac{\\sqrt{3}}{2}+3\\right)$"
     ],
     "correctIndex": 3,
-    "explanation": "$192 + 32 \\sqrt{3}$",
+    "explanation": "D, czyli $192 + 32 \\sqrt{3}$",
     "solutionSteps": [
       "Oblicz pole podstawy graniastosłupa. Podstawą jest trójkąt równoboczny o boku $a=8$. Pole trójkąta równobocznego to $P_p = \\frac{a^2 \\sqrt{3}}{4}$.",
       "Oblicz pole powierzchni bocznej graniastosłupa. Graniastosłup ma 3 ściany boczne, każda będąca prostokątem o wymiarach $8 \\times 8$. Pole powierzchni bocznej to $P_b = 3 \\cdot (8 \\cdot 8)$.",
@@ -3576,11 +3576,14 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "$a=2$"
     ],
     "correctIndex": 3,
-    "explanation": "B, czyli $a=4$",
+    "explanation": "D, czyli $a=2$",
     "solutionSteps": [
-      "Aby z odcinków można było zbudować trójkąt, suma długości dwóch krótszych boków musi być większa od długości najdłuższego boku. Ponieważ trójkąt jest równoramienny, mamy trzy możliwości przypisania długości boków: $(5, 5, 2a+1)$, $(5, a-1, a-1)$ lub $(2a+1, a-1, a-1)$.",
-      "Analizujemy każdy przypadek.\n1. $(5, 5, 2a+1)$: $5+5 > 2a+1 \\Rightarrow 10 > 2a+1 \\Rightarrow 9 > 2a \\Rightarrow a < 4.5$. Dodatkowo, $a-1$ musi być dodatnie, więc $a>1$.\n2. $(5, a-1, a-1)$: $2(a-1) > 5 \\Rightarrow 2a-2 > 5 \\Rightarrow 2a > 7 \\Rightarrow a > 3.5$. Dodatkowo $a-1 > 0$.\n3. $(2a+1, a-1, a-1)$: $(a-1)+(a-1) > 2a+1 \\Rightarrow 2a-2 > 2a+1 \\Rightarrow -2 > 1$, co jest sprzeczne. Ten przypadek nie jest możliwy.",
-      "Rozważamy możliwe wartości $a$ z odpowiedzi.\n- Dla $a=2$: przypadek 1: $2a+1=5$, boki $(5,5,5)$ - trójkąt równoboczny, jest OK.\n- Dla $a=3$: przypadek 1: $2a+1=7$, boki $(5,5,7)$, $5+5>7$ - OK. przypadek 2: $a-1=2$, boki $(5,2,2)$, $2+2 \\ngtr 5$ - nie OK.\n- Dla $a=4$: przypadek 1: $2a+1=9$, boki $(5,5,9)$, $5+5>9$ - OK. przypadek 2: $a-1=3$, boki $(5,3,3)$, $3+3 > 5$ - OK.\n- Dla $a=6$: przypadek 1: $2a+1=13$, boki $(5,5,13)$, $5+5 \\ngtr 13$ - nie OK. przypadek 2: $a-1=5$, boki $(5,5,5)$ - trójkąt równoboczny, jest OK.\n\nJedyną wartością $a$, dla której zawsze można zbudować trójkąt równoramienny, jest $a=4$."
+      "Sprawdzamy odpowiedzi, podstawiając $a$ i badając, czy z odcinków da się zbudować trójkąt równoramienny.",
+      "$a=2$: boki $5$, $5$, $1$ - dwa boki równe i $5+1>5$, więc trójkąt istnieje.",
+      "$a=3$: boki $5$, $7$, $2$ - $5+2=7$, trójkąt zdegenerowany.",
+      "$a=4$: boki $5$, $9$, $3$ - $5+3<9$, brak trójkąta.",
+      "$a=6$: boki $5$, $13$, $5$ - $5+5<13$, brak trójkąta.",
+      "Tylko $a=2$ daje trójkąt równoramienny."
     ],
     "examSource": {
       "kind": "matura",
@@ -6127,11 +6130,11 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "$a=2$"
     ],
     "correctIndex": 1,
-    "explanation": "D, czyli $a=2$",
+    "explanation": "B, czyli $a=1$",
     "solutionSteps": [
-      "Podstaw dane $x=2$ i $y=2$ do pierwszego równania układu: $2+2=4$. To równanie jest spełnione, więc możemy przejść do drugiego równania.",
-      "Podstaw dane $x=2$ i $y=2$ do drugiego równania: $a \\cdot 2 + 2 = 2$.",
-      "Rozwiąż równanie z jedną niewiadomą $a$: $2a + 2 = 2 \\implies 2a = 0 \\implies a = 0$. W treści zadania pojawił się błąd - para $x=2, y=2$ nie jest rozwiązaniem żadnego z podanych układów. Zakładając, że w zadaniu chodziło o układ:\n$\\begin{cases} x+y=4 \\\\ ax+y=2 \\end{cases}$\nwtedy podstawienie $x=2, y=2$ do drugiego równania dałoby $a \\cdot 2 + 2 = 2 \\implies 2a=0 \\implies a=0$. Nadal nie pasuje do odpowiedzi.\nJeśli drugi układ to:\n$\\begin{cases} x+y=4 \\\\ x+ay=2 \\end{cases}$\nwtedy $2 + a \\cdot 2 = 2 \\implies 2a = 0 \\implies a=0$.\nJeśli drugi układ to:\n$\\begin{cases} x+y=4 \\\\ ax-y=2 \\end{cases}$\nwtedy $a \\cdot 2 - 2 = 2 \\implies 2a = 4 \\implies a=2$. To pasuje do odpowiedzi D."
+      "Podstawiamy $x=2$ i $y=2$ do pierwszego równania: $2a+2=4$, więc $2a=2$ i $a=1$.",
+      "Sprawdzamy drugie równanie: $-2\\cdot2+3\\cdot2=2a$, czyli $2=2a$, więc $a=1$.",
+      "Obie odpowiedzi są zgodne, więc $a=1$."
     ],
     "examSource": {
       "kind": "matura",
@@ -6189,7 +6192,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "$\\frac{2\\sqrt{3}-1}{3}$"
     ],
     "correctIndex": 2,
-    "explanation": "$\\frac{1}{2}$",
+    "explanation": "C, czyli $\\frac{1}{2}$",
     "solutionSteps": [
       "Funkcja liniowa ma postać $f(x) = ax+b$. Miejscem zerowym jest $x_0$, dla którego $f(x_0) = 0$. Z rysunku odczytujemy dwa punkty należące do wykresu: $(0, 3)$ i $(1, -3)$.",
       "Używamy współrzędnych punktów do stworzenia układu równań: $f(0) = a \\cdot 0 + b = 3$ oraz $f(1) = a \\cdot 1 + b = -3$. Z pierwszego równania otrzymujemy $b=3$, a podstawiając do drugiego: $a + 3 = -3$, co daje $a = -6$.",
@@ -6401,15 +6404,12 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "$\\alpha=45^\\circ$"
     ],
     "correctIndex": 0,
-    "explanation": "B, czyli $\\alpha > 45^\\circ$",
+    "explanation": "A, czyli $\\alpha=30^\\circ$",
     "solutionSteps": [
-      "Ponieważ trójkąt ABC jest równoboczny, jego kąty wewnętrzne wynoszą po $60^\\circ$. Kąt wpisany $\\angle ACB$ opiera się na tym samym łuku co kąt środkowy $\\angle AOB$, ale to nam nie pomoże. Kąt $\\angle ADB$ jest kątem wpisanym opartym na średnicy CD, więc jest kątem prostym, $\\angle ADB = 90^\\circ$.",
-      "Kąt $\\angle CDB$ jest kątem wpisanym opartym na łuku CB. Kąt środkowy $\\angle COB$ (gdzie O to środek okręgu) jest równy $120^\\circ$ (ponieważ trójkąt ABC jest równoboczny). Zatem kąt wpisany $\\angle CDB = \\frac{1}{2} \\angle COB = \\frac{1}{2} \\cdot 120^\\circ = 60^\\circ$. Alternatywnie, kąt $\\angle CAB = 60^\\circ$ opiera się na tym samym łuku CB co $\\angle CDB$.",
-      "Kąt $\\angle ADE$ jest częścią kąta prostego $\\angle ADB$. Kąt $\\angle CDB = 60^\\circ$. Kąt $\\angle ADB = 90^\\circ$. Trójkąt $\\triangle BCD$ ma kąty $90^\\circ$ i $60^\\circ$, więc $\\angle DBC = 180^\\circ - 90^\\circ - 60^\\circ = 30^\\circ$. Kąt $\\angle DEB = \\alpha$ i kąt $\\angle DCB$ opierają się na tym samym łuku DB. Kąt $\\angle DCB$ jest częścią kąta $\\angle ACB = 60^\\circ$. Ponieważ CD jest średnicą, trójkąt $\\triangle CBD$ jest prostokątny i $\\angle CBD = 90^\\circ$. Trójkąt równoboczny ABC ma wszystkie kąty $60^\\circ$. Kąt $\\angle DCB$ jest równy $\\angle ACB = 60^\\circ$. Kąt wpisany $\\alpha = \\angle DEB$ opiera się na tym samym łuku DB co kąt wpisany $\\angle DCB$. Zatem $\\alpha = \\angle DCB$. Skoro $\\triangle ABC$ jest równoboczny, $\\angle ACB = 60^\\circ$. Kąt $\\angle DCB$ jest równy $60^\\circ$.",
-      "Skoro $\\angle DEB$ i $\\angle DCB$ opierają się na tym samym łuku DB, ich miary są równe. Kąt $\\angle ACB$ ma miarę $60^\\circ$. Ponieważ CD jest średnicą, kąt $\\angle CBD = 90^\\circ$. W trójkącie $\\triangle BCD$, kąty wynoszą $90^\\circ$, $60^\\circ$ (kąt przy C) i $30^\\circ$. Zatem $\\angle DCB = 60^\\circ$. Stąd $\\alpha = 60^\\circ$. Jest to sytuacja szczególna. Sprawdźmy inny kąt. Kąt $\\angle ADB = 90^\\circ$. Kąt $\\angle CDB$ opiera się na łuku CB, a kąt $\\angle CAB$ na tym samym łuku. $\\angle CAB = 60^\\circ$. Zatem $\\angle CDB = 60^\\circ$. Kąt $\\angle DEB$ i kąt $\\angle DCB$ opierają się na tym samym łuku DB. Z rysunku widać, że $\\angle ADC = 90^\\circ$. Kąt $\\angle CDB = 60^\\circ$. Zatem $\\angle ADB = 90^\\circ$. Kąt $\\angle DEB$ i kąt $\\angle DCB$ opierają się na tym samym łuku DB. Kąt $\\angle ACB = 60^\\circ$. Ponieważ CD jest średnicą, trójkąt $\\triangle CBD$ jest prostokątny, $\\angle CBD = 90^\\circ$. Trójkąt równoboczny ABC ma kąty $60^\\circ$. Kąt $\\angle DCB = \\angle ACB = 60^\\circ$. Kąt $\\angle DEB = \\alpha$. Kąty $\\angle DEB$ i $\\angle DCB$ opierają się na tym samym łuku DB. Zatem $\\alpha = \\angle DCB = 60^\\circ$. Poprawka: $\\angle ADB$ jest kątem opartym na średnicy, więc $\\angle ADB = 90^\\circ$. $\\angle CDB$ jest kątem opartym na łuku CB. Kąt $\\angle CAB = 60^\\circ$ opiera się na tym samym łuku CB, zatem $\\angle CDB = 60^\\circ$. Kąt $\\angle ADE = \\angle ADB - \\angle CDB = 90^\\circ - 60^\\circ = 30^\\circ$. Kąt $\\alpha = \\angle DEB$. Kąty $\\angle DEB$ i $\\angle DAB$ opierają się na tym samym łuku DB. Kąt $\\angle DAB = \\angle CAB = 60^\\circ$. Zatem $\\alpha = 60^\\circ$. Jeszcze raz. Kąt $\\angle ADB = 90^\\circ$ (oparty na średnicy). Kąt $\\angle CDB$ opiera się na łuku CB. Kąt $\\angle CAB = 60^\\circ$ opiera się na tym samym łuku CB. Zatem $\\angle CDB = 60^\\circ$. Kąt $\\angle ADE = 90^\\circ - 60^\\circ = 30^\\circ$. Kąt $\\alpha = \\angle DEB$. Kąt $\\angle DAB = \\angle CAB = 60^\\circ$. Kąty $\\angle DEB$ i $\\angle DAB$ opierają się na tym samym łuku DB. Zatem $\\alpha = \\angle DAB = 60^\\circ$. Jednak w zadaniu jest podany inny rysunek, gdzie E jest po drugiej stronie. Przyjmując rysunek i opis, kąt $\\angle ADB=90^\\circ$. Kąt $\\angle CDB$ opiera się na łuku CB, tak jak $\\angle CAB=60^\\circ$. Zatem $\\angle CDB=60^\\circ$. Kąt $\\alpha = \\angle DEB$. Kąt $\\angle DCB$ jest częścią kąta $\\angle ACB = 60^\\circ$. Kąt $\\angle ADB = 90^\\circ$. Kąt $\\angle CDB = 60^\\circ$. Kąt $\\angle ADE = 90^\\circ - 60^\\circ = 30^\\circ$. Kąt $\\alpha = \\angle DEB$. Kąty $\\angle DEB$ i $\\angle DAB$ opierają się na tym samym łuku DB. Kąt $\\angle DAB = 60^\\circ$. Zatem $\\alpha = 60^\\circ$. Zatem odpowiedź B jest poprawna, bo $\\alpha=60^\\circ > 45^\\circ$.",
-      "Kąt $\\angle ADB$ jest kątem wpisanym opartym na średnicy CD, więc jest kątem prostym: $\\angle ADB = 90^\\circ$.",
-      "Kąt $\\angle CDB$ opiera się na łuku CB. Kąt $\\angle CAB$ również opiera się na łuku CB i ma miarę $60^\\circ$ (bo $\\triangle ABC$ jest równoboczny), zatem $\\angle CDB = 60^\\circ$.",
-      "Kąt $\\alpha = \\angle DEB$. Kąty wpisane opierające się na tym samym łuku są równe. Kąt $\\alpha$ opiera się na łuku DB, tak samo jak kąt $\\angle DAB$. Kąt $\\angle DAB$ jest równy kątowi $\\angle CAB$, który wynosi $60^\\circ$. Zatem $\\alpha = 60^\\circ$."
+      "Trójkąt $ABC$ jest równoboczny, więc łuki $AB$, $BC$ i $CA$ mają po $120^\\circ$.",
+      "$CD$ jest średnicą, więc łuk $CAD$ ma $180^\\circ$. Skoro łuk $CA$ ma $120^\\circ$, to łuk $AD$ ma $60^\\circ$. Analogicznie łuk $DB$ ma $60^\\circ$.",
+      "Punkt $E$ leży na łuku $CB$, poza łukiem $DB$. Kąt wpisany $DEB$ opiera się więc na łuku $DB$ o miarze $60^\\circ$.",
+      "Kąt wpisany jest połową kąta środkowego opartego na tym samym łuku: $\\alpha=60^\\circ:2=30^\\circ$."
     ],
     "examSource": {
       "kind": "matura",
@@ -6896,10 +6896,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "correctIndex": 0,
     "explanation": "$2\\sqrt{17}$",
     "solutionSteps": [
-      "W trójkącie prostokątnym $ADC$, gdzie $AD$ jest wysokością trapezu, obliczymy długość boku $AD$ oraz odcinka $CD$. Korzystamy z faktu, że kąt $ACD$ wynosi $30^\\circ$. Zdefiniujmy $CD = x$. Wtedy $\\cos(30^\\circ) = \\frac{CD}{AC} \\implies \\frac{\\sqrt{3}}{2} = \\frac{x}{4}$, co daje $x = 2\\sqrt{3}$. Następnie $\\sin(30^\\circ) = \\frac{AD}{AC} \\implies \\frac{1}{2} = \\frac{AD}{4}$, co daje $AD = 2$.",
-      "Obliczymy długość odcinka $BC$. W trójkącie prostokątnym $ABC$ zastosujemy twierdzenie Pitagorasa. Wiemy, że $AB = 8$ i $AD = BC = 2$ (bo $ABCD$ jest trapezem prostokątnym). Zatem $AC^2 = AB^2 + BC^2$, co daje $4^2 = 8^2 + 2^2$. To nie jest poprawne, ponieważ AC jest przekątną, a nie bokiem trójkąta prostokątnego.",
-      "(poprawka).** Obliczymy długość odcinka $CD$ i wysokości $AD$ w trójkącie $ACD$. Ponieważ $AC$ jest przekątną, a $CD$ jest krótszą podstawą, kąt $ACD$ wynosi $30^\\circ$. Z definicji cosinusa i sinusa w trójkącie prostokątnym $ADC$, gdzie $AD \\perp CD$, mamy $CD = AC \\cos(30^\\circ) = 4 \\cdot \\frac{\\sqrt{3}}{2} = 2\\sqrt{3}$ i $AD = AC \\sin(30^\\circ) = 4 \\cdot \\frac{1}{2} = 2$.",
-      "Obliczymy długość przekątnej $BD$. Rozważmy trójkąt prostokątny $ABD$. Długość podstawy $AB$ wynosi 8, a wysokość $AD$ wynosi 2. Stosujemy twierdzenie Pitagorasa: $BD^2 = AB^2 + AD^2$. $BD^2 = 8^2 + 2^2 = 64 + 4 = 68$. Stąd $BD = \\sqrt{68} = \\sqrt{4 \\cdot 17} = 2\\sqrt{17}$."
+      "$ABCD$ jest trapezem prostokątnym: $AB\\parallel CD$ oraz $AD\\perp AB$ i $AD\\perp CD$. W trójkącie prostokątnym $ACD$ kąt $ACD$ ma $30^\\circ$, a $AC=4$. Zatem $AD=AC\\cdot\\sin30^\\circ=4\\cdot\\frac{1}{2}=2$ oraz $CD=AC\\cdot\\cos30^\\circ=4\\cdot\\frac{\\sqrt{3}}{2}=2\\sqrt{3}$.",
+      "W trójkącie prostokątnym $ABD$ kąt $DAB$ ma $90^\\circ$, $AB=8$ i $AD=2$. Z twierdzenia Pitagorasa: $BD^2=8^2+2^2=64+4=68$, więc $BD=\\sqrt{68}=2\\sqrt{17}$."
     ],
     "examSource": {
       "kind": "matura",
@@ -11064,10 +11062,14 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "$x_0<0$ i $y_0<0$",
       "$x_0<0$ i $y_0>0$"
     ],
-    "correctIndex": 3,
-    "explanation": "A.",
+    "correctIndex": 1,
+    "explanation": "B, czyli $x_0>0$ i $y_0<0$",
     "solutionSteps": [
-      "1. $x-y=\\frac1{11}$, $x+y=-\\frac1{22}$.\n2. $x=\\frac1{44}>0$, $y=\\frac3{44}>0$."
+      "Dzielimy pierwsze równanie przez $11$: $x-y=\\frac{1}{11}$.",
+      "Dzielimy drugie równanie przez $22$: $x+y=-\\frac{1}{22}$.",
+      "Dodajemy równania: $2x=\\frac{1}{11}-\\frac{1}{22}=\\frac{1}{22}$, więc $x=\\frac{1}{44}>0$.",
+      "Z drugiego równania: $y=-\\frac{1}{22}-x=-\\frac{1}{22}-\\frac{1}{44}=-\\frac{3}{44}<0$.",
+      "Zatem $x_0>0$ i $y_0<0$."
     ],
     "examSource": {
       "kind": "matura",

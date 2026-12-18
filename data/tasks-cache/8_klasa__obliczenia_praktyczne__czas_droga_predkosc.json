@@ -346,7 +346,45 @@
       "id": "c1fb3b19-3e29-5f60-ad64-46479bbc60b2",
       "generatedAt": "2026-11-14T11:41:48.577Z",
       "model": "coverage-v1"
+    },
+    {
+      "content": "Pociąg jedzie z prędkością $90$ km/h przez $2,5$ h. Jaką drogę pokona?",
+      "correct_answer": "225 km",
+      "options": [
+        "180 km",
+        "225 km",
+        "250 km",
+        "360 km"
+      ],
+      "answer_type": "choice",
+      "difficulty": 2,
+      "xp_reward": 17,
+      "explanation": "Droga to iloczyn prędkości i czasu: $s=v\\cdot t=90\\cdot2,5=225$ km.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "ba1260e7-e4af-5131-8b15-daaa85bc7b24",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Turysta przeszedł $6$ km w $1,5$ h. Z jaką średnią prędkością szedł?",
+      "correct_answer": "4 km/h",
+      "options": [
+        "3 km/h",
+        "4 km/h",
+        "6 km/h",
+        "9 km/h"
+      ],
+      "answer_type": "choice",
+      "difficulty": 2,
+      "xp_reward": 17,
+      "explanation": "Prędkość to droga podzielona przez czas: $v=s:t=6:1,5=4$ km/h.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "23aae46e-0810-5004-b894-ab19c3f43dc6",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
     }
   ],
-  "updatedAt": "2026-11-14T11:41:48.577Z"
+  "updatedAt": "2026-12-18T00:00:00.000Z"
 }

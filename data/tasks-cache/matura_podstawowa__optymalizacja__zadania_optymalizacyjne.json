@@ -327,7 +327,64 @@
       "id": "90ff8f81-5397-5180-a1c9-8f59c24d7c17",
       "generatedAt": "2026-11-14T11:41:48.569Z",
       "model": "coverage-v1"
+    },
+    {
+      "content": "Prostokąt ma obwód $14$. Jaki jest bok kwadratu o największym polu przy tym obwodzie?",
+      "correct_answer": "3,5",
+      "options": [
+        "3",
+        "3,5",
+        "4",
+        "7"
+      ],
+      "answer_type": "choice",
+      "difficulty": 2,
+      "xp_reward": 17,
+      "explanation": "Przy stałym obwodzie największe pole ma kwadrat. Bok kwadratu to $14:4=3,5$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "936e1c5f-fc77-5711-b1ee-40f02baee581",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Suma dwóch liczb wynosi $20$. Jaki jest największy możliwy iloczyn tych liczb?",
+      "correct_answer": "100",
+      "options": [
+        "80",
+        "90",
+        "100",
+        "400"
+      ],
+      "answer_type": "choice",
+      "difficulty": 2,
+      "xp_reward": 17,
+      "explanation": "Iloczyn $x(20-x)$ jest największy, gdy obie liczby są równe: $10$ i $10$. Wtedy iloczyn to $100$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "4c43ab64-076f-50a7-8c32-3976f3792d04",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Funkcja $P(x)=-x^2+8x$ opisuje pole pewnej figury. Dla jakiego $x$ pole jest największe?",
+      "correct_answer": "4",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "answer_type": "choice",
+      "difficulty": 2,
+      "xp_reward": 17,
+      "explanation": "Wierzchołek paraboli $P(x)=-x^2+8x$ ma współrzędną $x=\\frac{-8}{2\\cdot(-1)}=4$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "29597f0e-4ab7-5dbe-a44a-766bda2a7dcd",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
     }
   ],
-  "updatedAt": "2026-11-14T11:41:48.569Z"
+  "updatedAt": "2026-12-18T00:00:00.000Z"
 }

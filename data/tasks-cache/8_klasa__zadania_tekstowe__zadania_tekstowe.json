@@ -346,7 +346,45 @@
       "id": "153eb1ac-4c45-5ebe-ac92-2b4479de6f49",
       "generatedAt": "2026-11-14T11:41:48.578Z",
       "model": "coverage-v1"
+    },
+    {
+      "content": "Marek ma $50$ zł. Kupił $3$ bilety po $7,50$ zł. Ile pieniędzy mu zostało?",
+      "correct_answer": "27,50 zł",
+      "options": [
+        "20,50 zł",
+        "22,50 zł",
+        "27,50 zł",
+        "29,50 zł"
+      ],
+      "answer_type": "choice",
+      "difficulty": 2,
+      "xp_reward": 17,
+      "explanation": "Bilety kosztowały $3\\cdot7,50=22,50$ zł. Zostało $50-22,50=27,50$ zł.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "d54fe03f-f421-51f8-b924-6766da15dcbc",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Prostokąt ma boki $9$ cm i $4$ cm. Oblicz jego obwód.",
+      "correct_answer": "26 cm",
+      "options": [
+        "13 cm",
+        "26 cm",
+        "36 cm",
+        "72 cm"
+      ],
+      "answer_type": "choice",
+      "difficulty": 1,
+      "xp_reward": 14,
+      "explanation": "Obwód prostokąta to $2(a+b)=2(9+4)=2\\cdot13=26$ cm.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "8f385fbb-30f4-5107-92e0-66d260b24d93",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
     }
   ],
-  "updatedAt": "2026-11-14T11:41:48.578Z"
+  "updatedAt": "2026-12-18T00:00:00.000Z"
 }

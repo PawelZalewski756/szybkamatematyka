@@ -194,7 +194,197 @@
       "id": "7da073f6-8758-5a95-ad30-b8635c5824d5",
       "generatedAt": "2026-11-14T11:41:48.580Z",
       "model": "coverage-v1"
+    },
+    {
+      "content": "Ile końców ma prosta?",
+      "correct_answer": "0",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "nieskończenie wiele"
+      ],
+      "answer_type": "choice",
+      "difficulty": 1,
+      "xp_reward": 14,
+      "explanation": "Prosta nie ma początku ani końca, więc ma $0$ końców. Półprosta ma $1$ koniec, a odcinek $2$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "a50b2950-d3d6-5fcf-986d-cf3f39cbb846",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Która figura ma dokładnie jeden koniec?",
+      "correct_answer": "półprosta",
+      "options": [
+        "prosta",
+        "półprosta",
+        "odcinek",
+        "okrąg"
+      ],
+      "answer_type": "choice",
+      "difficulty": 1,
+      "xp_reward": 14,
+      "explanation": "Półprosta ma początek i biegnie w jedną stronę bez końca. Prosta nie ma końców, odcinek ma dwa.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "2bb9c453-0fc8-559f-b462-880785f367ab",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Dwie proste na płaszczyźnie, które nie mają punktu wspólnego, nazywamy:",
+      "correct_answer": "równoległymi",
+      "options": [
+        "prostopadłymi",
+        "równoległymi",
+        "przecinającymi się",
+        "skosnymi"
+      ],
+      "answer_type": "choice",
+      "difficulty": 1,
+      "xp_reward": 14,
+      "explanation": "Proste równoległe leżą w tej samej płaszczyźnie i nie przecinają się, więc nie mają punktu wspólnego.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "6795a626-2940-526a-97a8-305389cd2710",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Odcinek $AB$ ma $9$ cm. Punkt $C$ jest jego środkiem. Ile wynosi $|AC|$?",
+      "correct_answer": "4,5 cm",
+      "options": [
+        "9 cm",
+        "4,5 cm",
+        "18 cm",
+        "3 cm"
+      ],
+      "answer_type": "choice",
+      "difficulty": 1,
+      "xp_reward": 14,
+      "explanation": "Środek dzieli odcinek na dwie równe części: $9 : 2 = 4,5$ cm.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "0fd73892-8599-57ab-bbc0-4813aaf08014",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Punkt $B$ leży między $A$ i $C$. Jeśli $|AB|=14$ cm i $|BC|=6$ cm, to $|AC|$ wynosi:",
+      "correct_answer": "20 cm",
+      "options": [
+        "8 cm",
+        "20 cm",
+        "14 cm",
+        "6 cm"
+      ],
+      "answer_type": "choice",
+      "difficulty": 2,
+      "xp_reward": 17,
+      "explanation": "Skoro $B$ leży między $A$ i $C$, to $|AC|=|AB|+|BC|=14+6=20$ cm.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "98cb5557-00da-5dc7-8b7c-4e86649f6908",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Dwa odcinki są równe, gdy:",
+      "correct_answer": "mają taką samą długość",
+      "options": [
+        "mają taką samą długość",
+        "mają ten sam kierunek",
+        "leżą na tej samej prostej",
+        "mają wspólny koniec"
+      ],
+      "answer_type": "choice",
+      "difficulty": 1,
+      "xp_reward": 14,
+      "explanation": "O równości odcinków decyduje wyłącznie ich długość, a nie położenie ani kierunek.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "92e6937b-544d-566c-9e51-81bc517756b8",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Proste prostopadłe przecinają się pod kątem:",
+      "correct_answer": "90°",
+      "options": [
+        "45°",
+        "60°",
+        "90°",
+        "180°"
+      ],
+      "answer_type": "choice",
+      "difficulty": 1,
+      "xp_reward": 14,
+      "explanation": "Definicja: proste prostopadłe przecinają się pod kątem prostym, czyli $90^\\circ$.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "08f25b2b-76aa-5b70-a9d1-306c8aee356b",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Ile punktów wspólnych mają dwie różne proste prostopadłe?",
+      "correct_answer": "1",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "nieskończenie wiele"
+      ],
+      "answer_type": "choice",
+      "difficulty": 1,
+      "xp_reward": 14,
+      "explanation": "Dwie różne proste prostopadłe przecinają się w dokładnie jednym punkcie.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "900da48b-cd89-56fa-aa81-ab158f3775b1",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Odległość punktu od prostej to długość odcinka:",
+      "correct_answer": "prostopadłego do prostej",
+      "options": [
+        "równoległego do prostej",
+        "prostopadłego do prostej",
+        "łączącego punkt z dowolnym punktem prostej",
+        "najdłuższego z punktu do prostej"
+      ],
+      "answer_type": "choice",
+      "difficulty": 1,
+      "xp_reward": 14,
+      "explanation": "Najkrótszy odcinek łączący punkt z prostą jest do niej prostopadły; jego długość to odległość punktu od prostej.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "05344f2f-fd60-58de-80a9-f110d70468cb",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
+    },
+    {
+      "content": "Odcinek ma $24$ cm. Podzielono go na $4$ równe części. Długość każdej części wynosi:",
+      "correct_answer": "6 cm",
+      "options": [
+        "4 cm",
+        "6 cm",
+        "8 cm",
+        "12 cm"
+      ],
+      "answer_type": "choice",
+      "difficulty": 1,
+      "xp_reward": 14,
+      "explanation": "Dzielimy długość przez liczbę części: $24 : 4 = 6$ cm.",
+      "figure_svg": null,
+      "figure_caption": null,
+      "id": "acd32f22-4c8c-5d5a-a196-7cb6879f361a",
+      "generatedAt": "2026-12-18T00:00:00.000Z",
+      "model": "manual-2026-12-18"
     }
   ],
-  "updatedAt": "2026-11-14T11:41:48.580Z"
+  "updatedAt": "2026-12-18T00:00:00.000Z"
 }

@@ -13,7 +13,7 @@ poprawka idzie migracją, a nie plikiem JSON.
 
 Migracja jest idempotentna: poprawia `correct_answer`, a jeśli odpowiedź nie
 ma jej w `options`, dopisuje ją. Obejmuje też 40 innych poprawek z audytu
-arytmetyki (`docs/sql/fix-tasks-2026-11-18.sql`).
+arytmetyki (`docs/zadania-wszystko-2026-12-18.sql`, sekcja 0).
 
 ## Jednorazowo w Supabase SQL Editor
 
