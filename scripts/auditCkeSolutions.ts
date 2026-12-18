@@ -40,6 +40,10 @@ const SELF_CORRECTION = [
   /\(ponownie\)/i,
   /nie jestem pewien/i,
   /żadna z (podanych )?opcji nie/i,
+  /\bpoprawka\b/i,
+  /jeszcze raz/i,
+  /to nie jest poprawne/i,
+  /nadal nie pasuje/i,
 ];
 
 const MAX_STEPS = 12;

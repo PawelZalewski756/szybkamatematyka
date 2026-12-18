@@ -6896,10 +6896,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "correctIndex": 0,
     "explanation": "$2\\sqrt{17}$",
     "solutionSteps": [
-      "W trójkącie prostokątnym $ADC$, gdzie $AD$ jest wysokością trapezu, obliczymy długość boku $AD$ oraz odcinka $CD$. Korzystamy z faktu, że kąt $ACD$ wynosi $30^\\circ$. Zdefiniujmy $CD = x$. Wtedy $\\cos(30^\\circ) = \\frac{CD}{AC} \\implies \\frac{\\sqrt{3}}{2} = \\frac{x}{4}$, co daje $x = 2\\sqrt{3}$. Następnie $\\sin(30^\\circ) = \\frac{AD}{AC} \\implies \\frac{1}{2} = \\frac{AD}{4}$, co daje $AD = 2$.",
-      "Obliczymy długość odcinka $BC$. W trójkącie prostokątnym $ABC$ zastosujemy twierdzenie Pitagorasa. Wiemy, że $AB = 8$ i $AD = BC = 2$ (bo $ABCD$ jest trapezem prostokątnym). Zatem $AC^2 = AB^2 + BC^2$, co daje $4^2 = 8^2 + 2^2$. To nie jest poprawne, ponieważ AC jest przekątną, a nie bokiem trójkąta prostokątnego.",
-      "(poprawka).** Obliczymy długość odcinka $CD$ i wysokości $AD$ w trójkącie $ACD$. Ponieważ $AC$ jest przekątną, a $CD$ jest krótszą podstawą, kąt $ACD$ wynosi $30^\\circ$. Z definicji cosinusa i sinusa w trójkącie prostokątnym $ADC$, gdzie $AD \\perp CD$, mamy $CD = AC \\cos(30^\\circ) = 4 \\cdot \\frac{\\sqrt{3}}{2} = 2\\sqrt{3}$ i $AD = AC \\sin(30^\\circ) = 4 \\cdot \\frac{1}{2} = 2$.",
-      "Obliczymy długość przekątnej $BD$. Rozważmy trójkąt prostokątny $ABD$. Długość podstawy $AB$ wynosi 8, a wysokość $AD$ wynosi 2. Stosujemy twierdzenie Pitagorasa: $BD^2 = AB^2 + AD^2$. $BD^2 = 8^2 + 2^2 = 64 + 4 = 68$. Stąd $BD = \\sqrt{68} = \\sqrt{4 \\cdot 17} = 2\\sqrt{17}$."
+      "$ABCD$ jest trapezem prostokątnym: $AB\\parallel CD$ oraz $AD\\perp AB$ i $AD\\perp CD$. W trójkącie prostokątnym $ACD$ kąt $ACD$ ma $30^\\circ$, a $AC=4$. Zatem $AD=AC\\cdot\\sin30^\\circ=4\\cdot\\frac{1}{2}=2$ oraz $CD=AC\\cdot\\cos30^\\circ=4\\cdot\\frac{\\sqrt{3}}{2}=2\\sqrt{3}$.",
+      "W trójkącie prostokątnym $ABD$ kąt $DAB$ ma $90^\\circ$, $AB=8$ i $AD=2$. Z twierdzenia Pitagorasa: $BD^2=8^2+2^2=64+4=68$, więc $BD=\\sqrt{68}=2\\sqrt{17}$."
     ],
     "examSource": {
       "kind": "matura",
