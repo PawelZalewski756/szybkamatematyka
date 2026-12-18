@@ -1,6 +1,6 @@
 # Plan rozwoju - Szybka Matematyka
 
-**Ostatnia aktualizacja:** 25.11.2026
+**Ostatnia aktualizacja:** 18.12.2026
 **Zasada:** na stronie głównej, w nawigacji, stopce i sitemapie pokazujemy tylko
 to, co realnie działa. Niedokończone funkcje są **ukryte, ale nie usunięte** -
 kod i trasy zostają, żeby można je było dokończyć bez odtwarzania pracy.
@@ -9,14 +9,13 @@ Ten plik jest źródłem prawdy o tym, co jest ukryte, dlaczego i jak to przywr�
 
 **Aktualny audyt całej strony:** [`AUDYT-STRONY-2026-11-24.md`](AUDYT-STRONY-2026-11-24.md)
 — luki, wady techniczne i priorytety.
-**Audyt bazy zadań (25.11.2026):** 12 847 zadań, 10 179 sprawdzonych (79%).
-Po uruchomieniu SQL: **8 błędnych odpowiedzi, 0 niespójnych z walcem (π),
-1 zła forma, 22 duże liczby do ręcznej weryfikacji, 2 668 niezweryfikowanych**.
-Narzędzie: `npm run audit:answers -- --file zadania.json` (albo `--db`), SQL:
-[`audyt-zadan-2026-11-25.sql`](audyt-zadan-2026-11-25.sql). Pozostałe 8 to
-zadania wyboru bez poprawnej opcji; naprawia je
-[`audyt-zadan-opcje-2026-11-26.sql`](audyt-zadan-opcje-2026-11-26.sql)
-(podmiana błędnej opcji na poprawną, bez usuwania zadań).
+**Audyt bazy zadań (18.12.2026):** 12 847 zadań, 10 179 sprawdzonych (79%).
+Wszystkie poprawki (12 odpowiedzi, 69 treści z π, 10 opcji, 7 treści zadań,
+45 nowych zadań z cache) są w jednym pliku:
+[`zadania-wszystko-2026-12-18.sql`](zadania-wszystko-2026-12-18.sql).
+Po jego uruchomieniu zostaje 1 zadanie otwarte źle skonstruowane (`64c58215`),
+22 duże potęgi do ręcznej weryfikacji i 2 668 niezweryfikowanych zadań.
+Narzędzie audytu: `npm run audit:answers -- --file zadania.json` (albo `--db`).
 Backlog techniczny i historia projektu są w [`AI-HANDOFF.md`](../AI-HANDOFF.md),
 a propozycje układu strony w [`docs/propozycja-strona-glowna-v2-2026-11-20.md`](propozycja-strona-glowna-v2-2026-11-20.md).
 

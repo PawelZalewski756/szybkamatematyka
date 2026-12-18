@@ -1,7 +1,7 @@
 # STATUS - Szybka Matematyka
 
 > Plik generowany przez `npm run status`. Nie edytuj ręcznie.
-> Ostatnia aktualizacja: 2026-12-17 23:50 UTC · branch `content/zadania-i-poprawki-2026-12-18` · commit `067f97b`
+> Ostatnia aktualizacja: 2026-12-18 00:03 UTC · branch `content/zadania-i-poprawki-2026-12-18` · commit `5982404`
 
 Liczby poniżej pochodzą z kodu i danych w repo. Stan bazy Supabase,
 płatności i ruchu nie jest tutaj mierzony - to sprawdza się w panelach.
