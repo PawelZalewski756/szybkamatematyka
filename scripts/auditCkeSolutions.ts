@@ -117,6 +117,12 @@ function auditCache() {
               detail: `solution final ${finalLetter} != correctIndex ${expected}`,
             });
           }
+        } else {
+          issues.push({
+            where: sheet.sessionId,
+            task: String(task.numer),
+            detail: `brak litery odpowiedzi (correctIndex ${"ABCD"[correctIndex]})`,
+          });
         }
       }
     }

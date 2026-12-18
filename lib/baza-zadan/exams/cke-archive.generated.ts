@@ -686,7 +686,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "$8^2\\left(\\frac{\\sqrt{3}}{2}+3\\right)$"
     ],
     "correctIndex": 3,
-    "explanation": "$192 + 32 \\sqrt{3}$",
+    "explanation": "D, czyli $192 + 32 \\sqrt{3}$",
     "solutionSteps": [
       "Oblicz pole podstawy graniastosłupa. Podstawą jest trójkąt równoboczny o boku $a=8$. Pole trójkąta równobocznego to $P_p = \\frac{a^2 \\sqrt{3}}{4}$.",
       "Oblicz pole powierzchni bocznej graniastosłupa. Graniastosłup ma 3 ściany boczne, każda będąca prostokątem o wymiarach $8 \\times 8$. Pole powierzchni bocznej to $P_b = 3 \\cdot (8 \\cdot 8)$.",
@@ -6192,7 +6192,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "$\\frac{2\\sqrt{3}-1}{3}$"
     ],
     "correctIndex": 2,
-    "explanation": "$\\frac{1}{2}$",
+    "explanation": "C, czyli $\\frac{1}{2}$",
     "solutionSteps": [
       "Funkcja liniowa ma postać $f(x) = ax+b$. Miejscem zerowym jest $x_0$, dla którego $f(x_0) = 0$. Z rysunku odczytujemy dwa punkty należące do wykresu: $(0, 3)$ i $(1, -3)$.",
       "Używamy współrzędnych punktów do stworzenia układu równań: $f(0) = a \\cdot 0 + b = 3$ oraz $f(1) = a \\cdot 1 + b = -3$. Z pierwszego równania otrzymujemy $b=3$, a podstawiając do drugiego: $a + 3 = -3$, co daje $a = -6$.",
