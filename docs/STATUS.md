@@ -1,7 +1,7 @@
 # STATUS - Szybka Matematyka
 
 > Plik generowany przez `npm run status`. Nie edytuj ręcznie.
-> Ostatnia aktualizacja: 2026-12-27 14:38 UTC · branch `cursor/zadania-osmoklasisty-sp-babe` · commit `305d974`
+> Ostatnia aktualizacja: 2026-12-27 14:39 UTC · branch `cursor/zadania-osmoklasisty-sp-babe` · commit `0681d90`
 
 Liczby poniżej pochodzą z kodu i danych w repo. Stan bazy Supabase,
 płatności i ruchu nie jest tutaj mierzony - to sprawdza się w panelach.
