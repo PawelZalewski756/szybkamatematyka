@@ -57,6 +57,10 @@ test.describe("Baza zadań", () => {
   });
 
   test("statystyka i prawdopodobieństwo to osobny temat", async ({ page }) => {
+    await page.addInitScript(() => {
+      localStorage.setItem("szybka-matma-school-class", "liceum-3");
+      localStorage.setItem("szybka-matma-learning-path", "srednia");
+    });
     await page.goto("/baza-zadan");
     await page
       .getByRole("button", { name: /^Statystyka i prawdopodobieństwo/ })
