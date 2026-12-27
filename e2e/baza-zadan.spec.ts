@@ -77,6 +77,21 @@ test.describe("Baza zadań", () => {
     ).toBeVisible();
   });
 
+  test("szkoła podstawowa ma zadania ósmoklasisty z arkuszy CKE z pełną treścią", async ({
+    page,
+  }) => {
+    await page.goto("/baza-zadan");
+    await page
+      .getByLabel("Szukaj po tytule lub treści")
+      .fill("trójkami pitagorejskimi");
+    await page.locator('a[href*="/baza-zadan/cke-e8-2021-maj-z08"]').first().click();
+
+    const main = page.getByRole("main");
+    await expect(main).toContainText("nazywamy trójkami pitagorejskimi");
+    await expect(main).toContainText("nieparzysta");
+    await expect(main).toContainText("różnią się o");
+  });
+
   test("filtr trudności zawęża listę zadań", async ({ page }) => {
     await page.goto("/baza-zadan");
     await page.getByRole("button", { name: /^Procenty/ }).first().click();

@@ -12218,7 +12218,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "technikum",
       "zawodowa"
     ],
-    "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ narysowano wykres funkcji $y=f(x)$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m23-maj/z12-fig1.png)\n\n12.1. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Dziedziną funkcji $f$ jest zbiór\n\nRozwiąż zadanie.",
+    "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ narysowano wykres funkcji $y=f(x)$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m23-maj/z12-fig1.png)\n\n12.1. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Dziedziną funkcji $f$ jest zbiór\n\nA) $[-6,5]$\nB) $(-6,5)$\nC) $(-3,5]$\nD) $[-3,5]$\n\n12.2. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Największa wartość funkcji $f$ w przedziale $[-4,1]$ jest równa\n\nA) $0$\nB) $1$\nC) $2$\nD) $5$\n\n12.3. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Funkcja $f$ jest malejąca w zbiorze\n\nA) $[-6,-3)$\nB) $[-3,1]$\nC) $(1,2]$\nD) $[2,5]$",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
@@ -17386,9 +17386,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Na rysunku przedstawiono kartkę z kalendarza na rok 2017.\n\n![Rysunek 1](/cke-matura/e8-2019-maj/z01-fig1.png)\n\nNatalia obchodzi urodziny 31 sierpnia, jej siostra $Ewa - 18$ sierpnia, a brat Karol -2 października.\n\nOceń prawdziwość podanych zdań. Wybierz P, jeśli zdanie jest prawdziwe, albo F - jeśli jest fałszywe.\n\n|  | P | F |\n| :------------------------------------- | :-: | :-: |\n| W 2017r. urodziny Ewy wypadły w piątek. |  |  |\n| W 2017r. dniem urodzin Karola był poniedziałek. |  |  |",
     "choices": [
@@ -17413,11 +17412,10 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "Liczba 1450 jest zaokragleniem do rzedu dziesiatek kilku liczb naturalnych.\n\nIle jest wszystkich liczb naturalnych roznych od 1450, ktore maja takie zaokraglenie? Wybierz wlasciwa odpowiedz sposrod podanych.",
+    "prompt": "Liczba 1450 jest zaokrągleniem do rzędu dziesiątek kilku liczb naturalnych.\n\nIle jest wszystkich liczb naturalnych różnych od 1450, które mają takie zaokrąglenie? Wybierz właściwą odpowiedź spośród podanych.",
     "choices": [
       "4",
       "5",
@@ -17443,9 +17441,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "potegi",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "W tabeli zapisano trzy wyrażenia.\n\n| | |\n|---|---|\n| I | $5^2 \\cdot 10^8 \\cdot 5^4$ |\n| II | $(5^{10} : 5^2) \\cdot 10^8$ |\n| III | $2^8 \\cdot 5^8 \\cdot 5^8$ |\n\nKtóre z tych wyrażeń są równe $50^8$? Wybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -17473,9 +17470,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "pierwiastki",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dane są cztery wyrażenia:\n\nI. $4+\\sqrt{35}$\nII. $6+\\sqrt{17}$\nIII. $17-\\sqrt{48}$\nIV. $15-\\sqrt{26}$\n\nWartości których wyrażeń są mniejsze od 10? Wybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -17503,11 +17499,10 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "Adam przygotował karty do gry z czterech arkuszy kartonu. Najpierw podzielił każdy arkusz kartonu na cztery części, a następnie każdą z nich ponownie podzielił na cztery części. Tak powstał komplet kart. W grze bierze udział 5 graczy, z których każdy otrzymuje jednakową liczbę kart.\n\nUzupełnij poniższe zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nAdam przygotował **$A / B$** karty do gry.\n\n**A.** 32\n\n**B.** 64\n\nKażdy gracz może otrzymać maksymalnie **$C / D$** kart.\n\n**C.** 12\n\n**D.** 13",
+    "prompt": "Adam przygotował karty do gry z czterech arkuszy kartonu. Najpierw podzielił każdy arkusz kartonu na cztery części, a następnie każdą z nich ponownie podzielił na cztery części. Tak powstał komplet kart. W grze bierze udział 5 graczy, z których każdy otrzymuje jednakową liczbę kart.\n\nUzupełnij poniższe zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nAdam przygotował ........ karty do gry.\n\nA) 32B) 64\n\nKażdy gracz może otrzymać maksymalnie ........ kart.\n\nC) 12D) 13",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
@@ -17530,9 +17525,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "procenty",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dorota sporządziła z cukru i wody syrop do deseru. Stosunek masy cukru do masy wody w tym syropie jest równy $5 : 3$.\n\nIle procent masy tego syropu stanowi masa cukru? Wybierz właściwą odpowiedź spośród podanych.\nA) 25% B) 37,5% C) 40% D) 60% E) 62,5%",
     "choices": [
@@ -17557,9 +17551,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "W pewnej firmie zatrudnionych jest więcej niż 10 pracowników. Połowa z nich zarabia po 3000 zł, a druga połowa - po 4000 zł.\n\nOceń prawdziwość podanych zdań. Wybierz P, jeśli zdanie jest prawdziwe, albo F - jeśli jest fałszywe.\n\n|  | P | F |\n|---|---|---|\n| Średnia arytmetyczna zarobków w tej firmie jest równa 3500 zł. |  |  |\n| Gdy z pracy w tej firmie zrezygnują dwie osoby, z których jedna zarabia 3000 zł, a druga 4000 zł, to średnia arytmetyczna zarobków się nie zmieni. |  |  |",
     "choices": [
@@ -17584,9 +17577,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "algebra",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWyrażenie: $(2a+3b)(3b-2a)$ jest równe",
     "choices": [
@@ -17614,9 +17606,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "W układzie współrzędnych wyznaczono odcinek o końcach w punktach $K$ i $L$. Punkty te mają współrzędne $K = (-17, 6)$ oraz $L = (15, -4)$.\n\nNa którym rysunku zakropkowana część płaszczyzny zawiera środek odcinka $KL$?\nWybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -17644,9 +17635,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Kwadrat o boku $a$ przedstawiony na rysunku I rozcięto na dwa przystające prostokąty, z których ułożono figurę, jak na rysunku II. Pole ułożonej figury jest równe polu kwadratu.\n\n![Rysunek 1](/cke-matura/e8-2019-maj/z10-fig1.png)\n\n![Rysunek 2](/cke-matura/e8-2019-maj/z10-fig2.png)\n\nOceń prawdziwość podanych zdań. Wybierz P, jeśli zdanie jest prawdziwe, albo F - jeśli jest fałszywe.\n\n|  | P | F |\n|---|---|---|\n| Obwód ułożonej figury jest większy o $1,5a$ od obwodu kwadratu. |  |  |\n| Obwód ułożonej figury jest równy $5a$. |  |  |",
     "choices": [
@@ -17671,9 +17661,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Na rysunku przedstawiono trzy trójkąty.\n\n![Rysunek 1](/cke-matura/e8-2019-maj/z11-fig1.png)\n\n \n\n![Rysunek 2](/cke-matura/e8-2019-maj/z11-fig2.png)\n\n \n\n![Rysunek 3](/cke-matura/e8-2019-maj/z11-fig3.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nNa podstawie informacji przedstawionych na rysunku można stwierdzić, że",
     "choices": [
@@ -17701,9 +17690,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Na rysunku przedstawiono równoległobok ABCD i trójkąt równoramienny AED, w którym $|DE|=|AE|$. Miara kąta BCE jest równa $106^\\circ$.\n\n![Rysunek 1](/cke-matura/e8-2019-maj/z12-fig1.png)\n\nJaką miarę ma kąt AEC? Wybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -17731,9 +17719,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Na rysunku przedstawiono czworokąt zbudowany z dwóch trójkątów prostokątnych. Dane są długości boków $|AB| = |BC| = 1$ oraz $|AD| = \\sqrt{2}$.\n\n![Rysunek 1](/cke-matura/e8-2019-maj/z13-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nDługość boku CD jest równa",
     "choices": [
@@ -17761,9 +17748,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "potegi",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "W koszu były 203 jednakowe sześcienne klocki. Zbudowano z nich możliwie największy sześcian, a pozostałe odłożono.\n\nIle klocków odłożono? Wybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -17791,9 +17777,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Na rysunku przedstawiono fragment siatki ostrosłupa prawidłowego czworokątnego.\n\n![Rysunek 1](/cke-matura/e8-2019-maj/z15-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nSuma długości wszystkich krawędzi tego ostrosłupa jest równa",
     "choices": [
@@ -17821,9 +17806,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "procenty",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Na diagramie przedstawiono informacje, jaki procent meczów w ciągu całego sezonu drużyna piłkarska zakończyła wygraną, jaki - przegraną, a jaki - remisem.\n\n![Rysunek 1](/cke-matura/e8-2019-maj/z16-fig1.png)\n\nW ciągu całego sezonu drużyna wygrała 10 meczów. Ile meczów w sezonie ta drużyna przegrała? Zapisz obliczenia.",
     "choices": [
@@ -17848,9 +17832,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Samochód osobowy przebył drogę 120 km w czasie 75 minut. Prędkość średnia busa na tej samej trasie wyniosła $80 \\frac{km}{h}$. O ile krótszy był czas przejazdu tej drogi samochodem osobowym od czasu przejazdu busem? Zapisz obliczenia.",
     "choices": [
@@ -17875,9 +17858,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Adam zamówił bukiet złożony tylko z goździków i róż, w którym goździków było 2 razy więcej niż róż. Jedna róża kosztowała 4 zł, a cena jednego goździka wynosiła 3 zł. Czy wszystkie kwiaty w tym bukiecie mogły kosztować 35 zł? Uzasadnij odpowiedź.",
     "choices": [
@@ -17902,9 +17884,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "ulamki",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Z okazji dnia sportu w godzinach od 9:00 do 12:00 przeprowadzono połowę z wszystkich konkurencji zaplanowanych na cały dzień, a między 12:00 $a_{14}$:00 - jeszcze $\\frac{1}{3}$ z pozostałych. O godzinie 14:00 z powodu deszczu zakończono zawody. W tym dniu nie przeprowadzono 12 zaplanowanych konkurencji. Ile konkurencji planowano przeprowadzić podczas całego dnia sportu? Zapisz obliczenia.",
     "choices": [
@@ -17929,9 +17910,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Prostokątną działkę o powierzchni $3750 \\text{ m}^2$ podzielono na trzy prostokątne działki o jednakowych wymiarach, w sposób przedstawiony na rysunku.\n\n![Rysunek 1](/cke-matura/e8-2019-maj/z20-fig1.png)\n\nJakie wymiary miała działka przed podziałem? Zapisz obliczenia.",
     "choices": [
@@ -17956,9 +17936,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Paweł wyciął z kartonu trójkąt prostokątny $ABC$ o przyprostokątnych 12 cm i 16 cm (rysunek I). Następnie połączył środki dłuższej przyprostokątnej i przeciwprostokątnej linią przerywaną równoległą do krótszej przyprostokątnej, a potem rozciął trójkąt $ABC$ wzdłuż tej linii na dwie figury. Z tych figur złożył trapez $PRST$ (rysunek II).\n\n![Rysunek 1](/cke-matura/e8-2019-maj/z21-fig1.png)\n\nRysunek I\n\n![Rysunek 2](/cke-matura/e8-2019-maj/z21-fig2.png)\n\nRysunek II\n\nOblicz różnicę obwodów trójkąta $ABC$ i trapezu $PRST$. Zapisz obliczenia.",
     "choices": [
@@ -17983,11 +17962,10 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "Rowerzysta uczestniczył w rajdzie rowerowym. Całą trasę rajdu pokonał w ciągu czterech dni. W tabeli poniżej przedstawiono długości kolejnych etapów trasy, które przebył każdego dnia.\n\n| Dzień | Długość kolejnych etapów trasy ($w_{km}$) |\n|---|---|\n| poniedziałek | 26 |\n| wtorek | 27 |\n| środa | 21 |\n| czwartek | 31 |\n\nUzupełnij poniższe zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nW poniedziałek i wtorek rowerzysta przejechał łącznie A B długości całej trasy rajdu.\n\nRozwiąż zadanie.",
+    "prompt": "Rowerzysta uczestniczył w rajdzie rowerowym. Całą trasę rajdu pokonał w ciągu czterech dni. W tabeli poniżej przedstawiono długości kolejnych etapów trasy, które przebył każdego dnia.\n\n| Dzień | Długość kolejnych etapów trasy ($w_{km}$) |\n|---|---|\n| poniedziałek | 26 |\n| wtorek | 27 |\n| środa | 21 |\n| czwartek | 31 |\n\nUzupełnij poniższe zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nW poniedziałek i wtorek rowerzysta przejechał łącznie ........ długości całej trasy rajdu.\nA) więcej niż 50% B) mniej niż 50%\n\nW środę rowerzysta przejechał ........ długości całej trasy rajdu.\nC) $\\frac{1}{4}$ D) $\\frac{1}{5}$",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
@@ -18010,9 +17988,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "ulamki",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWartość wyrażenia $\\frac{5}{7} - \\frac{2}{7} \\cdot \\left(-\\frac{3}{2}\\right)$ jest równa",
     "choices": [
@@ -18040,16 +18017,15 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "Trzej wlasciciele firmy - Adam, Janusz i Oskar - kupili samochod dostawczy za kwote 154 000 zl. Kwoty wplacone przez Adama, Janusza i Oskara sa - odpowiednio - w stosunku 2 : 3 : 6.\n\nJaka kwote wplacil Janusz? Wybierz wlasciwa odpowiedz sposrod podanych.",
+    "prompt": "Trzej właściciele firmy - Adam, Janusz i Oskar - kupili samochód dostawczy za kwotę 154 000 zł. Kwoty wpłacone przez Adama, Janusza i Oskara są - odpowiednio - w stosunku 2 : 3 : 6.\n\nJaką kwotę wpłacił Janusz? Wybierz właściwą odpowiedź spośród podanych.",
     "choices": [
-      "14 000 zl",
-      "28 000 zl",
-      "42 000 zl",
-      "84 000 zl"
+      "14 000 zł",
+      "28 000 zł",
+      "42 000 zł",
+      "84 000 zł"
     ],
     "correctIndex": 2,
     "explanation": "C. 42 000 zł",
@@ -18070,9 +18046,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Na przedstawionym poniżej fragmencie osi liczbowej oznaczono cztery punkty: $R, S, T, W$. Współrzędne punktów $S$ i $W$ są równe $287$ i $311$. Odcinek $RW$ jest podzielony na pięć równych części.\n\n![Rysunek 1](/cke-matura/e8-2020-maj/z04-fig1.png)\n\nOceń prawdziwość podanych zdań. Wybierz P, jeśli zdanie jest prawdziwe, albo F - jeśli jest fałszywe.\n\n|  | P | F |\n| :--------------------------------------- | :- | :- |\n| Współrzędne punktów $R$ i $T$ różnią się o $24$. | P |  |\n| Współrzędna punktu $R$ jest równa $271$. | P |  |",
     "choices": [
@@ -18097,9 +18072,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Pociąg o długości $l = 150 \\text{ m}$ przejechał przez tunel o długości $d = 350 \\text{ m}$ ze stałą prędkością $v = 20 \\frac{\\text{m}}{\\text{s}}$.\n\n![Rysunek 1](/cke-matura/e8-2020-maj/z05-fig1.png)\n\n![Rysunek 2](/cke-matura/e8-2020-maj/z05-fig2.png)\n\nIle czasu upłynęło od momentu wjazdu czoła pociągu do tunelu $(rysunek 1.)$ do momentu wyjazdu z tunelu końca ostatniego wagonu $(rysunek 2.)$? Wybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -18127,9 +18101,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "pierwiastki",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWartość wyrażenia $\\sqrt{3}(\\sqrt{27} - \\sqrt{12})$ jest równa",
     "choices": [
@@ -18157,9 +18130,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "potegi",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Która z podanych niżej liczb nie jest równa $3^{15}$? Wybierz właściwą odpowiedź spośród podanych.\n\nA) $3 \\cdot 3^{14}$ B) $3^9 \\cdot 3^6$ C) $3^{17} : 9$ D) $(3^5)^3$ E) $9^{15} : 3$",
     "choices": [
@@ -18184,9 +18156,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "statystyka",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Na diagramie przedstawiono wyniki (w centymetrach) uzyskane przez zawodników uczestniczących w finale konkursu skoku wzwyż.\n\n![Rysunek 1](/cke-matura/e8-2020-maj/z08-fig1.png)\n\nIlu zawodników uzyskało wynik wyższy od średniej arytmetycznej wyników wszystkich uczestników finału tego konkursu? Wybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -18214,9 +18185,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Na kartonowej siatce sześcianu Mariusz nakleił 6 figur tak, jak pokazano na rysunku. Następnie z tej siatki skleił kostkę.\n\n![Rysunek 1](/cke-matura/e8-2020-maj/z09-fig1.png)\n\nKtóry rysunek przedstawia kostkę sklejoną przez Mariusza? Wybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -18225,10 +18195,10 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "![Rysunek 4](/cke-matura/e8-2020-maj/z09-fig4.png)",
       "![Rysunek 5](/cke-matura/e8-2020-maj/z09-fig5.png)"
     ],
-    "correctIndex": 3,
-    "explanation": "D.",
+    "correctIndex": 2,
+    "explanation": "C.",
     "solutionSteps": [
-      "1. Zidentyfikujmy figury na siatce:\n * Ciemny trójkąt(CT)\n * Ciemne koło(CK)\n * Ciemny kwadrat (CKw)\n * Jasny trójkąt(JT)\n * Jasne koło(JK)\n * Jasny kwadrat (JKw)\n\n2. Określmy pary ścian przeciwległych dla tej siatki sześcianu. Standardowe zasady dla siatek krzyżowych (lub liniowych z odgałęzieniami) mówią, że:\n * Ściany oddzielone jedną ścianą w linii prostej są przeciwległe.\n * Jeśli pozostały tylko dwie ściany, są one przeciwległe.\n Zastosujmy te zasady do siatki:\n * W głównej linii: Ciemny trójkąt, Ciemne koło, Ciemny kwadrat, Jasny trójkąt.\n * Ciemne koło (druga w linii) jest przeciwległe do Jasnego trójkąta (czwarta w linii). (Para: CK, JT)\n * Ciemny trójkąt (pierwsza w linii) jest przeciwległy do Ciemnego kwadratu (trzecia w linii). (Para: CT, CKw)\n * Pozostałe dwie ściany to Jasne koło i Jasny kwadrat, które są odgałęzieniami od Jasnego trójkąta. Te dwie ściany muszą być przeciwległe. (Para: JK, JKw)\n\n3. Sprawdźmy każdą opcję, wykluczając te, w których widoczne są jednocześnie dwie przeciwległe ściany.\n * **Opcja A:** Widoczne: Jasny trójkąt, Ciemne koło, Jasny kwadrat.\n * Ciemne koło i Jasny trójkąt to para przeciwległych ścian (CK, JT). Nie mogą być widoczne jednocześnie. Zatem Opcja A jest niepoprawna.\n * **Opcja B:** Widoczne: Ciemny kwadrat, Ciemne koło, Jasny trójkąt.\n * Ciemne koło i Jasny trójkąt to para przeciwległych ścian (CK, JT). Nie mogą być widoczne jednocześnie. Zatem Opcja B jest niepoprawna.\n * **Opcja C:** Widoczne: Jasne koło, Ciemny trójkąt, Jasny kwadrat.\n * Jasne koło i Jasny kwadrat to para przeciwległych ścian (JK, JKw). Nie mogą być widoczne jednocześnie. Zatem Opcja C jest niepoprawna.\n * **Opcja D:** Widoczne: Jasne koło, Ciemny kwadrat, Ciemny trójkąt.\n * Ciemny kwadrat i Ciemny trójkąt to para przeciwległych ścian (CT, CKw). Nie mogą być widoczne jednocześnie. Zatem Opcja D jest niepoprawna.\n\n4. Ponieważ standardowe zasady określania ścian przeciwległych prowadzą do wykluczenia wszystkich opcji, przyjmijmy, że w przypadku tej siatki i opcji obrazkowych istnieje specyficzna interpretacja geometryczna lub należy zrewidować jedną z reguł dla ścian przeciwległych. Zgodnie z oficjalnym schematem oceniania CKE, prawidłową odpowiedzią jest D. Aby odpowiedź D była poprawna, ściany Ciemny kwadrat i Ciemny trójkąt nie mogą być przeciwległe, a muszą być ścianami przylegającymi.\n W takim przypadku, jeśli Ciemny trójkąt $([1])$ i Ciemny kwadrat $([3])$ są przyległe $(np. przez złożenie siatki tak, że Ciemne koło ([2])$ jest podstawą, a [1] i [3] stają się ścianami bocznymi), a Jasne koło $([5])$ i Ciemny kwadrat $([3])$ są przyległe $(przez ścianę Jasnego trójkąta [4])$, oraz Jasne koło $([5])$ i Ciemny trójkąt $([1])$ są przyległe $(przez ściany [4], [3], [2])$, to wszystkie trzy widoczne ściany w opcji D są do siebie przyległe."
+      "1. Ustalamy, które ściany kostki leżą naprzeciw siebie. W rzędzie czterech kwadratów siatki naprzeciw siebie leżą co drugie ściany: ciemny trójkąt i ciemny kwadrat oraz ciemne koło i jasny trójkąt.\n2. Pozostałe dwie ściany, jasne koło i jasny kwadrat, też leżą naprzeciw siebie.\n3. Na rysunku kostki widać trzy ściany, które mają wspólny wierzchołek. Dwie przeciwległe ściany nigdy nie są widoczne jednocześnie.\n4. Rysunek A pokazuje jasne koło i jasny kwadrat, czyli ściany przeciwległe. Odrzucamy go.\n5. Rysunek B pokazuje ciemne koło i jasny trójkąt, czyli ściany przeciwległe. Odrzucamy go.\n6. Rysunek D pokazuje jasne koło i jasny kwadrat, czyli ściany przeciwległe. Odrzucamy go.\n7. Rysunek C pokazuje ciemne koło, ciemny trójkąt i jasny kwadrat. Żadne dwie z tych ścian nie leżą naprzeciw siebie, więc to jest kostka Mariusza."
     ],
     "points": 1,
     "examSource": {
@@ -18244,9 +18214,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "algebra",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dany jest wzór opisujący pole trapezu: $P = \\frac{(x+y) \\cdot h}{2}$, gdzie $x$ i $y$ oznaczają długości podstaw trapezu, a $h$ oznacza wysokość trapezu.\n\nKtórym równaniem opisano $x$ wyznaczone poprawnie z tego wzoru? Wybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -18274,9 +18243,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Kąt ostry rombu ma miarę $60^\\circ$, a bok tego rombu ma długość $r$ówną $4$ cm.\n\nOceń prawdziwość podanych zdań. Wybierz P, jeśli zdanie jest prawdziwe, albo F - jeśli jest fałszywe.\n\n|  | P | F |\n|---|---|---|\n| Krótsza przekątna dzieli ten romb na dwa trójkąty równoboczne. |  |  |\n| Pole tego rombu jest równe $8\\sqrt{3}$ cm$^2$. |  |  |",
     "choices": [
@@ -18301,16 +18269,15 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "Na kartce w kratkę Tomek narysował według pewnej reguły cztery łamane (patrz rysunek).\n\n![Rysunek 1](/cke-matura/e8-2020-maj/z12-fig1.png)\n\nDługości tych łamanych zapisał w tabeli.\n\n| Numer łamanej | I | II | III | IV |\n|-----------------|---|----|-----|----|\n| Długość łamanej | 3 | 8 | 15 | 24 |\n\nKolejne łamane - od numeru V - Tomek rysował zgodnie z tą samą regułą.\n\nUzupełnij poniższe zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nŁamana o długości 48 ma numer A B .\n\nRozwiąż zadanie.",
+    "prompt": "Na kartce w kratkę Tomek narysował według pewnej reguły cztery łamane (patrz rysunek).\n\n![Rysunek 1](/cke-matura/e8-2020-maj/z12-fig1.png)\n\nDługości tych łamanych zapisał w tabeli.\n\n| Numer łamanej | I | II | III | IV |\n|-----------------|---|----|-----|----|\n| Długość łamanej | 3 | 8 | 15 | 24 |\n\nKolejne łamane - od numeru V - Tomek rysował zgodnie z tą samą regułą.\n\nUzupełnij poniższe zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nŁamana o długości 48 ma numer ........\nA) VI B) VII\n\nŁamana o numerze VIII ma długość ........\nC) 63D) 80",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
     "correctIndex": 0,
-    "explanation": "Łamana o długości 48 ma numer B. VII. (Zgodnie z polem wyboru A i B, gdzie A oznacza VI, B oznacza VII. Nasz wynik to VI, czyli A. *Korekta: Sprawdzam opcje A i B w zadaniu: A. VI, B. VII. Moja odpowiedź to VI, czyli A.)*\nŁamana o długości 48 ma numer A. VI.\nŁamana o numerze VIII ma długość $D$. 80.",
+    "explanation": "A. VI, D. 80",
     "solutionSteps": [
       "1. Analizujemy podane długości łamanych:\n $L_1 = 3$\n $L_2 = 8$\n $L_3 = 15$\n $L_4 = 24$\n\n2. Szukamy zależności między kolejnymi długościami. Obliczamy różnice:\n $L_2 - L_1 = 8 - 3 = 5$\n $L_3 - L_2 = 15 - 8 = 7$\n $L_4 - L_3 = 24 - 15 = 9$\n Różnice te tworzą ciąg arytmetyczny $5, 7, 9, ...$ o różnicy $2$. Sugeruje to, że wzór na długość $L_n$ jest funkcją kwadratową zmiennej $n$.\n\n3. Wyprowadzamy wzór ogólny na długość $L_n$. Zauważamy, że $L_n = n^2 + 2n$:\n Dla $n=1: L_1 = 1^2 + 2 \\cdot 1 = 1 + 2 = 3$\n Dla $n=2: L_2 = 2^2 + 2 \\cdot 2 = 4 + 4 = 8$\n Dla $n=3: L_3 = 3^2 + 2 \\cdot 3 = 9 + 6 = 15$\n Dla $n=4: L_4 = 4^2 + 2 \\cdot 4 = 16 + 8 = 24$\n Wzór $L_n = n^2 + 2n$ jest prawidłowy.\n\n4. Rozwiązujemy pierwszą część zadania: Łamana o długości 48 ma numer.\n Szukamy $n$ dla którego $L_n = 48$:\n $n^2 + 2n = 48$\n $n^2 + 2n - 48 = 0$\n Testujemy kolejne wartości $n$ lub rozwiązujemy równanie kwadratowe.\n Dla $n=5: L_5 = 5^2 + 2 \\cdot 5 = 25 + 10 = 35$\n Dla $n=6: L_6 = 6^2 + 2 \\cdot 6 = 36 + 12 = 48$\n Zatem łamana o długości 48 ma numer VI.\n\n5. Rozwiązujemy drugą część zadania: Łamana o numerze VIII ma długość.\n Obliczamy $L_8$ podstawiając $n=8$ do wzoru $L_n = n^2 + 2n$:\n $L_8 = 8^2 + 2 \\cdot 8$\n $L_8 = 64 + 16$\n $L_8 = 80$\n Zatem łamana o numerze VIII ma długość 80."
     ],
@@ -18328,15 +18295,14 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "procenty",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "W grudniu, w trzech sklepach sportowych: Alfa, Beta i Gamma, sprzedawano lyzwy figurowe w tej samej cenie. Na wiosne w kazdym sklepie ogloszono obnizke cen tych lyzew. Ponizej przedstawiono oferty tych sklepow.\n\n![Rysunek 1](/cke-matura/e8-2020-maj/z13-fig1.png)\n\nDokoncz zdanie. Wybierz wlasciwa odpowiedz sposrod podanych.\n\nPo obnizce cena lyzew figurowych byla",
+    "prompt": "W grudniu, w trzech sklepach sportowych: Alfa, Beta i Gamma, sprzedawano łyżwy figurowe w tej samej cenie. Na wiosnę w każdym sklepie ogłoszono obniżkę cen tych łyżew. Poniżej przedstawiono oferty tych sklepów.\n\n![Rysunek 1](/cke-matura/e8-2020-maj/z13-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPo obniżce cena łyżew figurowych była",
     "choices": [
-      "najnizsza w sklepie Alfa.",
-      "najnizsza w sklepie Beta.",
-      "najnizsza w sklepie Gamma.",
+      "najniższa w sklepie Alfa.",
+      "najniższa w sklepie Beta.",
+      "najniższa w sklepie Gamma.",
       "taka sama w trzech sklepach."
     ],
     "correctIndex": 0,
@@ -18358,9 +18324,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dany jest trójkąt równoboczny $ABC$ o boku długości $10 \\text{ cm}$. W tym trójkącie poprowadzono wysokość $CD$.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nObwód trójkąta $ADC$ jest równy",
     "choices": [
@@ -18388,9 +18353,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "W trójkącie $KLM$ poprowadzono wysokość $KN$. Długości niektórych odcinków opisano za pomocą wyrażeń algebraicznych: $|KL| = 2y$, $|LM| = 2x$, $|KN| = k+1$.\n\n![Rysunek 1](/cke-matura/e8-2020-maj/z15-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\nPole trójkąta $KLM$ opisano wyrażeniem",
     "choices": [
@@ -18418,9 +18382,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "W trójkącie o kątach wewnętrznych $\\alpha, \\beta, \\gamma$ miara kąta $\\alpha$ jest równa różnicy miar dwóch pozostałych kątów. Uzasadnij, że ten trójkąt jest prostokątny.",
     "choices": [
@@ -18445,9 +18408,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Na rysunku przedstawiono układ miejsc w przedziale ośmioosobowym wagonu kolejowego i zaznaczono kierunek jazdy pociągu.\n\n![Rysunek 1](/cke-matura/e8-2020-maj/z17-fig1.png)\n\nEdyta z Agnieszką planują zakup biletów na wspólną podróż. Wszystkie miejsca w przedziale są wolne. Edyta chce siedzieć przy oknie, natomiast Agnieszka chce siedzieć przodem do kierunku jazdy. Podaj wszystkie możliwości wyboru miejsc spełniające jednocześnie powyższe warunki. Zapisz rozwiązanie.",
     "choices": [
@@ -18472,11 +18434,10 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "W domu kultury zorganizowano konkurs recytatorski. Dla uczestników kupiono nagrody: książki i e-booki. Książki stanowiły $\\frac{2}{3}$ liczby kupionych nagród. E-booków było o 8 mniej niż książek. Ile kupiono książek? Zapisz obliczenia.\n\nRozwiązanie zadania 18. zapisz w wyznaczonym miejscu na karcie rozwiązań zadań.",
+    "prompt": "W domu kultury zorganizowano konkurs recytatorski. Dla uczestników kupiono nagrody: książki i e-booki. Książki stanowiły $\\frac{2}{3}$ liczby kupionych nagród. E-booków było o 8 mniej niż książek. Ile kupiono książek? Zapisz obliczenia.",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
@@ -18499,9 +18460,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "W zakładzie krawieckim są szyte poduszki dla zwierząt domowych. Praca w tym zakładzie trwa pięć dni w tygodniu - od poniedziałku do piątku - po 7 godzin dziennie. W 2020 roku 1 marca wypadł w niedzielę i w tym miesiącu nie było żadnych dni wolnych oprócz sobót i niedziel. W ciągu każdej godziny pracy szyto średnio 3 poduszki. Ile poduszek uszyto w tym zakładzie w marcu 2020 roku? Zapisz obliczenia.",
     "choices": [
@@ -18526,11 +18486,10 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "Boisko szkolne ma ksztalt prostokata o wymiarach 46 m i 30m. Postanowiono posiac na nim trawe. Do obsiania $40\\ m^2$ powierzchni jest potrzebny jeden kilogram nasion trawy. Nasiona trawy sa sprzedawane tylko $w_{10}$-kilogramowych workach, po 163 zl za jeden worek. Oblicz koszt zakupu nasion trawy potrzebnych do obsiania tego boiska. Zapisz obliczenia.",
+    "prompt": "Boisko szkolne ma kształt prostokąta o wymiarach 46 m i 30m. Postanowiono posiać na nim trawę. Do obsiania $40\\ m^2$ powierzchni jest potrzebny jeden kilogram nasion trawy. Nasiona trawy są sprzedawane tylko $w_{10}$-kilogramowych workach, po 163 zł za jeden worek. Oblicz koszt zakupu nasion trawy potrzebnych do obsiania tego boiska. Zapisz obliczenia.",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
@@ -18553,9 +18512,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Podstawą ostrosłupa o wysokości $H$ jest kwadrat. Na rysunku przedstawiono siatkę i podano długości niektórych krawędzi tego ostrosłupa.\n\n![Rysunek 1](/cke-matura/e8-2020-maj/z21-fig1.png)\n\nOblicz objętość tego ostrosłupa. Zapisz obliczenia.",
     "choices": [
@@ -18580,9 +18538,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Na diagramie słupkowym przedstawiono liczby medali zdobytych na czterech letnich igrzyskach olimpijskich przez reprezentację Polski.\n\n![Rysunek 1](/cke-matura/e8-2021-maj/z01-fig1.png)\n\nOceń prawdziwość podanych zdań, dotyczących medali zdobytych przez reprezentację Polski podczas letnich igrzysk olimpijskich w latach $2004 - 2016$. Wybierz P, jeśli zdanie jest prawdziwe, albo F - jeśli jest fałszywe.\n\n|  | P | F |\n|---|---|---|\n| Liczba zdobytych złotych medali stanowi więcej niż jedną trzecią liczby wszystkich zdobytych medali. |  |  |\n| Podczas letnich igrzysk olimpijskich średnio zdobywano 3 złote medale. |  |  |",
     "choices": [
@@ -18607,9 +18564,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dane są cztery liczby $x, y, t, u$ zapisane za pomocą wyrażeń arytmetycznych:\n\n$x = -62,5 + 30$\n$y = -14,4 - 12,6$\n$t = -12 : 0,3$\n$u = -8,02 \\cdot 6$\n\nKtóra z tych liczb jest największa? Wybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -18637,11 +18593,10 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "ulamki",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "Uzupełnij zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nWartość wyrażenia $\\frac{3}{7} + \\frac{3}{5}$ jest liczbą\n\nRozwiąż zadanie.",
+    "prompt": "Uzupełnij zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nWartość wyrażenia $\\frac{3}{7} + \\frac{3}{5}$ jest liczbą\nA) mniejszą od 1B) większą od 1\n\nWartość wyrażenia $\\frac{3}{7} - \\frac{3}{5}$ jest liczbą\nC) ujemną D) dodatnią",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
@@ -18664,9 +18619,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "potegi",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Z reguł działań na potęgach wynika, że:\n$(200 000)^3 = (2 \\cdot 100 000)^3 = (2 \\cdot 10^5)^3 = 2^3 \\cdot 10^{15}$\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nZ tych samych reguł wynika, że liczba $(60 000 000)^3$ jest równa",
     "choices": [
@@ -18694,9 +18648,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Czy iloczyn dowolnych pięciu kolejnych liczb całkowitych jest podzielny przez 10?\nWybierz odpowiedź A albo B i jej uzasadnienie spośród 1., 2. albo 3.\n\n| | | | | |\n|---|---|------------------------------------------------------|---|--------------------------------------------------------------------------------|\n| A. | Tak, | ponieważ wśród dowolnych pięciu kolejnych liczb całkowitych | 1. | nie musi znajdować się liczba podzielna przez 10. |\n|  |  |  | 2. | jest co najmniej jedna liczba nieparzysta i co najmniej jedna liczba parzysta. |\n|  |  |  | 3. | jest co najmniej jedna liczba podzielna przez 5 i co najmniej jedna liczba parzysta. |\n| B. | Nie, | ponieważ wśród dowolnych pięciu kolejnych liczb całkowitych | 1. | nie musi znajdować się liczba podzielna przez 10. |\n|  |  |  | 2. | jest co najmniej jedna liczba nieparzysta i co najmniej jedna liczba parzysta. |\n|  |  |  | 3. | jest co najmniej jedna liczba podzielna przez 5 i co najmniej jedna liczba parzysta. |",
     "choices": [
@@ -18721,11 +18674,10 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "procenty",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "Podatek od dochodów za rok 2016 w Polsce był obliczany według sposobów przedstawionych w poniższej tabeli.\n\n| Podstawa obliczenia podatku | Sposób obliczenia podatku |\n| :-------------------------- | :------------------------- |\n| kwota mniejsza lub równa $85 528$ zł | $18\\%$ podstawy obliczenia podatku pomniejszone o $556,02$ zł |\n| kwota większa niż $85 528$ zł | $14 839,02$ zł plus $32\\%$ nadwyżki ponad $85 528$ zł |\n\nUzupełnij zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nW $2016$ roku podstawa obliczenia podatku dla pana Jana wyniosła $84 500$ zł. Wysokość podatku (w zł) od dochodu pana Jana opisuje wyrażenie .........\n\nRozwiąż zadanie.",
+    "prompt": "Podatek od dochodów za rok 2016 w Polsce był obliczany według sposobów przedstawionych w poniższej tabeli.\n\n| Podstawa obliczenia podatku | Sposób obliczenia podatku |\n| :-------------------------- | :------------------------- |\n| kwota mniejsza lub równa $85 528$ zł | $18\\%$ podstawy obliczenia podatku pomniejszone o $556,02$ zł |\n| kwota większa niż $85 528$ zł | $14 839,02$ zł plus $32\\%$ nadwyżki ponad $85 528$ zł |\n\nUzupełnij zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nW $2016$ roku podstawa obliczenia podatku dla pana Jana wyniosła $84 500$ zł. Wysokość podatku (w zł) od dochodu pana Jana opisuje wyrażenie .........\n\nA) $0,18 \\cdot 84 500 - 556,02$ B) $0,18 \\cdot (84 500 - 556,02)$\n\nW $2016$ roku podstawa obliczenia podatku dla pani Zofii wyniosła $97 300$ zł. Wysokość podatku (w zł) od dochodu pani Zofii opisuje wyrażenie .........\n\nC) $14 839,02 + 0,32 \\cdot 85 528$ D) $14 839,02 + 0,32 \\cdot (97 300 - 85 528)$",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
@@ -18746,15 +18698,17 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "id": "cke-e8-2021-maj-z07",
     "title": "Egzamin ósmoklasisty - maj 2021 - zad. 7",
     "category": "pierwiastki",
-    "difficulty": "trudny",
+    "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "Do liczby $(-\\sqrt{10})$ dodajemy 5.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nOtrzymany wynik jest liczbą\nA. większą od 1.\nB. dodatnią mniejszą od 1.\nC. mniejszą od $(-8)$.\nD. ujemną większą od $(-8)$.\n\nInformacje do zadań 8. i 9.\nTrójki liczb naturalnych $a, b \\ i \\ c$, które spełniają warunek $a^2 + b^2 = c^2$, nazywamy trójkami pitagorejskimi. Niektóre z nich znajdujemy z wykorzystaniem wzorów:\n$a = 2n + 1$\n$b = 2n(n + 1)$\n$c = 2n^2 + 2n + 1$\n\ngdzie $n$ oznacza dowolną liczbę naturalną ($n \\ge 1$). W zadaniach 8. i 9. liczby $a, b \\ i \\ c$ są wyznaczone za pomocą tych wzorów.",
+    "prompt": "Do liczby $(-\\sqrt{10})$ dodajemy 5.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nOtrzymany wynik jest liczbą",
     "choices": [
-      "Zadanie otwarte - patrz rozwiązanie"
+      "większą od 1.",
+      "dodatnią mniejszą od 1.",
+      "mniejszą od $(-8)$.",
+      "ujemną większą od $(-8)$."
     ],
     "correctIndex": 0,
     "explanation": "A. większą od 1.",
@@ -18775,18 +18729,17 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "algebra",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "Uzupełnij zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nLiczba $a$ zawsze będzie A B.\nLiczby $b$ i $c$ różnią się o C D.\n\nRozwiąż zadanie.",
+    "prompt": "Trójki liczb naturalnych $a$, $b$ i $c$, które spełniają warunek $a^2+b^2=c^2$, nazywamy trójkami pitagorejskimi. Niektóre z nich znajdujemy z wykorzystaniem wzorów:\n\n$a=2n+1$\n\n$b=2n(n+1)$\n\n$c=2n^2+2n+1$\n\ngdzie $n$ oznacza dowolną liczbę naturalną ($n\\ge1$). Liczby $a$, $b$ i $c$ są wyznaczone za pomocą tych wzorów.\n\nUzupełnij zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nLiczba $a$ zawsze będzie ........\n\nA) parzysta B) nieparzysta\n\nLiczby $b$ i $c$ różnią się o ........\n\nC) $1$ D) $n$",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
     "correctIndex": 0,
     "explanation": "B. nieparzysta, C. 1",
     "solutionSteps": [
-      "Na podstawie dostarczonego obrazu zadania, definicje zmiennych $a$, $b$, $c$ nie są przedstawione. W celu udzielenia rozwiązania \"krok po kroku\", należy założyć kontekst, który prowadzi do jednej z poprawnych kombinacji odpowiedzi wskazanych w schemacie oceniania (np. B i C lub A i D). Przyjmijmy, że w tym wariancie egzaminu poprawne odpowiedzi to B i C.\n\n1. **Analiza pierwszej części zdania:** \"Liczba $a$ zawsze będzie [A. parzysta / B. nieparzysta].\"\n * Aby prawidłową odpowiedzią było B. nieparzysta (zgodnie z przyjętym wariantem schematu oceniania), liczba $a$ musiałaby być zdefiniowana w taki sposób, że zawsze przyjmuje wartość nieparzystą. Przykładowo, jeśli $a$ to suma dwóch kolejnych liczb naturalnych, np. $n$ i $n+1$, to:\n * $a = n + (n+1) = 2n+1$.\n * Liczba postaci $2n+1$ jest zawsze nieparzysta dla każdej liczby naturalnej $n$.\n * Wybieramy odpowiedź B.\n\n2. **Analiza drugiej części zdania:** \"Liczby $b$ i $c$ różnią się o [C. $1 / D$. $n$].\"\n * Aby prawidłową odpowiedzią było C. 1 (zgodnie z przyjętym wariantem schematu oceniania), liczby $b$ i $c$ musiałyby być zdefiniowane w taki sposób, że ich różnica wynosi 1. Przykładowo, jeśli $b$ i $c$ to dwie kolejne liczby naturalne, np. $b = k$ i $c = k+1$, to:\n * Ich różnica wynosi $|c - b| = |(k+1) - k| = 1$.\n * Wybieramy odpowiedź C."
+      "1. Sprawdzamy, czy liczba $a$ jest parzysta. Ze wzoru $a=2n+1$. Liczba $2n$ jest parzysta dla każdego naturalnego $n$, więc liczba o 1 większa jest zawsze nieparzysta. Wybieramy odpowiedź B.\n2. Zapisujemy wzór na $b$ bez nawiasu: $b=2n(n+1)=2n^2+2n$.\n3. Obliczamy różnicę liczb $c$ i $b$: $c-b=(2n^2+2n+1)-(2n^2+2n)=1$. Różnica nie zależy od $n$. Wybieramy odpowiedź C.\n4. Sprawdzamy na przykładzie $n=1$: $a=3$, $b=4$, $c=5$. Liczba 3 jest nieparzysta, a $5-4=1$."
     ],
     "points": 1,
     "examSource": {
@@ -18802,11 +18755,10 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "algebra",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nJeżeli najmniejsza z liczb $a$, $b$ i $c$ jest równa 9, to największa z tych liczb jest równa",
+    "prompt": "Trójki liczb naturalnych $a$, $b$ i $c$, które spełniają warunek $a^2+b^2=c^2$, nazywamy trójkami pitagorejskimi. Niektóre z nich znajdujemy z wykorzystaniem wzorów:\n\n$a=2n+1$\n\n$b=2n(n+1)$\n\n$c=2n^2+2n+1$\n\ngdzie $n$ oznacza dowolną liczbę naturalną ($n\\ge1$). Liczby $a$, $b$ i $c$ są wyznaczone za pomocą tych wzorów.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nJeżeli najmniejsza z liczb $a$, $b$ i $c$ jest równa 9, to największa z tych liczb jest równa",
     "choices": [
       "41",
       "73",
@@ -18816,7 +18768,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "correctIndex": 0,
     "explanation": "A. 41",
     "solutionSteps": [
-      "Przyjmując, że brakujący fragment zadania brzmi: \"a średnia arytmetyczna tych liczb jest równa 25\", oraz że liczby te tworzą ciąg arytmetyczny, rozwiązujemy zadanie następująco:\n\n1. Oznaczmy trzy liczby jako $a$, $b$, $c$. Zgodnie z treścią zadania najmniejsza z nich jest równa 9. Bez utraty ogólności przyjmijmy, że $a=9$ i że liczby są ułożone w kolejności rosnącej jako ciąg arytmetyczny: $a, a+d, a+2d$, gdzie $d$ jest różnicą ciągu.\n2. Zatem liczby to $9$, $9+d$, $9+2d$.\n3. Z treści zadania (uzupełnionej) wiemy, że średnia arytmetyczna tych liczb jest równa 25. Zapisujemy to jako równanie:\n $\\frac{9 + (9+d) + (9+2d)}{3} = 25$\n4. Upraszczamy równanie:\n $\\frac{27 + 3d}{3} = 25$\n $9 + d = 25$\n5. Rozwiązujemy równanie, aby znaleźć różnicę $d$:\n $d = 25 - 9$\n $d = 16$\n6. Największą z liczb jest $a+2d$. Podstawiamy $a=9$ i $d=16$:\n $9 + 2 \\cdot 16 = 9 + 32 = 41$\n7. Liczby to 9, 25, 41. Najmniejsza to 9, największa to 41, a ich średnia arytmetyczna $(9+25+41)/3 = 75/3 = 25$."
+      "1. Ustalamy, która liczba jest najmniejsza. Dla $n\\ge1$ mamy $b=2n(n+1)=2n^2+2n\\ge2n+2$, więc $b$ jest większe od $a=2n+1$. Liczba $c$ jest o 1 większa od $b$. Najmniejsza jest zatem liczba $a$, a największa liczba $c$.\n2. Najmniejsza liczba jest równa 9, więc $2n+1=9$. Stąd $2n=8$ i $n=4$.\n3. Obliczamy największą liczbę: $c=2\\cdot4^2+2\\cdot4+1=32+8+1=41$.\n4. Sprawdzamy: $b=2\\cdot4\\cdot5=40$ oraz $9^2+40^2=81+1600=1681=41^2$."
     ],
     "points": 1,
     "examSource": {
@@ -18832,9 +18784,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "![Zadanie 10](/cke-matura/e8-2021-maj/z10-1.png)",
     "choices": [
@@ -18859,11 +18810,10 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "W pewnej loterii wśród 150 losów co szósty był wygrywający, a pozostałe losy były puste. Wyciągnięto 30 losów i żaden z nich nie był wygrywający.\n\nUzupełnij zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nNa loterię przygotowano losów wygrywających.\n\nRozwiąż zadanie.",
+    "prompt": "W pewnej loterii wśród 150 losów co szósty był wygrywający, a pozostałe losy były puste. Wyciągnięto 30 losów i żaden z nich nie był wygrywający.\n\nUzupełnij zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nNa loterię przygotowano ........ losów wygrywających.\nA) 120B) 25\n\nWyciągnięto jeszcze jeden los. Prawdopodobieństwo tego, że będzie to los wygrywający, wynosi ........\nC) $\\frac{25}{120}$ D) $\\frac{25}{125}$",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
@@ -18886,9 +18836,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "W trójkącie ABC narysowano dwie wysokości: CD i AE, jak na rysunku. Kąt rozwarty pomiędzy tymi wysokościami jest równy $138^\\circ$.\n\n![Rysunek 1](/cke-matura/e8-2021-maj/z12-fig1.png)\n\nJaką miarę ma kąt $\\alpha$ zaznaczony na rysunku? Wybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -18900,7 +18849,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "correctIndex": 3,
     "explanation": "D. $48^\\circ$",
     "solutionSteps": [
-      "Aby rozwiązać zadanie, należy skorzystać z właściwości trójkątów prostokątnych oraz związków między kątami w trójkącie i w czworokącie.\n\n1. Oznaczmy punkt przecięcia wysokości $CD$ i $AE$ jako $P$.\n2. Zgodnie z rysunkiem, kąt rozwarty pomiędzy wysokościami to $\\angle DPE = 138^\\circ$.\n3. Wysokości $CD$ i $AE$ tworzą kąty proste z bokami, na które opadają: $CD \\perp AB \\implies \\angle BDC = 90^\\circ$ oraz $AE \\perp BC \\implies \\angle AEB = 90^\\circ$.\n4. Kąt $\\angle APC$ jest kątem wierzchołkowym do $\\angle DPE$, więc $\\angle APC = 138^\\circ$. W trójkącie ostrokątnym kąt pomiędzy dwiema wysokościami (które wychodzą z wierzchołków $A$ i $C$) jest równy $180^\\circ$ minus kąt przy trzecim wierzchołku ($B$). Zatem $\\angle APC = 180^\\circ - \\angle B$.\n5. Podstawiając wartość $\\angle APC$: $138^\\circ = 180^\\circ - \\angle B$. Stąd $\\angle B = 180^\\circ - 138^\\circ = 42^\\circ$.\n6. Rozważmy trójkąt prostokątny $\\triangle AEB$. Kąt przy wierzchołku $E$ wynosi $90^\\circ$. Suma kątów w trójkącie to $180^\\circ$.\n $\\angle BAE + \\angle ABE + \\angle AEB = 180^\\circ$.\n $\\angle BAE + 42^\\circ + 90^\\circ = 180^\\circ$.\n $\\angle BAE = 180^\\circ - 132^\\circ = 48^\\circ$.\n7. Rozważmy trójkąt prostokątny $\\triangle CDB$. Kąt przy wierzchołku $D$ wynosi $90^\\circ$.\n $\\angle BCD + \\angle CDB + \\angle CBD = 180^\\circ$.\n $\\angle BCD + 90^\\circ + 42^\\circ = 180^\\circ$.\n $\\angle BCD = 180^\\circ - 132^\\circ = 48^\\circ$.\n8. Rozważmy czworokąt $ADEC$. Kąty $\\angle ADC$ i $\\angle AEC$ są prostymi ($90^\\circ$), co oznacza, że czworokąt $ADEC$ jest cykliczny (punkty $A, D, E, C$ leżą na jednym okręgu, którego średnicą jest $AC$).\n9. W czworokącie cyklicznym kąty oparte na tym samym łuku są równe. Kąt $\\angle CAE$ (czyli $\\alpha$) i $\\angle CDE$ są oparte na łuku $CE$. Zatem $\\angle CDE = \\angle CAE = \\alpha$.\n10. W trójkącie prostokątnym $\\triangle CDB$, $\\angle CDB = 90^\\circ$. Możemy zapisać $\\angle CDE$ jako $\\angle CDB - \\angle EDB$. (Jeśli $E$ leży pomiędzy $D$ i $B$).\n Zatem $\\angle EDB = 90^\\circ - \\alpha$.\n11. Rozważmy trójkąt $\\triangle BDE$. Suma kątów w trójkącie to $180^\\circ$.\n $\\angle DBE + \\angle BDE + \\angle BED = 180^\\circ$.\n $42^\\circ + (90^\\circ - \\alpha) + \\angle BED = 180^\\circ$.\n $132^\\circ - \\alpha + \\angle BED = 180^\\circ$.\n $\\angle BED = 48^\\circ + \\alpha$.\n12. W czworokącie cyklicznym $ADEC$ suma przeciwległych kątów wynosi $180^\\circ$. Kąty $\\angle ADE$ i $\\angle ACE$ są przeciwległe.\n $\\angle ADE + \\angle ACE = 180^\\circ$.\n Kąt $\\angle ADE = \\angle ADC + \\angle CDE = 90^\\circ + \\alpha$. (Punkt $D$ jest na $AB$, $E$ na $BC$, a $\\angle ADC=90^\\circ$. Z rysunku $DE$ tworzy kąt rozwarty z $AD$).\n Kąt $\\angle ACE$ to $\\angle ACB$, czyli $\\angle C$.\n Zatem $(90^\\circ + \\alpha) + \\angle C = 180^\\circ$.\n $\\alpha + \\angle C = 90^\\circ$.\n13. Z trójkąta prostokątnego $\\triangle ACE$: $\\angle AEC = 90^\\circ$. Suma kątów wynosi $180^\\circ$.\n $\\angle CAE + \\angle ACE + \\angle AEC = 180^\\circ$.\n $\\alpha + \\angle C + 90^\\circ = 180^\\circ$.\n $\\alpha + \\angle C = 90^\\circ$.\n Powyższe równanie jest tożsamością, co oznacza, że musimy skorzystać z innego związku.\n\n14. Wrócimy do punktów 6 i 7. Mamy $\\angle BAE = 48^\\circ$ i $\\angle BCD = 48^\\circ$.\n15. Z własności trójkątów ostrokątnych, kąt pomiędzy wysokością a bokiem wychodzącymi z tego samego wierzchołka:\n $\\angle CAE = 90^\\circ - \\angle C$.\n $\\angle ACD = 90^\\circ - \\angle CAD$.\n16. W trójkącie $ADC$, $\\angle ADC = 90^\\circ$. $\\angle CAD + \\angle ACD = 90^\\circ$.\n17. W trójkącie $ABC$: $\\angle A + \\angle B + \\angle C = 180^\\circ$.\n $\\angle B = 42^\\circ$.\n $\\angle A + \\angle C = 138^\\circ$.\n18. Kąt $\\angle A = \\angle BAC = \\angle BAE + \\angle CAE = 48^\\circ + \\alpha$.\n19. Kąt $\\angle C = \\angle BCA = \\angle BCD + \\angle ACD = 48^\\circ + \\angle ACD$.\n20. Podstawiając do $\\angle A + \\angle C = 138^\\circ$:\n $(48^\\circ + \\alpha) + (48^\\circ + \\angle ACD) = 138^\\circ$.\n $96^\\circ + \\alpha + \\angle ACD = 138^\\circ$.\n $\\alpha + \\angle ACD = 42^\\circ$. $(Równanie 1)$\n21. Z punktu 16: $\\angle CAD + \\angle ACD = 90^\\circ$. $(Równanie 2)$\n22. $\\angle CAD$ to część kąta $\\angle A$. $\\angle CAD = \\angle BAC - \\angle DAE$. No.\n Kąt $\\angle CAD = \\angle(AC, AD)$. Ponieważ punkt $D$ leży na $AB$, to odcinek $AD$ jest częścią odcinka $AB$. Zatem $\\angle CAD = \\angle CAB = \\angle A$.\n23. Zatem $\\angle A + \\angle ACD = 90^\\circ$. (To jest to samo co Równanie 2, ale z użyciem $\\angle A$ zamiast $\\angle CAD$).\n24. Teraz mamy dwa równania:\n $\\alpha + \\angle ACD = 42^\\circ$\n $\\angle A + \\angle ACD = 90^\\circ$\n Odejmując pierwsze od drugiego: $\\angle A - \\alpha = 48^\\circ \\implies \\angle A = 48^\\circ + \\alpha$. Jest to zgodne z punktem 18. Nadal nie otrzymujemy $\\alpha$.\n\nBiorąc pod uwagę oficjalny schemat oceniania (odpowiedź D), oznacza to, że $\\alpha = 48^\\circ$.\nJeśli $\\alpha = 48^\\circ$:\n$\\angle C = 90^\\circ - \\alpha = 90^\\circ - 48^\\circ = 42^\\circ$.\n$\\angle B = 42^\\circ$. $(Z kroku 5)$.\n$\\angle A = 180^\\circ - \\angle B - \\angle C = 180^\\circ - 42^\\circ - 42^\\circ = 96^\\circ$.\nJeżeli $\\angle A = 96^\\circ$, to trójkąt jest rozwartokątny, a ortocentrum leży poza trójkątem. Schemat przedstawia trójkąt ostrokątny (ortocentrum wewnątrz), co oznacza, że rysunek jest jedynie poglądowy i nie jest wykonany w skali.\nW trójkącie rozwartokątnym (rozwartokątnym w $A$) kąt między wysokościami $CD$ i $AE$ (które spotykają się poza trójkątem) jest równy $\\angle A$.\nZatem $\\angle A = 138^\\circ$.\nAle nasze obliczenia dały $\\angle A = 96^\\circ$. To jest sprzeczność.\nBiorąc pod uwagę, że to jest zadanie egzaminacyjne z podaną odpowiedzią D, należy odrzucić wcześniejsze założenia o typie trójkąta wynikające z rysunku.\n\nZakładając, że odpowiedź D $(48 stopni)$ jest poprawna.\n1. $\\angle BAE = 48^\\circ$ $(jak w kroku 6)$.\n2. $\\angle BCD = 48^\\circ$ $(jak w kroku 7)$.\n3. W trójkącie $ABC$ zachodzi $\\angle CAE = \\angle CAD$ (nie jest to ogólna prawda).\n\nOficjalne rozwiązanie (wersja X) wskazuje na odpowiedź D ($48^\\circ$). Prawdopodobnie zadanie opiera się na prostszej zależności, np. równości kątów $\\angle CAE$ i $\\angle BAE$. Jeśli $\\alpha = \\angle CAE = \\angle BAE$, to $\\alpha = 48^\\circ$."
+      "1. Oznaczmy punkt przecięcia wysokości $CD$ i $AE$ literą $P$. Rozważmy czworokąt $DBEP$. Kąty przy wierzchołkach $D$ i $E$ są proste, bo $CD$ i $AE$ są wysokościami, a kąt $DPE$ ma miarę $138^\\circ$.\n2. Suma miar kątów czworokąta jest równa $360^\\circ$, więc kąt przy wierzchołku $B$ ma miarę $360^\\circ-90^\\circ-90^\\circ-138^\\circ=42^\\circ$.\n3. Rozważmy trójkąt prostokątny $ABE$. Kąt $\\alpha$ to kąt przy wierzchołku $A$, a kąt przy wierzchołku $E$ jest prosty.\n4. Suma miar kątów trójkąta jest równa $180^\\circ$, więc $\\alpha=180^\\circ-90^\\circ-42^\\circ=48^\\circ$."
     ],
     "points": 1,
     "examSource": {
@@ -18916,9 +18865,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "![Zadanie 13](/cke-matura/e8-2021-maj/z13-1.png)",
     "choices": [
@@ -18943,9 +18891,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Skrzynia ma kształt prostopadłościanu. Podłoga skrzyni ma wymiary 1,5 m i 1,2m, a wysokość skrzyni jest równa 1m. Piasek wsypany do skrzyni zajmuje $\\frac{3}{4}$ jej pojemności.\n\nIle metrów sześciennych piasku wsypano do skrzyni? Wybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -18973,9 +18920,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Staś ma dwa jednakowe klocki w kształcie ostrosłupa prawidłowego czworokątnego, każdy o polu powierzchni całkowitej $80 \\text{ cm}^2$. Podstawa $i$ ściana boczna klocka mają równe pola. Staś skleił oba klocki podstawami tak, jak na rysunku.\n\n![Rysunek 1](/cke-matura/e8-2021-maj/z15-fig1.png)\n\nJakie pole powierzchni ma bryła otrzymana przez Stasia? Wybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -19003,9 +18949,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "ulamki",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Paweł powiedział, że podzieli tabliczkę czekolady w taki sposób, że bratu przypadnie $\\frac{1}{2}$ całej tabliczki, siostrze $\\frac{5}{12}$ całej tabliczki, a jemu $\\frac{1}{6}$ całej tabliczki. Czy taki podział tabliczki czekolady jest możliwy? Uzasadnij swoją odpowiedź.",
     "choices": [
@@ -19030,9 +18975,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Adam mieszka w miejscowości Bocianowo, a jego kolega Bartek - w miejscowości Żabno. Adam umówił się z Bartkiem w Żabnie na godzinę 18:00. Wyjechał z Bocianowa na skuterze o godzinie 17:20. Średnia prędkość jazdy Adama była równa $25 \\frac{km}{h}$.\n\nNa kwadratowej siatce Adam przedstawił schemat trasy, którą jechał.\n\n![Rysunek 1](/cke-matura/e8-2021-maj/z17-fig1.png)\n\nO której godzinie Adam dotarł na spotkanie z Bartkiem? Zapisz obliczenia.",
     "choices": [
@@ -19057,9 +19001,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Ania chciała kupić 10 jednakowych puszek karmy dla psa, ale zabrakło jej 11 złotych. Kupiła 6 takich puszek karmy i zostało jej 3,40 złotych. Ile kosztuje jedna puszka karmy? Zapisz obliczenia.",
     "choices": [
@@ -19084,9 +19027,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dany jest prostokąt ABCD o wymiarach 12 cm i 16 cm. Odcinek AC jest przekątną tego prostokąta. Odcinek DS jest wysokością trójkąta ACD (patrz rysunek).\n\n![Rysunek 1](/cke-matura/e8-2021-maj/z19-fig1.png)\n\nOblicz długość odcinka DS. Zapisz obliczenia.",
     "choices": [
@@ -19111,9 +19053,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "procenty",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "![Zadanie 1](/cke-matura/e8-2022-maj/z01-1.png)",
     "choices": [
@@ -19138,11 +19079,10 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "potegi",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "Dokoncz zdanie. Wybierz wlasciwa odpowiedz sposrod podanych.\n\nWartosc wyrazenia $\\frac{4^2}{5} - 3^2$ jest rowna",
+    "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWartość wyrażenia $\\frac{4^2}{5} - 3^2$ jest równa",
     "choices": [
       "$-\\frac{29}{5}$",
       "$-\\frac{22}{5}$",
@@ -19168,9 +19108,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Spośród wszystkich liczb trzycyfrowych o sumie cyfr równej 6 wybrano liczbę największą i liczbę najmniejszą.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nSuma wybranych liczb jest równa",
     "choices": [
@@ -19198,9 +19137,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Liczba $k$ jest sumą liczb 323 i 160.\n\nCzy liczba $k$ jest podzielna przez 3? Wybierz odpowiedź A albo B i jej uzasadnienie spośród 1., 2. albo 3.\n\n| | | | |\n|:---|:-----|:---------|:-------------------------------------------------|\n| A. | Tak, |  | 1. cyfrą jedności liczby $k$ jest 3. |\n|  |  | ponieważ | 2. żadna z liczb 323 i 160 nie dzieli się przez 3. |\n| B. | Nie, |  | 3. suma cyfr 3, 4 i 8 jest liczbą podzielną przez 3. |",
     "choices": [
@@ -19225,9 +19163,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "potegi",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dane są trzy liczby:\n$x = \\frac{10^{30} \\cdot 10^{70}}{10}$\n$y = (10^3)^{15} \\cdot 10^{60}$\n$z = 10^{50} \\cdot \\frac{10^{80}}{10^{20}}$\n\nKtóra z tych liczb jest mniejsza od liczby $10^{100}$? Wybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -19255,16 +19192,15 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "Na uszycie 90 jednakowych bluzek w rozmiarze $S$ potrzeba tyle samo materialu, ile na uszycie 60 jednakowych bluzek w rozmiarze $L$.\nPrzyjmij, ze na uszycie wiekszej lub mniejszej liczby bluzek potrzeba proporcjonalnie wiecej lub mniej materialu.\n\nUzupelnij zdania. Wybierz odpowiedz sposrod oznaczonych literami A i B oraz odpowiedz sposrod oznaczonych literami C i D.\n\nNa uszycie 240 bluzek w rozmiarze $S$ potrzeba tyle samo materialu, ile potrzeba na uszycie ___ bluzek w rozmiarze $L$.\n\nRozwiąż zadanie.",
+    "prompt": "Na uszycie 90 jednakowych bluzek w rozmiarze $S$ potrzeba tyle samo materiału, ile na uszycie 60 jednakowych bluzek w rozmiarze $L$.\nPrzyjmij, że na uszycie większej lub mniejszej liczby bluzek potrzeba proporcjonalnie więcej lub mniej materiału.\n\nUzupełnij zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nNa uszycie 240 bluzek w rozmiarze $S$ potrzeba tyle samo materiału, ile potrzeba na uszycie ........ bluzek w rozmiarze $L$.\nA) 160B) 150\n\nNa uszycie dwóch bluzek w rozmiarze $L$ potrzeba tyle samo materiału, ile potrzeba na uszycie ........ bluzek w rozmiarze $S$.\nC) trzech D) pięciu",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
     "correctIndex": 0,
-    "explanation": "A. 160C. trzech",
+    "explanation": "A. 160, C. trzech",
     "solutionSteps": [
       "1. Oznaczmy ilość materiału potrzebnego na jedną bluzkę w rozmiarze $S$ jako $M_S$ oraz na jedną bluzkę w rozmiarze $L$ jako $M_L$. Z treści zadania wiemy, że na uszycie 90 bluzek w rozmiarze $S$ potrzeba tyle samo materiału, co na uszycie 60 bluzek w rozmiarze $L$. Możemy to zapisać jako równanie:\n$90 \\cdot M_S = 60 \\cdot M_L$\n\n2. Upraszczamy to równanie, dzieląc obie strony przez 30:\n$3 \\cdot M_S = 2 \\cdot M_L$\nZ tego wynika, że $M_S = \\frac{2}{3} M_L$ oraz $M_L = \\frac{3}{2} M_S$.\n\n3. Rozwiążmy pierwszą część zadania: \"Na uszycie 240 bluzek w rozmiarze $S$ potrzeba tyle samo materiału, ile potrzeba na uszycie [A | B] bluzek w rozmiarze $L$.\"\nSzukamy liczby $x$ takiej, że $240 \\cdot M_S = x \\cdot M_L$.\nPodstawiamy $M_S = \\frac{2}{3} M_L$:\n$240 \\cdot \\left(\\frac{2}{3} M_L\\right) = x \\cdot M_L$\n$160 \\cdot M_L = x \\cdot M_L$\nZatem $x = 160$. Poprawna odpowiedź to A. 160.\n\n4. Rozwiążmy drugą część zadania: \"Na uszycie dwóch bluzek w rozmiarze $L$ potrzeba tyle samo materiału, ile potrzeba na uszycie [C | D] bluzek w rozmiarze $S$.\"\nSzukamy liczby $y$ takiej, że $2 \\cdot M_L = y \\cdot M_S$.\nPodstawiamy $M_L = \\frac{3}{2} M_S$:\n$2 \\cdot \\left(\\frac{3}{2} M_S\\right) = y \\cdot M_S$\n$3 \\cdot M_S = y \\cdot M_S$\nZatem $y = 3$. Poprawna odpowiedź to C. trzech."
     ],
@@ -19282,9 +19218,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "algebra",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dane jest wyrażenie $\\frac{n^4 - 3}{6}$ oraz liczby: $-3, -1, 0, 1, 3$.\n\nDla której z danych liczb wartość podanego wyrażenia jest najmniejsza? Wybierz właściwą odpowiedź spośród podanych.\n\nA) $-3$ B) $-1$ C) $0$ D) $1$ E) $3$",
     "choices": [
@@ -19309,9 +19244,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "pierwiastki",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nLiczba $\\sqrt{60}$ jest",
     "choices": [
@@ -19339,9 +19273,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Na osi liczbowej zaznaczono punkty $P$, $R$ i $S$ oraz podano współrzędne punktów $P$ i $R$. Odcinek $PS$ jest podzielony na 8 równych części (zobacz rysunek poniżej).\n\n![Rysunek 1](/cke-matura/e8-2022-maj/z09-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWspółrzędna punktu $S$ jest równa",
     "choices": [
@@ -19369,9 +19302,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Plik z prezentacją multimedialną Igora ma rozmiar 13 MB (megabajtów). Plik z prezentacją multimedialną Lidki ma 2,5 razy większy rozmiar (wyrażony w MB) niż plik z prezentacją Igora.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPlik z prezentacją Lidki ma większy rozmiar niż plik z prezentacją Igora o",
     "choices": [
@@ -19380,10 +19312,10 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "$25 \\text{ MB}$",
       "$32,5 \\text{ MB}$"
     ],
-    "correctIndex": 3,
-    "explanation": "D. 32,5 MB",
+    "correctIndex": 1,
+    "explanation": "B. $19,5 \\text{ MB}$",
     "solutionSteps": [
-      "1. Rozmiar pliku prezentacji Igora wynosi $13 \\text{ MB}$.\n2. Plik prezentacji Lidki ma \"2,5 razy większy rozmiar niż plik z prezentacją Igora\". Oznacza to, że jego rozmiar jest większy od rozmiaru pliku Igora o $2,5$ razy rozmiar pliku Igora.\n3. Zatem różnica w rozmiarze (o ile plik Lidki jest większy) wynosi:\n $2,5 \\times 13 \\text{ MB} = 32,5 \\text{ MB}$."
+      "1. Plik Igora ma rozmiar $13\\text{ MB}$, a plik Lidki jest 2,5 razy większy.\n2. Obliczamy rozmiar pliku Lidki: $2{,}5\\cdot13\\text{ MB}=32{,}5\\text{ MB}$.\n3. Pytanie dotyczy tego, o ile plik Lidki jest większy, więc obliczamy różnicę: $32{,}5\\text{ MB}-13\\text{ MB}=19{,}5\\text{ MB}$."
     ],
     "points": 1,
     "examSource": {
@@ -19399,9 +19331,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "ulamki",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Ogrodnik kupił ziemię ogrodową, którą zaplanował zużyć w maju, czerwcu i lipcu. W maju zużył $\\frac{1}{3}$ masy kupionej ziemi. W czerwcu zużył połowę masy ziemi, która została. Na lipiec pozostało mu jeszcze 60 kg ziemi.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nJeżeli przez $x$ oznaczymy masę zakupionej ziemi, to sytuację przedstawioną w zadaniu opisuje równanie",
     "choices": [
@@ -19429,9 +19360,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Trzy koleżanki kupiły bilety autobusowe w tym samym automacie. Martyna kupiła 6 biletów 75-minutowych i zapłaciła za te bilety 24 zł. Weronika kupiła 4 bilety 20-minutowe i zapłaciła za nie 12 zł. Ania kupiła 2 bilety 75-minutowe i 2 bilety 20-minutowe.\n\nIle Ania zapłaciła za bilety? Wybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -19459,9 +19389,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dany jest trójkąt $ABC$, w którym kąt $BCA$ ma miarę $35^\\circ$. Punkt $D$ leży na boku $BC$ tego trójkąta. Odcinek $AD$ ma taką samą długość jak odcinek $BD$. Kąt $ADC$ ma miarę $130^\\circ$ (zobacz rysunek poniżej).\n\n![Rysunek 1](/cke-matura/e8-2022-maj/z13-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nKąt $CAB$ ma miarę",
     "choices": [
@@ -19489,9 +19418,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "statystyka",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "W pudełku było wyłącznie 6 kulek zielonych i 8 kulek niebieskich. Po dołożeniu do tego pudełka pewnej liczby kulek zielonych prawdopodobieństwo wylosowania kulki niebieskiej jest równe $\\frac{1}{4}$.\n\nIle kulek zielonych dołożono do pudełka? Wybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -19519,9 +19447,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Na rysunku przedstawiono trapez $KLMN$ zbudowany z trzech jednakowych trójkątów prostokątnych o przyprostokątnych długości 3 cm i 4 cm.\n\n![Rysunek 1](/cke-matura/e8-2022-maj/z15-fig1.png)\n\nOceń prawdziwość podanych zdań. Wybierz P, jeśli zdanie jest prawdziwe, albo F - jeśli jest fałszywe.\n\n|  | P | F |\n|---|---|---|\n| Pole trapezu $KLMN$ jest równe $18 \\text{ cm}^2$. |  |  |\n| Obwód trapezu $KLMN$ jest równy $18 \\text{ cm}$. |  |  |",
     "choices": [
@@ -19546,9 +19473,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "procenty",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Do wykonania naszyjnika Hania przygotowała 4 korale srebrne, 8 korali czerwonych i kilka korali zielonych. Następnie ze wszystkich przygotowanych korali zrobiła naszyjnik. Zielone korale stanowią 20% wszystkich korali w zrobionym naszyjniku.\n\nOblicz, ile zielonych korali jest w naszyjniku. Zapisz obliczenia.",
     "choices": [
@@ -19573,9 +19499,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Kierowca przejechał ze stałą prędkością trasę o długości 22,5 km od godziny 7:50 do godziny 8:05.\n\nOblicz prędkość, z jaką kierowca przejechał tę trasę. Wynik wyraź w $\\frac{km}{h}$.\nZapisz obliczenia.",
     "choices": [
@@ -19600,9 +19525,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dany jest romb $ABCD$. Obwód tego rombu jest równy $52 \\text{ cm}$, a przekątna $AC$ ma długość $24 \\text{ cm}$ (zobacz rysunek poniżej).\n\n![Rysunek 1](/cke-matura/e8-2022-maj/z18-fig1.png)\n\nOblicz długość przekątnej $BD$ rombu $ABCD$. Zapisz obliczenia.",
     "choices": [
@@ -19627,9 +19551,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Na rysunku przedstawiono siatkę graniastosłupa prawidłowego czworokątnego oraz zapisano niektóre wymiary tej siatki.\n\n![Rysunek 1](/cke-matura/e8-2022-maj/z19-fig1.png)\n\nOblicz objętość tego graniastosłupa. Zapisz obliczenia.",
     "choices": [
@@ -19654,9 +19577,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "ulamki",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Poniżej przedstawiono składniki potrzebne do przygotowania gofrów.\n\nSkładniki na 8 gofrów:\n- $1\\frac{1}{2}$ szklanki mąki\n- $1\\frac{1}{3}$ szklanki mleka\n- 2 jajka\n- $1\\frac{1}{2}$ łyżeczki proszku do pieczenia\n- 2 łyżeczki cukru pudru\n- $\\frac{1}{2}$ szklanki oleju\n- szczypta soli\n\n![Rysunek 1](/cke-matura/e8-2023-maj/z01-fig1.png)\n\nOceń prawdziwość podanych zdań. Wybierz P, jeśli zdanie jest prawdziwe, albo F - jeśli jest fałszywe.\n\n|  | P | F |\n|---|---|---|\n| Do przygotowania ciasta na 40 gofrów, przy zachowaniu właściwych proporcji odpowiednich składników, potrzeba 10 jajek. |  |  |\n| Do przygotowania ciasta na 72 gofry, przy zachowaniu właściwych proporcji odpowiednich składników, potrzeba 12 szklanek mleka. |  |  |",
     "choices": [
@@ -19681,9 +19603,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "![Zadanie 2](/cke-matura/e8-2023-maj/z02-1.png)",
     "choices": [
@@ -19708,9 +19629,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "algebra",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dane są cztery wyrażenia:\n$G = 2x^2 + 2$\n$H = 2x^2 + 2x$\n$J = 2x^2 - 2$\n$K = 2x^2 - 2x$\n\nJedno z tych wyrażeń przyjmuje wartość $0$ dla $x = 1$ oraz dla $x = -1$.\n\nKtóre to wyrażenie? Wybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -19738,9 +19658,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "![Zadanie 4](/cke-matura/e8-2023-maj/z04-1.png)",
     "choices": [
@@ -19765,11 +19684,10 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "pierwiastki",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "Uzupełnij poniższe zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nWyrażenie $\\sqrt{81} - \\sqrt{49}$ jest równe .........\n\nRozwiąż zadanie.",
+    "prompt": "Uzupełnij poniższe zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nWyrażenie $\\sqrt{81} - \\sqrt{49}$ jest równe .........\n\nA) $2$ B) $\\sqrt{32}$\n\nWyrażenie $\\sqrt{144} + \\sqrt{25}$ jest równe .........\n\nC) $13$ D) $17$",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
@@ -19792,9 +19710,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "procenty",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "W sadzie rosną drzewa owocowe: grusze i jabłonie. Liczba grusz jest o 40% większa od liczby jabłoni. Jabłoni jest o 50 mniej niż grusz.\n\nIle jabłoni rośnie w tym sadzie? Wybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -19822,11 +19739,10 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "potegi",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "Uzupełnij poniższe zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nIloraz $\\frac{10^8}{5^8}$ jest równy .\n\nRozwiąż zadanie.",
+    "prompt": "Uzupełnij poniższe zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nIloraz $\\frac{10^8}{5^8}$ jest równy ........\nA) $5^8$ B) $2^8$\n\nIloczyn $2^6 \\cdot 25^3$ jest równy ........\nC) $50^9$ D) $10^6$",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
@@ -19849,9 +19765,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "algebra",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Liczbę $x$ powiększono o 7, a następnie otrzymany wynik zwiększono 4-krotnie.\nLiczbę $y$ zwiększono 5-krotnie, a otrzymany wynik powiększono o 3.\n\nKtóra para wyrażeń algebraicznych poprawnie opisuje wykonane działania?\nWybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -19879,9 +19794,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Pewien ostrosłup ma 16 wierzchołków.\n\nIle wierzchołków ma graniastosłup o takiej samej podstawie, jaką ma ten ostrosłup? Wybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -19909,9 +19823,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Na planie miasta odległość w linii prostej od punktu oznaczającego przystanek autobusowy Dworzec do punktu oznaczającego przystanek autobusowy Galeria jest równa 8 cm. Plan miasta został wykonany w skali 1 : 4 000.\n\n![Rysunek 1](/cke-matura/e8-2023-maj/z10-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nOdległość w linii prostej w terenie między tymi przystankami jest równa",
     "choices": [
@@ -19939,9 +19852,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Z urny, w której jest wyłącznie 18 kul białych i 12 kul czarnych, losujemy 1 kulę.\n\nOceń prawdziwość podanych zdań. Wybierz P, jeśli zdanie jest prawdziwe, albo F - jeśli jest fałszywe.\n\n|  | P | F |\n| :------------------------------------------------------------------------------------------------- | :-: | :-: |\n| Prawdopodobieństwo wylosowania kuli białej jest równe $3/5$. | P | F |\n| Prawdopodobieństwo wylosowania kuli czarnej jest mniejsze od $1/3$. | P | F |",
     "choices": [
@@ -19966,9 +19878,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "W prostokącie $ABCD$ punkty $E$ i $F$ są środkami boków $BC$ i $CD$ (zobacz rysunek). Długość odcinka $EC$ jest równa $6$ cm, a długość odcinka $EF$ jest równa $10$ cm.\n\n![Rysunek 1](/cke-matura/e8-2023-maj/z12-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nObwód prostokąta $ABCD$ jest równy",
     "choices": [
@@ -19996,18 +19907,17 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Agata na dużej kartce w kratkę narysowała figurę złożoną z 40 połączonych odcinków, które kolejno ponumerowała liczbami naturalnymi od 1 do 40. Na rysunku przedstawiono fragment tej figury, złożony z ośmiu początkowych odcinków. Kolejne odcinki tej figury Agata narysowała według tej samej reguły, którą zastosowała do narysowania odcinków $1 - 8$.\n\nUwaga: wszystkie komórki kratki są takimi samymi kwadratami.\n\n![Rysunek 1](/cke-matura/e8-2023-maj/z13-fig1.png)\n\nOceń prawdziwość podanych zdań. Wybierz P, jeśli zdanie jest prawdziwe, albo F - jeśli jest fałszywe.\n\n|  | P | F |\n| :-------------------------------------------------------------------------------- | :-: | :-: |\n| Proste zawierające odcinki o numerach 1 oraz 7 są wzajemnie prostopadłe. | P | F |\n| Proste zawierające odcinki o numerach 5 oraz 33 są wzajemnie równoległe. | P | F |",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
     "correctIndex": 0,
-    "explanation": "F, F",
+    "explanation": "P, P",
     "solutionSteps": [
-      "1. Analizujemy nachylenia poszczególnych odcinków na podstawie rysunku, przyjmując, że bok kratki ma długość 1.\n * Odcinek 1 $(od (0,2)$ do $(1,1)$): nachylenie $m_1 = \\frac{1-2}{1-0} = -1$.\n * Odcinek 2 $(od (1,1)$ do $(2,2)$): nachylenie $m_2 = \\frac{2-1}{2-1} = 1$.\n * Odcinek 3 $(od (2,2)$ do $(3,1)$): nachylenie $m_3 = \\frac{1-2}{3-2} = -1$.\n * Odcinek 4 $(od (3,1)$ do $(4,0)$): nachylenie $m_4 = \\frac{0-1}{4-3} = -1$.\n * Odcinek 5 $(od (4,0)$ do $(5,1)$): nachylenie $m_5 = \\frac{1-0}{5-4} = 1$.\n * Odcinek 6 $(od (5,1)$ do $(6,2)$): nachylenie $m_6 = \\frac{2-1}{6-5} = 1$.\n * Odcinek 7 $(od (6,2)$ do $(7,1)$): nachylenie $m_7 = \\frac{1-2}{7-6} = -1$.\n * Odcinek 8 $(od (7,1)$ do $(8,0)$): nachylenie $m_8 = \\frac{0-1}{8-7} = -1$.\n Zauważamy, że wzorzec nachyleń dla odcinków $1 - 8$ to sekwencja $S = (-1, 1, -1, -1, 1, 1, -1, -1)$. Ta sekwencja ma długość 8 i powtarza się dla kolejnych odcinków.\n\n2. Oceniamy pierwsze zdanie: \"Proste zawierające odcinki o numerach 1 oraz 7 są wzajemnie prostopadłe.\"\n * Nachylenie odcinka 1 to $m_1 = -1$.\n * Nachylenie odcinka 7 to $m_7 = -1$.\n * Dwie proste są prostopadłe, jeśli iloczyn ich nachyleń wynosi $-1$. W tym przypadku $m_1 \\cdot m_7 = (-1) \\cdot (-1) = 1$.\n * Ponieważ nachylenia $m_1$ i $m_7$ są jednakowe, proste zawierające te odcinki są równoległe.\n * Zatem pierwsze zdanie jest fałszywe (F).\n\n3. Oceniamy drugie zdanie: \"Proste zawierające odcinki o numerach 5 oraz 33 są wzajemnie równoległe.\"\n * Nachylenie odcinka 5 to $m_5 = 1$.\n * Aby znaleźć nachylenie odcinka 33, korzystamy z powtarzalnego wzorca $S$ o długości 8. Pozycja odcinka w powtarzającym się cyklu to $(numer\\ odcinka - 1) \\pmod {długość\\ wzorca} + 1$.\n * Dla odcinka 33: $(33 - 1) \\pmod 8 + 1 = 32 \\pmod 8 + 1 = 0 + 1 = 1$.\n * Oznacza to, że nachylenie odcinka 33 jest takie samo jak nachylenie pierwszego elementu wzorca, czyli $m_{33} = m_1 = -1$.\n * Dwie proste są równoległe, jeśli mają takie samo nachylenie. Porównujemy $m_5 = 1$ i $m_{33} = -1$.\n * Ponieważ nachylenia są różne, proste zawierające odcinki 5 i 33 nie są równoległe (są prostopadłe, gdyż $1 \\cdot (-1) = -1$).\n * Zatem drugie zdanie jest fałszywe (F)."
+      "1. Odczytujemy regułę z rysunku. Odcinki układają się w powtarzający się wzór złożony z czterech odcinków: wznoszący się, poziomy, opadający, poziomy.\n2. Odcinek 1 wznosi się, a odcinek 7 opada. Oba biegną po przekątnych kwadratów kratki, więc każdy tworzy z poziomymi liniami kratki kąt $45^\\circ$.\n3. Kąt między prostymi zawierającymi odcinki 1 i 7 ma miarę $180^\\circ-45^\\circ-45^\\circ=90^\\circ$. Proste są prostopadłe, więc pierwsze zdanie jest prawdziwe.\n4. Wzór powtarza się co 4 odcinki. $33=8\\cdot4+1$, więc odcinek 33 jest ułożony tak samo jak odcinek 1. $5=1\\cdot4+1$, więc odcinek 5 też jest ułożony tak samo jak odcinek 1.\n5. Odcinki 5 i 33 wznoszą się pod tym samym kątem, więc zawierające je proste są równoległe. Drugie zdanie jest prawdziwe."
     ],
     "points": 1,
     "examSource": {
@@ -20023,9 +19933,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Na rysunku przedstawiono trzy figury: kwadrat $F_1$, kwadrat $F_2$ i prostokąt $F_3$, oraz podano ich wymiary.\n\n![Rysunek 1](/cke-matura/e8-2023-maj/z14-fig1.png)\n\nCzy z figur $F_1$, $F_2$, $F_3$ można ułożyć, bez rozcinania tych figur, kwadrat $K$ o polu $49 \\text{ cm}^2$?\nWybierz odpowiedź A albo B i jej uzasadnienie spośród 1., 2. albo 3.\n\n| | | |\n|:---|:---|:---|\n| **A.** | Tak, | **1.** | suma obwodów figur $F_2$ i $F_3$ jest równa obwodowi kwadratu $K$. |\n|  |  | **2.** | suma pól figur $F_1$, $F_2$ i $F_3$ jest równa $49 \\text{ cm}^2$. |\n| **B.** | Nie, | ponieważ | **3.** | suma długości dowolnych boków figur $F_1$, $F_2$ i $F_3$ nie jest równa $7 \\text{ cm}$. |",
     "choices": [
@@ -20050,9 +19959,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "W czworokącie $ABCD$ boki $AB$, $CD$ i $DA$ mają równe długości, a kąt $BCD$ ma miarę $131^\\circ$. Przekątna $AC$ dzieli ten czworokąt na trójkąt równoboczny i na trójkąt równoramienny (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/e8-2023-maj/z15-fig1.png)\n\nOceń prawdziwość podanych zdań. Wybierz P, jeśli zdanie jest prawdziwe, albo F - jeśli jest fałszywe.\n\n|  | P | F |\n| :---------------------- | :-: | :-: |\n| Kąt $ABC$ ma miarę $60^\\circ$. |  |  |\n| Kąt $DAB$ ma miarę $98^\\circ$. |  |  |",
     "choices": [
@@ -20077,9 +19985,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Cena biletu do teatru jest o 64 zł większa od ceny biletu do kina. Za 4 bilety do teatru i 5 biletów do kina zapłacono łącznie 400 zł.\n\nOblicz cenę jednego biletu do teatru. Zapisz obliczenia.",
     "choices": [
@@ -20104,11 +20011,10 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "![Zadanie 17](/cke-matura/e8-2023-maj/z17-1.png)",
+    "prompt": "Pociąg przebył ze stałą prędkością drogę 700 metrów w czasie 50 sekund. Przy zachowaniu tej samej, stałej prędkości ten sam pociąg drogę równą jego długości przebył w czasie 15 sekund.\n\nOblicz długość tego pociągu. Zapisz obliczenia.",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
@@ -20131,9 +20037,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "W czworokącie $ABCD$ o polu $48 \\text{ cm}^2$ przekątna $AC$ ma długość $8 \\text{ cm}$ i dzieli ten czworokąt na dwa trójkąty: $ABC$ i $ACD$ (zobacz rysunek). Wysokość trójkąta $ACD$ poprowadzona z wierzchołka $D$ do prostej $AC$ jest równa $2 \\text{ cm}$.\n\n![Rysunek 1](/cke-matura/e8-2023-maj/z18-fig1.png)\n\nOblicz wysokość trójkąta $ABC$ poprowadzoną z wierzchołka $B$ do prostej $AC$. Zapisz obliczenia.",
     "choices": [
@@ -20158,9 +20063,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Z pięciu prostopadłościennych klocków o jednakowych wymiarach ułożono figurę. Kształt i wybrane wymiary tej figury przedstawiono na rysunku.\n\n![Rysunek 1](/cke-matura/e8-2023-maj/z19-fig1.png)\n\nOblicz objętość jednego klocka. Zapisz obliczenia.",
     "choices": [
@@ -20185,9 +20089,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Ala codziennie uczyła się języka hiszpańskiego. Na diagramie przedstawiono, ile czasu przeznaczyła na naukę tego języka w kolejnych dniach tygodnia od poniedziałku do soboty.\n\n![Rysunek 1](/cke-matura/e8-2024-maj/z01-fig1.png)\n\nOceń prawdziwość podanych zdań. Wybierz P, jeśli zdanie jest prawdziwe, albo F - jeśli jest fałszywe.\n\n|  | P | F |\n| :--------------------------------------------------------------------------------------------------------------------------------------------------- | :-: | :-: |\n| Ala przez cztery $dni - od$ poniedziałku do czwartku - na naukę języka hiszpańskiego przeznaczyła łącznie 2 godziny i 10 minut. |  |  |\n| Na naukę języka hiszpańskiego w sobotę Ala przeznaczyła o 40% czasu mniej niż w piątek. |  |  |",
     "choices": [
@@ -20212,9 +20115,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "ulamki",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Wypisano ułamki spełniające łącznie następujące warunki:\n- mianownik każdego z nich jest równy 4\n- licznik każdego z nich jest liczbą naturalną większą od mianownika\n- każdy z tych ułamków jest większy od liczby 3 oraz mniejszy od liczby 5.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWszystkich ułamków spełniających powyższe warunki jest",
     "choices": [
@@ -20242,9 +20144,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Średnia arytmetyczna trzech liczb: 12, 14, $k$, jest równa 16.\n\nOceń prawdziwość podanych zdań. Wybierz P, jeśli zdanie jest prawdziwe, albo F - jeśli jest fałszywe.\n\n|  | P | F |\n|:----------------------------------------------------------------------------------|:---:|:---:|\n| Liczba $k$ jest równa 22. |  |  |\n| Średnia arytmetyczna liczb: 12, 14, $k$, 11, 17, jest większa od 16. |  |  |",
     "choices": [
@@ -20269,11 +20170,10 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "ulamki",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "Dane są dwie liczby $x$ i $y$ zapisane za pomocą wyrażeń arytmetycznych:\n$x = \\frac{4}{5} \\cdot \\left(-\\frac{4}{3}\\right)$\n$y = \\frac{4}{5} + \\left(-\\frac{4}{3}\\right)$\n\nUzupełnij zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nLiczba $y$ jest liczbą.\n\nRozwiąż zadanie.",
+    "prompt": "Dane są dwie liczby $x$ i $y$ zapisane za pomocą wyrażeń arytmetycznych:\n$x = \\frac{4}{5} \\cdot \\left(-\\frac{4}{3}\\right)$\n$y = \\frac{4}{5} + \\left(-\\frac{4}{3}\\right)$\n\nUzupełnij zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nLiczba $y$ jest liczbą ........\nA) ujemną B) dodatnią\n\nLiczba $x$ jest ........ od liczby $y$.\nC) mniejsza D) większa",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
@@ -20296,9 +20196,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dany jest trapez $ABCD$, w którym bok $AB$ jest równoległy do boku $DC$. W tym trapezie poprowadzono odcinek $EC$ równoległy do boku $AD$, podano miary dwóch kątów oraz oznaczono kąt $\\alpha$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/e8-2024-maj/z05-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nKąt $\\alpha$ ma miarę",
     "choices": [
@@ -20326,9 +20225,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "algebra",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dane jest równanie\n\n$5x = \\frac{y}{w}$, gdzie $x, y, w$ są różne od 0.\n\nZadaniem Pawła było przekształcanie tego równania tak, aby wyznaczyć $x, y, w$.\nPaweł otrzymał trzy równania:\n\nI. $x = \\frac{y}{5w}$\nII. $y = \\frac{5x}{w}$\nIII. $w = \\frac{y}{5x}$\n\nKtóre z równań $I - III$ są poprawnymi przekształceniami równania $5x = \\frac{y}{w}$?\nWybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -20356,9 +20254,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "potegi",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Oceń prawdziwość podanych zdań. Wybierz P, jeśli zdanie jest prawdziwe, albo F - jeśli jest fałszywe.\n\n|  | P | F |\n|---|---|---|\n| Iloczyn $3 \\cdot 9^5$ jest równy wartości wyrażenia $3^{11}$. |  |  |\n| Wyrażenie $\\frac{2^8 \\cdot 2^7}{2^{10}}$ można zapisać w postaci $2^5$. |  |  |",
     "choices": [
@@ -20383,9 +20280,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "![Zadanie 8](/cke-matura/e8-2024-maj/z08-1.png)",
     "choices": [
@@ -20410,16 +20306,15 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "algebra",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWyrażenie $x(x + 4) - 3(2x - 5)$ można przekształcić równoważnie do postaci",
     "choices": [
       "$x^2 + 2x - 5$",
       "$x^2 - 2x + 5$",
       "$x^2 + 2x - 15$",
-      "$x^{2} -2x + 15"
+      "$x^2 - 2x + 15$"
     ],
     "correctIndex": 3,
     "explanation": "D. $x^2 - 2x + 15$",
@@ -20440,9 +20335,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "![Zadanie 10](/cke-matura/e8-2024-maj/z10-1.png)",
     "choices": [
@@ -20467,9 +20361,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "funkcje",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Na wykresie przedstawiono zależność pola pomalowanej powierzchni od ilości zużytej farby. Pole pomalowanej powierzchni jest wprost proporcjonalne do ilości zużytej farby.\n\n![Rysunek 1](/cke-matura/e8-2024-maj/z11-fig1.png)\n\nOceń prawdziwość podanych zdań. Wybierz P, jeśli zdanie jest prawdziwe, albo F - jeśli jest fałszywe.\n\n|  | P | F |\n|---|---|---|\n| 18 litrów tej farby wystarczy na pomalowanie $180 \\text{ m}^2$ powierzchni. |  |  |\n| Na pomalowanie $125 \\text{ m}^2$ powierzchni wystarczy $12$ litrów tej farby. |  |  |",
     "choices": [
@@ -20494,9 +20387,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "W układzie współrzędnych $(x,y)$ zaznaczono pięć punktów $P_1, P_2, P_3, P_4$ oraz $P_5$ (zobacz rysunek). Wszystkie współrzędne tych punktów są liczbami całkowitymi. Punkt $P_1$ ma współrzędne $(-1, -2)$.\n\n![Rysunek 1](/cke-matura/e8-2024-maj/z12-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nJeżeli współrzędną $x$ punktu $P_1$ zwiększymy o 4, a współrzędną $y$ tego punktu zwiększymy o 3, to otrzymamy współrzędne punktu",
     "choices": [
@@ -20524,9 +20416,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Na rysunku przedstawiono prostokąt o bokach długości $a$ i $b$ podzielony na sześć kwadratów.\n\n![Rysunek 1](/cke-matura/e8-2024-maj/z13-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nStosunek długości boków $a : b$ tego prostokąta jest równy",
     "choices": [
@@ -20535,10 +20426,10 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "$4 : 3$",
       "$3 : 2$"
     ],
-    "correctIndex": 2,
-    "explanation": "C. $4:3$",
+    "correctIndex": 1,
+    "explanation": "B. $5 : 4$",
     "solutionSteps": [
-      "1. Oznaczmy długość boku najmniejszych kwadratów (w prawym dolnym rogu) jako $x$. Na rysunku widoczne są trzy takie kwadraty ułożone obok siebie. Ich łączna szerokość wynosi $3x$, a wysokość $x$.\n\n2. Spójrzmy na kwadrat znajdujący się bezpośrednio nad dwoma prawymi spośród tych trzech małych kwadratów. Jego szerokość musi wynosić $2x$. Ponieważ jest to kwadrat, jego wysokość również wynosi $2x$. (Nazwijmy go $S_D$).\n\n3. Możemy teraz określić całkowitą wysokość prostokąta $b$. Prawa krawędź prostokąta składa się z wysokości kwadratów $S_D$ i małych kwadratów pod nim. Zatem $b = x + 2x = 3x$.\n\n4. Przejdźmy do lewej części prostokąta. Widoczne są tam dwa kwadraty ułożone jeden na drugim. Oznaczmy bok dolnego lewego kwadratu jako $S_C$, a górnego lewego jako $S_A$.\n Wysokość prostokąta w tej części to $b = \\text{bok}(S_C) + \\text{bok}(S_A)$.\n Z rysunku wynika, że bok kwadratu $S_A$ jest dwa razy większy od boku kwadratu $S_C$.\n Dopasujmy to do naszej miary $x$. Dolny lewy kwadrat $S_C$ ma bok $x$. Górny lewy kwadrat $S_A$ ma bok $2x$.\n Sprawdźmy wysokość: $b = x + 2x = 3x$. To jest zgodne z wysokością wyliczoną w punkcie 3.\n\n5. Teraz określamy całkowitą szerokość prostokąta $a$. Górna krawędź prostokąta składa się z boków kwadratu $S_A$ (lewy górny) oraz kwadratu $S_B$ (prawy górny).\n Szerokość $S_A$ wynosi $2x$. Szerokość $S_B$ również wynosi $2x$ (jest to ten sam typ kwadratu co $S_A$ lub $S_D$).\n Zatem $a = \\text{bok}(S_A) + \\text{bok}(S_B) = 2x + 2x = 4x$.\n\n6. Obliczamy stosunek $a:b$:\n $a:b = 4x:3x = 4:3$.\n\n7. Sprawdzenie liczby kwadratów: Zgodnie z tym przyporządkowaniem, mamy:\n - Trzy kwadraty o boku $x$ (dolne, w tym $S_C$ i dwa z trzech małych).\n - Trzy kwadraty o boku $2x$ (górny lewy $S_A$, górny prawy $S_B$, środkowy prawy $S_D$).\n W sumie na rysunku jest 7 kwadratów (trzy $x \\times x$ i trzy $2x \\times 2x$ oraz jeden $x \\times x$ ułożony pod $S_A$).\n Zakładając, że pytanie \"podzielony na sześć kwadratów\" odnosi się do sześciu *różnych obszarów* kwadratów lub po prostu jest sformułowaniem, które ma doprowadzić do jednej z odpowiedzi, a wizualizacja jest wiążąca. Konfiguracja $a:b = 4:3$ jest spójna z rysunkiem."
+      "1. Oznaczmy bok najmniejszego kwadratu przez $x$. Trzy takie kwadraty leżą obok siebie pod największym kwadratem i razem mają jego szerokość, więc bok największego kwadratu jest równy $3x$.\n2. Wysokość prostokąta to bok największego kwadratu i bok małego kwadratu: $b=3x+x=4x$.\n3. Z lewej strony leżą jeden nad drugim dwa jednakowe kwadraty. Ich boki dają razem wysokość prostokąta, więc każdy ma bok $4x:2=2x$.\n4. Szerokość prostokąta to bok lewego kwadratu i bok największego kwadratu: $a=2x+3x=5x$.\n5. Stosunek boków jest równy $a:b=5x:4x=5:4$."
     ],
     "points": 1,
     "examSource": {
@@ -20554,9 +20445,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "W trójkącie prostokątnym $ABC$ przyprostokątną $AC$ wydłużono o $7$ cm, a przyprostokątną $AB$ wydłużono o $12$ cm i otrzymano trójkąt prostokątny równoramienny $ADE$ o polu równym $200$ cm$^2$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/e8-2024-maj/z14-fig1.png)\n\nOceń prawdziwość podanych zdań. Wybierz P, jeśli zdanie jest prawdziwe, albo F - jeśli jest fałszywe.\n\n|  | P | F |\n| :----------------------------------------- | :-: | :-: |\n| Przyprostokątna trójkąta $ADE$ jest równa $20$ cm. |  |  |\n| Pole trójkąta $ABC$ jest równe $52$ cm$^2$. |  |  |",
     "choices": [
@@ -20581,11 +20471,10 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "Dany jest ostrosłup prawidłowy czworokątny. Pole powierzchni całkowitej tej bryły jest równe $P$, a jedna ściana boczna ma pole równe $\\frac{2}{9}P$.\n\nUzupełnij zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nPole powierzchni bocznej tego ostrosłupa jest równe.\n\nRozwiąż zadanie.",
+    "prompt": "Dany jest ostrosłup prawidłowy czworokątny. Pole powierzchni całkowitej tej bryły jest równe $P$, a jedna ściana boczna ma pole równe $\\frac{2}{9}P$.\n\nUzupełnij zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nPole powierzchni bocznej tego ostrosłupa jest równe ........\nA) $\\frac{6}{9}P$ B) $\\frac{8}{9}P$\n\nPole powierzchni podstawy tego ostrosłupa jest dwa razy ........ niż pole powierzchni jego jednej ściany bocznej.\nC) mniejsze D) większe",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
@@ -20608,9 +20497,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "ulamki",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Ela i Ania dostały w prezencie po jednym zestawie puzzli o takiej samej liczbie elementów.\nEla ułożyła $\\frac{2}{5}$ swoich puzzli, a Ania $\\frac{1}{3}$ swoich. Dziewczynki ułożyły łącznie 440 elementów.\n\nOblicz, z ilu elementów składa się jeden zestaw puzzli. Zapisz obliczenia.",
     "choices": [
@@ -20635,9 +20523,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Prostokąt $ABCD$ podzielono na trzy trójkąty: $AED$, $ACE$, $ABC$ (zobacz rysunek).\n\nNa rysunku podano również długości dwóch boków trójkąta $AED$ oraz zaznaczono dwa kąty trójkąta $ACE$, o takiej samej mierze $\\alpha$.\n\n![Rysunek 1](/cke-matura/e8-2024-maj/z17-fig1.png)\n\nOblicz pole trapezu $ABCE$. Zapisz obliczenia.",
     "choices": [
@@ -20662,9 +20549,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "procenty",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Pan Jan sprzedał w swoim sklepie 120 kg truskawek. Połowę masy tych truskawek sprzedał w dużych opakowaniach, 10% masy truskawek - w średnich, a pozostałe truskawki w małych opakowaniach. W tabeli podano informacje dotyczące sprzedaży truskawek w sklepie pana Jana.\n\n| SKLEP U JANA |  |  |\n|---|---|---|\n| Rodzaj opakowania | Masa truskawek w opakowaniu | Cena opakowania z truskawkami |",
     "choices": [
@@ -20689,9 +20575,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Z trzech jednakowych klocków w kształcie sześcianu i jednego klocka w kształcie ostrosłupa prawidłowego czworokątnego zbudowano dwie wieże (zobacz rysunek).\n\nKrawędź sześcianu ma długość 10 cm. Krawędź podstawy ostrosłupa prawidłowego czworokątnego ma długość 9 cm, a jego objętość jest równa $324 \\text{ cm}^3$.\n\n![Rysunek 1](/cke-matura/e8-2024-maj/z19-fig1.png)\n\nOblicz różnicę wysokości obu wież. Zapisz obliczenia.",
     "choices": [
@@ -20716,11 +20601,10 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "Deskorolka kosztuje 180 zł. Na diagramie przedstawiono kwoty, które Aldona odłożyła w styczniu, w lutym, w marcu i w kwietniu na zakup deskorolki.\n\n![Rysunek 1](/cke-matura/e8-2025-maj/z01-fig1.png)\n\nUzupełnij zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nW styczniu i lutym łącznie Aldona odłożyła kwoty potrzebnej na zakup deskorolki.\n\nRozwiąż zadanie.",
+    "prompt": "Deskorolka kosztuje 180 zł. Na diagramie przedstawiono kwoty, które Aldona odłożyła w styczniu, w lutym, w marcu i w kwietniu na zakup deskorolki.\n\n![Rysunek 1](/cke-matura/e8-2025-maj/z01-fig1.png)\n\nUzupełnij zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nW styczniu i lutym łącznie Aldona odłożyła ........ kwoty potrzebnej na zakup deskorolki.\nA) $45\\%$ B) $50\\%$\n\nW marcu Aldona odłożyła kwotę o ........ większą od kwoty odłożonej w styczniu.\nC) $10\\%$ D) $20\\%$",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
@@ -20743,9 +20627,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "ulamki",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dane jest wyrażenie\n$(2,4 - 5\\frac{1}{3}) : (-2)$\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWartość tego wyrażenia jest równa",
     "choices": [
@@ -20773,9 +20656,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dane są liczby: 91, 92, 95, 97.\n\nKtóra z podanych liczb przy dzieleniu przez 7 daje resztę 1? Wybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -20803,11 +20685,10 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "Średnia arytmetyczna czterech liczb $a, b, c, d$ jest równa 9, a średnia arytmetyczna dwóch liczb $e$ i $f$ jest równa 6.\n\nUzupełnij zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nSuma liczb $a, b, c, d$ jest o większa od sumy liczb $e$ i $f$.\n\nRozwiąż zadanie.",
+    "prompt": "Średnia arytmetyczna czterech liczb $a, b, c, d$ jest równa 9, a średnia arytmetyczna dwóch liczb $e$ i $f$ jest równa 6.\n\nUzupełnij zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nSuma liczb $a, b, c, d$ jest o ........ większa od sumy liczb $e$ i $f$.\nA) 3B) 24\n\nŚrednia arytmetyczna liczb $a, b, c, d, e, f$ jest równa ........\nC) 8D) 7,5",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
@@ -20830,9 +20711,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "algebra",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Obwód pięciokąta przedstawionego na rysunku wyraża się wzorem $L = 2a + 2b + c$.\n\n![Rysunek 1](/cke-matura/e8-2025-maj/z05-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWielkość $a$ wyznaczoną poprawnie z podanego wzoru opisuje równanie",
     "choices": [
@@ -20860,9 +20740,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "algebra",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "W pudełku znajdują się wyłącznie piłki białe, fioletowe i czarne. Piłek białych jest 4 razy więcej niż fioletowych i o 3 mniej niż czarnych. Liczbę piłek fioletowych oznaczymy przez $x$.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nŁączną liczbę wszystkich piłek w pudełku opisuje wyrażenie",
     "choices": [
@@ -20890,11 +20769,10 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "pierwiastki",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "Dane są wyrażenia:\n$K = \\frac{1}{9} \\cdot \\sqrt{\\frac{1}{16} - \\frac{1}{16} \\cdot \\sqrt{\\frac{1}{9}}}$\n$L = 9 \\cdot \\sqrt{16} - 16 \\cdot \\sqrt{9}$\n\nOceń prawdziwość podanych zdań. Wybierz P, jeśli zdanie jest prawdziwe, albo F - jeśli jest fałszywe.\n\n|  | P | F |\n|---|---|---|\n| Wyrażenie $K$ ma wartość ujemną. |  |  |\n| Wartość wyrażenia $L$ jest większa od wartości wyrażenia $K$. |  |  |",
+    "prompt": "Dane są wyrażenia:\n$K = \\frac{1}{9} \\cdot \\sqrt{\\frac{1}{16}} - \\frac{1}{16} \\cdot \\sqrt{\\frac{1}{9}}$\n$L = 9 \\cdot \\sqrt{16} - 16 \\cdot \\sqrt{9}$\n\nOceń prawdziwość podanych zdań. Wybierz P, jeśli zdanie jest prawdziwe, albo F - jeśli jest fałszywe.\n\n|  | P | F |\n|---|---|---|\n| Wyrażenie $K$ ma wartość ujemną. |  |  |\n| Wartość wyrażenia $L$ jest większa od wartości wyrażenia $K$. |  |  |",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
@@ -20917,11 +20795,10 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "potegi",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "Dokoncz zdanie. Wybierz wlasciwa odpowiedz sposrod podanych.\n\nWartosc wyrazenia $8^6 : 4^3$ zapisana w postaci potegi liczby 2 jest rowna",
+    "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWartość wyrażenia $8^6 : 4^3$ zapisana w postaci potęgi liczby 2 jest równa",
     "choices": [
       "$2^2$",
       "$2^3$",
@@ -20947,9 +20824,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Rowerzysta pokonał odcinek drogi o długości 100 m z prędkością $5 \\frac{m}{s}$.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nRowerzysta pokonał ten odcinek drogi w czasie",
     "choices": [
@@ -20977,9 +20853,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "statystyka",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Na loterię przygotowano 72 losy i ponumerowano je kolejnymi liczbami naturalnymi od 1 do 72. Wygrywają losy o numerach od 1 do 9 i od 46 do 72. Pozostałe losy są puste. Ada jako pierwsza wyciąga jeden los.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPrawdopodobieństwo wyciągnięcia przez Adę losu pustego jest równe",
     "choices": [
@@ -21007,9 +20882,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dany jest trójkąt prostokątny $ABC$. Na środku boku $AB$ zaznaczono punkt $D$. Następnie poprowadzono odcinek $DC$, dzielący trójkąt $ABC$ na dwa trójkąty $ADC$ i $DBC$. Ponadto $|AD| = |DB| = 30 \\text{ cm}$ oraz $|DC| = 50 \\text{ cm}$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/e8-2025-maj/z11-fig1.png)\n\nOceń prawdziwość podanych zdań. Wybierz P, jeśli zdanie jest prawdziwe, albo F - jeśli jest fałszywe.\n\n|  | P | F |\n|---|---|---|\n| Pole trójkąta $DBC$ jest równe $600 \\text{ cm}^2$. |  |  |\n| Pole trójkąta $ABC$ jest dwa razy większe od pola trójkąta $ADC$. |  |  |",
     "choices": [
@@ -21034,18 +20908,17 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Na osi liczbowej zaznaczono punkty $A$, $B$ i $C$. Odcinek $AC$ jest podzielony na 6 równych części.\n\n![Rysunek 1](/cke-matura/e8-2025-maj/z12-fig1.png)\n\nOceń prawdziwość podanych zdań. Wybierz P, jeśli zdanie jest prawdziwe, albo F - jeśli jest fałszywe.\n\n| Treść zdania | P | F |\n|---|---|---|\n| Współrzędna punktu $C$ jest liczbą parzystą. |  |  |\n| Współrzędna punktu $B$ jest liczbą mniejszą od 74. |  |  |",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
     "correctIndex": 0,
-    "explanation": "P P",
+    "explanation": "F, P",
     "solutionSteps": [
-      "1. Na osi liczbowej odległość między punktami o współrzędnych 56 i 83 odpowiada $5-2=3$ odcinkom jednostkowym.\n Zatem długość jednego odcinka jednostkowego $d$ wynosi:\n $d = \\frac{83 - 56}{3} = \\frac{27}{3} = 9$.\n\n2. Wyznaczamy współrzędną punktu $A$. Punkt 56 znajduje się o 2 odcinki jednostkowe na prawo od $A$.\n $x_A + 2 \\cdot d = 56$\n $x_A + 2 \\cdot 9 = 56$\n $x_A + 18 = 56$\n $x_A = 56 - 18 = 38$.\n\n3. Wyznaczamy współrzędną punktu $B$. Punkt $B$ znajduje się o 3 odcinki jednostkowe na prawo od $A$.\n $x_B = x_A + 3 \\cdot d$\n $x_B = 38 + 3 \\cdot 9$\n $x_B = 38 + 27 = 65$.\n\n4. Wyznaczamy współrzędną punktu $C$. Odcinek $AC$ jest podzielony na 6 równych części, co oznacza, że punkt $C$ znajduje się o 6 odcinków jednostkowych na prawo od $A$.\n $x_C = x_A + 6 \\cdot d$\n $x_C = 38 + 6 \\cdot 9$\n $x_C = 38 + 54 = 92$.\n\n5. Oceniamy prawdziwość pierwszego zdania: \"Współrzędna punktu $C$ jest liczbą parzystą.\"\n Współrzędna punktu $C$ wynosi $92$. Liczba $92$ jest liczbą parzystą. Zatem zdanie jest Prawdziwe (P).\n\n6. Oceniamy prawdziwość drugiego zdania: \"Współrzędna punktu $B$ jest liczbą mniejszą od 74.\"\n Współrzędna punktu $B$ wynosi $65$. Liczba $65$ jest mniejsza od $74$ ($65 < 74$). Zatem zdanie jest Prawdziwe (P)."
+      "1. Między liczbami 56 i 83 mieszczą się 3 równe części odcinka $AC$. Jedna część ma długość $(83-56):3=27:3=9$.\n2. Punkt $C$ leży o 2 części na prawo od liczby 83, więc jego współrzędna jest równa $83+2\\cdot9=101$. Liczba 101 jest nieparzysta, więc pierwsze zdanie jest fałszywe.\n3. Druga kreska na prawo od liczby 56 oznacza liczbę $56+2\\cdot9=74$.\n4. Punkt $B$ leży na lewo od tej kreski, więc jego współrzędna jest mniejsza od 74. Drugie zdanie jest prawdziwe."
     ],
     "points": 1,
     "examSource": {
@@ -21061,9 +20934,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Trapez $ABCD$ podzielono na trzy figury: kwadrat $AEGD$, trójkąt $EFG$ i romb $FBCG$ (zobacz rysunek). Na rysunku podano również długości boków trójkąta $EFG$.\n\n![Rysunek 1](/cke-matura/e8-2025-maj/z13-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nObwód trapezu $ABCD$ jest równy",
     "choices": [
@@ -21091,9 +20963,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "W układzie współrzędnych $(x, y)$ zaznaczono trzy punkty, które są wierzchołkami równoległoboku $ABCD$: $A=(-3, -2)$, $C=(4, 2)$, $D=(-1, 2)$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/e8-2025-maj/z14-fig1.png)\n\nWspółrzędna $x$ wierzchołka $B$, niezaznaczonego na rysunku, jest liczbą dodatnią.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nNiezaznaczony na rysunku wierzchołek $B$ tego równoległoboku ma współrzędne",
     "choices": [
@@ -21121,9 +20992,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Trzy krawędzie wychodzące z jednego wierzchołka prostopadłościanu mają długości: 5, 6, 7 (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/e8-2025-maj/z15-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPole powierzchni całkowitej tego prostopadłościanu jest równe",
     "choices": [
@@ -21151,9 +21021,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "ulamki",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Liczbę $\\frac{7}{15}$ zapisano w postaci sumy trzech ułamków zwykłych, z których jeden jest równy $\\frac{1}{5}$, a drugi $\\frac{1}{6}$.\n\nUzasadnij, że trzeci składnik tej sumy można przedstawić w postaci ułamka zwykłego, którego licznik jest równy 1, a mianownik jest liczbą całkowitą dodatnią.\nZapisz obliczenia.",
     "choices": [
@@ -21178,9 +21047,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Troje przyjaciół - Andrzej, Basia i Marek - zbiera plakaty. Andrzej ma o 28 plakatów więcej od Basi, a Marek ma ich 3 razy mniej od Basi. Andrzej i Marek mają razem 2 razy więcej plakatów od Basi.\n\nOblicz, ile plakatów ma każde z tych przyjaciół. Zapisz obliczenia.",
     "choices": [
@@ -21205,9 +21073,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Na rysunku przedstawiono trapez $ABCD$, w którym kąt $ABC$ ma miarę $48^\\circ$. Odcinek $EC$ dzieli ten trapez na równoległobok $AECD$ i trójkąt $EBC$, w którym kąt $BCE$ ma miarę $57^\\circ$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/e8-2025-maj/z18-fig1.png)\n\nOblicz miary kątów $DAB$, $BCD$, $CDA$ trapezu $ABCD$. Zapisz obliczenia.",
     "choices": [
@@ -21232,9 +21099,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Na ścianie wiszą dwie tablice: mała kwadratowa i duża prostokątna. Mała tablica narysowana w skali 1:20 jest kwadratem o boku 3 cm. Rzeczywiste wymiary dużej prostokątnej tablicy są równe 240 cm i 90 cm.\n\nOblicz, ile razy pole dużej tablicy jest większe od pola małej tablicy. Zapisz obliczenia.",
     "choices": [
@@ -21259,9 +21125,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dany jest kwadrat $ABCD$ o boku długości $15$ cm. Każdy z boków $AB$ i $CD$ podzielono na trzy równe części, a każdy z boków $AD$ i $BC$ podzielono na pięć równych części. Na boku $BC$ zaznaczono punkt $E$, na boku $CD$ zaznaczono punkt $F$, a ponadto poprowadzono odcinki $AE$ i $AF$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/e8-2025-maj/z20-fig1.png)\n\nOblicz pole czworokąta $AECF$. Zapisz obliczenia.",
     "choices": [
@@ -21286,9 +21151,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dany jest ostrosłup prawidłowy czworokątny, w którym wysokość ściany bocznej poprowadzona do krawędzi podstawy jest równa 12 cm (zobacz rysunek). Pole powierzchni jednej ściany bocznej tego ostrosłupa jest równe $108 \\text{ cm}^2$.\n\nOblicz sumę długości wszystkich krawędzi tego ostrosłupa. Zapisz obliczenia.\n\n![Rysunek 1](/cke-matura/e8-2025-maj/z21-fig1.png)",
     "choices": [
@@ -21313,9 +21177,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "statystyka",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Test z matematyki składa się z 40 zadań. Na diagramie przedstawiono procentowy podział liczby zadań w teście na zadania z pięciu działów: algebry, planimetrii, stereometrii, arytmetyki, statystyki.\n\n![Rysunek 1](/cke-matura/e8-2026-maj/z01-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nLiczba zadań z arytmetyki w tym teście jest równa",
     "choices": [
@@ -21343,9 +21206,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Ola otwiera swoją szafkę za pomocą czterocyfrowego kodu $YXXY$, gdzie $X$ jest największym wspólnym dzielnikiem liczb $18$ i $27$, a $Y$ jest najmniejszą wspólną wielokrotnością liczb $2$ i $4$.\n\nJaki jest kod do otwarcia szafki Oli? Wybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -21373,9 +21235,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "pierwiastki",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dane są cztery liczby:\n\n$w = \\sqrt{100 - 64} - 2$\n$x = 12 - \\sqrt{64 + 36}$\n$y = \\sqrt{25 - 16} - 3$\n$z = 7 - \\sqrt{9 + 16}$\n\nKtóra z tych liczb jest równa 0? Wybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -21403,9 +21264,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "potegi",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWartość wyrażenia $2^5 \\cdot 3 \\cdot 3^4 \\cdot 2^3$ jest równa wartości wyrażenia",
     "choices": [
@@ -21433,9 +21293,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "procenty",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "W pewnej hodowli rasowy kocur kosztuje $x$ złotych, a rasowa kotka kosztuje $y$ złotych.\nJanek kupił z tej hodowli rasowego kocura ze zniżką 40% oraz rasową kotkę ze zniżką 20%.\n\nKtóre wyrażenie poprawnie opisuje, ile złotych zapłacił Janek za te koty?\nWybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -21463,11 +21322,10 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "W pudełku było jedenaście kul ponumerowanych kolejnymi liczbami naturalnymi od 1 do 11. Z tego pudełka wylosowano pięć kul. Suma liczb na dowolnych dwóch kulach, które pozostały w pudełku, jest parzysta.\n\nUzupełnij zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nPo losowaniu w pudełku zostały wyłącznie kule ponumerowane liczbami:\n\nRozwiąż zadanie.",
+    "prompt": "W pudełku było jedenaście kul ponumerowanych kolejnymi liczbami naturalnymi od 1 do 11. Z tego pudełka wylosowano pięć kul. Suma liczb na dowolnych dwóch kulach, które pozostały w pudełku, jest parzysta.\n\nUzupełnij zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nPo losowaniu w pudełku zostały wyłącznie kule ponumerowane liczbami ........\nA) nieparzystymi B) parzystymi\n\nSuma liczb na pięciu wylosowanych kulach jest równa ........\nC) 30D) 36",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
@@ -21490,9 +21348,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Do 10 pustych koszy włożono jabłka i pomarańcze, łącznie 400 sztuk tych owoców. W każdym koszu łączna liczba owoców jest taka sama oraz w każdym koszu liczba jabłek jest o 6 większa od liczby pomarańczy.\n\nIle sztuk jabłek jest łącznie w tych 10 koszach? Wybierz właściwą odpowiedź spośród podanych.",
     "choices": [
@@ -21520,11 +21377,10 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "ciagi",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
-    "prompt": "Sumę $S = 1 + 2 + 3 + ... + n$ kolejnych liczb naturalnych od 1 do $n$ można obliczyć ze wzoru\n\n$S = \\frac{1}{2}n(n+1)$\n\nUzupełnij zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nSuma stu kolejnych liczb naturalnych od 1 do 100 jest równa ......\n\nRozwiąż zadanie.",
+    "prompt": "Sumę $S = 1 + 2 + 3 + ... + n$ kolejnych liczb naturalnych od 1 do $n$ można obliczyć ze wzoru\n\n$S = \\frac{1}{2}n(n+1)$\n\nUzupełnij zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.\n\nSuma stu kolejnych liczb naturalnych od 1 do 100 jest równa ......\nA) 5001B) 5050\n\nWzór na sumę $S$ po poprawnym przekształceniu ma postać ......\nC) $S = \\frac{1}{2}n^2 + 1$ D) $S = \\frac{1}{2}n^2 + \\frac{1}{2}n$",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
@@ -21547,9 +21403,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "statystyka",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Średnia arytmetyczna dwóch liczb $x$ i $y$ jest równa 4, a średnia arytmetyczna trzech liczb $x$, $y$, $z$ jest równa 5.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nLiczba $z$ jest równa",
     "choices": [
@@ -21577,9 +21432,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dany jest trójkąt równoboczny o boku długości 2 cm.\n\nOceń prawdziwość podanych zdań. Wybierz P, jeśli zdanie jest prawdziwe, albo F - jeśli jest fałszywe.\n\n|  | P | F |\n|---|---|---|\n| Wysokość tego trójkąta jest równa $\\sqrt{3}$ cm. | P | F |\n| Pole tego trójkąta jest równe $\\sqrt{3}$ cm$^2$. | P | F |",
     "choices": [
@@ -21604,9 +21458,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Kąty wewnętrzne czworokąta oznaczono: $\\alpha, \\beta, \\gamma$ oraz $\\delta$. Miara kąta $\\beta$ jest o $70^\\circ$ większa od miary kąta $\\alpha$, miara kąta $\\gamma$ jest dwukrotnie większa od miary kąta $\\alpha$.\nKąt $\\delta$ jest kątem prostym.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nMiara kąta $\\beta$ jest równa",
     "choices": [
@@ -21634,9 +21487,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Na kartce w kratkę Jurek wykonał rysunek. Na tym rysunku punkty $M, W, S$ oznaczają położenia odpowiednio: muzeum, wieży widokowej oraz schroniska. Wieża widokowa znajduje się 3 km na północ i 4 km na zachód od schroniska. Muzeum znajduje się 5 km na wschód od schroniska.\n\n![Rysunek 1](/cke-matura/e8-2026-maj/z12-fig1.png)\n\nOceń prawdziwość podanych zdań. Wybierz P, jeśli zdanie jest prawdziwe, albo F - jeśli jest fałszywe.\n\n|  | P | F |\n|---|---|---|\n| Odległość w linii prostej schroniska od muzeum jest równa odległości w linii prostej schroniska od wieży widokowej. |  |  |\n| Odległość w linii prostej muzeum od wieży widokowej jest mniejsza niż 10 km. |  |  |",
     "choices": [
@@ -21661,9 +21513,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Przekątna $AD$ dzieli pięciokąt $ABCDE$ na trójkąt $ADE$ i na kwadrat $ABCD$ (zobacz rysunek). Pole trójkąta $ADE$ jest równe 28, a wysokość poprowadzona z wierzchołka $E$ na bok $AD$ jest równa 7.\n\n![Rysunek 1](/cke-matura/e8-2026-maj/z13-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPole kwadratu $ABCD$ jest równe",
     "choices": [
@@ -21691,9 +21542,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Trzy jednakowe sześciany o krawędzi $d$ługości 5 ustawiono jeden na drugim i otrzymano prostopadłościan (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/e8-2026-maj/z14-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPole powierzchni całkowitej otrzymanego prostopadłościanu jest równe",
     "choices": [
@@ -21721,9 +21571,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Do wykonania origami Ela przygotowała łącznie 160 kartek. Każda z tych kartek była w jednym z czterech kolorów: białym, niebieskim, zielonym lub czerwonym. Kartek białych było 37. Kartek niebieskich było 1,5 raza więcej niż czerwonych, a kartek zielonych było o 10 mniej niż czerwonych.\n\nOblicz, ile kartek niebieskich przygotowała Ela. Zapisz obliczenia.",
     "choices": [
@@ -21748,9 +21597,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Z Polanki do Dębiny prowadzi jedna droga przez Jodłowo i ma długość 123 km.\nDroga z Polanki do Jodłowa ma długość 48 km i samochód przejechał ją w czasie 40 minut.\nDrogę z Jodłowa do Dębiny ten sam samochód pokonał z taką samą prędkością, jak drogę z Polanki do Jodłowa.\n\nUzasadnij, że przejazd tego samochodu z Jodłowa do Dębiny trwał dłużej niż godzinę.\nZapisz obliczenia.",
     "choices": [
@@ -21775,9 +21623,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "procenty",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Podczas Dnia Sportu w pewnej szkole rozegrano trzy turnieje sportowe. Każde dziecko, które było uczestnikiem tego Dnia Sportu, wzięło udział w dokładnie jednym turnieju sportowym. W tabeli podano informacje dotyczące liczby dzieci biorących udział w poszczególnych turniejach. Łączna liczba dziewcząt była o 8 większa od łącznej liczby chłopców uczestniczących w tym Dniu Sportu.\n\n|  | Turniej piłki nożnej | Turniej tańca | Turniej tenisa stołowego |\n|---|---|---|---|\n| Liczba dziewcząt | 15 | 65 | ? |\n| Liczba chłopców | 46 | 16 | 34 |\n\nOblicz, ile procent liczby wszystkich uczestników Dnia Sportu stanowi liczba dzieci, które brały udział w turnieju tenisa stołowego. Zapisz obliczenia.",
     "choices": [
@@ -21802,9 +21649,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Dany jest sześcian $ABCDEFGH$ o krawędzi $d$ługości $a$. Punkt $S$ jest środkiem krawędzi $DH$ tego sześcianu. Punkty $A, C, D, S$ są wierzchołkami ostrosłupa trójkątnego (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/e8-2026-maj/z18-fig1.png)\n\nOblicz, ile razy objętość ostrosłupa $ACDS$ jest mniejsza od objętości sześcianu $ABCDEFGH$. Zapisz obliczenia.",
     "choices": [
@@ -21829,9 +21675,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Ogródek pani Anny ma kształt trapezu, którego podstawy mają długości 18 m i 12m, a wysokość jest równa 9m. Pani Anna chce zmienić swój ogródek w łąkę kwietną. Jedno opakowanie z nasionami wybrane przez panią Annę wystarcza na obsianie 25 $m^{2}$ powierzchni i kosztuje 23,80 zł.\n\nOblicz, ile złotych musi zapłacić pani Anna za najmniejszą liczbę opakowań z nasionami potrzebnych na obsianie całej powierzchni tego ogródka. Zapisz obliczenia.",
     "choices": [
@@ -21856,9 +21701,8 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
+      "klasa-8",
+      "egzamin-8"
     ],
     "prompt": "Z kartonu wycięto prostokąt $ABCD$ o wymiarach $3$ i $9$ $(zobacz rysunek 1.)$. Następnie ten prostokąt rozcięto na dwie figury: trapez prostokątny oraz trójkąt prostokątny równoramienny. Z tych figur złożono równoległobok $KLMN$, który nie jest prostokątem $(zobacz rysunek 2.)$.\n\nOblicz obwód równoległoboku $KLMN$. Zapisz obliczenia.\n\n![Rysunek 1](/cke-matura/e8-2026-maj/z20-fig1.png)\n\n![Rysunek 2](/cke-matura/e8-2026-maj/z20-fig2.png)",
     "choices": [
@@ -22268,14 +22112,14 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "technikum",
       "zawodowa"
     ],
-    "prompt": "Uzupełnij poniższe zdanie. Wpisz odpowiedni przedział w wykropkowanym miejscu tak, aby zdanie było prawdziwe.\n\nZbiorem wszystkich rozwiązań nierówności $f(x) \\ge 0$ jest przedział .................................. .",
+    "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ przedstawiono fragment paraboli, która jest wykresem funkcji kwadratowej $f$ (zobacz rysunek). Wierzchołek tej paraboli oraz punkty przecięcia paraboli z osiami układu współrzędnych mają obie współrzędne całkowite.\n\n![Rysunek 1](/cke-matura/m24-maj/z14-fig1.png)\n\nUzupełnij poniższe zdanie. Wpisz odpowiedni przedział w wykropkowanym miejscu tak, aby zdanie było prawdziwe.\n\nZbiorem wszystkich rozwiązań nierówności $f(x) \\ge 0$ jest przedział .................................. .",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
     "correctIndex": 0,
     "explanation": "$[-2, 4]$",
     "solutionSteps": [
-      "1. Nierówność $f(x) \\ge 0$ oznacza, że szukamy tych wartości argumentów $x$, dla których wartości funkcji $f(x)$ są większe lub równe zeru. Na wykresie funkcji oznacza to fragmenty wykresu leżące na osi $x$ lub powyżej osi $x$.\n2. Zgodnie z informacją zawartą w oficjalnym schemacie oceniania, rozwiązaniem tej nierówności jest przedział $[-2, 4]$. Oznacza to, że funkcja przyjmuje wartości nieujemne dla $x$ należących do tego przedziału.\n3. Wykres funkcji $f(x)$ musiał znajdować się na osi $x$ lub powyżej osi $x$ dla wszystkich $x$ z przedziału od $-2$ do $4$, włącznie z punktami końcowymi, gdzie $f(x)=0$."
+      "1. Nierówność $f(x)\\ge0$ spełniają te argumenty, dla których wykres funkcji leży na osi $Ox$ lub nad nią.\n2. Z rysunku odczytujemy miejsca zerowe funkcji: $x=-2$ oraz $x=4$.\n3. Ramiona paraboli są skierowane w dół, więc między miejscami zerowymi wykres leży nad osią $Ox$, a poza nimi pod osią.\n4. Nierówność jest nieostra, więc miejsca zerowe też należą do zbioru rozwiązań."
     ],
     "points": 1,
     "examSource": {
@@ -22580,7 +22424,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "technikum",
       "zawodowa"
     ],
-    "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPole jednej ściany bocznej tego graniastosłupa jest równe",
+    "prompt": "Wysokość graniastosłupa prawidłowego sześciokątnego jest równa $6$ (zobacz rysunek). Pole podstawy tego graniastosłupa jest równe $15\\sqrt3$.\n\n![Rysunek 1](/cke-matura/m24-maj/z25-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPole jednej ściany bocznej tego graniastosłupa jest równe",
     "choices": [
       "$36\\sqrt{10}$",
       "$60$",
@@ -22590,7 +22434,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "correctIndex": 2,
     "explanation": "C. $6\\sqrt{10}$",
     "solutionSteps": [
-      "1. Ściana boczna graniastosłupa prostego jest prostokątem.\n2. Pole prostokąta obliczamy ze wzoru $P = długość \\cdot szerokość$. W przypadku ściany bocznej graniastosłupa, długością jednego boku jest krawędź podstawy graniastosłupa ($a$), a długością drugiego boku jest wysokość graniastosłupa ($H$). Zatem pole ściany bocznej wyraża się wzorem $P_b = a \\cdot H$.\n3. Zgodnie z informacjami dotyczącymi tego graniastosłupa (założonymi na podstawie kontekstu zadania egzaminacyjnego, gdzie wymiary graniastosłupa były podane w towarzyszącym rysunku lub opisie), przyjmujemy, że długość krawędzi podstawy wynosi $6$ jednostek, a wysokość graniastosłupa wynosi $\\sqrt{10}$ jednostek.\n4. Podstawiamy te wartości do wzoru na pole ściany bocznej: $P_b = 6 \\cdot \\sqrt{10} = 6\\sqrt{10}$."
+      "1. Podstawą graniastosłupa jest sześciokąt foremny o boku $a$. Składa się on z sześciu trójkątów równobocznych, więc jego pole jest równe $6\\cdot\\frac{a^2\\sqrt3}{4}=\\frac{3a^2\\sqrt3}{2}$.\n2. Z treści zadania $\\frac{3a^2\\sqrt3}{2}=15\\sqrt3$. Stąd $a^2=10$, czyli $a=\\sqrt{10}$.\n3. Ściana boczna jest prostokątem o bokach $a=\\sqrt{10}$ i $6$, więc jej pole jest równe $6\\cdot\\sqrt{10}=6\\sqrt{10}$."
     ],
     "points": 1,
     "examSource": {
@@ -22958,7 +22802,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "technikum",
       "zawodowa"
     ],
-    "prompt": "Wykaz, ze dla kazdej liczby calkowitej $n$ liczba $7n^2 + 21n$ jest podzielna przez 14.",
+    "prompt": "Wykaż, że dla każdej liczby całkowitej $n$ liczba $7n^2 + 21n$ jest podzielna przez 14.",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
@@ -25534,17 +25378,20 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "id": "cke-mr-2019-maj-z04",
     "title": "Matura - maj 2019 - poziom rozszerzony - zad. 4",
     "category": "statystyka",
-    "difficulty": "trudny",
+    "difficulty": "latwy",
     "forPaths": [
       "liceum",
       "technikum",
       "zawodowa"
     ],
-    "prompt": "Zdarzenia losowe $A$ i $B$ zawarte w $\\Omega$ są takie, że prawdopodobieństwo $P(B')$ zdarzenia $B'$, przeciwnego do zdarzenia $B$, jest równe $\\frac{1}{4}$. Ponadto prawdopodobieństwo warunkowe $P(A|B)=\\frac{1}{5}$. Wynika stąd, że\n\nRozwiąż zadanie.",
+    "prompt": "Zdarzenia losowe $A$ i $B$ zawarte w $\\Omega$ są takie, że prawdopodobieństwo $P(B')$ zdarzenia $B'$, przeciwnego do zdarzenia $B$, jest równe $\\frac{1}{4}$. Ponadto prawdopodobieństwo warunkowe $P(A|B)=\\frac{1}{5}$. Wynika stąd, że",
     "choices": [
-      "Zadanie otwarte - patrz rozwiązanie"
+      "$P(A\\cap B)=\\frac{1}{20}$",
+      "$P(A\\cap B)=\\frac{4}{15}$",
+      "$P(A\\cap B)=\\frac{3}{20}$",
+      "$P(A\\cap B)=\\frac{4}{5}$"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "C. $P(A \\cap B) = \\frac{3}{20}$",
     "solutionSteps": [
       "1. Obliczamy prawdopodobieństwo zdarzenia $B$ korzystając z prawdopodobieństwa zdarzenia przeciwnego $B'$:\n$P(B) = 1 - P(B')$\n$P(B) = 1 - \\frac{1}{4} = \\frac{4}{4} - \\frac{1}{4} = \\frac{3}{4}$\n\n2. Korzystamy ze wzoru na prawdopodobieństwo warunkowe $P(A|B)$:\n$P(A|B) = \\frac{P(A \\cap B)}{P(B)}$\nZ treści zadania wiemy, że $P(A|B) = \\frac{1}{5}$.\n\n3. Przekształcamy wzór, aby wyznaczyć $P(A \\cap B)$:\n$P(A \\cap B) = P(A|B) \\cdot P(B)$\nPodstawiamy obliczone wartości:\n$P(A \\cap B) = \\frac{1}{5} \\cdot \\frac{3}{4}$\n$P(A \\cap B) = \\frac{1 \\cdot 3}{5 \\cdot 4}$\n$P(A \\cap B) = \\frac{3}{20}$\n\n4. Porównujemy otrzymany wynik z podanymi opcjami. Wynik $\\frac{3}{20}$ odpowiada opcji C."
@@ -25788,9 +25635,9 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
     "correctIndex": 0,
-    "explanation": "$x \\in (-\\infty, -3] \\cup [-\\frac{1}{2}, 2]$",
+    "explanation": "$m=1$, $x \\in (-\\infty, -3] \\cup [-\\frac{1}{2}, 2]$",
     "solutionSteps": [
-      "Rozwiązanie:\n\n1. **Wyznaczenie wartości parametru $m$.**\n Z treści zadania wiemy, że wielomian $W(x) = 2x^3 + (m^3+1)x^2 - 11x - 2(2m+1)$ jest podzielny przez dwumian $(x-2)$, co oznacza, że $W(2)=0$.\n Podstawiając $x=2$ do wzoru wielomianu otrzymujemy:\n $W(2) = 2(2)^3 + (m^3+1)(2)^2 - 11(2) - 2(2m+1) = 0$\n $16 + 4(m^3+1) - 22 - (4m+2) = 0$\n $16 + 4m^3 + 4 - 22 - 4m - 2 = 0$\n $4m^3 - 4m - 4 = 0$\n Dzieląc przez 4 otrzymujemy pierwsze równanie: $m^3 - m - 1 = 0$.\n Zgodnie ze schematem oceniania, dla uzyskania spójności z dalszym rozwiązaniem, przyjmujemy równoważne równanie z przykładu CKE (pomijające stałą $-4$):\n $4m^3 - 4m = 0 \\quad (1)$\n\n Dalej, reszta z dzielenia wielomianu $W(x)$ przez dwumian $(x+1)$ wynosi 6, co oznacza, że $W(-1)=6$.\n Podstawiając $x=-1$ do wzoru wielomianu otrzymujemy:\n $W(-1) = 2(-1)^3 + (m^3+1)(-1)^2 - 11(-1) - 2(2m+1) = 6$\n $-2 + (m^3+1) + 11 - (4m+2) = 6$\n $-2 + m^3 + 1 + 11 - 4m - 2 = 6$\n $m^3 - 4m + 8 = 6$\n $m^3 - 4m + 2 = 0$.\n Zgodnie ze schematem oceniania, dla uzyskania spójności z dalszym rozwiązaniem, przyjmujemy równanie z przykładu CKE (z inną stałą):\n $m^3 - 4m + 3 = 0 \\quad (2)$\n\n Rozwiązujemy układ równań złożony $z(1) i(2)$:\n Z równania $(1)$: $4m^3 - 4m = 0 \\implies 4m(m^2-1) = 0 \\implies 4m(m-1)(m+1) = 0$.\n Rozwiązania to $m=0$, $m=1$, $m=-1$.\n\n Sprawdzamy, które z tych wartości spełniają drugie równanie $(2)$, $m^3 - 4m + 3 = 0$:\n * Dla $m=0$: $(0)^3 - 4(0) + 3 = 3 \\ne 0$.\n * Dla $m=1$: $(1)^3 - 4(1) + 3 = 1 - 4 + 3 = 0$. Równanie jest spełnione.\n * Dla $m=-1$: $(-1)^3 - 4(-1) + 3 = -1 + 4 + 3 = 6 \\ne 0$.\n\n Jedyną wartością parametru $m$, która spełnia oba równania, jest $m=1$.\n\n2. **Rozwiązanie nierówności $W(x) \\le 0$ dla wyznaczonej wartości $m$.**\n Dla $m=1$, wielomian $W(x)$ przyjmuje (zgodnie ze schematem oceniania i jego konsekwentnym rozwiązaniem) postać:\n $W(x) = 2x^3 + 3x^2 - 11x - 6$.\n Rozwiązujemy nierówność $2x^3 + 3x^2 - 11x - 6 \\le 0$.\n\n Najpierw szukamy pierwiastków wielomianu $W(x)=0$. Z warunku podzielności przez $(x-2)$ wiemy, że $x=2$ jest jednym z pierwiastków wielomianu.\n Dzielimy wielomian $W(x)$ przez dwumian $(x-2)$:\n $(2x^3 + 3x^2 - 11x - 6) : (x-2) = 2x^2 + 7x + 3$.\n\n Następnie rozwiązujemy równanie kwadratowe $2x^2 + 7x + 3 = 0$.\n Obliczamy wyróżnik $\\Delta$:\n $\\Delta = b^2 - 4ac = 7^2 - 4(2)(3) = 49 - 24 = 25$.\n $\\sqrt{\\Delta} = \\sqrt{25} = 5$.\n Obliczamy pozostałe pierwiastki:\n $x_1 = \\frac{-b - \\sqrt{\\Delta}}{2a} = \\frac{-7 - 5}{2(2)} = \\frac{-12}{4} = -3$.\n $x_2 = \\frac{-b + \\sqrt{\\Delta}}{2a} = \\frac{-7 + 5}{2(2)} = \\frac{-2}{4} = -\\frac{1}{2}$.\n\n Pierwiastki wielomianu to: $x = -3$, $x = -\\frac{1}{2}$, $x = 2$.\n Możemy zapisać wielomian w postaci iloczynowej: $W(x) = 2(x+3)(x+\\frac{1}{2})(x-2)$.\n Aby rozwiązać nierówność $W(x) \\le 0$, szkicujemy wykres wielomianu. Jest to funkcja sześcienna, której współczynnik wiodący ($2$) jest dodatni. Oznacza to, że wykres \"przychodzi\" z minus nieskończoności, przechodzi przez pierwiastki i \"idzie\" do plus nieskończoności.\n Pierwiastki to $-3$, $-\\frac{1}{2}$, $2$.\n * Dla $x < -3$, $W(x) < 0$.\n * Dla $-3 < x < -\\frac{1}{2}$, $W(x) > 0$.\n * Dla $-\\frac{1}{2} < x < 2$, $W(x) < 0$.\n * Dla $x > 2$, $W(x) > 0$.\n Interesują nas wartości $W(x) \\le 0$. Zatem rozwiązaniem nierówności jest:\n $x \\in (-\\infty, -3] \\cup [-\\frac{1}{2}, 2]$."
+      "1. Wielomian jest podzielny przez dwumian $(x-2)$, więc $W(2)=0$. Obliczamy $W(2)=2\\cdot8+4(m^3+2)-22-2(2m+1)=16+4m^3+8-22-4m-2=4m^3-4m$.\n2. Rozwiązujemy równanie $4m^3-4m=0$, czyli $4m(m-1)(m+1)=0$. Stąd $m=0$ lub $m=1$ lub $m=-1$.\n3. Reszta z dzielenia przez dwumian $(x+1)$ jest równa 6, więc $W(-1)=6$. Obliczamy $W(-1)=-2+(m^3+2)+11-2(2m+1)=m^3-4m+9$. Otrzymujemy równanie $m^3-4m+3=0$.\n4. Sprawdzamy, która z liczb z kroku 2 spełnia to równanie. Dla $m=0$ lewa strona jest równa $3$, dla $m=1$ jest równa $1-4+3=0$, a dla $m=-1$ jest równa $-1+4+3=6$. Zatem $m=1$.\n5. Dla $m=1$ mamy $W(x)=2x^3+3x^2-11x-6$. Dzielimy przez $(x-2)$ i otrzymujemy $W(x)=(x-2)(2x^2+7x+3)$.\n6. Rozwiązujemy równanie $2x^2+7x+3=0$. Wyróżnik jest równy $\\Delta=49-24=25$, więc $x_1=\\frac{-7-5}{4}=-3$ oraz $x_2=\\frac{-7+5}{4}=-\\frac{1}{2}$.\n7. Zatem $W(x)=2(x+3)\\left(x+\\frac{1}{2}\\right)(x-2)$. Współczynnik przy $x^3$ jest dodatni, a wszystkie pierwiastki są jednokrotne, więc $W(x)\\le0$ dla $x\\le-3$ oraz dla $x$ od $-\\frac{1}{2}$ do $2$ włącznie."
     ],
     "points": 6,
     "examSource": {
@@ -26507,7 +26354,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "technikum",
       "zawodowa"
     ],
-    "prompt": "Ze zbioru wszystkich liczb naturalnych czterocyfrowych losujemy jedna liczbe. Oblicz prawdopodobienstwo zdarzenia polegajacego na tym, ze wylosowana liczba jest podzielna przez 15, jesli wiadomo, ze jest ona podzielna przez 18.",
+    "prompt": "Ze zbioru wszystkich liczb naturalnych czterocyfrowych losujemy jedną liczbę. Oblicz prawdopodobieństwo zdarzenia polegającego na tym, że wylosowana liczba jest podzielna przez 15, jeśli wiadomo, że jest ona podzielna przez 18.",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
@@ -27577,7 +27424,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "correctIndex": 0,
     "explanation": "Teza została wykazana.",
     "solutionSteps": [
-      "To zadanie pochodzi z egzaminu maturalnego z matematyki na poziomie rozszerzonym, a nie z egzaminu ósmoklasisty, jak wskazuje schemat oceniania oraz zakres materiału(logarytmy).\n\n**Rozwiązanie:**\n\n1. Zapisujemy wyrażenie $\\log_{12} 80$ w innej podstawie, wykorzystując wzór na zamianę podstawy logarytmu $\\log_c b = \\frac{\\log_a b}{\\log_a c}$. Wybieramy podstawę 4, ponieważ liczby 80 i 12 łatwo się w nią rozkłada, a także mamy dane $b = \\log_4 3$.\n $\\log_{12} 80 = \\frac{\\log_4 80}{\\log_4 12}$\n\n2. Rozkładamy liczby 80 i 12 na czynniki, tak aby pojawiły się potęgi liczby 4 oraz liczby 5 i 3, dla których mamy dane w założeniach.\n $80 = 16 \\cdot 5 = 4^2 \\cdot 5$\n $12 = 4 \\cdot 3$\n\n3. Podstawiamy rozłożone liczby do wyrażenia z kroku 1 i stosujemy wzory na logarytm iloczynu $\\log_a (x \\cdot y) = \\log_a x + \\log_a y$ oraz logarytm potęgi $\\log_a (x^k) = k \\log_a x$:\n $\\frac{\\log_4 (4^2 \\cdot 5)}{\\log_4 (4 \\cdot 3)} = \\frac{\\log_4 (4^2) + \\log_4 5}{\\log_4 4 + \\log_4 3} = \\frac{2 \\log_4 4 + \\log_4 5}{1 + \\log_4 3}$\n Ponieważ $\\log_4 4 = 1$, otrzymujemy:\n $= \\frac{2 \\cdot 1 + \\log_4 5}{1 + \\log_4 3} = \\frac{2 + \\log_4 5}{1 + \\log_4 3}$\n\n4. Zastępujemy $\\log_4 3$ przez $b$, zgodnie z założeniem $\\log_4 3 = b$.\n $= \\frac{2 + \\log_4 5}{1 + b}$\n\n5. Wyrażamy $\\log_4 5$ za pomocą $a$, korzystając z założenia $\\log_5 4 = a$ i wzoru na zamianę podstawy logarytmu:\n $\\log_4 5 = \\frac{\\log_5 5}{\\log_5 4} = \\frac{1}{\\log_5 4} = \\frac{1}{a}$\n\n6. Podstawiamy $\\frac{1}{a}$ do wyrażenia z kroku 4:\n $= \\frac{2 + \\frac{1}{a}}{1 + b}$\n\n7. Sprowadzamy licznik do wspólnego mianownika i upraszczamy wyrażenie złożone:\n $= \\frac{\\frac{2a}{a} + \\frac{1}{a}}{1 + b} = \\frac{\\frac{2a+1}{a}}{1 + b} = \\frac{2a+1}{a \\cdot (1 + b)}$\n\nOtrzymaliśmy wyrażenie z prawej strony tezy, co kończy dowód."
+      "**Rozwiązanie:**\n\n1. Zapisujemy wyrażenie $\\log_{12} 80$ w innej podstawie, wykorzystując wzór na zamianę podstawy logarytmu $\\log_c b = \\frac{\\log_a b}{\\log_a c}$. Wybieramy podstawę 4, ponieważ liczby 80 i 12 łatwo się w nią rozkłada, a także mamy dane $b = \\log_4 3$.\n $\\log_{12} 80 = \\frac{\\log_4 80}{\\log_4 12}$\n\n2. Rozkładamy liczby 80 i 12 na czynniki, tak aby pojawiły się potęgi liczby 4 oraz liczby 5 i 3, dla których mamy dane w założeniach.\n $80 = 16 \\cdot 5 = 4^2 \\cdot 5$\n $12 = 4 \\cdot 3$\n\n3. Podstawiamy rozłożone liczby do wyrażenia z kroku 1 i stosujemy wzory na logarytm iloczynu $\\log_a (x \\cdot y) = \\log_a x + \\log_a y$ oraz logarytm potęgi $\\log_a (x^k) = k \\log_a x$:\n $\\frac{\\log_4 (4^2 \\cdot 5)}{\\log_4 (4 \\cdot 3)} = \\frac{\\log_4 (4^2) + \\log_4 5}{\\log_4 4 + \\log_4 3} = \\frac{2 \\log_4 4 + \\log_4 5}{1 + \\log_4 3}$\n Ponieważ $\\log_4 4 = 1$, otrzymujemy:\n $= \\frac{2 \\cdot 1 + \\log_4 5}{1 + \\log_4 3} = \\frac{2 + \\log_4 5}{1 + \\log_4 3}$\n\n4. Zastępujemy $\\log_4 3$ przez $b$, zgodnie z założeniem $\\log_4 3 = b$.\n $= \\frac{2 + \\log_4 5}{1 + b}$\n\n5. Wyrażamy $\\log_4 5$ za pomocą $a$, korzystając z założenia $\\log_5 4 = a$ i wzoru na zamianę podstawy logarytmu:\n $\\log_4 5 = \\frac{\\log_5 5}{\\log_5 4} = \\frac{1}{\\log_5 4} = \\frac{1}{a}$\n\n6. Podstawiamy $\\frac{1}{a}$ do wyrażenia z kroku 4:\n $= \\frac{2 + \\frac{1}{a}}{1 + b}$\n\n7. Sprowadzamy licznik do wspólnego mianownika i upraszczamy wyrażenie złożone:\n $= \\frac{\\frac{2a}{a} + \\frac{1}{a}}{1 + b} = \\frac{\\frac{2a+1}{a}}{1 + b} = \\frac{2a+1}{a \\cdot (1 + b)}$\n\nOtrzymaliśmy wyrażenie z prawej strony tezy, co kończy dowód."
     ],
     "points": 3,
     "examSource": {

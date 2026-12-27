@@ -7,7 +7,7 @@
 import fs from "fs";
 import path from "path";
 import { inferDzialMatura } from "../lib/baza-zadan/cke/parse-matura-page";
-import { parseAbcd } from "../lib/baza-zadan/cke/parse-abcd";
+import { cleanCkeTaskMarkup, parseAbcd } from "../lib/baza-zadan/cke/parse-abcd";
 import { formatCkeMathText } from "../lib/baza-zadan/cke/format-cke-math";
 import { inferCorrectChoiceIndex } from "../lib/baza-zadan/cke/answer-key";
 import { parseSolutionSteps } from "../lib/baza-zadan/parse-solution-steps";
@@ -74,7 +74,6 @@ function buildTask(sheet: CachedSheet, task: CachedTask): Task | null {
 
   const source = task.tekst ?? task.tresc;
   const { prompt, choices, hasChoices } = parseAbcd(source);
-  const formattedPrompt = formatCkeMathText(prompt);
   const formattedChoices = choices.map((c) => formatCkeMathText(c));
   const dzial = task.dzial ?? inferDzialMatura(source);
   const category = bazaCategoryForCmsDzial(dzial);
@@ -103,10 +102,13 @@ function buildTask(sheet: CachedSheet, task: CachedTask): Task | null {
     title: `${sheet.nazwa} - zad. ${task.numer}`,
     category,
     difficulty: inferDifficulty(task.numer, !isOpen),
-    forPaths: ["liceum", "technikum", "zawodowa"],
-    prompt: isOpen && hasChoices
-      ? `${formattedPrompt}\n\nRozwiąż zadanie.`
-      : formattedPrompt,
+    forPaths:
+      sheet.typ === "egzamin-8"
+        ? ["klasa-8", "egzamin-8"]
+        : ["liceum", "technikum", "zawodowa"],
+    // Zadanie z opcjami, ale bez jednego klucza (np. „A albo B oraz C albo D”),
+    // zostaje otwarte. Opcje muszą wtedy zostać w treści.
+    prompt: formatCkeMathText(isOpen ? cleanCkeTaskMarkup(source) : prompt),
     choices: isOpen
       ? ["Zadanie otwarte - patrz rozwiązanie"]
       : formattedChoices,
