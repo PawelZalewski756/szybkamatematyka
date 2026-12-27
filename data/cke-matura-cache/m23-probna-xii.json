@@ -6,7 +6,7 @@
   "tasks": [
     {
       "numer": 1,
-      "dzial": "Algebra",
+      "dzial": "Potęgi",
       "punkty": 1,
       "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Liczba ![Rysunek do zadania](/cke-matura/m23-probna-xii/z01-1.png) jest równa A) ![Rysunek do zadania](/cke-matura/m23-probna-xii/z01-2.png) B) ![Rysunek do zadania](/cke-matura/m23-probna-xii/z01-3.png) C) ![Rysunek do zadania](/cke-matura/m23-probna-xii/z01-4.png) D) ![Rysunek do zadania](/cke-matura/m23-probna-xii/z01-5.png) 1 pkt – odpowiedź poprawna.",
       "rozwiazanie": "**Krok 1.** Zapisujemy iloczyn w nawiasie jako jedną potęgę o podstawie $5$:\n$$5\\cdot5^{\\frac12}=5^{1}\\cdot5^{\\frac12}=5^{1+\\frac12}=5^{\\frac32}.$$\n\n**Krok 2.** Korzystamy ze wzoru na potęgę potęgi $\\left(a^m\\right)^n=a^{m\\cdot n}$:\n$$\\left(5^{\\frac32}\\right)^{\\frac13}=5^{\\frac32\\cdot\\frac13}=5^{\\frac12}.$$\n\n**Krok 3.** Potęgę o wykładniku $\\frac12$ zapisujemy jako pierwiastek: $5^{\\frac12}=\\sqrt5$.\n\n**Odpowiedź:** C, czyli $\\sqrt5$",
@@ -16,7 +16,7 @@
     },
     {
       "numer": 2,
-      "dzial": "Statystyka",
+      "dzial": "Procenty",
       "punkty": 1,
       "tresc": "Pan Nowak kupił obligacje Skarbu Państwa za 40 000 zł oprocentowane 7% w skali roku. Odsetki są naliczane i kapitalizowane co rok. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Wartość obligacji kupionych przez pana Nowaka będzie po dwóch latach równa A) 40 000⋅(1,07) 2 zł B) 40 000⋅(1,7) 2 zł C) 40 000⋅1,14 zł D) 40 000⋅1,49 zł 1 pkt – odpowiedź poprawna.",
       "rozwiazanie": "**Krok 1.** Oprocentowanie $7\\%$ w skali roku oznacza, że po każdym roku kapitał rośnie o $7\\%$, czyli jest mnożony przez $1{,}07$.\n\n**Krok 2.** Po pierwszym roku wartość obligacji to $40\\,000\\cdot1{,}07$ zł. Po drugim roku odsetki naliczane są od nowej kwoty, więc wartość jest równa\n$$40\\,000\\cdot1{,}07\\cdot1{,}07=40\\,000\\cdot(1{,}07)^2.$$\n\n**Krok 3.** Zapis $40\\,000\\cdot(1{,}07)^2$ zł odpowiada odpowiedzi A. Pozostałe zapisy nie opisują kapitalizacji rocznej.\n\n**Odpowiedź:** A, czyli $40\\,000\\cdot(1{,}07)^2$ zł",
@@ -26,7 +26,7 @@
     },
     {
       "numer": 3,
-      "dzial": "Algebra",
+      "dzial": "Równania",
       "punkty": 1,
       "tresc": "Właściciel sklepu kupił w hurtowni 50 par identycznych spodni po 𝑥 zł za parę i 40 identycznych marynarek po 𝑦 zł za sztukę. Za zakupy w hurtowni zapłacił 8000 zł. Po doliczeniu marży 50% na każdą parę spodni i 20% na każdą marynarkę ceny detaliczne spodni i marynarki były jednakowe. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Cenę pary spodni 𝑥 oraz cenę marynarki 𝑦, jakie trzeba zapłacić w hurtowni, można obliczyć z układu równań A) ![Rysunek do zadania](/cke-matura/m23-probna-xii/z03-1.png) B) ![Rysunek do zadania](/cke-matura/m23-probna-xii/z03-2.png) C) ![Rysunek do zadania](/cke-matura/m23-probna-xii/z03-3.png) D) ![Rysunek do zadania](/cke-matura/m23-probna-xii/z03-4.png) 1 pkt – odpowiedź poprawna.",
       "rozwiazanie": "**Krok 1.** Za $50$ par spodni i $40$ marynarek zapłacono łącznie $8000$ zł, więc\n$$50x+40y=8000.$$\n\n**Krok 2.** Cena detaliczna spodni to cena hurtowa powiększona o marżę $50\\%$, czyli $x+0{,}5x=1{,}5x$. Cena detaliczna marynarki to $y+0{,}2y=1{,}2y$.\n\n**Krok 3.** Ceny detaliczne były jednakowe, więc\n$$1{,}5x=1{,}2y.$$\n\n**Krok 4.** Oba warunki dają układ równań z odpowiedzi C: $\\begin{cases} 50x+40y=8000 \\\\ 1{,}5x=1{,}2y \\end{cases}$.\n\n**Odpowiedź:** C",
@@ -104,7 +104,7 @@
     },
     {
       "numer": 11,
-      "dzial": "Równania",
+      "dzial": "Algebra",
       "punkty": 1,
       "tresc": "Dany jest wielomian 𝑊 określony wzorem 𝑊(𝑥) = 𝑥 3 − 2𝑥 2 − 3𝑥 + 6 dla każdej liczby rzeczywistej 𝑥. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Wielomian 𝑊 przy rozkładzie na czynniki ma postać A) 𝑊(𝑥)=(𝑥+2)(𝑥 2 −3) B) 𝑊(𝑥)=(𝑥–2)(𝑥 2 −3) C) 𝑊(𝑥)=(𝑥+2)(𝑥 2 +3) D) 𝑊(𝑥)=(𝑥–2)(𝑥 2 +3) 1 pkt – odpowiedź poprawna.",
       "rozwiazanie": "**Krok 1.** Rozkładamy wielomian metodą grupowania wyrazów:\n$$W(x)=x^3-2x^2-3x+6=\\left(x^3-2x^2\\right)+(-3x+6).$$\n\n**Krok 2.** Wyłączamy wspólne czynniki z każdej grupy:\n$$W(x)=x^2(x-2)-3(x-2).$$\n\n**Krok 3.** Wyłączamy wspólny nawias $(x-2)$:\n$$W(x)=(x-2)\\left(x^2-3\\right).$$\n\n**Odpowiedź:** B, czyli $W(x)=(x-2)(x^2-3)$",
@@ -191,7 +191,7 @@
     },
     {
       "numer": 20,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "punkty": 4,
       "tresc": "Do wyznaczenia trzech boków pewnego kąpieliska w kształcie prostokąta należy użyć liny o długości 200 m. Czwarty bok tego kąpieliska będzie pokrywał się z brzegiem plaży, który w tym miejscu jest linią prostą (zobacz rysunek). ![Rysunek do zadania](/cke-matura/m23-probna-xii/z20-1.png) Oblicz wymiary 𝒂 i 𝒃 kąpieliska tak, aby jego powierzchnia była największa.",
       "rozwiazanie": "**Krok 1.** Lina wyznacza dwa boki o długości $a$ oraz jeden bok o długości $b$, więc\n$$2a+b=200.$$\n\n**Krok 2.** Wyznaczamy $b$:\n$$b=200-2a.$$\nPonieważ $a>0$ i $b>0$, dziedziną jest $a\\in(0,100)$.\n\n**Krok 3.** Powierzchnia kąpieliska jest polem prostokąta o bokach $a$ i $b$:\n$$P=a\\cdot b=a(200-2a)=-2a^2+200a.$$\n\n**Krok 4.** Wykresem funkcji $P(a)=-2a^2+200a$ jest parabola skierowana ramionami do dołu, więc największa wartość jest przyjmowana w wierzchołku:\n$$p=-\\frac{200}{2\\cdot(-2)}=\\frac{200}{4}=50.$$\nPonieważ $50\\in(0,100)$, jest to szukana wartość.\n\n**Krok 5.** Obliczamy drugi wymiar:\n$$b=200-2\\cdot50=200-100=100.$$\n\n**Odpowiedź:** $a=50$ m oraz $b=100$ m",
@@ -257,7 +257,7 @@
     },
     {
       "numer": 27,
-      "dzial": "Funkcje",
+      "dzial": "Geometria",
       "punkty": 1,
       "tresc": "Na płaszczyźnie, w kartezjańskim układzie współrzędnych (𝑥,𝑦), dany jest okrąg 𝒪 o równaniu (𝑥 − 3) 2 + (𝑦 − 3) 2 = 13 Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Okrąg 𝒪 przecina oś 𝑂𝑦 w punktach o współrzędnych A) (0,1) i (0,5). B) (0,1) i (0,−5). C) (1,0) i (5,0). D) (0,−1) i (0,5). 1 pkt – odpowiedź poprawna.",
       "rozwiazanie": "**Krok 1.** Punkty przecięcia okręgu z osią $Oy$ mają pierwszą współrzędną równą $0$. Podstawiamy $x=0$ do równania okręgu:\n$$(0-3)^2+(y-3)^2=13.$$\n\n**Krok 2.** Upraszczamy równanie:\n$$9+(y-3)^2=13, \\quad (y-3)^2=4.$$\n\n**Krok 3.** Stąd $y-3=2$ lub $y-3=-2$, czyli $y=5$ lub $y=1$.\n\n**Krok 4.** Punkty przecięcia okręgu z osią $Oy$ mają współrzędne $(0,1)$ i $(0,5)$.\n\n**Odpowiedź:** A, czyli $(0,1)$ i $(0,5)$",
@@ -267,7 +267,7 @@
     },
     {
       "numer": 28,
-      "dzial": "Funkcje",
+      "dzial": "Geometria",
       "punkty": 1,
       "tresc": "Na płaszczyźnie, w kartezjańskim układzie współrzędnych (𝑥,𝑦), dane są proste 𝑘 oraz 𝑙 o równaniach ![Rysunek do zadania](/cke-matura/m23-probna-xii/z28-1.png) Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Proste 𝑘 oraz 𝑙 A) nie mają punktów wspólnych. B) są prostopadłe. C) przecinają się w punkcie 𝑃 = (0,−1). D) się pokrywają. 1 pkt – odpowiedź poprawna.",
       "rozwiazanie": "**Krok 1.** Odczytujemy współczynniki kierunkowe prostych: $a_k=\\frac13$ oraz $a_l=-3$.\n\n**Krok 2.** Sprawdzamy iloczyn współczynników kierunkowych:\n$$a_k\\cdot a_l=\\frac13\\cdot(-3)=-1.$$\nProste są więc prostopadłe – poprawna jest odpowiedź B.\n\n**Krok 3.** Sprawdzamy pozostałe odpowiedzi. Proste nie są równoległe, bo mają różne współczynniki kierunkowe, więc nie są też pokrywające się. Punkt $P=(0,-1)$ należy do prostej $k$, ale nie do prostej $l$, bo $l(0)=6\\ne-1$.\n\n**Odpowiedź:** B, czyli proste $k$ i $l$ są prostopadłe",
@@ -277,7 +277,7 @@
     },
     {
       "numer": 29,
-      "dzial": "Funkcje",
+      "dzial": "Geometria",
       "punkty": 1,
       "tresc": "Na płaszczyźnie, w kartezjańskim układzie współrzędnych (𝑥,𝑦), dane są punkty 𝐴 = (1,2) i 𝐵 = (2𝑚,𝑚), gdzie 𝑚 jest liczbą rzeczywistą, oraz prosta 𝑘 o równaniu 𝑦 = −𝑥 −1. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Prosta przechodząca przez punkty 𝐴 i 𝐵 jest równoległa do prostej 𝑘, gdy A) 𝑚 = −1 B) 𝑚 = 1 C) m = 1 &frasl; 2 D) 𝑚 = 2 1 pkt – odpowiedź poprawna.",
       "rozwiazanie": "**Krok 1.** Prosta $k$ ma równanie $y=-x-1$, więc jej współczynnik kierunkowy jest równy $-1$.\n\n**Krok 2.** Prosta przechodząca przez punkty $A=(1,2)$ i $B=(2m,m)$ ma współczynnik kierunkowy\n$$a=\\frac{y_B-y_A}{x_B-x_A}=\\frac{m-2}{2m-1},$$\nprzy założeniu $2m-1\\ne0$, czyli $m\\ne\\frac12$.\n\n**Krok 3.** Proste równoległe mają równe współczynniki kierunkowe, więc\n$$\\frac{m-2}{2m-1}=-1.$$\n\n**Krok 4.** Mnożymy obie strony przez $2m-1$:\n$$m-2=-(2m-1), \\quad m-2=-2m+1.$$\n\n**Krok 5.** Rozwiązujemy równanie:\n$$3m=3, \\quad m=1.$$\nLiczba $1$ spełnia założenie $m\\ne\\frac12$.\n\n**Odpowiedź:** B, czyli $m=1$",
@@ -287,7 +287,7 @@
     },
     {
       "numer": 30,
-      "dzial": "Trygonometria",
+      "dzial": "Geometria",
       "punkty": 3,
       "tresc": "Dany jest sześcian 𝐴𝐵𝐶𝐷𝐸𝐹𝐺𝐻 o krawędzi długości 9. Wierzchołki podstawy 𝐴𝐵𝐶𝐷 sześcianu połączono odcinkami z punktem 𝑊, który jest punktem przecięcia przekątnych podstawy 𝐸𝐹𝐺𝐻. Otrzymano w ten sposób ostrosłup prawidłowy czworokątny 𝐴𝐵𝐶𝐷𝑊 (zobacz rysunek). ![Rysunek do zadania](/cke-matura/m23-probna-xii/z30-1.png) Zadanie 30.1. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Objętość 𝑉 ostrosłupa 𝐴𝐵𝐶𝐷𝑊 jest równa A) 243 B) 364,5 C) 489 D) 729 1 pkt – odpowiedź poprawna. Zadanie 30.2. Oblicz cosinus kąta nachylenia krawędzi bocznej ostrosłupa do płaszczyzny podstawy.",
       "rozwiazanie": "**Krok 1.** Podstawą ostrosłupa $ABCDW$ jest kwadrat $ABCD$ o boku $9$, więc\n$$P_p=9^2=81.$$\n\n**Krok 2.** Wysokość ostrosłupa jest równa długości krawędzi sześcianu, ponieważ punkt $W$ leży w górnej podstawie sześcianu, a podstawa $ABCD$ – w dolnej:\n$$H=9.$$\n\n**Krok 3.** Obliczamy objętość ostrosłupa:\n$$V=\\frac13\\cdot P_p\\cdot H=\\frac13\\cdot81\\cdot9=243.$$\nTo odpowiada odpowiedzi A w zadaniu 30.1.\n\n**Krok 4.** Niech $O$ będzie środkiem podstawy $ABCD$ (spodkiem wysokości ostrosłupa). Wtedy $|OW|=9$. Przekątna podstawy ma długość $9\\sqrt2$, więc\n$$|AO|=\\frac{9\\sqrt2}{2}.$$\n\n**Krok 5.** Kąt nachylenia krawędzi bocznej $AW$ do płaszczyzny podstawy to kąt $WAO$ między krawędzią $AW$ a jej rzutem $AO$ na płaszczyznę podstawy. Oznaczmy go przez $\\alpha$.\n\n**Krok 6.** Z twierdzenia Pitagorasa w trójkącie $AOW$:\n$$|AW|^2=|AO|^2+|OW|^2=\\left(\\frac{9\\sqrt2}{2}\\right)^2+9^2=\\frac{162}{4}+81=\\frac{81}{2}+\\frac{162}{2}=\\frac{243}{2}.$$\nStąd $|AW|=\\frac{9\\sqrt6}{2}$.\n\n**Krok 7.** Obliczamy cosinus kąta $\\alpha$:\n$$\\cos\\alpha=\\frac{|AO|}{|AW|}=\\frac{\\frac{9\\sqrt2}{2}}{\\frac{9\\sqrt6}{2}}=\\frac{\\sqrt2}{\\sqrt6}=\\frac{\\sqrt3}{3}.$$\n\n**Odpowiedź:** 30.1. A; 30.2. $\\cos\\alpha=\\frac{\\sqrt3}{3}$",
@@ -296,7 +296,7 @@
     },
     {
       "numer": 31,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "punkty": 1,
       "tresc": "Dany jest sześcian ℱ o krawędzi długości 𝑎 i objętości 𝑉 oraz sześcian 𝒢 o krawędzi długości 3𝑎. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Objętość sześcianu 𝒢 jest równa A) 3𝑉 B) 9𝑉 C) 18𝑉 D) 27𝑉 1 pkt – odpowiedź poprawna.",
       "rozwiazanie": "**Krok 1.** Objętość sześcianu $\\mathcal{F}$ jest równa\n$$V=a^3.$$\n\n**Krok 2.** Sześcian $\\mathcal{G}$ ma krawędź $3a$, więc jego objętość jest równa\n$$V_{\\mathcal{G}}=(3a)^3=27a^3.$$\n\n**Krok 3.** Ponieważ $a^3=V$, otrzymujemy\n$$V_{\\mathcal{G}}=27V.$$\n\n**Odpowiedź:** D, czyli $27V$",

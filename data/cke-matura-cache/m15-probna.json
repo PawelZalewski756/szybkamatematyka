@@ -6,7 +6,7 @@
   "tasks": [
     {
       "numer": 1,
-      "dzial": "Statystyka",
+      "dzial": "Procenty",
       "tresc": "Liczba 0,6 jest jednym z przybliżeń liczby 5 &frasl; 8 . Błąd względny tego przybliżenia, wyrażony w procentach, jest równy A) 0,025% B) 2,5% C) 0,04% D) 4%",
       "rozwiazanie": "**Krok 1.** Błąd bezwzględny to różnica między wartością dokładną i przybliżeniem: $\\left|\\frac{5}{8}-0{,}6\\right|=\\left|\\frac{25}{40}-\\frac{24}{40}\\right|=\\frac{1}{40}=0{,}025$.\n\n**Krok 2.** Błąd względny to iloraz błędu bezwzględnego i wartości dokładnej: $\\frac{0{,}025}{0{,}625}=\\frac{1}{40}\\cdot\\frac{8}{5}=\\frac{1}{25}=0{,}04$.\n\n**Krok 3.** W procentach: $0{,}04\\cdot100\\%=4\\%$.\n\n**Odpowiedź:** D, czyli $4\\%$",
       "tekst": "Liczba $0{,}6$ jest jednym z przybliżeń liczby $\\frac{5}{8}$. Błąd względny tego przybliżenia, wyrażony w procentach, jest równy\n\nA) $0{,}025\\%$\nB) $2{,}5\\%$\nC) $0{,}04\\%$\nD) $4\\%$",
@@ -36,7 +36,7 @@
     },
     {
       "numer": 4,
-      "dzial": "Algebra",
+      "dzial": "Procenty",
       "tresc": "Cena towaru została podwyższona o 30%, a po pewnym czasie nową, wyższą cenę ponownie podwyższono, tym razem o 10%. W rezultacie obu podwyżek wyjściowa cena towaru zwiększyła się o A) 15% B) 20% C) 40% D) 43%",
       "rozwiazanie": "**Krok 1.** Przyjmijmy cenę początkową $100$ zł. Po podwyżce o $30\\%$ cena wynosi $100\\cdot1{,}3=130$ zł.\n\n**Krok 2.** Druga podwyżka o $10\\%$: $130\\cdot1{,}1=143$ zł.\n\n**Krok 3.** Cena wzrosła o $143-100=43$ zł, czyli o $\\frac{43}{100}\\cdot100\\%=43\\%$.\n\n**Odpowiedź:** D, czyli $43\\%$",
       "tekst": "Cena towaru została podwyższona o $30\\%$, a po pewnym czasie nową, wyższą cenę ponownie podwyższono, tym razem o $10\\%$. W rezultacie obu podwyżek wyjściowa cena towaru zwiększyła się o\n\nA) $15\\%$\nB) $20\\%$\nC) $40\\%$\nD) $43\\%$",
@@ -66,7 +66,7 @@
     },
     {
       "numer": 7,
-      "dzial": "Algebra",
+      "dzial": "Potęgi",
       "tresc": "Połowa sumy 4 28 + 4 28 + 4 28 + 4 28 jest równa A) 2 30 B) 2 57 C) 2 63 D) 2 112",
       "rozwiazanie": "**Krok 1.** Suma czterech jednakowych składników to $4\\cdot4^{28}=4^{29}$.\n\n**Krok 2.** Połowa tej sumy: $\\frac{1}{2}\\cdot4^{29}=2^{-1}\\cdot(2^2)^{29}=2^{-1}\\cdot2^{58}$.\n\n**Krok 3.** $2^{-1}\\cdot2^{58}=2^{57}$.\n\n**Odpowiedź:** B, czyli $2^{57}$",
       "tekst": "Połowa sumy $4^{28}+4^{28}+4^{28}+4^{28}$ jest równa\n\nA) $2^{30}$\nB) $2^{57}$\nC) $2^{63}$\nD) $2^{112}$",
@@ -76,7 +76,7 @@
     },
     {
       "numer": 8,
-      "dzial": "Równania",
+      "dzial": "Geometria",
       "tresc": "Równania y = – 3 &frasl; 4 x + 5 &frasl; 4 oraz y = – 4 &frasl; 3 opisują dwie proste A) przecinające się pod kątem o mierze 90°. B) pokrywające się. C) przecinające się pod kątem różnym od 90°. D) równoległe i różne.",
       "rozwiazanie": "**Krok 1.** Pierwsza prosta ma współczynnik kierunkowy $a_1=-\\frac{3}{4}$. Druga prosta $y=-\\frac{4}{3}$ jest pozioma, więc $a_2=0$.\n\n**Krok 2.** $a_1\\neq a_2$, więc proste nie są równoległe i się nie pokrywają — mają jeden punkt wspólny.\n\n**Krok 3.** Iloczyn współczynników kierunkowych $a_1\\cdot a_2=-\\frac{3}{4}\\cdot0=0\\neq-1$, więc proste nie są prostopadłe. Przecinają się pod kątem różnym od $90^\\circ$.\n\n**Odpowiedź:** C",
       "tekst": "Równania $y=-\\frac{3}{4}x+\\frac{5}{4}$ oraz $y=-\\frac{4}{3}$ opisują dwie proste\n\nA) przecinające się pod kątem o mierze $90^\\circ$.\nB) pokrywające się.\nC) przecinające się pod kątem różnym od $90^\\circ$.\nD) równoległe i różne.",
@@ -106,7 +106,7 @@
     },
     {
       "numer": 11,
-      "dzial": "Ciągi",
+      "dzial": "Arytmetyka",
       "tresc": "Ekipa złożona z 25 pracowników wymieniła tory kolejowe na pewnym odcinku w ciągu 156 dni. Jeśli wymianę torów kolejowych na kolejnym odcinku o tej samej długości trzeba przeprowadzić w ciągu 100 dni, to, przy założeniu takiej samej wydajności, należy zatrudnić do pracy o A) 14 osób więcej B) 17 osób więcej C) 25 osób więcej D) 39 osób więcej",
       "rozwiazanie": "**Krok 1.** Praca do wykonania to $25\\cdot156=3900$ dniówek.\n\n**Krok 2.** Przy terminie $100$ dni potrzebujemy $\\frac{3900}{100}=39$ pracowników.\n\n**Krok 3.** Należy zatrudnić $39-25=14$ osób więcej.\n\n**Odpowiedź:** A, czyli 14 osób więcej",
       "tekst": "Ekipa złożona z 25 pracowników wymieniła tory kolejowe na pewnym odcinku w ciągu 156 dni. Jeśli wymianę torów kolejowych na kolejnym odcinku o tej samej długości trzeba przeprowadzić w ciągu 100 dni, to, przy założeniu takiej samej wydajności, należy zatrudnić do pracy o\n\nA) 14 osób więcej.\nB) 17 osób więcej.\nC) 25 osób więcej.\nD) 39 osób więcej.",
@@ -236,7 +236,7 @@
     },
     {
       "numer": 24,
-      "dzial": "Algebra",
+      "dzial": "Logarytmy",
       "tresc": "Wskaż liczbę, która spełnia równanie 4 x = 9 . A) log 9 – log 4 B) log2 ⁄ log3 C) 2log 9 2 D) 2log 4 3",
       "rozwiazanie": "**Krok 1.** Z definicji logarytmu $4^x=9$ oznacza $x=\\log_4 9$.\n\n**Krok 2.** $\\log_4 9=\\log_4 3^2=2\\log_4 3$, więc równanie spełnia liczba z odpowiedzi D.\n\n**Krok 3.** Pozostałe: $\\log9-\\log4=\\log\\frac{9}{4}$, $\\frac{\\log2}{\\log3}=\\log_3 2$, $2\\log_9 2=\\log_9 4$ — żadna nie jest równa $\\log_4 9$.\n\n**Odpowiedź:** D, czyli $2\\log_4 3$",
       "tekst": "Wskaż liczbę, która spełnia równanie $4^x=9$.\n\nA) $\\log 9-\\log 4$\nB) $\\frac{\\log 2}{\\log 3}$\nC) $2\\log_9 2$\nD) $2\\log_4 3$",
@@ -264,7 +264,7 @@
     },
     {
       "numer": 27,
-      "dzial": "Algebra",
+      "dzial": "Funkcje",
       "tresc": "Czas połowicznego rozpadu pierwiastka to okres, jaki jest potrzebny, by ze 100% pierwiastka pozostało 50% tego pierwiastka. Oznacza to, że ilość pierwiastka pozostała z każdego grama pierwiastka po x okresach rozpadu połowicznego wyraża się wzorem y = ( 1 &frasl; 2 ) x . W przypadku izotopu jodu 131 I czas połowicznego rozpadu jest równy 8 dni. Wyznacz najmniejszą liczbę dni, po upływie których pozostanie z 1 g 131 I nie więcej niż 0,125 g tego pierwiastka.",
       "rozwiazanie": "**Krok 1.** Po $x$ okresach połowicznego rozpadu z $1$ g zostaje $\\left(\\frac{1}{2}\\right)^x$ grama. Szukamy $x$ takiego, że $\\left(\\frac{1}{2}\\right)^x\\le0{,}125$.\n\n**Krok 2.** $0{,}125=\\frac{1}{8}=\\left(\\frac{1}{2}\\right)^3$, więc $\\left(\\frac{1}{2}\\right)^x\\le\\left(\\frac{1}{2}\\right)^3$.\n\n**Krok 3.** Podstawa potęgi jest mniejsza od $1$, więc nierówność odwraca się: $x\\ge3$.\n\n**Krok 4.** Jeden okres to $8$ dni, zatem najmniejsza liczba dni to $3\\cdot8=24$.\n\n**Odpowiedź:** $24$ dni",
       "tekst": "Czas połowicznego rozpadu pierwiastka to okres, jaki jest potrzebny, by ze $100\\%$ pierwiastka pozostało $50\\%$ tego pierwiastka. Oznacza to, że ilość pierwiastka pozostała z każdego grama pierwiastka po $x$ okresach rozpadu połowicznego wyraża się wzorem $y=\\left(\\frac{1}{2}\\right)^x$.\n\nW przypadku izotopu jodu $^{131}\\mathrm{I}$ czas połowicznego rozpadu jest równy $8$ dni. Wyznacz najmniejszą liczbę dni, po upływie których pozostanie z $1$ g $^{131}\\mathrm{I}$ nie więcej niż $0{,}125$ g tego pierwiastka.",
@@ -282,7 +282,7 @@
     },
     {
       "numer": 29,
-      "dzial": "Algebra",
+      "dzial": "Równania",
       "tresc": "Wartość prędkości średniej obliczamy jako iloraz drogi i czasu, w którym ta droga została przebyta. Samochód przejechał z miejscowości A do miejscowości C przez miejscowość B , która znajduje się w połowie drogi z A do C . Wartość prędkości średniej samochodu na trasie z A do B była równa 40 km / h , a na trasie z B do C – 60 km / h . Oblicz wartość prędkości średniej samochodu na całej trasie z A do C .",
       "rozwiazanie": "**Krok 1.** Niech $d$ będzie drogą z $A$ do $B$. Wtedy droga z $B$ do $C$ też wynosi $d$, a cała trasa ma długość $2d$.\n\n**Krok 2.** Czasy przejazdu: $t_{AB}=\\frac{d}{40}$ h oraz $t_{BC}=\\frac{d}{60}$ h.\n\n**Krok 3.** Łączny czas: $t=\\frac{d}{40}+\\frac{d}{60}=\\frac{3d+2d}{120}=\\frac{5d}{120}=\\frac{d}{24}$ h.\n\n**Krok 4.** Prędkość średnia: $v_{sr}=\\frac{2d}{t}=\\frac{2d}{\\frac{d}{24}}=48$ km/h.\n\n**Odpowiedź:** $48$ km/h",
       "tekst": "Wartość prędkości średniej obliczamy jako iloraz drogi i czasu, w którym ta droga została przebyta. Samochód przejechał z miejscowości $A$ do miejscowości $C$ przez miejscowość $B$, która znajduje się w połowie drogi z $A$ do $C$. Wartość prędkości średniej samochodu na trasie z $A$ do $B$ była równa $40$ km/h, a na trasie z $B$ do $C$ – $60$ km/h. Oblicz wartość prędkości średniej samochodu na całej trasie z $A$ do $C$.",

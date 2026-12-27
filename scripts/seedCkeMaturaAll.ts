@@ -288,7 +288,7 @@ async function buildSheetCache(
             : `${PLACEHOLDER_MARK} wkrótce. Tymczasowo rozwiąż zadanie samodzielnie według treści z arkusza CKE.`;
       tasks.push({
         numer: p.numer,
-        dzial: inferDzialMatura(p.tresc, p.numer),
+        dzial: prev?.dzial ?? inferDzialMatura(p.tresc),
         tresc,
         rozwiazanie,
       });
@@ -329,7 +329,9 @@ async function buildSheetCache(
   const tasks: CachedTask[] = [];
 
   for (const p of parsed) {
-    const dzial = inferDzialMatura(p.tresc, p.numer);
+    const dzial =
+      existing?.tasks.find((t) => t.numer === p.numer)?.dzial ??
+      inferDzialMatura(p.tresc);
     let rozwiazanie = "";
 
     if (opts.noGemini) {

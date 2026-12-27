@@ -56,6 +56,23 @@ test.describe("Baza zadań", () => {
     expect(firstTitle.toLowerCase()).toContain("procent");
   });
 
+  test("statystyka i prawdopodobieństwo to osobny temat", async ({ page }) => {
+    await page.goto("/baza-zadan");
+    await page
+      .getByRole("button", { name: /^Statystyka i prawdopodobieństwo/ })
+      .click();
+
+    await expect(
+      page.getByRole("heading", {
+        level: 2,
+        name: "Statystyka i prawdopodobieństwo",
+      }),
+    ).toBeVisible();
+    await expect(
+      page.getByRole("list", { name: "Wyniki zadań" }).getByRole("link").first(),
+    ).toBeVisible();
+  });
+
   test("filtr trudności zawęża listę zadań", async ({ page }) => {
     await page.goto("/baza-zadan");
     await page.getByRole("button", { name: /^Procenty/ }).first().click();

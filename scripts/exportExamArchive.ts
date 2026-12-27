@@ -76,7 +76,7 @@ function buildTask(sheet: CachedSheet, task: CachedTask): Task | null {
   const { prompt, choices, hasChoices } = parseAbcd(source);
   const formattedPrompt = formatCkeMathText(prompt);
   const formattedChoices = choices.map((c) => formatCkeMathText(c));
-  const dzial = task.dzial ?? inferDzialMatura(source, task.numer);
+  const dzial = task.dzial ?? inferDzialMatura(source);
   const category = bazaCategoryForCmsDzial(dzial);
   const id = `cke-${sheet.sessionId}-z${String(task.numer).padStart(2, "0")}`;
   const parsed = parseSolutionSteps(task.rozwiazanie);

@@ -6,7 +6,7 @@
   "tasks": [
     {
       "numer": 1,
-      "dzial": "Potęgi",
+      "dzial": "Logarytmy",
       "tresc": "Liczba 2log 3 6 − log 3 4 jest równa A) 4 B) 2 C) 2log 3 2 D) log 3 8",
       "rozwiazanie": "1. $2\\log_3 6=\\log_3 36$.\n2. $\\log_3 36-\\log_3 4=\\log_3 9=2$.\n\nOdpowiedź: B.",
       "tekst": "Liczba $2\\log_3 6-\\log_3 4$ jest równa\n\nA) $4$\nB) $2$\nC) $2\\log_3 2$\nD) $\\log_3 8$",
@@ -15,7 +15,7 @@
     },
     {
       "numer": 2,
-      "dzial": "Algebra",
+      "dzial": "Pierwiastki",
       "tresc": "Liczba ![Rysunek do zadania](/cke-matura/m18-maj/z02-1.png) jest równa A) ![Rysunek do zadania](/cke-matura/m18-maj/z02-2.gif) B) ![Rysunek do zadania](/cke-matura/m18-maj/z02-3.gif) C) ![Rysunek do zadania](/cke-matura/m18-maj/z02-4.gif) D) ![Rysunek do zadania](/cke-matura/m18-maj/z02-5.gif)",
       "rozwiazanie": "1. $\\sqrt[3]{\\frac{7}{3}}\\cdot\\sqrt[3]{\\frac{81}{56}}=\\sqrt[3]{\\frac{7\\cdot81}{3\\cdot56}}=\\sqrt[3]{\\frac{27}{8}}$.\n2. $\\sqrt[3]{\\frac{27}{8}}=\\frac{3}{2}$.\n\nOdpowiedź: C.",
       "tekst": "Liczba $\\sqrt[3]{\\frac{7}{3}}\\cdot\\sqrt[3]{\\frac{81}{56}}$ jest równa\n\nA) $\\frac{\\sqrt{3}}{2}$\nB) $\\frac{3}{\\sqrt[3]{21}}$\nC) $\\frac{3}{2}$\nD) $\\frac{9}{4}$",
@@ -24,7 +24,7 @@
     },
     {
       "numer": 3,
-      "dzial": "Algebra",
+      "dzial": "Potęgi",
       "tresc": "Dane są liczby a = 3,6·10 –12 oraz b = 2,4·10 –20 . Wtedy iloraz a &frasl; b jest równy A) 8,64·10 –32 B) 1,5·10 –8 C) 1,5·10 8 D) 8,64·10 32",
       "rozwiazanie": "1. $\\frac{3{,}6}{2{,}4}=1{,}5$ oraz $10^{-12-(-20)}=10^8$.\n2. $\\frac{a}{b}=1{,}5\\cdot10^8$.\n\nOdpowiedź: C.",
       "tekst": "Dane są liczby $a=3{,}6\\cdot10^{-12}$ oraz $b=2{,}4\\cdot10^{-20}$. Wtedy iloraz $\\frac{a}{b}$ jest równy\n\nA) $8{,}64\\cdot10^{-32}$\nB) $1{,}5\\cdot10^{-8}$\nC) $1{,}5\\cdot10^{8}$\nD) $8{,}64\\cdot10^{32}$",
@@ -33,7 +33,7 @@
     },
     {
       "numer": 4,
-      "dzial": "Algebra",
+      "dzial": "Procenty",
       "tresc": "Cena roweru po obniżce o 15% była równa 850 zł. Przed obniżką ten rower kosztował A) 865,00 zł B) 850,15 zł C) 1000,00 zł D) 977,50 zł",
       "rozwiazanie": "1. $0{,}85x=850$.\n2. $x=1000$ zł.\n\nOdpowiedź: C.",
       "tekst": "Cena roweru po obniżce o $15\\%$ była równa $850$ zł. Przed obniżką ten rower kosztował\n\nA) $865{,}00$ zł\nB) $850{,}15$ zł\nC) $1000{,}00$ zł\nD) $977{,}50$ zł",
@@ -42,7 +42,7 @@
     },
     {
       "numer": 5,
-      "dzial": "Algebra",
+      "dzial": "Równania",
       "tresc": "Zbiorem wszystkich rozwiązań podanej nierówności ![Rysunek do zadania](/cke-matura/m18-maj/z05-1.png) jest przedział A) ![Rysunek do zadania](/cke-matura/m18-maj/z05-2.png) B) ![Rysunek do zadania](/cke-matura/m18-maj/z05-3.png) C) ![Rysunek do zadania](/cke-matura/m18-maj/z05-4.png) D) ![Rysunek do zadania](/cke-matura/m18-maj/z05-5.png)",
       "rozwiazanie": "1. $\\frac{1-2x}{2}>\\frac{1}{3}$, więc $1-2x>\\frac{2}{3}$.\n2. $-2x>-\\frac{1}{3}$, czyli $x<\\frac{1}{6}$.\n3. $x\\in\\left(-\\infty,\\frac{1}{6}\\right)$.\n\nOdpowiedź: A.",
       "tekst": "Zbiorem wszystkich rozwiązań nierówności $\\frac{1-2x}{2}>\\frac{1}{3}$ jest przedział\n\nA) $\\left(-\\infty,\\frac{1}{6}\\right)$\nB) $\\left(-\\infty,\\frac{2}{3}\\right)$\nC) $\\left(\\frac{1}{6},+\\infty\\right)$\nD) $\\left(\\frac{2}{3},+\\infty\\right)$",
@@ -123,7 +123,7 @@
     },
     {
       "numer": 14,
-      "dzial": "Geometria",
+      "dzial": "Trygonometria",
       "tresc": "Przyprostokątna LM trójkąta prostokątnego KLM ma długość 3, a przeciwprostokątna KL ma długość 8 (zobacz rysunek). ![Rysunek do zadania](/cke-matura/m18-maj/z14-1.gif) Wtedy miara α kąta ostrego LKM tego trójkąta spełnia warunek A) 27° B) 24° C) 21° D) 18°",
       "rozwiazanie": "**Krok 1.** W zadaniu mamy trójkąt prostokątny KLM, gdzie znamy długość przyprostokątnej $LM = 3$ oraz przeciwprostokątnej $KL = 8$. Chcemy znaleźć miarę kąta $\\alpha$, czyli kąta LKM. W trójkącie prostokątnym sinus kąta ostrego to stosunek długości przyprostokątnej przeciwległej temu kątowi do długości przeciwprostokątnej.\n\n**Krok 2.** Korzystając z definicji sinusa kąta, otrzymujemy zależność: $\\sin(\\alpha) = \\frac{LM}{KL} = \\frac{3}{8}$.\n\n**Krok 3.** Aby znaleźć miarę kąta $\\alpha$, obliczamy wartość odwrotnej funkcji sinus (arcsin) dla stosunku $\\frac{3}{8}$: $\\alpha = \\arcsin\\left(\\frac{3}{8}\\right)$. Używając kalkulatora, otrzymujemy przybliżoną wartość $\\alpha \\approx 22.02^\\circ$. Porównując z podanymi opcjami, najbliższą wartością jest 21°.\n\n**Odpowiedź:** C, czyli 21°",
       "tekst": "Przyprostokątna LM trójkąta prostokątnego KLM ma długość 3, a przeciwprostokątna KL ma długość 8 (zobacz rysunek). ![Rysunek do zadania](/cke-matura/m18-maj/z14-fig1.png) Wtedy miara α kąta ostrego LKM tego trójkąta spełnia warunek A) 27° B) 24° C) 21° D) 18°",
@@ -150,7 +150,7 @@
     },
     {
       "numer": 17,
-      "dzial": "Trygonometria",
+      "dzial": "Geometria",
       "tresc": "Dany jest trapez prostokątny KLMN, którego podstawy mają długości |KL| = a , |MN| = b , a > b . Kąt KLM ma miarę 60° . Długość ramienia LM tego trapezu jest równa ![Rysunek do zadania](/cke-matura/m18-maj/z17-1.gif) A) a − b B) 2(a − b) C) a + 1 &frasl; 2 b D) a+b &frasl; 2",
       "rozwiazanie": "**Krok 1.** Zauważ, że po poprowadzeniu wysokości z wierzchołka M do podstawy KL, powstaje trójkąt prostokątny o jednym z kątów 60° i przyprostokątnym równym $a-b$.\n**Krok 2.** W tym trójkącie prostokątnym, przyprostokątna oznaczona jako $a-b$ leży naprzeciwko kąta 60°, a ramię trapezu (przeciwprostokątna) jest szukaną długością. Korzystając z definicji sinusa ($\\sin(60^\\circ) = \\frac{\\text{przyprostokątna naprzeciwko}}{\\text{przeciwprostokątna}}$), otrzymujemy $\\sin(60^\\circ) = \\frac{a-b}{|LM|}$.\n**Krok 3.** Ponieważ $\\sin(60^\\circ) = \\frac{\\sqrt{3}}{2}$, możemy zapisać równanie $\\frac{\\sqrt{3}}{2} = \\frac{a-b}{|LM|}$. Przekształcając je, aby wyznaczyć $|LM|$, otrzymujemy $|LM| = \\frac{2(a-b)}{\\sqrt{3}}$. Jednakże, przyprostokątna *obok* kąta 60° to $a-b$, a ramię trapezu to przeciwprostokątna. Z definicji cosinusa ($\\cos(60^\\circ) = \\frac{\\text{przyprostokątna przy}}{\\text{przeciwprostokątna}}$), otrzymujemy $\\cos(60^\\circ) = \\frac{a-b}{|LM|}$.\n**Krok 4.** Ponieważ $\\cos(60^\\circ) = \\frac{1}{2}$, mamy $\\frac{1}{2} = \\frac{a-b}{|LM|}$. Stąd $|LM| = 2(a-b)$.\n\n**Odpowiedź:** B, czyli $2(a - b)$",
       "tekst": "Dany jest trapez prostokątny KLMN, którego podstawy mają długości |KL| = a , |MN| = b , a > b . Kąt KLM ma miarę 60° . Długość ramienia LM tego trapezu jest równa ![Rysunek do zadania](/cke-matura/m18-maj/z17-fig1.png) A) a − b B) 2(a − b) C) a + 1 &frasl; 2 b D) a+b &frasl; 2",
@@ -168,7 +168,7 @@
     },
     {
       "numer": 19,
-      "dzial": "Równania",
+      "dzial": "Geometria",
       "tresc": "Proste o równaniach y = (m + 2)x + 3 oraz y = (2m – 1)x – 3 są równoległe, gdy A) m=2 B) m=3 C) m=0 D) m=1",
       "rozwiazanie": "1. $m+2=2m-1$.\n2. $m=3$.\n\nOdpowiedź: B.",
       "tekst": "Proste o równaniach $y=(m+2)x+3$ oraz $y=(2m-1)x-3$ są równoległe, gdy\n\nA) $m=2$\nB) $m=3$\nC) $m=0$\nD) $m=1$",
@@ -195,7 +195,7 @@
     },
     {
       "numer": 22,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "tresc": "Na rysunku przedstawiono bryłę zbudowaną z walca i półkuli. Wysokość walca jest równa r i jest taka sama jak promień półkuli oraz taka sama jak promień podstawy walca. ![Rysunek do zadania](/cke-matura/m18-maj/z22-1.gif) Objętość tej bryły jest równa A) 5 &frasl; 3 πr 3 B) 4 &frasl; 3 πr 3 C) 2 &frasl; 3 πr 3 D) 1 &frasl; 3 πr 3",
       "rozwiazanie": "**Krok 1.** Oblicz objętość walca, którego promień podstawy wynosi $r$ i wysokość $h=r$. Wzór na objętość walca to $V_{walca} = \\pi r^2 h$. Podstawiając dane, otrzymujemy $V_{walca} = \\pi r^2 \\cdot r = \\pi r^3$.\n\n**Krok 2.** Oblicz objętość półkuli, której promień wynosi $r$. Wzór na objętość kuli to $\\frac{4}{3} \\pi r^3$, więc objętość półkuli to połowa tej wartości: $V_{półkuli} = \\frac{1}{2} \\cdot \\frac{4}{3} \\pi r^3 = \\frac{2}{3} \\pi r^3$.\n\n**Krok 3.** Dodaj objętość walca i półkuli, aby otrzymać objętość całej bryły. $V_{bryły} = V_{walca} + V_{półkuli} = \\pi r^3 + \\frac{2}{3} \\pi r^3 = \\frac{3}{3} \\pi r^3 + \\frac{2}{3} \\pi r^3 = \\frac{5}{3} \\pi r^3$.\n\n**Odpowiedź:** A, czyli $\\frac{5}{3} \\pi r^3$",
       "tekst": "Na rysunku przedstawiono bryłę zbudowaną z walca i półkuli. Wysokość walca jest równa r i jest taka sama jak promień półkuli oraz taka sama jak promień podstawy walca. ![Rysunek do zadania](/cke-matura/m18-maj/z22-fig1.png) Objętość tej bryły jest równa A) 5 &frasl; 3 πr 3 B) 4 &frasl; 3 πr 3 C) 2 &frasl; 3 πr 3 D) 1 &frasl; 3 πr 3",
@@ -204,7 +204,7 @@
     },
     {
       "numer": 23,
-      "dzial": "Algebra",
+      "dzial": "Statystyka",
       "tresc": "W zestawie ![Rysunek do zadania](/cke-matura/m18-maj/z23-1.png) jest 2 m liczb ( m ≥ 1) , w tym m liczb 2 i m liczb 4. Odchylenie standardowe tego zestawu liczb jest równe A) 2 B) 1 C) 1 &frasl; √ 2 D) √ 2",
       "rozwiazanie": "**Krok 1.** Obliczamy średnią arytmetyczną zestawu liczb. Mamy $m$ dwójek i $m$ czwórek, czyli $2m$ liczb. Średnia to $\\frac{m \\cdot 2 + m \\cdot 4}{2m} = \\frac{2m + 4m}{2m} = \\frac{6m}{2m} = 3$.\n\n**Krok 2.** Obliczamy wariancję. Jest to średnia kwadratów odchyleń od średniej: $\\frac{m \\cdot (2-3)^2 + m \\cdot (4-3)^2}{2m} = \\frac{m \\cdot (-1)^2 + m \\cdot 1^2}{2m} = \\frac{m \\cdot 1 + m \\cdot 1}{2m} = \\frac{2m}{2m} = 1$.\n\n**Krok 3.** Odchylenie standardowe jest pierwiastkiem z wariancji. $\\sigma = \\sqrt{1} = 1$.\n\n**Odpowiedź:** B, czyli 1",
       "tekst": "W zestawie ![Rysunek do zadania](/cke-matura/m18-maj/z23-fig1.png) jest 2 m liczb ( m ≥ 1) , w tym m liczb 2 i m liczb 4. Odchylenie standardowe tego zestawu liczb jest równe A) 2 B) 1 C) 1 &frasl; √ 2 D) √ 2",
@@ -255,7 +255,7 @@
     },
     {
       "numer": 29,
-      "dzial": "Procenty",
+      "dzial": "Geometria",
       "tresc": "Okręgi o środkach odpowiednio A i B są styczne zewnętrznie i każdy z nich jest styczny do obu ramion danego kąta prostego (zobacz rysunek). Promień okręgu o środku A jest równy 2. ![Rysunek do zadania](/cke-matura/m18-maj/z29-1.gif) Uzasadnij, że promień okręgu o środku B jest mniejszy od √ 2 –1.",
       "rozwiazanie": "**Krok 1.** Przyjmijmy promień okręgu o środku A jako $r_A = 2$. Ponieważ okrąg jest styczny do obu ramion kąta prostego, środek A leży na dwusiecznej tego kąta. Odległość środka A od każdego ramienia wynosi $r_A = 2$. Z twierdzenia Pitagorasa dla trójkąta utworzonego przez środek A i punkty styczności na ramionach otrzymujemy, że odległość środka A od wierzchołka kąta (nazwijmy go O) wynosi $OA = \\sqrt{r_A^2 + r_A^2} = \\sqrt{2^2 + 2^2} = \\sqrt{8} = 2\\sqrt{2}$.\n\n**Krok 2.** Analogicznie, dla okręgu o środku B i promieniu $r_B$, odległość środka B od wierzchołka kąta wynosi $OB = \\sqrt{r_B^2 + r_B^2} = r_B\\sqrt{2}$. Ponieważ okręgi są styczne zewnętrznie, odległość między ich środkami wynosi $AB = r_A + r_B = 2 + r_B$.\n\n**Krok 3.** Środki A i B leżą na dwusiecznej kąta. Odległość między nimi jest różnicą ich odległości od wierzchołka kąta: $AB = |OA - OB|$. Ponieważ okrąg o środku B jest mniejszy, przyjmujemy $AB = OA - OB$. Podstawiamy wartości: $2 + r_B = 2\\sqrt{2} - r_B\\sqrt{2}$.\n\n**Krok 4.** Rozwiązujemy równanie względem $r_B$: $2 + r_B = 2\\sqrt{2} - r_B\\sqrt{2} \\implies r_B(1 + \\sqrt{2}) = 2\\sqrt{2} - 2 \\implies r_B = \\frac{2\\sqrt{2} - 2}{\\sqrt{2} + 1}$. Mnożymy licznik i mianownik przez sprzężenie mianownika ($\\sqrt{2}-1$): $r_B = \\frac{(2\\sqrt{2} - 2)(\\sqrt{2} - 1)}{(\\sqrt{2} + 1)(\\sqrt{2} - 1)} = \\frac{4 - 2\\sqrt{2} - 2\\sqrt{2} + 2}{2 - 1} = 6 - 4\\sqrt{2}$. Obliczamy przybliżoną wartość: $\\sqrt{2} \\approx 1.414$, więc $r_B \\approx 6 - 4(1.414) = 6 - 5.656 = 0.344$. Sprawdzamy warunek: $\\sqrt{2} - 1 \\approx 1.414 - 1 = 0.414$. Ponieważ $0.344 < 0.414$, promień okręgu o środku B jest mniejszy od $\\sqrt{2} - 1$.\n\n**Odpowiedź:** Uzasadnione w Kroku 4.",
       "tekst": "Okręgi o środkach odpowiednio A i B są styczne zewnętrznie i każdy z nich jest styczny do obu ramion danego kąta prostego (zobacz rysunek). Promień okręgu o środku A jest równy 2. ![Rysunek do zadania](/cke-matura/m18-maj/z29-fig1.png) Uzasadnij, że promień okręgu o środku B jest mniejszy od √ 2 –1.",
@@ -279,7 +279,7 @@
     },
     {
       "numer": 32,
-      "dzial": "Funkcje",
+      "dzial": "Geometria",
       "tresc": "W układzie współrzędnych punkty A=(4,3) i B=(10,5) są wierzchołkami trójkąta ABC. Wierzchołek C leży na prostej o równaniu y = 2x + 3 . Oblicz współrzędne punktu C, dla którego kąt ABC jest prosty.",
       "rozwiazanie": "1. $m_{AB}=\\frac{2}{6}=\\frac{1}{3}$, więc $m_{BC}=-3$.\n2. Prosta $BC$: $y=-3x+35$.\n3. Przecięcie z $y=2x+3$: $-3x+35=2x+3$, więc $x=\\frac{32}{5}$, $y=\\frac{79}{5}$.\n4. $C=\\left(\\frac{32}{5},\\frac{79}{5}\\right)$.",
       "tekst": "W układzie współrzędnych punkty $A=(4,3)$ i $B=(10,5)$ są wierzchołkami trójkąta $ABC$. Wierzchołek $C$ leży na prostej o równaniu $y=2x+3$. Oblicz współrzędne punktu $C$, dla którego kąt $ABC$ jest prosty.",

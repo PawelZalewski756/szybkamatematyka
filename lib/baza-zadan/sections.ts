@@ -7,6 +7,7 @@ export type TaskCategoryGroupId =
   | "algebra-rownania"
   | "procenty-ciagi"
   | "liceum"
+  | "statystyka"
   | "egzamin-8"
   | "matura";
 
@@ -46,6 +47,13 @@ export const TASK_CATEGORY_GROUPS: readonly TaskCategoryGroup[] = [
     description: "Funkcje, logarytmy i trygonometria.",
     emoji: "📈",
     categories: ["funkcje", "logarytmy", "trygonometria"],
+  },
+  {
+    id: "statystyka",
+    label: "Statystyka i prawdopodobieństwo",
+    description: "Średnia, mediana, zliczanie i prawdopodobieństwo.",
+    emoji: "🎲",
+    categories: ["statystyka"],
   },
   {
     id: "egzamin-8",

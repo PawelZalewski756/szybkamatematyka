@@ -6,7 +6,7 @@
   "tasks": [
     {
       "numer": 1,
-      "dzial": "Algebra",
+      "dzial": "Arytmetyka",
       "tresc": "Liczba 15 jest przybliżeniem z niedomiarem liczby x . Błąd bezwzględny tego przybliżenia jest równy 0,24. Liczba x to A) 14,76 B) 14,80 C) 15,20 D) 15,24",
       "rozwiazanie": "**Krok 1.** Błąd bezwzględny przybliżenia to wartość bezwzględna różnicy liczby dokładnej i przybliżenia: $|x-15|=0{,}24$.\n**Krok 2.** Przybliżenie jest z niedomiarem, czyli $15\\lt x$. Zostaje przypadek $x-15=0{,}24$; drugi przypadek $x-15=-0{,}24$ daje $x=14{,}76<15$ i odpada.\n**Krok 3.** Stąd $x=15+0{,}24=15{,}24$.\n\n**Odpowiedź:** D, czyli $15{,}24$",
       "tekst": "Liczba $15$ jest przybliżeniem z niedomiarem liczby $x$. Błąd bezwzględny tego przybliżenia jest równy $0{,}24$. Liczba $x$ to\n\nA) $14{,}76$\nB) $14{,}80$\nC) $15{,}20$\nD) $15{,}24$",
@@ -15,7 +15,7 @@
     },
     {
       "numer": 2,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "tresc": "Punkty E = (7,1) i F = (9,7 ) to środki boków, odpowiednio AB i BC kwadratu ABCD . Przekątna tego kwadratu ma długość A) 4√ 5 B) 10 C) 4√ 10 D) 20",
       "rozwiazanie": "**Krok 1.** Oblicz długość odcinka $EF$: $|EF|=\\sqrt{(9-7)^{2}+(7-1)^{2}}=\\sqrt{4+36}=\\sqrt{40}=2\\sqrt{10}$.\n**Krok 2.** Odcinek $EF$ łączy środki boków $AB$ i $BC$ trójkąta $ABC$, więc jest równoległy do boku $AC$ i dwa razy od niego krótszy: $|AC|=2|EF|=4\\sqrt{10}$.\n**Krok 3.** Odcinek $AC$ jest przekątną kwadratu $ABCD$, więc szukana długość to $4\\sqrt{10}$.\n\n**Odpowiedź:** C, czyli $4\\sqrt{10}$",
       "tekst": "Punkty $E=(7,1)$ i $F=(9,7)$ to środki boków, odpowiednio, $AB$ i $BC$ kwadratu $ABCD$. Przekątna tego kwadratu ma długość\n\nA) $4\\sqrt{5}$\nB) $10$\nC) $4\\sqrt{10}$\nD) $20$",
@@ -24,7 +24,7 @@
     },
     {
       "numer": 3,
-      "dzial": "Algebra",
+      "dzial": "Pierwiastki",
       "tresc": "Liczba ![Rysunek do zadania](/cke-matura/m15-przykladowa/z03-1.png) jest równa A) ![Rysunek do zadania](/cke-matura/m15-przykladowa/z03-2.png) B) ![Rysunek do zadania](/cke-matura/m15-przykladowa/z03-3.png) C) ![Rysunek do zadania](/cke-matura/m15-przykladowa/z03-4.png) D) ![Rysunek do zadania](/cke-matura/m15-przykladowa/z03-5.png)",
       "rozwiazanie": "**Krok 1.** Uprość wyrażenie w nawiasie, rozbijając ułamek na dwa składniki: $\\frac{3+\\sqrt{3}}{\\sqrt{3}}=\\frac{3}{\\sqrt{3}}+\\frac{\\sqrt{3}}{\\sqrt{3}}=\\sqrt{3}+1$.\n**Krok 2.** Podnieś otrzymaną sumę do kwadratu ze wzoru $(a+b)^{2}=a^{2}+2ab+b^{2}$: $\\left(\\sqrt{3}+1\\right)^{2}=3+2\\sqrt{3}+1$.\n**Krok 3.** Zredukuj wyrazy podobne: $3+2\\sqrt{3}+1=4+2\\sqrt{3}$.\n\n**Odpowiedź:** D, czyli $4+2\\sqrt{3}$",
       "tekst": "Liczba $\\left(\\frac{3+\\sqrt{3}}{\\sqrt{3}}\\right)^{2}$ jest równa\n\nA) $4$\nB) $9$\nC) $\\frac{3+\\sqrt{3}}{3}$\nD) $4+2\\sqrt{3}$",
@@ -33,7 +33,7 @@
     },
     {
       "numer": 4,
-      "dzial": "Algebra",
+      "dzial": "Potęgi",
       "tresc": "Liczba ![Rysunek do zadania](/cke-matura/m15-przykladowa/z04-1.png) jest równa A) ![Rysunek do zadania](/cke-matura/m15-przykladowa/z04-2.png) B) ![Rysunek do zadania](/cke-matura/m15-przykladowa/z04-3.png) C) ![Rysunek do zadania](/cke-matura/m15-przykladowa/z04-4.png) D) ![Rysunek do zadania](/cke-matura/m15-przykladowa/z04-5.png)",
       "rozwiazanie": "**Krok 1.** Rozpisz wykładnik jako sumę części całkowitej i ułamkowej: $\\frac{9}{4}=2+\\frac{1}{4}$.\n**Krok 2.** Skorzystaj z własności $a^{m+n}=a^{m}\\cdot a^{n}$: $3^{\\frac{9}{4}}=3^{2}\\cdot 3^{\\frac{1}{4}}=9\\cdot\\sqrt[4]{3}$.\n**Krok 3.** Sprawdź pozostałe odpowiedzi: $3\\sqrt[4]{3}=3^{\\frac{5}{4}}$, $27\\sqrt[4]{3}=3^{\\frac{13}{4}}$, a $3^{9}\\cdot 3^{\\frac{1}{4}}=3^{\\frac{37}{4}}$ - żadna nie jest równa $3^{\\frac{9}{4}}$.\n\n**Odpowiedź:** B, czyli $9\\sqrt[4]{3}$",
       "tekst": "Liczba $3^{\\frac{9}{4}}$ jest równa\n\nA) $3\\sqrt[4]{3}$\nB) $9\\sqrt[4]{3}$\nC) $27\\sqrt[4]{3}$\nD) $3^{9}\\cdot 3^{\\frac{1}{4}}$",
@@ -60,7 +60,7 @@
     },
     {
       "numer": 7,
-      "dzial": "Algebra",
+      "dzial": "Pierwiastki",
       "tresc": "Wskaż równość prawdziwą. A) ![Rysunek do zadania](/cke-matura/m15-przykladowa/z07-1.png) B) ![Rysunek do zadania](/cke-matura/m15-przykladowa/z07-2.png) C) ![Rysunek do zadania](/cke-matura/m15-przykladowa/z07-3.png) D) ![Rysunek do zadania](/cke-matura/m15-przykladowa/z07-4.png)",
       "rozwiazanie": "**Krok 1.** Sprawdź A: $-256^{2}=-\\left(256^{2}\\right)<0$, a $(-256)^{2}=256^{2}>0$, więc równość jest fałszywa.\n**Krok 2.** Sprawdź B: $256^{3}>0$, a $(-256)^{3}<0$, więc równość jest fałszywa.\n**Krok 3.** Sprawdź C: $\\sqrt{(-256)^{2}}=\\sqrt{256^{2}}=256\\ne -256$, więc równość jest fałszywa.\n**Krok 4.** Sprawdź D: pierwiastek stopnia nieparzystego z liczby ujemnej jest ujemny, więc $\\sqrt[3]{-256}=-\\sqrt[3]{256}$ - to równość prawdziwa.\n\n**Odpowiedź:** D, czyli $\\sqrt[3]{-256}=-\\sqrt[3]{256}$",
       "tekst": "Wskaż równość prawdziwą.\n\nA) $-256^{2}=(-256)^{2}$\nB) $256^{3}=(-256)^{3}$\nC) $\\sqrt{(-256)^{2}}=-256$\nD) $\\sqrt[3]{-256}=-\\sqrt[3]{256}$",
@@ -69,7 +69,7 @@
     },
     {
       "numer": 8,
-      "dzial": "Algebra",
+      "dzial": "Równania",
       "tresc": "Zbiorem rozwiązań nierówności ![Rysunek do zadania](/cke-matura/m15-przykladowa/z08-1.png) jest przedział A) ![Rysunek do zadania](/cke-matura/m15-przykladowa/z08-2.png) B) ![Rysunek do zadania](/cke-matura/m15-przykladowa/z08-3.png) C) ![Rysunek do zadania](/cke-matura/m15-przykladowa/z08-4.png) D) ![Rysunek do zadania](/cke-matura/m15-przykladowa/z08-5.png)",
       "rozwiazanie": "**Krok 1.** Pomnóż obie strony nierówności przez $6$ (wspólny mianownik $3$ i $2$), żeby usunąć ułamki: $2(2-x)-3(2x-1)<6x$.\n**Krok 2.** Wymnóż nawiasy i zredukuj lewą stronę: $4-2x-6x+3<6x$, czyli $7-8x<6x$.\n**Krok 3.** Przenieś wyrazy z $x$ na jedną stronę: $7<14x$, skąd $x>\\frac{1}{2}$.\n**Krok 4.** Rozwiązaniem jest przedział $\\left(\\frac{1}{2},+\\infty\\right)$.\n\n**Odpowiedź:** D, czyli $\\left(\\frac{1}{2},+\\infty\\right)$",
       "tekst": "Zbiorem rozwiązań nierówności $\\frac{2-x}{3}-\\frac{2x-1}{2}\\lt x$ jest przedział\n\nA) $\\left(-\\infty,\\frac{1}{2}\\right)$\nB) $\\left(-\\infty,\\frac{1}{14}\\right)$\nC) $\\left(\\frac{1}{14},+\\infty\\right)$\nD) $\\left(\\frac{1}{2},+\\infty\\right)$",
@@ -78,7 +78,7 @@
     },
     {
       "numer": 9,
-      "dzial": "Statystyka",
+      "dzial": "Procenty",
       "tresc": "W klasie jest cztery razy więcej chłopców niż dziewcząt. Ile procent wszystkich uczniów tej klasy stanowią dziewczęta? A) 4% B) 5% C) 20% D) 25%",
       "rozwiazanie": "**Krok 1.** Oznacz liczbę dziewcząt przez $x$. Chłopców jest wtedy $4x$.\n**Krok 2.** Wszystkich uczniów jest $x+4x=5x$.\n**Krok 3.** Dziewczęta stanowią $\\frac{x}{5x}=\\frac{1}{5}$ wszystkich uczniów, czyli $\\frac{1}{5}\\cdot 100\\%=20\\%$.\n\n**Odpowiedź:** C, czyli $20\\%$",
       "tekst": "W klasie jest cztery razy więcej chłopców niż dziewcząt. Ile procent wszystkich uczniów tej klasy stanowią dziewczęta?\n\nA) $4\\%$\nB) $5\\%$\nC) $20\\%$\nD) $25\\%$",
@@ -87,7 +87,7 @@
     },
     {
       "numer": 10,
-      "dzial": "Algebra",
+      "dzial": "Arytmetyka",
       "tresc": "Reszta z dzielenia liczby 55 przez 8 jest równa A) 4 B) 5 C) 6 D) 7",
       "rozwiazanie": "**Krok 1.** Zapisz dzielenie z resztą: $55=8\\cdot 6+7$.\n**Krok 2.** Iloraz jest równy $6$, a reszta $7$; spełnia ona warunek $0\\le 7<8$.\n\n**Odpowiedź:** D, czyli $7$",
       "tekst": "Reszta z dzielenia liczby $55$ przez $8$ jest równa\n\nA) $4$\nB) $5$\nC) $6$\nD) $7$",
@@ -123,7 +123,7 @@
     },
     {
       "numer": 14,
-      "dzial": "Algebra",
+      "dzial": "Trygonometria",
       "tresc": "Jeżeli kąt α jest ostry i ![Rysunek do zadania](/cke-matura/m15-przykladowa/z14-1.png) równa się A) – 1 B) – 1 &frasl; 3 C) 3 &frasl; 7 D) 84 &frasl; 25",
       "rozwiazanie": "**Krok 1.** Z definicji tangensa w trójkącie prostokątnym przyprostokątna naprzeciw kąta $\\alpha$ ma długość $3$, a przyprostokątna przy kącie $\\alpha$ ma długość $4$ (liczy się tylko stosunek, więc można przyjąć takie długości).\n**Krok 2.** Oblicz przeciwprostokątną: $\\sqrt{3^{2}+4^{2}}=\\sqrt{25}=5$, więc $\\cos\\alpha=\\frac{4}{5}$ (kąt jest ostry, więc cosinus jest dodatni).\n**Krok 3.** Podstaw $\\cos\\alpha$ do wyrażenia: $\\frac{2-\\frac{4}{5}}{2+\\frac{4}{5}}=\\frac{\\frac{6}{5}}{\\frac{14}{5}}=\\frac{6}{14}=\\frac{3}{7}$.\n\n**Odpowiedź:** C, czyli $\\frac{3}{7}$",
       "tekst": "Jeżeli kąt $\\alpha$ jest ostry i $\\operatorname{tg}\\alpha=\\frac{3}{4}$, to $\\frac{2-\\cos\\alpha}{2+\\cos\\alpha}$ równa się\n\nA) $-1$\nB) $-\\frac{1}{3}$\nC) $\\frac{3}{7}$\nD) $\\frac{84}{25}$",
@@ -159,7 +159,7 @@
     },
     {
       "numer": 18,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "tresc": "Tworząca stożka ma długość l , a promień jego podstawy jest równy r (zobacz rysunek). ![Rysunek do zadania](/cke-matura/m15-przykladowa/z18-1.png) Powierzchnia boczna tego stożka jest 2 razy większa od pola jego podstawy. Wówczas A) ![Rysunek do zadania](/cke-matura/m15-przykladowa/z18-2.png) B) ![Rysunek do zadania](/cke-matura/m15-przykladowa/z18-3.png) C) ![Rysunek do zadania](/cke-matura/m15-przykladowa/z18-4.png) D) ![Rysunek do zadania](/cke-matura/m15-przykladowa/z18-5.png)",
       "rozwiazanie": "**Krok 1.** Zapisz wzory: powierzchnia boczna stożka $P_b=\\pi r l$, pole podstawy $P_p=\\pi r^{2}$.\n**Krok 2.** Zapisz warunek z treści zadania: $\\pi r l=2\\pi r^{2}$.\n**Krok 3.** Podziel obie strony przez $\\pi r$ (jest to liczba dodatnia): $l=2r$, czyli $r=\\frac{1}{2}l$.\n\n**Odpowiedź:** D, czyli $r=\\frac{1}{2}l$",
       "tekst": "Tworząca stożka ma długość $l$, a promień jego podstawy jest równy $r$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m15-przykladowa/z18-fig1.png)\n\nPowierzchnia boczna tego stożka jest $2$ razy większa od pola jego podstawy. Wówczas\n\nA) $r=\\frac{1}{6}l$\nB) $r=\\frac{1}{4}l$\nC) $r=\\frac{1}{3}l$\nD) $r=\\frac{1}{2}l$",
@@ -177,7 +177,7 @@
     },
     {
       "numer": 20,
-      "dzial": "Algebra",
+      "dzial": "Kombinatoryka",
       "tresc": "Każdy uczestnik spotkania dwunastoosobowej grupy przyjaciół uścisnął dłoń każdemu z pozostałych członków tej grupy. Liczba wszystkich uścisków dłoni była równa A) 66 B) 72 C) 132 D) 144",
       "rozwiazanie": "**Krok 1.** Uścisk dłoni wyznaczają dwie osoby, a kolejność nie ma znaczenia, więc liczba uścisków to liczba dwuelementowych podzbiorów zbioru $12$ osób.\n**Krok 2.** Oblicz $\\binom{12}{2}=\\frac{12\\cdot 11}{2}=66$.\n**Krok 3.** Liczba $132$ odpowiada liczeniu z kolejnością (bez dzielenia przez $2$), więc jest błędna.\n\n**Odpowiedź:** A, czyli $66$",
       "tekst": "Każdy uczestnik spotkania dwunastoosobowej grupy przyjaciół uścisnął dłoń każdemu z pozostałych członków tej grupy. Liczba wszystkich uścisków dłoni była równa\n\nA) $66$\nB) $72$\nC) $132$\nD) $144$",
@@ -213,7 +213,7 @@
     },
     {
       "numer": 24,
-      "dzial": "Algebra",
+      "dzial": "Równania",
       "tresc": "Zbiorem rozwiązań nierówności ax + 4 ≥ 0 z niewiadomą x jest przedział (–∞, 2&rang; . Wyznacz a .",
       "rozwiazanie": "**Krok 1.** Przekształć nierówność do postaci $ax\\ge -4$ i rozważ dwa przypadki ze względu na znak współczynnika $a$.\n**Krok 2.** Gdyby $a>0$, to dzieląc przez $a$ bez zmiany kierunku nierówności otrzymalibyśmy $x\\ge -\\frac{4}{a}$, czyli przedział $\\left[-\\frac{4}{a},+\\infty\\right)$ - nie jest to dany przedział.\n**Krok 3.** Zatem $a<0$. Dzieląc przez liczbę ujemną zmieniamy kierunek nierówności: $x\\le -\\frac{4}{a}$, czyli zbiorem rozwiązań jest $\\left(-\\infty,-\\frac{4}{a}\\right]$.\n**Krok 4.** Porównaj prawe końce przedziałów: $-\\frac{4}{a}=2$, skąd $-4=2a$, czyli $a=-2$. Otrzymana liczba jest ujemna, więc założenie z kroku 3 jest spełnione.\n\n**Odpowiedź:** $a=-2$",
       "tekst": "Zbiorem rozwiązań nierówności $ax+4\\ge 0$ z niewiadomą $x$ jest przedział $(-\\infty,2]$. Wyznacz $a$.",
@@ -229,7 +229,7 @@
     },
     {
       "numer": 26,
-      "dzial": "Geometria",
+      "dzial": "Ciągi",
       "tresc": "Kwadrat K 1 ma bok długości a . Obok niego rysujemy kolejno kwadraty K 2 , K 3 , K 4 , … takie, że kolejny kwadrat ma bok o połowę mniejszy od boku poprzedniego kwadratu (zobacz rysunek). ![Rysunek do zadania](/cke-matura/m15-przykladowa/z26-1.png) Wyznacz pole kwadratu K 12 .",
       "rozwiazanie": "**Krok 1.** Długości boków kolejnych kwadratów tworzą ciąg geometryczny o pierwszym wyrazie $a_1=a$ i ilorazie $q=\\frac{1}{2}$, więc $a_n=a\\cdot\\left(\\frac{1}{2}\\right)^{n-1}$.\n**Krok 2.** Bok kwadratu $K_{12}$ to $a_{12}=a\\cdot\\left(\\frac{1}{2}\\right)^{11}=\\frac{a}{2^{11}}$.\n**Krok 3.** Pole kwadratu $K_{12}$ wynosi $P_{12}=\\left(a_{12}\\right)^{2}=\\left(\\frac{a}{2^{11}}\\right)^{2}=\\frac{a^{2}}{2^{22}}$.\n\n**Odpowiedź:** $P_{12}=\\frac{a^{2}}{2^{22}}$",
       "tekst": "Kwadrat $K_1$ ma bok długości $a$. Obok niego rysujemy kolejno kwadraty $K_2$, $K_3$, $K_4$, $\\dots$ takie, że kolejny kwadrat ma bok o połowę mniejszy od boku poprzedniego kwadratu (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m15-przykladowa/z26-fig1.png)\n\nWyznacz pole kwadratu $K_{12}$.",
@@ -237,7 +237,7 @@
     },
     {
       "numer": 27,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "tresc": "W pierścieniu kołowym cięciwa zewnętrznego okręgu ma długość 10 i jest styczna do wewnętrznego okręgu (zobacz rysunek). ![Rysunek do zadania](/cke-matura/m15-przykladowa/z27-1.png) Wykaż, że pole tego pierścienia można wyrazić wzorem, w którym nie występują promienie wyznaczających go okręgów.",
       "rozwiazanie": "**Krok 1.** Oznacz przez $R$ promień okręgu zewnętrznego, przez $r$ promień okręgu wewnętrznego, a przez $O$ wspólny środek obu okręgów.\n**Krok 2.** Poprowadź promień $R$ do końca $A$ cięciwy. Promień wewnętrznego okręgu poprowadzony do punktu styczności jest prostopadły do cięciwy, więc trójkąt o bokach $R$, $r$ i $5$ (połowa cięciwy) jest prostokątny. Z twierdzenia Pitagorasa: $R^{2}=r^{2}+5^{2}$, czyli $R^{2}-r^{2}=25$.\n**Krok 3.** Pole pierścienia to różnica pól kół: $P=\\pi R^{2}-\\pi r^{2}=\\pi\\left(R^{2}-r^{2}\\right)$.\n**Krok 4.** Podstaw $R^{2}-r^{2}=25$: $P=25\\pi$. Otrzymany wzór nie zawiera promieni, co kończy dowód.\n\n**Odpowiedź:** $P=25\\pi$",
       "tekst": "W pierścieniu kołowym cięciwa zewnętrznego okręgu ma długość $10$ i jest styczna do wewnętrznego okręgu (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m15-przykladowa/z27-fig1.png)\n\nWykaż, że pole tego pierścienia można wyrazić wzorem, w którym nie występują promienie wyznaczających go okręgów.",
@@ -245,7 +245,7 @@
     },
     {
       "numer": 28,
-      "dzial": "Procenty",
+      "dzial": "Potęgi",
       "tresc": "Uzasadnij, że liczba 4 12 + 4 13 + 4 14 jest podzielna przez 42.",
       "rozwiazanie": "**Krok 1.** Wyłącz $4^{12}$ przed nawias: $4^{12}+4^{13}+4^{14}=4^{12}\\left(1+4+4^{2}\\right)$.\n**Krok 2.** Oblicz wartość w nawiasie: $1+4+16=21$, więc dana liczba jest równa $21\\cdot 4^{12}$.\n**Krok 3.** Rozpisz $4^{12}=4\\cdot 4^{11}$: $21\\cdot 4^{12}=84\\cdot 4^{11}=42\\cdot\\left(2\\cdot 4^{11}\\right)$.\n**Krok 4.** Otrzymaliśmy iloczyn liczby $42$ i liczby całkowitej $2\\cdot 4^{11}$, więc liczba $4^{12}+4^{13}+4^{14}$ jest podzielna przez $42$.\n\n**Odpowiedź:** liczba $4^{12}+4^{13}+4^{14}$ jest podzielna przez $42$",
       "tekst": "Uzasadnij, że liczba $4^{12}+4^{13}+4^{14}$ jest podzielna przez $42$.",
@@ -261,7 +261,7 @@
     },
     {
       "numer": 30,
-      "dzial": "Funkcje",
+      "dzial": "Geometria",
       "tresc": "Proste l i k przecinają się w punkcie A = (0, 4) . Prosta l wyznacza wraz z dodatnimi półosiami układu współrzędnych trójkąt o polu 8, zaś prosta k – trójkąt o polu 10. Oblicz pole trójkąta, którego wierzchołkami są: punkt A oraz punkty przecięcia prostych l i k z osią Ox .",
       "rozwiazanie": "**Krok 1.** Trójkąt wyznaczony przez punkt $A=(0,4)$ i dodatnie półosie ma przyprostokątne $4$ i $p$, gdzie $p$ jest odciętą punktu przecięcia prostej z osią $Ox$. Jego pole to $\\frac{1}{2}\\cdot 4\\cdot p=2p$.\n**Krok 2.** Dla prostej $l$ jest $2p=8$, więc $p=4$ i punkt przecięcia z osią $Ox$ to $P_1=(4,0)$. Dla prostej $k$ jest $2p=10$, więc $p=5$ i punkt to $P_2=(5,0)$.\n**Krok 3.** Trójkąt $AP_1P_2$ ma podstawę $P_1P_2$ o długości $|5-4|=1$ i wysokość równą odległości punktu $A$ od osi $Ox$, czyli $4$.\n**Krok 4.** Pole wynosi $\\frac{1}{2}\\cdot 1\\cdot 4=2$.\n\n**Odpowiedź:** $P=2$",
       "tekst": "Proste $l$ i $k$ przecinają się w punkcie $A=(0,4)$. Prosta $l$ wyznacza wraz z dodatnimi półosiami układu współrzędnych trójkąt o polu $8$, zaś prosta $k$ - trójkąt o polu $10$. Oblicz pole trójkąta, którego wierzchołkami są: punkt $A$ oraz punkty przecięcia prostych $l$ i $k$ z osią $Ox$.",
@@ -269,7 +269,7 @@
     },
     {
       "numer": 31,
-      "dzial": "Ciągi",
+      "dzial": "Arytmetyka",
       "tresc": "Ala jeździ do szkoły rowerem, a Ola skuterem. Obie pokonują tę samą drogę. Ala wyjechała do szkoły o godzinie 7:00 i pokonała całą drogę w ciągu 40 minut. Ola wyjechała 10 minut później niż Ala, a pokonanie całej drogi zajęło jej tylko 20 minut. Oblicz, o której godzinie Ola wyprzedziła Alę.",
       "rozwiazanie": "**Krok 1.** Oznacz drogę do szkoły przez $d$ i licz czas w godzinach. Ala jedzie $\\frac{40}{60}=\\frac{2}{3}$ godziny, więc jej prędkość to $v_A=\\frac{d}{2/3}=\\frac{3d}{2}$.\n**Krok 2.** Ola jedzie $\\frac{20}{60}=\\frac{1}{3}$ godziny, więc $v_O=\\frac{d}{1/3}=3d$. Jej prędkość jest dwa razy większa niż prędkość Ali.\n**Krok 3.** Niech $t$ oznacza czas w godzinach liczony od godziny 7:00. Ala jest w drodze $t$ godzin, a Ola $t-\\frac{1}{6}$ godziny. Ola wyprzedza Alę, gdy obie pokonały tę samą drogę: $\\frac{3d}{2}\\cdot t=3d\\cdot\\left(t-\\frac{1}{6}\\right)$.\n**Krok 4.** Podziel obie strony przez $3d$: $\\frac{t}{2}=t-\\frac{1}{6}$, skąd $\\frac{t}{2}=\\frac{1}{6}$, czyli $t=\\frac{1}{3}$ godziny, to jest $20$ minut.\n**Krok 5.** Ola wyprzedziła Alę 20 minut po godzinie 7:00, czyli o 7:20. Sprawdzenie: Ala przejechała wtedy $\\frac{3d}{2}\\cdot\\frac{1}{3}=\\frac{d}{2}$, a Ola $3d\\cdot\\left(\\frac{1}{3}-\\frac{1}{6}\\right)=\\frac{d}{2}$ - tyle samo.\n\n**Odpowiedź:** o godzinie 7:20",
       "tekst": "Ala jeździ do szkoły rowerem, a Ola skuterem. Obie pokonują tę samą drogę. Ala wyjechała do szkoły o godzinie 7:00 i pokonała całą drogę w ciągu 40 minut. Ola wyjechała 10 minut później niż Ala, a pokonanie całej drogi zajęło jej tylko 20 minut. Oblicz, o której godzinie Ola wyprzedziła Alę.",

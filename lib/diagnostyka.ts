@@ -117,8 +117,7 @@ export function selectDiagnosticTasks(
  * Pytania diagnozy maturalnej, po jednym na dział, wybrane ręcznie z arkuszy CKE.
  *
  * Automat się tu nie sprawdza: ścieżka `srednia` zawiera też zadania
- * ósmoklasisty, a działy w archiwum są przybliżone (np. logarytmy mają kategorię
- * `potegi`). Dlatego dział podajemy tutaj, zamiast brać go z zadania.
+ * ósmoklasisty, więc pytania z poziomu SP wypierałyby maturalne.
  * Tematy w `diagnostyka-topics.ts` odpowiadają treści tych pytań.
  */
 export const MATURA_DIAGNOSTIC_PICKS: readonly {

@@ -23,7 +23,7 @@ export const CKE_MATURA_2024_MAJ_META = {
 export const CKE_MATURA_2024_MAJ_ZADANIA: CkeMaturaTask[] = [
   {
     numer: 1,
-    dzial: "Algebra",
+    dzial: "Równania",
     tresc:
       "Dana jest nierówność |x − 1| ≥ 3.\n\nNa którym rysunku poprawnie zaznaczono na osi liczbowej zbiór wszystkich liczb rzeczywistych spełniających powyższą nierówność? Wybierz właściwą odpowiedź spośród podanych.\n\n(Uwaga: na arkuszu CKE są cztery rysunki oznaczone A, B, C, D.)",
     rozwiazanie:
@@ -102,7 +102,7 @@ export const CKE_MATURA_2024_MAJ_ZADANIA: CkeMaturaTask[] = [
   },
   {
     numer: 11,
-    dzial: "Geometria",
+    dzial: "Równania",
     tresc:
       "Na rysunku przedstawiono dwie równoległe proste - interpretacja geometryczna jednego z układów A–D. Wybierz właściwy układ.",
     rozwiazanie:

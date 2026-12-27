@@ -28,6 +28,7 @@ const TOPIC_BY_CATEGORY: Record<
     rownania: ["algebra", "rownania"],
     funkcje: ["funkcje", "wykresy"],
     geometria: ["geometria", "obwody"],
+    statystyka: ["statystyka", "srednia"],
   },
   srednia: {
     arytmetyka: ["liczby_rzeczywiste", "kolejnosc_dzialan"],
@@ -42,6 +43,7 @@ const TOPIC_BY_CATEGORY: Record<
     ciagi: ["ciagi", "ciag_arytmetyczny"],
     trygonometria: ["trygonometria", "sin_cos_tg"],
     geometria: ["geometria", "planimetria"],
+    statystyka: ["kombinatoryka", "statystyka"],
   },
 };
 

@@ -121,6 +121,11 @@ albo usunięcia.
 
 ## 5. Dziennik zmian
 
+- **27.12.2026** - poprawione działy w archiwum CKE: 473 z 986 zadań było
+  w złym dziale (logarytmy w „Potęgach”, bryły i procenty w „Algebrze”).
+  Działy są zapisane w `data/cke-*-cache` (pole `dzial`). Nowy dział
+  „Statystyka i prawdopodobieństwo” w bazie zadań. Etykiety na kartach arkuszy
+  w bazie danych poprawia `docs/dzialy-archiwum-cke-2026-12-27.sql`.
 - **27.12.2026** - diagnoza startowa prowadzi do konkretnego tematu z działu,
   w którym uczeń popełnił błąd, i przy 100% nie wskazuje już działu do powtórki
   (to samo w planie tygodnia). Diagnoza maturalna ma teraz 8 ręcznie wybranych

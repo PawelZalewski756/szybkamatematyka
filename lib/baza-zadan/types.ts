@@ -13,6 +13,7 @@ export type TaskCategory =
   | "logarytmy"
   | "ciagi"
   | "trygonometria"
+  | "statystyka"
   | "egzamin-8"
   | "matura";
 

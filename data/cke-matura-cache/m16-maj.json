@@ -15,7 +15,7 @@
     },
     {
       "numer": 2,
-      "dzial": "Algebra",
+      "dzial": "Logarytmy",
       "tresc": "Liczba ![Rysunek do zadania](/cke-matura/m16-maj/z02-1.png) jest równa A) 3 ⁄ 2 B) 2 C) 5 ⁄ 2 D) 3",
       "rozwiazanie": "1. Zapisujemy podstawę i liczbę logarytmowaną jako potęgi dwójki: $\\sqrt{2}=2^{\\frac{1}{2}}$, $2\\sqrt{2}=2^{\\frac{3}{2}}$.\n2. $\\log_{\\sqrt{2}}(2\\sqrt{2})=\\frac{\\frac{3}{2}}{\\frac{1}{2}}=3$.\n\nOdpowiedź: D.",
       "tekst": "Liczba $\\log_{\\sqrt{2}}(2\\sqrt{2})$ jest równa\n\nA) $\\frac{3}{2}$\nB) $2$\nC) $\\frac{5}{2}$\nD) $3$",
@@ -24,7 +24,7 @@
     },
     {
       "numer": 3,
-      "dzial": "Algebra",
+      "dzial": "Procenty",
       "tresc": "Liczby a i c są dodatnie. Liczba b stanowi 48% liczby a oraz 32% liczby c . Wynika stąd, że A) c = 1,5 a B) c = 1,6 a C) c = 0,8 a D) c = 0,16 a",
       "rozwiazanie": "**Krok 1.** Zapisz podane informacje w postaci równań: $b = 0,48a$ oraz $b = 0,32c$. Ponieważ obie zależności są równe $b$, możemy je przyrównać: $0,48a = 0,32c$.\n**Krok 2.** Przekształć równanie, aby wyznaczyć zależność między $c$ a $a$. Podziel obie strony przez $0,32$: $c = \\frac{0,48}{0,32}a$.\n**Krok 3.** Oblicz stosunek $\\frac{0,48}{0,32}$: $\\frac{48}{32} = \\frac{3 \\cdot 16}{2 \\cdot 16} = \\frac{3}{2} = 1,5$. Zatem $c = 1,5a$.\n\n**Odpowiedź:** A, czyli $c = 1,5a$.",
       "tekst": "Liczby $a$ i $c$ są dodatnie. Liczba $b$ stanowi $48\\%$ liczby $a$ oraz $32\\%$ liczby $c$. Wynika stąd, że\n\nA) $c=1,5a$\nB) $c=1,6a$\nC) $c=0,8a$\nD) $c=0,16a$",
@@ -60,7 +60,7 @@
     },
     {
       "numer": 7,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "tresc": "Punkty ABCD leżą na okręgu o środku S (zobacz rysunek). ![Rysunek do zadania](/cke-matura/m16-maj/z07-1.gif) Miara kąta BDC jest równa A) 91° B) 72,5° C) 18° D) 32°",
       "rozwiazanie": "1. Kąt środkowy $ASC$ ma miarę $118^\\circ$, więc kąt wpisany $ADC$ oparty na tym samym łuku ma miarę $\\frac{118^\\circ}{2}=59^\\circ$.\n2. Kąt $ADB$ ma miarę $27^\\circ$, a półprosta $DB$ leży wewnątrz kąta $ADC$.\n3. $|\\angle BDC|=|\\angle ADC|-|\\angle ADB|=59^\\circ-27^\\circ=32^\\circ$.\n\nOdpowiedź: D.",
       "tekst": "Punkty $A$, $B$, $C$, $D$ leżą na okręgu o środku $S$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m16-maj/z07-fig1.png)\n\nMiara kąta $BDC$ jest równa\n\nA) $91^\\circ$\nB) $72{,}5^\\circ$\nC) $18^\\circ$\nD) $32^\\circ$",
@@ -78,7 +78,7 @@
     },
     {
       "numer": 9,
-      "dzial": "Funkcje",
+      "dzial": "Równania",
       "tresc": "Równanie wymierne ![Rysunek do zadania](/cke-matura/m16-maj/z09-1.png) gdzie x ≠ − 5 , A) nie ma rozwiązań rzeczywistych. B) ma dokładnie jedno rozwiązanie rzeczywiste. C) ma dokładnie dwa rozwiązania rzeczywiste. D) ma dokładnie trzy rozwiązania rzeczywiste. Informacja do zadań 10. i 11. Na rysunku przedstawiony jest fragment paraboli będącej wykresem funkcji kwadratowej ƒ. Wierzchołkiem tej paraboli jest punkt W = (1,9) . Liczby –2 i 4 to miejsca zerowe funkcji ƒ. ![Rysunek do zadania](/cke-matura/m16-maj/z09-2.png)",
       "rozwiazanie": "1. Mnożymy obie strony przez $x+5$ (przy $x\\ne-5$): $3x-1=3(x+5)$.\n2. $3x-1=3x+15$, czyli $-1=15$ - sprzeczność.\n3. Równanie nie ma rozwiązań rzeczywistych.\n\nOdpowiedź: A.",
       "tekst": "Równanie $\\frac{3x-1}{x+5}=3$, gdzie $x\\ne-5$,\n\nA) nie ma rozwiązań rzeczywistych.\nB) ma dokładnie jedno rozwiązanie rzeczywiste.\nC) ma dokładnie dwa rozwiązania rzeczywiste.\nD) ma dokładnie trzy rozwiązania rzeczywiste.",
@@ -114,7 +114,7 @@
     },
     {
       "numer": 13,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "tresc": "W okręgu o środku w punkcie S poprowadzono cięciwę AB , która utworzyła z promieniem AS kąt o mierze 31° (zobacz rysunek). Promień tego okręgu ma długość 10. Odległość punktu S od cięciwy AB jest liczbą z przedziału ![Rysunek do zadania](/cke-matura/m16-maj/z13-1.gif) A) ![Rysunek do zadania](/cke-matura/m16-maj/z13-2.png) B) ![Rysunek do zadania](/cke-matura/m16-maj/z13-3.png) C) ![Rysunek do zadania](/cke-matura/m16-maj/z13-4.png) D) ![Rysunek do zadania](/cke-matura/m16-maj/z13-5.png)",
       "rozwiazanie": "1. Niech $K$ będzie rzutem $S$ na cięciwę $AB$. Trójkąt $ASK$ jest prostokątny, a $|AS|=10$.\n2. $|SK|=10\\sin31^\\circ\\approx10\\cdot0{,}515=5{,}15$.\n3. $5{,}15\\in\\left(\\frac{9}{2},\\frac{11}{2}\\right)$.\n\nOdpowiedź: A.",
       "tekst": "W okręgu o środku $S$ poprowadzono cięciwę $AB$, która utworzyła z promieniem $AS$ kąt o mierze $31^\\circ$ (zobacz rysunek). Promień tego okręgu ma długość $10$. Odległość punktu $S$ od cięciwy $AB$ jest liczbą z przedziału\n\n![Rysunek 1](/cke-matura/m16-maj/z13-fig1.png)\n\nA) $\\left(\\frac{9}{2},\\frac{11}{2}\\right)$\nB) $\\left(\\frac{11}{2},\\frac{13}{2}\\right)$\nC) $\\left(\\frac{13}{2},\\frac{19}{2}\\right)$\nD) $\\left(\\frac{19}{2},\\frac{37}{2}\\right)$",
@@ -150,7 +150,7 @@
     },
     {
       "numer": 17,
-      "dzial": "Algebra",
+      "dzial": "Trygonometria",
       "tresc": "Kąt α jest ostry i ![Rysunek do zadania](/cke-matura/m16-maj/z17-1.png) Wtedy A) ![Rysunek do zadania](/cke-matura/m16-maj/z17-2.png) B) ![Rysunek do zadania](/cke-matura/m16-maj/z17-3.png) C) ![Rysunek do zadania](/cke-matura/m16-maj/z17-4.png) D) ![Rysunek do zadania](/cke-matura/m16-maj/z17-5.png)",
       "rozwiazanie": "1. $\\operatorname{tg}\\alpha=\\frac{2}{3}$, więc przyprostokątne mają długości $2$ i $3$, a przeciwprostokątna $\\sqrt{2^2+3^2}=\\sqrt{13}$.\n2. $\\sin\\alpha=\\frac{2}{\\sqrt{13}}=\\frac{2\\sqrt{13}}{13}$.\n\nOdpowiedź: C.",
       "tekst": "Kąt $\\alpha$ jest ostry i $\\operatorname{tg}\\alpha=\\frac{2}{3}$. Wtedy\n\nA) $\\sin\\alpha=\\frac{3\\sqrt{13}}{26}$\nB) $\\sin\\alpha=\\frac{\\sqrt{13}}{13}$\nC) $\\sin\\alpha=\\frac{2\\sqrt{13}}{13}$\nD) $\\sin\\alpha=\\frac{3\\sqrt{13}}{13}$",
@@ -177,7 +177,7 @@
     },
     {
       "numer": 20,
-      "dzial": "Równania",
+      "dzial": "Geometria",
       "tresc": "Proste opisane równaniami ![Rysunek do zadania](/cke-matura/m16-maj/z20-1.png) są prostopadłe, gdy A) m = 2 B) m = 1 ⁄ 2 C) m = 1 ⁄ 3 D) m = − 2",
       "rozwiazanie": "1. Współczynniki kierunkowe: $a_1=\\frac{2}{m-1}$, $a_2=m$.\n2. Prostopadłość: $a_1a_2=-1$, więc $\\frac{2m}{m-1}=-1$.\n3. $2m=-m+1$, czyli $3m=1$ i $m=\\frac{1}{3}$.\n\nOdpowiedź: C.",
       "tekst": "Proste opisane równaniami $y=\\frac{2}{m-1}x+m-2$ oraz $y=mx+\\frac{1}{m+1}$ są prostopadłe, gdy\n\nA) $m=2$\nB) $m=\\frac{1}{2}$\nC) $m=\\frac{1}{3}$\nD) $m=-2$",
@@ -186,7 +186,7 @@
     },
     {
       "numer": 21,
-      "dzial": "Funkcje",
+      "dzial": "Geometria",
       "tresc": "W układzie współrzędnych dane są punkty A = (a,6) oraz B = (7,b) . Środkiem odcinka AB jest punkt M = (3,4). Wynika stąd, że A) a = 5 i b = 5 B) a = − 1 i b = 2 C) a = 4 i b = 10 D) a = − 4 i b = − 2",
       "rozwiazanie": "**Krok 1.** Użyj wzoru na środek odcinka, gdzie $M = (\\frac{x_A + x_B}{2}, \\frac{y_A + y_B}{2})$. Podstaw dane: $(3,4) = (\\frac{a+7}{2}, \\frac{6+b}{2})$.\n**Krok 2.** Rozwiąż równania z tego wzoru: $3 = \\frac{a+7}{2}$ oraz $4 = \\frac{6+b}{2}$. Otrzymujemy $6 = a+7$ i $8 = 6+b$.\n**Krok 3.** Oblicz wartości $a$ i $b$: $a = 6-7 = -1$ oraz $b = 8-6 = 2$.\n**Odpowiedź:** B, czyli $a = -1$ i $b = 2$.",
       "tekst": "W układzie współrzędnych dane są punkty $A=(a,6)$ oraz $B=(7,b)$. Środkiem odcinka $AB$ jest punkt $M=(3,4)$. Wynika stąd, że\n\nA) $a=5$ i $b=5$\nB) $a=-1$ i $b=2$\nC) $a=4$ i $b=10$\nD) $a=-4$ i $b=-2$",
@@ -204,7 +204,7 @@
     },
     {
       "numer": 23,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "tresc": "Kąt rozwarcia stożka ma miarę 120°, a tworząca tego stożka ma długość 4. Objętość tego stożka jest równa A) 36π B) 18π C) 24π D) 8π",
       "rozwiazanie": "**Krok 1.** Podziel kąt rozwarcia stożka przez 2, aby otrzymać kąt między tworzącą a osią stożka ($\\alpha$). W tym przypadku $\\alpha = \\frac{120^\\circ}{2} = 60^\\circ$.\n\n**Krok 2.** Oblicz promień podstawy ($r$) i wysokość ($h$) stożka, korzystając z trygonometrii: $r = l \\cdot \\sin(\\alpha)$ i $h = l \\cdot \\cos(\\alpha)$, gdzie $l=4$. Zatem $r = 4 \\cdot \\sin(60^\\circ) = 4 \\cdot \\frac{\\sqrt{3}}{2} = 2\\sqrt{3}$ oraz $h = 4 \\cdot \\cos(60^\\circ) = 4 \\cdot \\frac{1}{2} = 2$.\n\n**Krok 3.** Oblicz objętość stożka ($V$) ze wzoru $V = \\frac{1}{3} \\pi r^2 h$. Podstawiając obliczone wartości: $V = \\frac{1}{3} \\pi (2\\sqrt{3})^2 \\cdot 2 = \\frac{1}{3} \\pi (12) \\cdot 2 = 8\\pi$.\n\n**Odpowiedź:** D, czyli $8\\pi$",
       "tekst": "Kąt rozwarcia stożka ma miarę $120^\\circ$, a tworząca tego stożka ma długość $4$. Objętość tego stożka jest równa\n\nA) $36\\pi$\nB) $18\\pi$\nC) $24\\pi$\nD) $8\\pi$",
@@ -255,7 +255,7 @@
     },
     {
       "numer": 29,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "tresc": "Dany jest trójkąt prostokątny ABC. Na przyprostokątnych AC i AB tego trójkąta obrano odpowiednio punkty D i G . Na przeciwprostokątnej BC wyznaczono punkty E i F takie, że |&#8738;DEC| = |&#8738;BGF| = 90° (zobacz rysunek). Wykaż, że trójkąt CDE jest podobny do trójkąta FBG. ![Rysunek do zadania](/cke-matura/m16-maj/z29-1.gif)",
       "rozwiazanie": "**Krok 1.** Zauważ, że trójkąty $CDE$ i $ABC$ mają wspólny kąt przy wierzchołku $C$ (kąt $\\alpha$). Dodatkowo, oba są prostokątne, więc kąty przy wierzchołkach $D$ i $B$ są równe $90^\\circ$.\n\n**Krok 2.** Zauważ, że trójkąty $BGF$ i $ABC$ mają wspólny kąt przy wierzchołku $B$ (kąt $\\beta$). Dodatkowo, oba są prostokątne, więc kąty przy wierzchołkach $G$ i $C$ są równe $90^\\circ$.\n\n**Krok 3.** Ponieważ trójkąty $CDE$ i $ABC$ mają dwa wspólne kąty ( $\\alpha$ oraz $90^\\circ$), są podobne na mocy cechy podobieństwa kąt-kąt (kk). Analogicznie, trójkąty $BGF$ i $ABC$ są podobne (kąt $\\beta$ oraz $90^\\circ$). Zatem trójkąt $CDE$ jest podobny do trójkąta $ABC$, a trójkąt $BGF$ jest podobny do trójkąta $ABC$.\n\n**Krok 4.** Skoro oba trójkąty ($CDE$ i $BGF$) są podobne do tego samego trójkąta ($ABC$), to są one podobne również do siebie nawzajem.\n\n**Odpowiedź:** Wykazano podobieństwo trójkątów CDE i FBG.",
       "tekst": "Dany jest trójkąt prostokątny $ABC$. Na przyprostokątnych $AC$ i $AB$ tego trójkąta obrano odpowiednio punkty $D$ i $G$. Na przeciwprostokątnej $BC$ wyznaczono punkty $E$ i $F$ takie, że $|\\angle DEC|=|\\angle BGF|=90^\\circ$ (zobacz rysunek). Wykaż, że trójkąt $CDE$ jest podobny do trójkąta $FBG$.\n\n![Rysunek 1](/cke-matura/m16-maj/z29-fig1.png)",
@@ -263,7 +263,7 @@
     },
     {
       "numer": 30,
-      "dzial": "Algebra",
+      "dzial": "Ciągi",
       "tresc": "Ciąg (a n ) jest określony wzorem a n = 2n 2 + 2n dla n ≥ 1 . Wykaż, że suma każdych dwóch kolejnych wyrazów tego ciągu jest kwadratem liczby naturalnej.",
       "rozwiazanie": "**Krok 1.** Zapisz wzór na sumę dwóch kolejnych wyrazów ciągu: $a_n + a_{n+1}$. Podstaw wzór ogólny ciągu $a_n = 2n^2 + 2n$.\n$a_n + a_{n+1} = (2n^2 + 2n) + (2(n+1)^2 + 2(n+1))$.\n\n**Krok 2.** Uprość wyrażenie, rozwijając $(n+1)^2$ oraz porządkując wyrazy.\n$a_n + a_{n+1} = 2n^2 + 2n + 2(n^2 + 2n + 1) + 2n + 2 = 2n^2 + 2n + 2n^2 + 4n + 2 + 2n + 2 = 4n^2 + 8n + 4$.\n\n**Krok 3.** Wykaż, że otrzymane wyrażenie jest kwadratem liczby naturalnej, grupując i wyłączając wspólny czynnik.\n$4n^2 + 8n + 4 = 4(n^2 + 2n + 1) = 4(n+1)^2 = [2(n+1)]^2$. Ponieważ $n \\ge 1$, to $n+1$ jest liczbą naturalną, a zatem $2(n+1)$ jest również liczbą naturalną.\n\n**Odpowiedź:** Suma każdych dwóch kolejnych wyrazów ciągu jest kwadratem liczby naturalnej $[2(n+1)]^2$.",
       "tekst": "Ciąg $(a_n)$ jest określony wzorem $a_n=2n^2+2n$ dla $n\\ge1$. Wykaż, że suma każdych dwóch kolejnych wyrazów tego ciągu jest kwadratem liczby naturalnej.",
@@ -271,7 +271,7 @@
     },
     {
       "numer": 31,
-      "dzial": "Algebra",
+      "dzial": "Logarytmy",
       "tresc": "Skala Richtera służy do określania siły trzęsień ziemi. Siła ta opisana jest wzorem ![Rysunek do zadania](/cke-matura/m16-maj/z31-1.png) , gdzie A oznacza amplitudę trzęsienia wyrażoną w centymetrach, A 0 =10 -4 cm jest stałą, nazywaną amplitudą wzorcową. 5 maja 2014 roku w Tajlandii miało miejsce trzęsienie ziemi o sile 6,2 w skali Richtera. Oblicz amplitudę trzęsienia ziemi w Tajlandii i rozstrzygnij, czy jest ona większa, czy – mniejsza od 100 cm.",
       "rozwiazanie": "**Krok 1.** Zapisz wzór na skalę Richtera i podstaw dane z zadania: $M = \\log_{10} \\frac{A}{A_0}$. Wiemy, że $M = 6,2$ i $A_0 = 10^{-4}$ cm. Otrzymujemy: $6,2 = \\log_{10} \\frac{A}{10^{-4}}$.\n\n**Krok 2.** Rozwiąż równanie logarytmiczne, przekształcając je do postaci wykładniczej: $\\frac{A}{10^{-4}} = 10^{6,2}$. Stąd $A = 10^{6,2} \\cdot 10^{-4}$.\n\n**Krok 3.** Oblicz wartość amplitudy $A$: $A = 10^{6,2 - 4} = 10^{2,2}$. Ponieważ $10^2 = 100$, a $10^{2,2}$ jest większe od $10^2$, to $A > 100$ cm.\n\n**Odpowiedź:** $A = 10^{2,2}$ cm, jest większa od 100 cm.",
       "tekst": "Skala Richtera służy do określania siły trzęsień ziemi. Siła ta opisana jest wzorem $R=\\log\\frac{A}{A_0}$, gdzie $A$ oznacza amplitudę trzęsienia wyrażoną w centymetrach, $A_0=10^{-4}$ cm jest stałą, nazywaną amplitudą wzorcową. 5 maja 2014 roku w Tajlandii miało miejsce trzęsienie ziemi o sile $6{,}2$ w skali Richtera. Oblicz amplitudę trzęsienia ziemi w Tajlandii i rozstrzygnij, czy jest ona większa, czy mniejsza od $100$ cm.",
@@ -287,7 +287,7 @@
     },
     {
       "numer": 33,
-      "dzial": "Trygonometria",
+      "dzial": "Geometria",
       "tresc": "Podstawą ostrosłupa prawidłowego trójkątnego ABCS jest trójkąt równoboczny ABC . Wysokość SO tego ostrosłupa jest równa wysokości jego podstawy. Objętość tego ostrosłupa jest równa 27. Oblicz pole powierzchni bocznej ostrosłupa ABCS oraz cosinus kąta, jaki tworzą wysokość ściany bocznej i płaszczyzna podstawy ostrosłupa.",
       "rozwiazanie": "**Krok 1.** Oznaczmy wysokość podstawy jako $h_p$, a wysokość ostrosłupa jako $H$. Z treści zadania wiemy, że $H = h_p$. Objętość ostrosłupa $V = \\frac{1}{3} P_p \\cdot H$, gdzie $P_p$ to pole podstawy. Mamy $V = 27$. W trójkącie równobocznym o boku $a$, $h_p = \\frac{a\\sqrt{3}}{2}$, a $P_p = \\frac{a^2\\sqrt{3}}{4}$. Podstawiając $H = h_p$ i $V = 27$, otrzymujemy $\\frac{1}{3} \\cdot \\frac{a^2\\sqrt{3}}{4} \\cdot \\frac{a\\sqrt{3}}{2} = 27$.\n**Krok 2.** Rozwiązujemy równanie z kroku 1: $\\frac{a^3 \\cdot 3}{24} = 27 \\implies \\frac{a^3}{8} = 27 \\implies a^3 = 216 \\implies a = 6$. Obliczamy wysokość podstawy: $h_p = \\frac{6\\sqrt{3}}{2} = 3\\sqrt{3}$. Zatem wysokość ostrosłupa $H = 3\\sqrt{3}$.\n**Krok 3.** Obliczamy pole powierzchni bocznej. Ściana boczna jest trójkątem równoramiennym o podstawie $a=6$. Obliczamy wysokość ściany bocznej $h_s$ z twierdzenia Pitagorasa w trójkącie prostokątnym o przyprostokątnych $H=3\\sqrt{3}$ i $\\frac{a}{2} = 3$: $h_s^2 = H^2 + (\\frac{a}{2})^2 = (3\\sqrt{3})^2 + 3^2 = 27 + 9 = 36$, więc $h_s = 6$. Pole jednej ściany bocznej $P_{sc} = \\frac{1}{2} a \\cdot h_s = \\frac{1}{2} \\cdot 6 \\cdot 6 = 18$. Pole powierzchni bocznej $P_b = 3 \\cdot P_{sc} = 3 \\cdot 18 = 54$.\n**Krok 4.** Obliczamy cosinus kąta między wysokością ściany bocznej a płaszczyzną podstawy. Jest to kąt $\\alpha$ w trójkącie prostokątnym o przyprostokątnych $H=3\\sqrt{3}$ (wysokość ostrosłupa) i promieniu okręgu wpisanego w podstawę $r_w = \\frac{1}{3} h_p = \\frac{1}{3} \\cdot 3\\sqrt{3} = \\sqrt{3}$, oraz przeciwprostokątnej $h_s=6$. $\\cos \\alpha = \\frac{r_w}{h_s} = \\frac{\\sqrt{3}}{6}$.\n\n**Odpowiedź:** Pole powierzchni bocznej jest równe 54, a cosinus kąta wynosi $\\frac{\\sqrt{3}}{6}$.",
       "tekst": "Podstawą ostrosłupa prawidłowego trójkątnego $ABCS$ jest trójkąt równoboczny $ABC$. Wysokość $SO$ tego ostrosłupa jest równa wysokości jego podstawy. Objętość tego ostrosłupa jest równa $27$. Oblicz pole powierzchni bocznej ostrosłupa $ABCS$ oraz cosinus kąta, jaki tworzą wysokość ściany bocznej i płaszczyzna podstawy ostrosłupa.",

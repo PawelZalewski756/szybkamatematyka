@@ -6,7 +6,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-maj-z01",
     "title": "Matura - maj 2015 - poziom podstawowy - zad. 1",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -36,7 +36,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-maj-z02",
     "title": "Matura - maj 2015 - poziom podstawowy - zad. 2",
-    "category": "algebra",
+    "category": "logarytmy",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -65,7 +65,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-maj-z03",
     "title": "Matura - maj 2015 - poziom podstawowy - zad. 3",
-    "category": "arytmetyka",
+    "category": "procenty",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -123,7 +123,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-maj-z05",
     "title": "Matura - maj 2015 - poziom podstawowy - zad. 5",
-    "category": "funkcje",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -397,7 +397,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-maj-z14",
     "title": "Matura - maj 2015 - poziom podstawowy - zad. 14",
-    "category": "algebra",
+    "category": "trygonometria",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -519,7 +519,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-maj-z18",
     "title": "Matura - maj 2015 - poziom podstawowy - zad. 18",
-    "category": "rownania",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -549,7 +549,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-maj-z19",
     "title": "Matura - maj 2015 - poziom podstawowy - zad. 19",
-    "category": "rownania",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -580,7 +580,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-maj-z20",
     "title": "Matura - maj 2015 - poziom podstawowy - zad. 20",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -702,7 +702,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-maj-z24",
     "title": "Matura - maj 2015 - poziom podstawowy - zad. 24",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -733,7 +733,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-maj-z25",
     "title": "Matura - maj 2015 - poziom podstawowy - zad. 25",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -792,7 +792,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-maj-z27",
     "title": "Matura - maj 2015 - poziom podstawowy - zad. 27",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -820,7 +820,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-maj-z28",
     "title": "Matura - maj 2015 - poziom podstawowy - zad. 28",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -874,7 +874,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-maj-z30",
     "title": "Matura - maj 2015 - poziom podstawowy - zad. 30",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -900,7 +900,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-maj-z31",
     "title": "Matura - maj 2015 - poziom podstawowy - zad. 31",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -928,7 +928,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-maj-z32",
     "title": "Matura - maj 2015 - poziom podstawowy - zad. 32",
-    "category": "trygonometria",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -957,7 +957,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-maj-z33",
     "title": "Matura - maj 2015 - poziom podstawowy - zad. 33",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -986,7 +986,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-maj-z34",
     "title": "Matura - maj 2015 - poziom podstawowy - zad. 34",
-    "category": "arytmetyka",
+    "category": "ciagi",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -1014,7 +1014,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-probna-z01",
     "title": "Matura - próbna 2015 - poziom podstawowy - zad. 1",
-    "category": "arytmetyka",
+    "category": "procenty",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -1109,7 +1109,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-probna-z04",
     "title": "Matura - próbna 2015 - poziom podstawowy - zad. 4",
-    "category": "algebra",
+    "category": "procenty",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -1205,7 +1205,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-probna-z07",
     "title": "Matura - próbna 2015 - poziom podstawowy - zad. 7",
-    "category": "algebra",
+    "category": "potegi",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -1237,7 +1237,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-probna-z08",
     "title": "Matura - próbna 2015 - poziom podstawowy - zad. 8",
-    "category": "rownania",
+    "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -1333,7 +1333,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-probna-z11",
     "title": "Matura - próbna 2015 - poziom podstawowy - zad. 11",
-    "category": "ciagi",
+    "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -1621,7 +1621,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-probna-z20",
     "title": "Matura - próbna 2015 - poziom podstawowy - zad. 20",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -1717,7 +1717,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-probna-z23",
     "title": "Matura - próbna 2015 - poziom podstawowy - zad. 23",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -1749,7 +1749,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-probna-z24",
     "title": "Matura - próbna 2015 - poziom podstawowy - zad. 24",
-    "category": "algebra",
+    "category": "logarytmy",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -1840,7 +1840,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-probna-z27",
     "title": "Matura - próbna 2015 - poziom podstawowy - zad. 27",
-    "category": "algebra",
+    "category": "funkcje",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -1899,7 +1899,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-probna-z29",
     "title": "Matura - próbna 2015 - poziom podstawowy - zad. 29",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -1929,7 +1929,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-probna-z30",
     "title": "Matura - próbna 2015 - poziom podstawowy - zad. 30",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -2051,7 +2051,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-przykladowa-z01",
     "title": "Matura - przykładowa 2015 - poziom podstawowy - zad. 1",
-    "category": "algebra",
+    "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -2082,7 +2082,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-przykladowa-z02",
     "title": "Matura - przykładowa 2015 - poziom podstawowy - zad. 2",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -2113,7 +2113,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-przykladowa-z03",
     "title": "Matura - przykładowa 2015 - poziom podstawowy - zad. 3",
-    "category": "algebra",
+    "category": "pierwiastki",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -2144,7 +2144,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-przykladowa-z04",
     "title": "Matura - przykładowa 2015 - poziom podstawowy - zad. 4",
-    "category": "algebra",
+    "category": "potegi",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -2237,7 +2237,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-przykladowa-z07",
     "title": "Matura - przykładowa 2015 - poziom podstawowy - zad. 7",
-    "category": "algebra",
+    "category": "pierwiastki",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -2269,7 +2269,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-przykladowa-z08",
     "title": "Matura - przykładowa 2015 - poziom podstawowy - zad. 8",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -2301,7 +2301,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-przykladowa-z09",
     "title": "Matura - przykładowa 2015 - poziom podstawowy - zad. 9",
-    "category": "arytmetyka",
+    "category": "procenty",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -2332,7 +2332,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-przykladowa-z10",
     "title": "Matura - przykładowa 2015 - poziom podstawowy - zad. 10",
-    "category": "algebra",
+    "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -2455,7 +2455,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-przykladowa-z14",
     "title": "Matura - przykładowa 2015 - poziom podstawowy - zad. 14",
-    "category": "algebra",
+    "category": "trygonometria",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -2580,7 +2580,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-przykladowa-z18",
     "title": "Matura - przykładowa 2015 - poziom podstawowy - zad. 18",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -2642,7 +2642,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-przykladowa-z20",
     "title": "Matura - przykładowa 2015 - poziom podstawowy - zad. 20",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -2735,7 +2735,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-przykladowa-z23",
     "title": "Matura - przykładowa 2015 - poziom podstawowy - zad. 23",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -2766,7 +2766,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-przykladowa-z24",
     "title": "Matura - przykładowa 2015 - poziom podstawowy - zad. 24",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -2825,7 +2825,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-przykladowa-z26",
     "title": "Matura - przykładowa 2015 - poziom podstawowy - zad. 26",
-    "category": "geometria",
+    "category": "ciagi",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -2853,7 +2853,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-przykladowa-z27",
     "title": "Matura - przykładowa 2015 - poziom podstawowy - zad. 27",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -2882,7 +2882,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-przykladowa-z28",
     "title": "Matura - przykładowa 2015 - poziom podstawowy - zad. 28",
-    "category": "procenty",
+    "category": "potegi",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -2939,7 +2939,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-przykladowa-z30",
     "title": "Matura - przykładowa 2015 - poziom podstawowy - zad. 30",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -2968,7 +2968,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m15-przykladowa-z31",
     "title": "Matura - przykładowa 2015 - poziom podstawowy - zad. 31",
-    "category": "ciagi",
+    "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -3088,7 +3088,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m16-maj-z02",
     "title": "Matura - maj 2016 - poziom podstawowy - zad. 2",
-    "category": "algebra",
+    "category": "logarytmy",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -3117,7 +3117,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m16-maj-z03",
     "title": "Matura - maj 2016 - poziom podstawowy - zad. 3",
-    "category": "algebra",
+    "category": "procenty",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -3237,7 +3237,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m16-maj-z07",
     "title": "Matura - maj 2016 - poziom podstawowy - zad. 7",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -3297,7 +3297,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m16-maj-z09",
     "title": "Matura - maj 2016 - poziom podstawowy - zad. 9",
-    "category": "funkcje",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -3413,7 +3413,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m16-maj-z13",
     "title": "Matura - maj 2016 - poziom podstawowy - zad. 13",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -3532,7 +3532,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m16-maj-z17",
     "title": "Matura - maj 2016 - poziom podstawowy - zad. 17",
-    "category": "algebra",
+    "category": "trygonometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -3624,7 +3624,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m16-maj-z20",
     "title": "Matura - maj 2016 - poziom podstawowy - zad. 20",
-    "category": "rownania",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -3653,7 +3653,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m16-maj-z21",
     "title": "Matura - maj 2016 - poziom podstawowy - zad. 21",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -3684,7 +3684,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m16-maj-z22",
     "title": "Matura - maj 2016 - poziom podstawowy - zad. 22",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -3713,7 +3713,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m16-maj-z23",
     "title": "Matura - maj 2016 - poziom podstawowy - zad. 23",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -3773,7 +3773,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m16-maj-z25",
     "title": "Matura - maj 2016 - poziom podstawowy - zad. 25",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -3804,7 +3804,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m16-maj-z26",
     "title": "Matura - maj 2016 - poziom podstawowy - zad. 26",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -3886,7 +3886,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m16-maj-z29",
     "title": "Matura - maj 2016 - poziom podstawowy - zad. 29",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -3915,7 +3915,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m16-maj-z30",
     "title": "Matura - maj 2016 - poziom podstawowy - zad. 30",
-    "category": "algebra",
+    "category": "ciagi",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -3943,7 +3943,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m16-maj-z31",
     "title": "Matura - maj 2016 - poziom podstawowy - zad. 31",
-    "category": "algebra",
+    "category": "logarytmy",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -3999,7 +3999,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m16-maj-z33",
     "title": "Matura - maj 2016 - poziom podstawowy - zad. 33",
-    "category": "trygonometria",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -4028,7 +4028,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m16-maj-z34",
     "title": "Matura - maj 2016 - poziom podstawowy - zad. 34",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -4054,7 +4054,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m17-maj-z01",
     "title": "Matura - maj 2017 - poziom podstawowy - zad. 1",
-    "category": "algebra",
+    "category": "potegi",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -4083,7 +4083,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m17-maj-z02",
     "title": "Matura - maj 2017 - poziom podstawowy - zad. 2",
-    "category": "algebra",
+    "category": "pierwiastki",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -4112,7 +4112,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m17-maj-z03",
     "title": "Matura - maj 2017 - poziom podstawowy - zad. 3",
-    "category": "potegi",
+    "category": "logarytmy",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -4141,7 +4141,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m17-maj-z04",
     "title": "Matura - maj 2017 - poziom podstawowy - zad. 4",
-    "category": "algebra",
+    "category": "procenty",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -4199,7 +4199,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m17-maj-z06",
     "title": "Matura - maj 2017 - poziom podstawowy - zad. 6",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -4228,7 +4228,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m17-maj-z07",
     "title": "Matura - maj 2017 - poziom podstawowy - zad. 7",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -4460,7 +4460,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m17-maj-z15",
     "title": "Matura - maj 2017 - poziom podstawowy - zad. 15",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -4489,7 +4489,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m17-maj-z16",
     "title": "Matura - maj 2017 - poziom podstawowy - zad. 16",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -4576,7 +4576,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m17-maj-z19",
     "title": "Matura - maj 2017 - poziom podstawowy - zad. 19",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -4692,7 +4692,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m17-maj-z23",
     "title": "Matura - maj 2017 - poziom podstawowy - zad. 23",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -4721,7 +4721,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m17-maj-z24",
     "title": "Matura - maj 2017 - poziom podstawowy - zad. 24",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -4750,7 +4750,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m17-maj-z25",
     "title": "Matura - maj 2017 - poziom podstawowy - zad. 25",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -4805,7 +4805,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m17-maj-z27",
     "title": "Matura - maj 2017 - poziom podstawowy - zad. 27",
-    "category": "algebra",
+    "category": "potegi",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -4831,7 +4831,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m17-maj-z28",
     "title": "Matura - maj 2017 - poziom podstawowy - zad. 28",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -4935,7 +4935,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m17-maj-z32",
     "title": "Matura - maj 2017 - poziom podstawowy - zad. 32",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -4961,7 +4961,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m17-maj-z33",
     "title": "Matura - maj 2017 - poziom podstawowy - zad. 33",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -5013,7 +5013,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m18-maj-z01",
     "title": "Matura - maj 2018 - poziom podstawowy - zad. 1",
-    "category": "potegi",
+    "category": "logarytmy",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -5042,7 +5042,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m18-maj-z02",
     "title": "Matura - maj 2018 - poziom podstawowy - zad. 2",
-    "category": "algebra",
+    "category": "pierwiastki",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -5071,7 +5071,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m18-maj-z03",
     "title": "Matura - maj 2018 - poziom podstawowy - zad. 3",
-    "category": "algebra",
+    "category": "potegi",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -5100,7 +5100,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m18-maj-z04",
     "title": "Matura - maj 2018 - poziom podstawowy - zad. 4",
-    "category": "algebra",
+    "category": "procenty",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -5129,7 +5129,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m18-maj-z05",
     "title": "Matura - maj 2018 - poziom podstawowy - zad. 5",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -5393,7 +5393,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m18-maj-z14",
     "title": "Matura - maj 2018 - poziom podstawowy - zad. 14",
-    "category": "geometria",
+    "category": "trygonometria",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -5484,7 +5484,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m18-maj-z17",
     "title": "Matura - maj 2018 - poziom podstawowy - zad. 17",
-    "category": "trygonometria",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -5545,7 +5545,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m18-maj-z19",
     "title": "Matura - maj 2018 - poziom podstawowy - zad. 19",
-    "category": "rownania",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -5636,7 +5636,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m18-maj-z22",
     "title": "Matura - maj 2018 - poziom podstawowy - zad. 22",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -5667,7 +5667,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m18-maj-z23",
     "title": "Matura - maj 2018 - poziom podstawowy - zad. 23",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -5698,7 +5698,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m18-maj-z24",
     "title": "Matura - maj 2018 - poziom podstawowy - zad. 24",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -5727,7 +5727,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m18-maj-z25",
     "title": "Matura - maj 2018 - poziom podstawowy - zad. 25",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -5837,7 +5837,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m18-maj-z29",
     "title": "Matura - maj 2018 - poziom podstawowy - zad. 29",
-    "category": "procenty",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -5918,7 +5918,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m18-maj-z32",
     "title": "Matura - maj 2018 - poziom podstawowy - zad. 32",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -5944,7 +5944,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m18-maj-z33",
     "title": "Matura - maj 2018 - poziom podstawowy - zad. 33",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -5999,7 +5999,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m19-maj-z01",
     "title": "Matura - maj 2019 - poziom podstawowy - zad. 1",
-    "category": "potegi",
+    "category": "logarytmy",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -6028,7 +6028,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m19-maj-z02",
     "title": "Matura - maj 2019 - poziom podstawowy - zad. 2",
-    "category": "algebra",
+    "category": "potegi",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -6057,7 +6057,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m19-maj-z03",
     "title": "Matura - maj 2019 - poziom podstawowy - zad. 3",
-    "category": "arytmetyka",
+    "category": "procenty",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -6086,7 +6086,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m19-maj-z04",
     "title": "Matura - maj 2019 - poziom podstawowy - zad. 4",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -6115,7 +6115,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m19-maj-z05",
     "title": "Matura - maj 2019 - poziom podstawowy - zad. 5",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -6389,7 +6389,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m19-maj-z14",
     "title": "Matura - maj 2019 - poziom podstawowy - zad. 14",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -6481,7 +6481,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m19-maj-z17",
     "title": "Matura - maj 2019 - poziom podstawowy - zad. 17",
-    "category": "rownania",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -6510,7 +6510,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m19-maj-z18",
     "title": "Matura - maj 2019 - poziom podstawowy - zad. 18",
-    "category": "rownania",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -6570,7 +6570,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m19-maj-z20",
     "title": "Matura - maj 2019 - poziom podstawowy - zad. 20",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -6599,7 +6599,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m19-maj-z21",
     "title": "Matura - maj 2019 - poziom podstawowy - zad. 21",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -6659,7 +6659,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m19-maj-z23",
     "title": "Matura - maj 2019 - poziom podstawowy - zad. 23",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -6688,7 +6688,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m19-maj-z24",
     "title": "Matura - maj 2019 - poziom podstawowy - zad. 24",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -6717,7 +6717,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m19-maj-z25",
     "title": "Matura - maj 2019 - poziom podstawowy - zad. 25",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -6798,7 +6798,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m19-maj-z28",
     "title": "Matura - maj 2019 - poziom podstawowy - zad. 28",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -6824,7 +6824,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m19-maj-z29",
     "title": "Matura - maj 2019 - poziom podstawowy - zad. 29",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -6856,7 +6856,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m19-maj-z30",
     "title": "Matura - maj 2019 - poziom podstawowy - zad. 30",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -6882,7 +6882,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m19-maj-z31",
     "title": "Matura - maj 2019 - poziom podstawowy - zad. 31",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -6909,7 +6909,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m19-maj-z32",
     "title": "Matura - maj 2019 - poziom podstawowy - zad. 32",
-    "category": "arytmetyka",
+    "category": "ciagi",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -6935,7 +6935,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m19-maj-z33",
     "title": "Matura - maj 2019 - poziom podstawowy - zad. 33",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -6961,7 +6961,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m19-maj-z34",
     "title": "Matura - maj 2019 - poziom podstawowy - zad. 34",
-    "category": "trygonometria",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -7019,7 +7019,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-czerwiec-z02",
     "title": "Matura - czerwiec 2020 - poziom podstawowy - zad. 2",
-    "category": "algebra",
+    "category": "potegi",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -7048,7 +7048,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-czerwiec-z03",
     "title": "Matura - czerwiec 2020 - poziom podstawowy - zad. 3",
-    "category": "potegi",
+    "category": "logarytmy",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -7077,7 +7077,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-czerwiec-z04",
     "title": "Matura - czerwiec 2020 - poziom podstawowy - zad. 4",
-    "category": "algebra",
+    "category": "procenty",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -7106,7 +7106,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-czerwiec-z05",
     "title": "Matura - czerwiec 2020 - poziom podstawowy - zad. 5",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -7135,7 +7135,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-czerwiec-z06",
     "title": "Matura - czerwiec 2020 - poziom podstawowy - zad. 6",
-    "category": "funkcje",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -7338,7 +7338,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-czerwiec-z13",
     "title": "Matura - czerwiec 2020 - poziom podstawowy - zad. 13",
-    "category": "rownania",
+    "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -7456,7 +7456,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-czerwiec-z17",
     "title": "Matura - czerwiec 2020 - poziom podstawowy - zad. 17",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -7485,7 +7485,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-czerwiec-z18",
     "title": "Matura - czerwiec 2020 - poziom podstawowy - zad. 18",
-    "category": "rownania",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -7543,7 +7543,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-czerwiec-z20",
     "title": "Matura - czerwiec 2020 - poziom podstawowy - zad. 20",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -7572,7 +7572,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-czerwiec-z21",
     "title": "Matura - czerwiec 2020 - poziom podstawowy - zad. 21",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -7630,7 +7630,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-czerwiec-z23",
     "title": "Matura - czerwiec 2020 - poziom podstawowy - zad. 23",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -7688,7 +7688,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-czerwiec-z25",
     "title": "Matura - czerwiec 2020 - poziom podstawowy - zad. 25",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -7769,7 +7769,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-czerwiec-z28",
     "title": "Matura - czerwiec 2020 - poziom podstawowy - zad. 28",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -7795,7 +7795,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-czerwiec-z29",
     "title": "Matura - czerwiec 2020 - poziom podstawowy - zad. 29",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -7821,7 +7821,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-czerwiec-z30",
     "title": "Matura - czerwiec 2020 - poziom podstawowy - zad. 30",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -7847,7 +7847,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-czerwiec-z31",
     "title": "Matura - czerwiec 2020 - poziom podstawowy - zad. 31",
-    "category": "algebra",
+    "category": "trygonometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -7873,7 +7873,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-czerwiec-z32",
     "title": "Matura - czerwiec 2020 - poziom podstawowy - zad. 32",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -7951,7 +7951,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-probna-z01",
     "title": "Matura - próbna 2020 - poziom podstawowy - zad. 1",
-    "category": "algebra",
+    "category": "potegi",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -7980,7 +7980,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-probna-z02",
     "title": "Matura - próbna 2020 - poziom podstawowy - zad. 2",
-    "category": "algebra",
+    "category": "potegi",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -8009,7 +8009,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-probna-z03",
     "title": "Matura - próbna 2020 - poziom podstawowy - zad. 3",
-    "category": "potegi",
+    "category": "logarytmy",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -8038,7 +8038,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-probna-z04",
     "title": "Matura - próbna 2020 - poziom podstawowy - zad. 4",
-    "category": "geometria",
+    "category": "procenty",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -8067,7 +8067,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-probna-z05",
     "title": "Matura - próbna 2020 - poziom podstawowy - zad. 5",
-    "category": "algebra",
+    "category": "pierwiastki",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -8096,7 +8096,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-probna-z06",
     "title": "Matura - próbna 2020 - poziom podstawowy - zad. 6",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -8125,7 +8125,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-probna-z07",
     "title": "Matura - próbna 2020 - poziom podstawowy - zad. 7",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -8183,7 +8183,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-probna-z09",
     "title": "Matura - próbna 2020 - poziom podstawowy - zad. 9",
-    "category": "algebra",
+    "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -8328,7 +8328,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-probna-z14",
     "title": "Matura - próbna 2020 - poziom podstawowy - zad. 14",
-    "category": "trygonometria",
+    "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -8357,7 +8357,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-probna-z15",
     "title": "Matura - próbna 2020 - poziom podstawowy - zad. 15",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -8502,7 +8502,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-probna-z20",
     "title": "Matura - próbna 2020 - poziom podstawowy - zad. 20",
-    "category": "rownania",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -8531,7 +8531,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-probna-z21",
     "title": "Matura - próbna 2020 - poziom podstawowy - zad. 21",
-    "category": "rownania",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -8560,7 +8560,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-probna-z22",
     "title": "Matura - próbna 2020 - poziom podstawowy - zad. 22",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -8589,7 +8589,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-probna-z23",
     "title": "Matura - próbna 2020 - poziom podstawowy - zad. 23",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -8618,7 +8618,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-probna-z24",
     "title": "Matura - próbna 2020 - poziom podstawowy - zad. 24",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -8647,7 +8647,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-probna-z25",
     "title": "Matura - próbna 2020 - poziom podstawowy - zad. 25",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -8728,7 +8728,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-probna-z28",
     "title": "Matura - próbna 2020 - poziom podstawowy - zad. 28",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -8754,7 +8754,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-probna-z29",
     "title": "Matura - próbna 2020 - poziom podstawowy - zad. 29",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -8780,7 +8780,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-probna-z30",
     "title": "Matura - próbna 2020 - poziom podstawowy - zad. 30",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -8858,7 +8858,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m20-probna-z33",
     "title": "Matura - próbna 2020 - poziom podstawowy - zad. 33",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -8910,7 +8910,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-maj-z01",
     "title": "Matura - maj 2021 - poziom podstawowy - zad. 1",
-    "category": "algebra",
+    "category": "potegi",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -8939,7 +8939,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-maj-z02",
     "title": "Matura - maj 2021 - poziom podstawowy - zad. 2",
-    "category": "algebra",
+    "category": "procenty",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -8968,7 +8968,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-maj-z03",
     "title": "Matura - maj 2021 - poziom podstawowy - zad. 3",
-    "category": "algebra",
+    "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -8997,7 +8997,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-maj-z04",
     "title": "Matura - maj 2021 - poziom podstawowy - zad. 4",
-    "category": "potegi",
+    "category": "logarytmy",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -9026,7 +9026,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-maj-z05",
     "title": "Matura - maj 2021 - poziom podstawowy - zad. 5",
-    "category": "algebra",
+    "category": "ulamki",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -9055,7 +9055,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-maj-z06",
     "title": "Matura - maj 2021 - poziom podstawowy - zad. 6",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -9113,7 +9113,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-maj-z08",
     "title": "Matura - maj 2021 - poziom podstawowy - zad. 8",
-    "category": "ciagi",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -9142,7 +9142,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-maj-z09",
     "title": "Matura - maj 2021 - poziom podstawowy - zad. 9",
-    "category": "rownania",
+    "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -9374,7 +9374,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-maj-z17",
     "title": "Matura - maj 2021 - poziom podstawowy - zad. 17",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -9490,7 +9490,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-maj-z21",
     "title": "Matura - maj 2021 - poziom podstawowy - zad. 21",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -9548,7 +9548,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-maj-z23",
     "title": "Matura - maj 2021 - poziom podstawowy - zad. 23",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -9635,7 +9635,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-maj-z26",
     "title": "Matura - maj 2021 - poziom podstawowy - zad. 26",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -9664,7 +9664,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-maj-z27",
     "title": "Matura - maj 2021 - poziom podstawowy - zad. 27",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -9693,7 +9693,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-maj-z28",
     "title": "Matura - maj 2021 - poziom podstawowy - zad. 28",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -9748,7 +9748,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-maj-z30",
     "title": "Matura - maj 2021 - poziom podstawowy - zad. 30",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -9852,7 +9852,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-maj-z34",
     "title": "Matura - maj 2021 - poziom podstawowy - zad. 34",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -9878,7 +9878,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-maj-z35",
     "title": "Matura - maj 2021 - poziom podstawowy - zad. 35",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -9904,7 +9904,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-probna-z01",
     "title": "Matura - próbna 2021 - poziom podstawowy - zad. 1",
-    "category": "algebra",
+    "category": "pierwiastki",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -9933,7 +9933,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-probna-z02",
     "title": "Matura - próbna 2021 - poziom podstawowy - zad. 2",
-    "category": "potegi",
+    "category": "logarytmy",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -9962,7 +9962,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-probna-z03",
     "title": "Matura - próbna 2021 - poziom podstawowy - zad. 3",
-    "category": "algebra",
+    "category": "procenty",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -9991,7 +9991,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-probna-z04",
     "title": "Matura - próbna 2021 - poziom podstawowy - zad. 4",
-    "category": "algebra",
+    "category": "potegi",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -10020,7 +10020,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-probna-z05",
     "title": "Matura - próbna 2021 - poziom podstawowy - zad. 5",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -10078,7 +10078,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-probna-z07",
     "title": "Matura - próbna 2021 - poziom podstawowy - zad. 7",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -10397,7 +10397,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-probna-z18",
     "title": "Matura - próbna 2021 - poziom podstawowy - zad. 18",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -10455,7 +10455,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-probna-z20",
     "title": "Matura - próbna 2021 - poziom podstawowy - zad. 20",
-    "category": "algebra",
+    "category": "trygonometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -10484,7 +10484,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-probna-z21",
     "title": "Matura - próbna 2021 - poziom podstawowy - zad. 21",
-    "category": "rownania",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -10513,7 +10513,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-probna-z22",
     "title": "Matura - próbna 2021 - poziom podstawowy - zad. 22",
-    "category": "rownania",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -10542,7 +10542,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-probna-z23",
     "title": "Matura - próbna 2021 - poziom podstawowy - zad. 23",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -10571,7 +10571,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-probna-z24",
     "title": "Matura - próbna 2021 - poziom podstawowy - zad. 24",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -10629,7 +10629,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-probna-z26",
     "title": "Matura - próbna 2021 - poziom podstawowy - zad. 26",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -10663,7 +10663,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-probna-z27",
     "title": "Matura - próbna 2021 - poziom podstawowy - zad. 27",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -10692,7 +10692,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-probna-z28",
     "title": "Matura - próbna 2021 - poziom podstawowy - zad. 28",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -10773,7 +10773,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-probna-z31",
     "title": "Matura - próbna 2021 - poziom podstawowy - zad. 31",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -10851,7 +10851,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m21-probna-z34",
     "title": "Matura - próbna 2021 - poziom podstawowy - zad. 34",
-    "category": "algebra",
+    "category": "funkcje",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -10903,7 +10903,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m22-maj-z01",
     "title": "Matura - maj 2022 - poziom podstawowy - zad. 1",
-    "category": "algebra",
+    "category": "pierwiastki",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -10961,7 +10961,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m22-maj-z03",
     "title": "Matura - maj 2022 - poziom podstawowy - zad. 3",
-    "category": "potegi",
+    "category": "logarytmy",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -10990,7 +10990,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m22-maj-z04",
     "title": "Matura - maj 2022 - poziom podstawowy - zad. 4",
-    "category": "geometria",
+    "category": "procenty",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -11019,7 +11019,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m22-maj-z05",
     "title": "Matura - maj 2022 - poziom podstawowy - zad. 5",
-    "category": "algebra",
+    "category": "potegi",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -11048,7 +11048,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m22-maj-z06",
     "title": "Matura - maj 2022 - poziom podstawowy - zad. 6",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -11081,7 +11081,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m22-maj-z07",
     "title": "Matura - maj 2022 - poziom podstawowy - zad. 7",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -11371,7 +11371,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m22-maj-z17",
     "title": "Matura - maj 2022 - poziom podstawowy - zad. 17",
-    "category": "trygonometria",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -11487,7 +11487,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m22-maj-z21",
     "title": "Matura - maj 2022 - poziom podstawowy - zad. 21",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -11516,7 +11516,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m22-maj-z22",
     "title": "Matura - maj 2022 - poziom podstawowy - zad. 22",
-    "category": "rownania",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -11545,7 +11545,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m22-maj-z23",
     "title": "Matura - maj 2022 - poziom podstawowy - zad. 23",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -11574,7 +11574,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m22-maj-z24",
     "title": "Matura - maj 2022 - poziom podstawowy - zad. 24",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -11661,7 +11661,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m22-maj-z27",
     "title": "Matura - maj 2022 - poziom podstawowy - zad. 27",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -11690,7 +11690,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m22-maj-z28",
     "title": "Matura - maj 2022 - poziom podstawowy - zad. 28",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -11771,7 +11771,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m22-maj-z31",
     "title": "Matura - maj 2022 - poziom podstawowy - zad. 31",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -11849,7 +11849,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m22-maj-z34",
     "title": "Matura - maj 2022 - poziom podstawowy - zad. 34",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -11901,7 +11901,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-maj-z01",
     "title": "Matura - maj 2023 - poziom podstawowy - zad. 1",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -11930,7 +11930,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-maj-z02",
     "title": "Matura - maj 2023 - poziom podstawowy - zad. 2",
-    "category": "arytmetyka",
+    "category": "pierwiastki",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -11985,7 +11985,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-maj-z04",
     "title": "Matura - maj 2023 - poziom podstawowy - zad. 4",
-    "category": "potegi",
+    "category": "logarytmy",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -12043,7 +12043,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-maj-z06",
     "title": "Matura - maj 2023 - poziom podstawowy - zad. 6",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -12156,7 +12156,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-maj-z10",
     "title": "Matura - maj 2023 - poziom podstawowy - zad. 10",
-    "category": "ciagi",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -12185,7 +12185,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-maj-z11",
     "title": "Matura - maj 2023 - poziom podstawowy - zad. 11",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -12353,7 +12353,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-maj-z17",
     "title": "Matura - maj 2023 - poziom podstawowy - zad. 17",
-    "category": "algebra",
+    "category": "ciagi",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -12379,7 +12379,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-maj-z18",
     "title": "Matura - maj 2023 - poziom podstawowy - zad. 18",
-    "category": "funkcje",
+    "category": "trygonometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -12437,7 +12437,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-maj-z20",
     "title": "Matura - maj 2023 - poziom podstawowy - zad. 20",
-    "category": "trygonometria",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -12466,7 +12466,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-maj-z21",
     "title": "Matura - maj 2023 - poziom podstawowy - zad. 21",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -12521,7 +12521,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-maj-z23",
     "title": "Matura - maj 2023 - poziom podstawowy - zad. 23",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -12547,7 +12547,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-maj-z24",
     "title": "Matura - maj 2023 - poziom podstawowy - zad. 24",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -12576,7 +12576,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-maj-z25",
     "title": "Matura - maj 2023 - poziom podstawowy - zad. 25",
-    "category": "trygonometria",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -12660,7 +12660,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-maj-z28",
     "title": "Matura - maj 2023 - poziom podstawowy - zad. 28",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -12689,7 +12689,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-maj-z29",
     "title": "Matura - maj 2023 - poziom podstawowy - zad. 29",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -12715,7 +12715,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-maj-z30",
     "title": "Matura - maj 2023 - poziom podstawowy - zad. 30",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -12767,7 +12767,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-ix-z01",
     "title": "Matura - próbna wrzesień 2023 - poziom podstawowy - zad. 1",
-    "category": "algebra",
+    "category": "potegi",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -12798,7 +12798,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-ix-z02",
     "title": "Matura - próbna wrzesień 2023 - poziom podstawowy - zad. 2",
-    "category": "algebra",
+    "category": "logarytmy",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -12829,7 +12829,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-ix-z03",
     "title": "Matura - próbna wrzesień 2023 - poziom podstawowy - zad. 3",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -12984,7 +12984,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-ix-z08",
     "title": "Matura - próbna wrzesień 2023 - poziom podstawowy - zad. 8",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -13016,7 +13016,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-ix-z09",
     "title": "Matura - próbna wrzesień 2023 - poziom podstawowy - zad. 9",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -13080,7 +13080,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-ix-z11",
     "title": "Matura - próbna wrzesień 2023 - poziom podstawowy - zad. 11",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -13205,7 +13205,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-ix-z15",
     "title": "Matura - próbna wrzesień 2023 - poziom podstawowy - zad. 15",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -13268,7 +13268,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-ix-z17",
     "title": "Matura - próbna wrzesień 2023 - poziom podstawowy - zad. 17",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -13332,7 +13332,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-ix-z19",
     "title": "Matura - próbna wrzesień 2023 - poziom podstawowy - zad. 19",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -13364,7 +13364,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-ix-z20",
     "title": "Matura - próbna wrzesień 2023 - poziom podstawowy - zad. 20",
-    "category": "trygonometria",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -13428,7 +13428,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-ix-z22",
     "title": "Matura - próbna wrzesień 2023 - poziom podstawowy - zad. 22",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -13460,7 +13460,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-ix-z23",
     "title": "Matura - próbna wrzesień 2023 - poziom podstawowy - zad. 23",
-    "category": "ciagi",
+    "category": "funkcje",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -13491,7 +13491,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-ix-z24",
     "title": "Matura - próbna wrzesień 2023 - poziom podstawowy - zad. 24",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -13583,7 +13583,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-xii-z01",
     "title": "Matura - próbna grudzień 2023 - poziom podstawowy - zad. 1",
-    "category": "algebra",
+    "category": "potegi",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -13615,7 +13615,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-xii-z02",
     "title": "Matura - próbna grudzień 2023 - poziom podstawowy - zad. 2",
-    "category": "arytmetyka",
+    "category": "procenty",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -13647,7 +13647,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-xii-z03",
     "title": "Matura - próbna grudzień 2023 - poziom podstawowy - zad. 3",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -13712,7 +13712,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-xii-z05",
     "title": "Matura - próbna grudzień 2023 - poziom podstawowy - zad. 5",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -13904,7 +13904,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-xii-z11",
     "title": "Matura - próbna grudzień 2023 - poziom podstawowy - zad. 11",
-    "category": "rownania",
+    "category": "algebra",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -14191,7 +14191,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-xii-z20",
     "title": "Matura - próbna grudzień 2023 - poziom podstawowy - zad. 20",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -14414,7 +14414,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-xii-z27",
     "title": "Matura - próbna grudzień 2023 - poziom podstawowy - zad. 27",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -14447,7 +14447,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-xii-z28",
     "title": "Matura - próbna grudzień 2023 - poziom podstawowy - zad. 28",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -14479,7 +14479,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-xii-z29",
     "title": "Matura - próbna grudzień 2023 - poziom podstawowy - zad. 29",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -14513,7 +14513,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-xii-z30",
     "title": "Matura - próbna grudzień 2023 - poziom podstawowy - zad. 30",
-    "category": "trygonometria",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -14546,7 +14546,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-xii-z31",
     "title": "Matura - próbna grudzień 2023 - poziom podstawowy - zad. 31",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -14578,7 +14578,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-xii-z32",
     "title": "Matura - próbna grudzień 2023 - poziom podstawowy - zad. 32",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -14610,7 +14610,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-probna-xii-z33",
     "title": "Matura - próbna grudzień 2023 - poziom podstawowy - zad. 33",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -14639,7 +14639,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-przykladowa-z01",
     "title": "Matura - przykładowa 2023 - poziom podstawowy - zad. 1",
-    "category": "algebra",
+    "category": "potegi",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -14669,7 +14669,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-przykladowa-z02",
     "title": "Matura - przykładowa 2023 - poziom podstawowy - zad. 2",
-    "category": "potegi",
+    "category": "logarytmy",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -14699,7 +14699,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-przykladowa-z03",
     "title": "Matura - przykładowa 2023 - poziom podstawowy - zad. 3",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -14759,7 +14759,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-przykladowa-z05",
     "title": "Matura - przykładowa 2023 - poziom podstawowy - zad. 5",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -14786,7 +14786,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-przykladowa-z06",
     "title": "Matura - przykładowa 2023 - poziom podstawowy - zad. 6",
-    "category": "rownania",
+    "category": "algebra",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -15017,7 +15017,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-przykladowa-z14",
     "title": "Matura - przykładowa 2023 - poziom podstawowy - zad. 14",
-    "category": "algebra",
+    "category": "procenty",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -15101,7 +15101,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-przykladowa-z17",
     "title": "Matura - przykładowa 2023 - poziom podstawowy - zad. 17",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -15158,7 +15158,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-przykladowa-z19",
     "title": "Matura - przykładowa 2023 - poziom podstawowy - zad. 19",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -15185,7 +15185,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-przykladowa-z20",
     "title": "Matura - przykładowa 2023 - poziom podstawowy - zad. 20",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -15215,7 +15215,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-przykladowa-z21",
     "title": "Matura - przykładowa 2023 - poziom podstawowy - zad. 21",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -15303,7 +15303,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-przykladowa-z24",
     "title": "Matura - przykładowa 2023 - poziom podstawowy - zad. 24",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -15423,7 +15423,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-przykladowa-z28",
     "title": "Matura - przykładowa 2023 - poziom podstawowy - zad. 28",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -15477,7 +15477,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m23-przykladowa-z30",
     "title": "Matura - przykładowa 2023 - poziom podstawowy - zad. 30",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -15504,7 +15504,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m24-maj-z01",
     "title": "Matura - maj 2024 - poziom podstawowy - zad. 1",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -15814,7 +15814,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m24-maj-z11",
     "title": "Matura - maj 2024 - poziom podstawowy - zad. 11",
-    "category": "geometria",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -16296,7 +16296,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m24-maj-z27",
     "title": "Matura - maj 2024 - poziom podstawowy - zad. 27",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -16327,7 +16327,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m24-maj-z28",
     "title": "Matura - maj 2024 - poziom podstawowy - zad. 28",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -16359,7 +16359,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m24-maj-z29",
     "title": "Matura - maj 2024 - poziom podstawowy - zad. 29",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -16392,7 +16392,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m24-maj-z30",
     "title": "Matura - maj 2024 - poziom podstawowy - zad. 30",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -16453,7 +16453,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m25-maj-z01",
     "title": "Matura - maj 2025 - poziom podstawowy - zad. 1",
-    "category": "algebra",
+    "category": "pierwiastki",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -16484,7 +16484,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m25-maj-z02",
     "title": "Matura - maj 2025 - poziom podstawowy - zad. 2",
-    "category": "algebra",
+    "category": "potegi",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -16515,7 +16515,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m25-maj-z03",
     "title": "Matura - maj 2025 - poziom podstawowy - zad. 3",
-    "category": "potegi",
+    "category": "logarytmy",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -16698,7 +16698,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m25-maj-z09",
     "title": "Matura - maj 2025 - poziom podstawowy - zad. 9",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -16963,7 +16963,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m25-maj-z18",
     "title": "Matura - maj 2025 - poziom podstawowy - zad. 18",
-    "category": "geometria",
+    "category": "trygonometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -16992,7 +16992,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m25-maj-z19",
     "title": "Matura - maj 2025 - poziom podstawowy - zad. 19",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -17081,7 +17081,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m25-maj-z22",
     "title": "Matura - maj 2025 - poziom podstawowy - zad. 22",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -17112,7 +17112,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m25-maj-z23",
     "title": "Matura - maj 2025 - poziom podstawowy - zad. 23",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -17143,7 +17143,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m25-maj-z24",
     "title": "Matura - maj 2025 - poziom podstawowy - zad. 24",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -17174,7 +17174,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m25-maj-z25",
     "title": "Matura - maj 2025 - poziom podstawowy - zad. 25",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -17202,7 +17202,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m25-maj-z26",
     "title": "Matura - maj 2025 - poziom podstawowy - zad. 26",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -17233,7 +17233,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m25-maj-z27",
     "title": "Matura - maj 2025 - poziom podstawowy - zad. 27",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -17264,7 +17264,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m25-maj-z28",
     "title": "Matura - maj 2025 - poziom podstawowy - zad. 28",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -17295,7 +17295,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m25-maj-z29",
     "title": "Matura - maj 2025 - poziom podstawowy - zad. 29",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -17326,7 +17326,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m25-maj-z30",
     "title": "Matura - maj 2025 - poziom podstawowy - zad. 30",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -17354,7 +17354,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-m25-maj-z31",
     "title": "Matura - maj 2025 - poziom podstawowy - zad. 31",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -17554,7 +17554,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2019-maj-z07",
     "title": "Egzamin ósmoklasisty - maj 2019 - zad. 7",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -17980,7 +17980,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2020-maj-z01",
     "title": "Egzamin ósmoklasisty - maj 2020 - zad. 1",
-    "category": "ciagi",
+    "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -18007,7 +18007,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2020-maj-z02",
     "title": "Egzamin ósmoklasisty - maj 2020 - zad. 2",
-    "category": "algebra",
+    "category": "ulamki",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -18037,7 +18037,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2020-maj-z03",
     "title": "Egzamin ósmoklasisty - maj 2020 - zad. 3",
-    "category": "algebra",
+    "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -18067,7 +18067,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2020-maj-z04",
     "title": "Egzamin ósmoklasisty - maj 2020 - zad. 4",
-    "category": "funkcje",
+    "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -18094,7 +18094,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2020-maj-z05",
     "title": "Egzamin ósmoklasisty - maj 2020 - zad. 5",
-    "category": "ciagi",
+    "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -18124,7 +18124,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2020-maj-z06",
     "title": "Egzamin ósmoklasisty - maj 2020 - zad. 6",
-    "category": "algebra",
+    "category": "pierwiastki",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -18154,7 +18154,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2020-maj-z07",
     "title": "Egzamin ósmoklasisty - maj 2020 - zad. 7",
-    "category": "algebra",
+    "category": "potegi",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -18181,7 +18181,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2020-maj-z08",
     "title": "Egzamin ósmoklasisty - maj 2020 - zad. 8",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -18211,7 +18211,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2020-maj-z09",
     "title": "Egzamin ósmoklasisty - maj 2020 - zad. 9",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -18241,7 +18241,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2020-maj-z10",
     "title": "Egzamin ósmoklasisty - maj 2020 - zad. 10",
-    "category": "geometria",
+    "category": "algebra",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -18298,7 +18298,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2020-maj-z12",
     "title": "Egzamin ósmoklasisty - maj 2020 - zad. 12",
-    "category": "algebra",
+    "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -18325,7 +18325,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2020-maj-z13",
     "title": "Egzamin ósmoklasisty - maj 2020 - zad. 13",
-    "category": "algebra",
+    "category": "procenty",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -18442,7 +18442,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2020-maj-z17",
     "title": "Egzamin ósmoklasisty - maj 2020 - zad. 17",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -18469,7 +18469,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2020-maj-z18",
     "title": "Egzamin ósmoklasisty - maj 2020 - zad. 18",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -18523,7 +18523,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2020-maj-z20",
     "title": "Egzamin ósmoklasisty - maj 2020 - zad. 20",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -18577,7 +18577,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2021-maj-z01",
     "title": "Egzamin ósmoklasisty - maj 2021 - zad. 1",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -18604,7 +18604,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2021-maj-z02",
     "title": "Egzamin ósmoklasisty - maj 2021 - zad. 2",
-    "category": "ciagi",
+    "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -18634,7 +18634,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2021-maj-z03",
     "title": "Egzamin ósmoklasisty - maj 2021 - zad. 3",
-    "category": "algebra",
+    "category": "ulamki",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -18691,7 +18691,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2021-maj-z05",
     "title": "Egzamin ósmoklasisty - maj 2021 - zad. 5",
-    "category": "procenty",
+    "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -18718,7 +18718,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2021-maj-z06",
     "title": "Egzamin ósmoklasisty - maj 2021 - zad. 6",
-    "category": "algebra",
+    "category": "procenty",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -18745,7 +18745,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2021-maj-z07",
     "title": "Egzamin ósmoklasisty - maj 2021 - zad. 7",
-    "category": "algebra",
+    "category": "pierwiastki",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -18829,7 +18829,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2021-maj-z10",
     "title": "Egzamin ósmoklasisty - maj 2021 - zad. 10",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -18856,7 +18856,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2021-maj-z11",
     "title": "Egzamin ósmoklasisty - maj 2021 - zad. 11",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -18883,7 +18883,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2021-maj-z12",
     "title": "Egzamin ósmoklasisty - maj 2021 - zad. 12",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -18913,7 +18913,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2021-maj-z13",
     "title": "Egzamin ósmoklasisty - maj 2021 - zad. 13",
-    "category": "algebra",
+    "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -18940,7 +18940,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2021-maj-z14",
     "title": "Egzamin ósmoklasisty - maj 2021 - zad. 14",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -19000,7 +19000,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2021-maj-z16",
     "title": "Egzamin ósmoklasisty - maj 2021 - zad. 16",
-    "category": "procenty",
+    "category": "ulamki",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -19054,7 +19054,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2021-maj-z18",
     "title": "Egzamin ósmoklasisty - maj 2021 - zad. 18",
-    "category": "algebra",
+    "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -19108,7 +19108,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2022-maj-z01",
     "title": "Egzamin ósmoklasisty - maj 2022 - zad. 1",
-    "category": "algebra",
+    "category": "procenty",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -19165,7 +19165,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2022-maj-z03",
     "title": "Egzamin ósmoklasisty - maj 2022 - zad. 3",
-    "category": "algebra",
+    "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -19195,7 +19195,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2022-maj-z04",
     "title": "Egzamin ósmoklasisty - maj 2022 - zad. 4",
-    "category": "algebra",
+    "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -19222,7 +19222,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2022-maj-z05",
     "title": "Egzamin ósmoklasisty - maj 2022 - zad. 5",
-    "category": "algebra",
+    "category": "potegi",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -19252,7 +19252,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2022-maj-z06",
     "title": "Egzamin ósmoklasisty - maj 2022 - zad. 6",
-    "category": "algebra",
+    "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -19306,7 +19306,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2022-maj-z08",
     "title": "Egzamin ósmoklasisty - maj 2022 - zad. 8",
-    "category": "algebra",
+    "category": "pierwiastki",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -19336,7 +19336,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2022-maj-z09",
     "title": "Egzamin ósmoklasisty - maj 2022 - zad. 9",
-    "category": "funkcje",
+    "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -19366,7 +19366,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2022-maj-z10",
     "title": "Egzamin ósmoklasisty - maj 2022 - zad. 10",
-    "category": "algebra",
+    "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -19396,7 +19396,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2022-maj-z11",
     "title": "Egzamin ósmoklasisty - maj 2022 - zad. 11",
-    "category": "rownania",
+    "category": "ulamki",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -19426,7 +19426,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2022-maj-z12",
     "title": "Egzamin ósmoklasisty - maj 2022 - zad. 12",
-    "category": "algebra",
+    "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -19486,7 +19486,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2022-maj-z14",
     "title": "Egzamin ósmoklasisty - maj 2022 - zad. 14",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -19543,7 +19543,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2022-maj-z16",
     "title": "Egzamin ósmoklasisty - maj 2022 - zad. 16",
-    "category": "algebra",
+    "category": "procenty",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -19570,7 +19570,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2022-maj-z17",
     "title": "Egzamin ósmoklasisty - maj 2022 - zad. 17",
-    "category": "algebra",
+    "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -19597,7 +19597,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2022-maj-z18",
     "title": "Egzamin ósmoklasisty - maj 2022 - zad. 18",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -19651,7 +19651,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2023-maj-z01",
     "title": "Egzamin ósmoklasisty - maj 2023 - zad. 1",
-    "category": "algebra",
+    "category": "ulamki",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -19678,7 +19678,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2023-maj-z02",
     "title": "Egzamin ósmoklasisty - maj 2023 - zad. 2",
-    "category": "algebra",
+    "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -19705,7 +19705,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2023-maj-z03",
     "title": "Egzamin ósmoklasisty - maj 2023 - zad. 3",
-    "category": "potegi",
+    "category": "algebra",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -19735,7 +19735,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2023-maj-z04",
     "title": "Egzamin ósmoklasisty - maj 2023 - zad. 4",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -19762,7 +19762,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2023-maj-z05",
     "title": "Egzamin ósmoklasisty - maj 2023 - zad. 5",
-    "category": "algebra",
+    "category": "pierwiastki",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -19819,7 +19819,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2023-maj-z07",
     "title": "Egzamin ósmoklasisty - maj 2023 - zad. 7",
-    "category": "algebra",
+    "category": "potegi",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -19906,7 +19906,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2023-maj-z10",
     "title": "Egzamin ósmoklasisty - maj 2023 - zad. 10",
-    "category": "algebra",
+    "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -19936,7 +19936,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2023-maj-z11",
     "title": "Egzamin ósmoklasisty - maj 2023 - zad. 11",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -19963,7 +19963,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2023-maj-z12",
     "title": "Egzamin ósmoklasisty - maj 2023 - zad. 12",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -19993,7 +19993,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2023-maj-z13",
     "title": "Egzamin ósmoklasisty - maj 2023 - zad. 13",
-    "category": "algebra",
+    "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -20020,7 +20020,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2023-maj-z14",
     "title": "Egzamin ósmoklasisty - maj 2023 - zad. 14",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -20074,7 +20074,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2023-maj-z16",
     "title": "Egzamin ósmoklasisty - maj 2023 - zad. 16",
-    "category": "algebra",
+    "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -20101,7 +20101,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2023-maj-z17",
     "title": "Egzamin ósmoklasisty - maj 2023 - zad. 17",
-    "category": "algebra",
+    "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -20155,7 +20155,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2023-maj-z19",
     "title": "Egzamin ósmoklasisty - maj 2023 - zad. 19",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -20182,7 +20182,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2024-maj-z01",
     "title": "Egzamin ósmoklasisty - maj 2024 - zad. 1",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -20209,7 +20209,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2024-maj-z02",
     "title": "Egzamin ósmoklasisty - maj 2024 - zad. 2",
-    "category": "algebra",
+    "category": "ulamki",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -20239,7 +20239,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2024-maj-z03",
     "title": "Egzamin ósmoklasisty - maj 2024 - zad. 3",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -20266,7 +20266,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2024-maj-z04",
     "title": "Egzamin ósmoklasisty - maj 2024 - zad. 4",
-    "category": "ciagi",
+    "category": "ulamki",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -20293,7 +20293,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2024-maj-z05",
     "title": "Egzamin ósmoklasisty - maj 2024 - zad. 5",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -20323,7 +20323,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2024-maj-z06",
     "title": "Egzamin ósmoklasisty - maj 2024 - zad. 6",
-    "category": "rownania",
+    "category": "algebra",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -20353,7 +20353,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2024-maj-z07",
     "title": "Egzamin ósmoklasisty - maj 2024 - zad. 7",
-    "category": "algebra",
+    "category": "potegi",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -20380,7 +20380,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2024-maj-z08",
     "title": "Egzamin ósmoklasisty - maj 2024 - zad. 8",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -20437,7 +20437,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2024-maj-z10",
     "title": "Egzamin ósmoklasisty - maj 2024 - zad. 10",
-    "category": "algebra",
+    "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -20491,7 +20491,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2024-maj-z12",
     "title": "Egzamin ósmoklasisty - maj 2024 - zad. 12",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -20521,7 +20521,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2024-maj-z13",
     "title": "Egzamin ósmoklasisty - maj 2024 - zad. 13",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -20605,7 +20605,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2024-maj-z16",
     "title": "Egzamin ósmoklasisty - maj 2024 - zad. 16",
-    "category": "algebra",
+    "category": "ulamki",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -20659,7 +20659,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2024-maj-z18",
     "title": "Egzamin ósmoklasisty - maj 2024 - zad. 18",
-    "category": "algebra",
+    "category": "procenty",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -20713,7 +20713,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2025-maj-z01",
     "title": "Egzamin ósmoklasisty - maj 2025 - zad. 1",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -20740,7 +20740,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2025-maj-z02",
     "title": "Egzamin ósmoklasisty - maj 2025 - zad. 2",
-    "category": "algebra",
+    "category": "ulamki",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -20770,7 +20770,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2025-maj-z03",
     "title": "Egzamin ósmoklasisty - maj 2025 - zad. 3",
-    "category": "algebra",
+    "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -20800,7 +20800,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2025-maj-z04",
     "title": "Egzamin ósmoklasisty - maj 2025 - zad. 4",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -20827,7 +20827,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2025-maj-z05",
     "title": "Egzamin ósmoklasisty - maj 2025 - zad. 5",
-    "category": "rownania",
+    "category": "algebra",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -20887,7 +20887,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2025-maj-z07",
     "title": "Egzamin ósmoklasisty - maj 2025 - zad. 7",
-    "category": "algebra",
+    "category": "pierwiastki",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -20914,7 +20914,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2025-maj-z08",
     "title": "Egzamin ósmoklasisty - maj 2025 - zad. 8",
-    "category": "algebra",
+    "category": "potegi",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -20944,7 +20944,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2025-maj-z09",
     "title": "Egzamin ósmoklasisty - maj 2025 - zad. 9",
-    "category": "algebra",
+    "category": "arytmetyka",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -20974,7 +20974,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2025-maj-z10",
     "title": "Egzamin ósmoklasisty - maj 2025 - zad. 10",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -21031,7 +21031,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2025-maj-z12",
     "title": "Egzamin ósmoklasisty - maj 2025 - zad. 12",
-    "category": "funkcje",
+    "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -21088,7 +21088,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2025-maj-z14",
     "title": "Egzamin ósmoklasisty - maj 2025 - zad. 14",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -21148,7 +21148,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2025-maj-z16",
     "title": "Egzamin ósmoklasisty - maj 2025 - zad. 16",
-    "category": "procenty",
+    "category": "ulamki",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -21175,7 +21175,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2025-maj-z17",
     "title": "Egzamin ósmoklasisty - maj 2025 - zad. 17",
-    "category": "algebra",
+    "category": "arytmetyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -21310,7 +21310,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2026-maj-z01",
     "title": "Egzamin ósmoklasisty - maj 2026 - zad. 1",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -21460,7 +21460,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2026-maj-z06",
     "title": "Egzamin ósmoklasisty - maj 2026 - zad. 6",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -21544,7 +21544,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-e8-2026-maj-z09",
     "title": "Egzamin ósmoklasisty - maj 2026 - zad. 9",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -21967,7 +21967,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mp-2024-cze-z04",
     "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 4",
-    "category": "potegi",
+    "category": "logarytmy",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -22027,7 +22027,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mp-2024-cze-z06",
     "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 6",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -22114,7 +22114,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mp-2024-cze-z09",
     "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 9",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -22141,7 +22141,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mp-2024-cze-z10",
     "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 10",
-    "category": "procenty",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -22171,7 +22171,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mp-2024-cze-z11",
     "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 11",
-    "category": "ciagi",
+    "category": "rownania",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -22261,7 +22261,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mp-2024-cze-z14",
     "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 14",
-    "category": "algebra",
+    "category": "funkcje",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -22516,7 +22516,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mp-2024-cze-z23",
     "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 23",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "sredni",
     "forPaths": [
       "liceum",
@@ -22546,7 +22546,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mp-2024-cze-z24",
     "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 24",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -22630,7 +22630,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mp-2024-cze-z27",
     "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 27",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -22660,7 +22660,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mp-2024-cze-z28",
     "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 28",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -22690,7 +22690,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mp-2024-cze-z29",
     "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 29",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -22720,7 +22720,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mp-2024-cze-z30",
     "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 30",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -22747,7 +22747,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mp-2024-cze-z31",
     "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 31",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -23575,7 +23575,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mp-2026-maj-z29",
     "title": "Matura - maj 2026 - poziom podstawowy - zad. 29",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -23605,7 +23605,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mp-2026-maj-z30",
     "title": "Matura - maj 2026 - poziom podstawowy - zad. 30",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -23632,7 +23632,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mp-2026-maj-z31",
     "title": "Matura - maj 2026 - poziom podstawowy - zad. 31",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -23659,7 +23659,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mp-2026-maj-z32",
     "title": "Matura - maj 2026 - poziom podstawowy - zad. 32",
-    "category": "arytmetyka",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -23779,7 +23779,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2015-maj-z03",
     "title": "Matura - maj 2015 - poziom rozszerzony - zad. 3",
-    "category": "potegi",
+    "category": "pierwiastki",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -23839,7 +23839,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2015-maj-z05",
     "title": "Matura - maj 2015 - poziom rozszerzony - zad. 5",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -23869,7 +23869,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2015-maj-z06",
     "title": "Matura - maj 2015 - poziom rozszerzony - zad. 6",
-    "category": "algebra",
+    "category": "ciagi",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -23923,7 +23923,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2015-maj-z08",
     "title": "Matura - maj 2015 - poziom rozszerzony - zad. 8",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -23950,7 +23950,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2015-maj-z09",
     "title": "Matura - maj 2015 - poziom rozszerzony - zad. 9",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -24004,7 +24004,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2015-maj-z11",
     "title": "Matura - maj 2015 - poziom rozszerzony - zad. 11",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -24058,7 +24058,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2015-maj-z13",
     "title": "Matura - maj 2015 - poziom rozszerzony - zad. 13",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -24085,7 +24085,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2015-maj-z14",
     "title": "Matura - maj 2015 - poziom rozszerzony - zad. 14",
-    "category": "trygonometria",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -24165,7 +24165,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2016-maj-z01",
     "title": "Matura - maj 2016 - poziom rozszerzony - zad. 1",
-    "category": "potegi",
+    "category": "algebra",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -24195,7 +24195,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2016-maj-z02",
     "title": "Matura - maj 2016 - poziom rozszerzony - zad. 2",
-    "category": "potegi",
+    "category": "algebra",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -24285,7 +24285,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2016-maj-z05",
     "title": "Matura - maj 2016 - poziom rozszerzony - zad. 5",
-    "category": "algebra",
+    "category": "ciagi",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -24315,7 +24315,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2016-maj-z06",
     "title": "Matura - maj 2016 - poziom rozszerzony - zad. 6",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -24369,7 +24369,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2016-maj-z08",
     "title": "Matura - maj 2016 - poziom rozszerzony - zad. 8",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -24396,7 +24396,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2016-maj-z09",
     "title": "Matura - maj 2016 - poziom rozszerzony - zad. 9",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -24477,7 +24477,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2016-maj-z12",
     "title": "Matura - maj 2016 - poziom rozszerzony - zad. 12",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -24504,7 +24504,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2016-maj-z13",
     "title": "Matura - maj 2016 - poziom rozszerzony - zad. 13",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -24531,7 +24531,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2016-maj-z14",
     "title": "Matura - maj 2016 - poziom rozszerzony - zad. 14",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -24611,7 +24611,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2017-maj-z01",
     "title": "Matura - maj 2017 - poziom rozszerzony - zad. 1",
-    "category": "potegi",
+    "category": "pierwiastki",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -24701,7 +24701,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2017-maj-z04",
     "title": "Matura - maj 2017 - poziom rozszerzony - zad. 4",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -24785,7 +24785,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2017-maj-z07",
     "title": "Matura - maj 2017 - poziom rozszerzony - zad. 7",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -24812,7 +24812,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2017-maj-z08",
     "title": "Matura - maj 2017 - poziom rozszerzony - zad. 8",
-    "category": "algebra",
+    "category": "trygonometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -24893,7 +24893,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2017-maj-z11",
     "title": "Matura - maj 2017 - poziom rozszerzony - zad. 11",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -24920,7 +24920,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2017-maj-z12",
     "title": "Matura - maj 2017 - poziom rozszerzony - zad. 12",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -24947,7 +24947,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2017-maj-z13",
     "title": "Matura - maj 2017 - poziom rozszerzony - zad. 13",
-    "category": "rownania",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -25001,7 +25001,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2017-maj-z15",
     "title": "Matura - maj 2017 - poziom rozszerzony - zad. 15",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -25087,7 +25087,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2018-maj-z03",
     "title": "Matura - maj 2018 - poziom rozszerzony - zad. 3",
-    "category": "potegi",
+    "category": "logarytmy",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -25117,7 +25117,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2018-maj-z04",
     "title": "Matura - maj 2018 - poziom rozszerzony - zad. 4",
-    "category": "potegi",
+    "category": "funkcje",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -25255,7 +25255,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2018-maj-z09",
     "title": "Matura - maj 2018 - poziom rozszerzony - zad. 9",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -25282,7 +25282,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2018-maj-z10",
     "title": "Matura - maj 2018 - poziom rozszerzony - zad. 10",
-    "category": "trygonometria",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -25336,7 +25336,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2018-maj-z12",
     "title": "Matura - maj 2018 - poziom rozszerzony - zad. 12",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -25390,7 +25390,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2018-maj-z14",
     "title": "Matura - maj 2018 - poziom rozszerzony - zad. 14",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -25417,7 +25417,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2018-maj-z15",
     "title": "Matura - maj 2018 - poziom rozszerzony - zad. 15",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -25443,7 +25443,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2019-maj-z01",
     "title": "Matura - maj 2019 - poziom rozszerzony - zad. 1",
-    "category": "potegi",
+    "category": "logarytmy",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -25533,7 +25533,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2019-maj-z04",
     "title": "Matura - maj 2019 - poziom rozszerzony - zad. 4",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -25560,7 +25560,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2019-maj-z05",
     "title": "Matura - maj 2019 - poziom rozszerzony - zad. 5",
-    "category": "algebra",
+    "category": "ciagi",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -25587,7 +25587,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2019-maj-z06",
     "title": "Matura - maj 2019 - poziom rozszerzony - zad. 6",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -25722,7 +25722,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2019-maj-z11",
     "title": "Matura - maj 2019 - poziom rozszerzony - zad. 11",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -25776,7 +25776,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2019-maj-z13",
     "title": "Matura - maj 2019 - poziom rozszerzony - zad. 13",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -25856,7 +25856,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2020-cze-z01",
     "title": "Matura - czerwiec 2020 - poziom rozszerzony - zad. 1",
-    "category": "rownania",
+    "category": "algebra",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -25916,7 +25916,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2020-cze-z03",
     "title": "Matura - czerwiec 2020 - poziom rozszerzony - zad. 3",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -25946,7 +25946,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2020-cze-z04",
     "title": "Matura - czerwiec 2020 - poziom rozszerzony - zad. 4",
-    "category": "potegi",
+    "category": "algebra",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -26003,7 +26003,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2020-cze-z06",
     "title": "Matura - czerwiec 2020 - poziom rozszerzony - zad. 6",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -26030,7 +26030,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2020-cze-z07",
     "title": "Matura - czerwiec 2020 - poziom rozszerzony - zad. 7",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -26138,7 +26138,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2020-cze-z11",
     "title": "Matura - czerwiec 2020 - poziom rozszerzony - zad. 11",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -26192,7 +26192,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2020-cze-z13",
     "title": "Matura - czerwiec 2020 - poziom rozszerzony - zad. 13",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -26219,7 +26219,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2020-cze-z14",
     "title": "Matura - czerwiec 2020 - poziom rozszerzony - zad. 14",
-    "category": "trygonometria",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -26246,7 +26246,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2020-cze-z15",
     "title": "Matura - czerwiec 2020 - poziom rozszerzony - zad. 15",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -26302,7 +26302,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2021-maj-z02",
     "title": "Matura - maj 2021 - poziom rozszerzony - zad. 2",
-    "category": "trygonometria",
+    "category": "funkcje",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -26332,7 +26332,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2021-maj-z03",
     "title": "Matura - maj 2021 - poziom rozszerzony - zad. 3",
-    "category": "potegi",
+    "category": "algebra",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -26392,7 +26392,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2021-maj-z05",
     "title": "Matura - maj 2021 - poziom rozszerzony - zad. 5",
-    "category": "algebra",
+    "category": "ciagi",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -26419,7 +26419,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2021-maj-z06",
     "title": "Matura - maj 2021 - poziom rozszerzony - zad. 6",
-    "category": "algebra",
+    "category": "logarytmy",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -26500,7 +26500,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2021-maj-z09",
     "title": "Matura - maj 2021 - poziom rozszerzony - zad. 9",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -26527,7 +26527,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2021-maj-z10",
     "title": "Matura - maj 2021 - poziom rozszerzony - zad. 10",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -26554,7 +26554,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2021-maj-z11",
     "title": "Matura - maj 2021 - poziom rozszerzony - zad. 11",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -26662,7 +26662,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2021-maj-z15",
     "title": "Matura - maj 2021 - poziom rozszerzony - zad. 15",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -26688,7 +26688,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2022-maj-z01",
     "title": "Matura - maj 2022 - poziom rozszerzony - zad. 1",
-    "category": "potegi",
+    "category": "logarytmy",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -26778,7 +26778,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2022-maj-z04",
     "title": "Matura - maj 2022 - poziom rozszerzony - zad. 4",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "latwy",
     "forPaths": [
       "liceum",
@@ -26835,7 +26835,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2022-maj-z06",
     "title": "Matura - maj 2022 - poziom rozszerzony - zad. 6",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -26889,7 +26889,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2022-maj-z08",
     "title": "Matura - maj 2022 - poziom rozszerzony - zad. 8",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -26916,7 +26916,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2022-maj-z09",
     "title": "Matura - maj 2022 - poziom rozszerzony - zad. 9",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -26997,7 +26997,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2022-maj-z12",
     "title": "Matura - maj 2022 - poziom rozszerzony - zad. 12",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -27024,7 +27024,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2022-maj-z13",
     "title": "Matura - maj 2022 - poziom rozszerzony - zad. 13",
-    "category": "trygonometria",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -27051,7 +27051,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2022-maj-z14",
     "title": "Matura - maj 2022 - poziom rozszerzony - zad. 14",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -27078,7 +27078,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2022-maj-z15",
     "title": "Matura - maj 2022 - poziom rozszerzony - zad. 15",
-    "category": "algebra",
+    "category": "funkcje",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -27131,7 +27131,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2023-maj-z02",
     "title": "Matura - maj 2023 - poziom rozszerzony - zad. 2",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -27185,7 +27185,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2023-maj-z04",
     "title": "Matura - maj 2023 - poziom rozszerzony - zad. 4",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -27212,7 +27212,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2023-maj-z05",
     "title": "Matura - maj 2023 - poziom rozszerzony - zad. 5",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -27320,7 +27320,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2023-maj-z09",
     "title": "Matura - maj 2023 - poziom rozszerzony - zad. 9",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -27374,7 +27374,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2023-maj-z11",
     "title": "Matura - maj 2023 - poziom rozszerzony - zad. 11",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -27401,7 +27401,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2023-maj-z12",
     "title": "Matura - maj 2023 - poziom rozszerzony - zad. 12",
-    "category": "algebra",
+    "category": "funkcje",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -27428,7 +27428,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2023-maj-z13",
     "title": "Matura - maj 2023 - poziom rozszerzony - zad. 13",
-    "category": "trygonometria",
+    "category": "funkcje",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -27455,7 +27455,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2024-maj-z01",
     "title": "Matura - maj 2024 - poziom rozszerzony - zad. 1",
-    "category": "geometria",
+    "category": "funkcje",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -27482,7 +27482,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2024-maj-z02",
     "title": "Matura - maj 2024 - poziom rozszerzony - zad. 2",
-    "category": "potegi",
+    "category": "funkcje",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -27509,7 +27509,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2024-maj-z03",
     "title": "Matura - maj 2024 - poziom rozszerzony - zad. 3",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -27563,7 +27563,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2024-maj-z05",
     "title": "Matura - maj 2024 - poziom rozszerzony - zad. 5",
-    "category": "algebra",
+    "category": "logarytmy",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -27590,7 +27590,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2024-maj-z06",
     "title": "Matura - maj 2024 - poziom rozszerzony - zad. 6",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -27644,7 +27644,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2024-maj-z08",
     "title": "Matura - maj 2024 - poziom rozszerzony - zad. 8",
-    "category": "algebra",
+    "category": "trygonometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -27725,7 +27725,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2024-maj-z11",
     "title": "Matura - maj 2024 - poziom rozszerzony - zad. 11",
-    "category": "funkcje",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -27752,7 +27752,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2024-maj-z12",
     "title": "Matura - maj 2024 - poziom rozszerzony - zad. 12",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -27779,7 +27779,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2024-maj-z13",
     "title": "Matura - maj 2024 - poziom rozszerzony - zad. 13",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -27806,7 +27806,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2025-maj-z01",
     "title": "Matura - maj 2025 - poziom rozszerzony - zad. 1",
-    "category": "arytmetyka",
+    "category": "funkcje",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -27833,7 +27833,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2025-maj-z02",
     "title": "Matura - maj 2025 - poziom rozszerzony - zad. 2",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -27887,7 +27887,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2025-maj-z04",
     "title": "Matura - maj 2025 - poziom rozszerzony - zad. 4",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -27914,7 +27914,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2025-maj-z05",
     "title": "Matura - maj 2025 - poziom rozszerzony - zad. 5",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -27968,7 +27968,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2025-maj-z07",
     "title": "Matura - maj 2025 - poziom rozszerzony - zad. 7",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -27995,7 +27995,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2025-maj-z08",
     "title": "Matura - maj 2025 - poziom rozszerzony - zad. 8",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -28022,7 +28022,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2025-maj-z09",
     "title": "Matura - maj 2025 - poziom rozszerzony - zad. 9",
-    "category": "algebra",
+    "category": "trygonometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -28049,7 +28049,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2025-maj-z10",
     "title": "Matura - maj 2025 - poziom rozszerzony - zad. 10",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -28076,7 +28076,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2025-maj-z11",
     "title": "Matura - maj 2025 - poziom rozszerzony - zad. 11",
-    "category": "algebra",
+    "category": "funkcje",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -28103,7 +28103,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2025-maj-z12",
     "title": "Matura - maj 2025 - poziom rozszerzony - zad. 12",
-    "category": "algebra",
+    "category": "geometria",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -28157,7 +28157,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2026-maj-z02",
     "title": "Matura - maj 2026 - poziom rozszerzony - zad. 2",
-    "category": "algebra",
+    "category": "statystyka",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -28184,7 +28184,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2026-maj-z03",
     "title": "Matura - maj 2026 - poziom rozszerzony - zad. 3",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",
@@ -28238,7 +28238,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
   {
     "id": "cke-mr-2026-maj-z05",
     "title": "Matura - maj 2026 - poziom rozszerzony - zad. 5",
-    "category": "algebra",
+    "category": "rownania",
     "difficulty": "trudny",
     "forPaths": [
       "liceum",

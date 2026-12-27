@@ -6,7 +6,7 @@
   "tasks": [
     {
       "numer": 1,
-      "dzial": "Algebra",
+      "dzial": "Potęgi",
       "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Wartość wyrażenia 6 100 + 6 100 + 6 100 + 6 100 + 6 100 + 6 100 jest równa A) 6 600 B) 6 101 C) 36 100 D) 36 600 1 pkt – odpowiedź poprawna. 0 pkt – odpowiedź niepoprawna albo brak odpowiedzi.",
       "rozwiazanie": "1. W sumie występuje sześć jednakowych składników $6^{100}$, więc suma jest równa $6\\cdot6^{100}$.\n2. Korzystamy z własności potęg: $6\\cdot6^{100}=6^{1}\\cdot6^{100}=6^{101}$.\n\nOdpowiedź: B.",
       "tekst": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWartość wyrażenia $6^{100}+6^{100}+6^{100}+6^{100}+6^{100}+6^{100}$ jest równa\n\nA) $6^{600}$\nB) $6^{101}$\nC) $36^{100}$\nD) $36^{600}$",
@@ -16,7 +16,7 @@
     },
     {
       "numer": 2,
-      "dzial": "Potęgi",
+      "dzial": "Logarytmy",
       "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Wartość wyrażenia log 7 98 − log 7 2 jest równa A) 7 B) 2 C) 1 D) (−1) 1 pkt – odpowiedź poprawna. 0 pkt – odpowiedź niepoprawna albo brak odpowiedzi.",
       "rozwiazanie": "1. Korzystamy ze wzoru $\\log_7 98-\\log_7 2=\\log_7\\frac{98}{2}$.\n2. $\\frac{98}{2}=49$, więc $\\log_7 98-\\log_7 2=\\log_7 49$.\n3. Ponieważ $7^2=49$, to $\\log_7 49=2$.\n\nOdpowiedź: B.",
       "tekst": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWartość wyrażenia $\\log_7 98-\\log_7 2$ jest równa\n\nA) $7$\nB) $2$\nC) $1$\nD) $-1$",
@@ -46,7 +46,7 @@
     },
     {
       "numer": 5,
-      "dzial": "Algebra",
+      "dzial": "Równania",
       "tresc": "Dane są dwie przecinające się proste. Miary kątów utworzonych przez te proste zapisano za pomocą wyrażeń algebraicznych (zobacz rysunek). ![Rysunek do zadania](/cke-matura/m23-przykladowa/z05-1.png) Dokończ zdanie. Wybierz dwie odpowiedzi, tak aby dla każdej z nich dokończenie poniższego zdania było prawdziwe. Układem równań, w którym zapisano prawidłowe zależności między miarami kątów utworzonych przez te proste, jest układ A) ![Rysunek do zadania](/cke-matura/m23-przykladowa/z05-2.png) B) ![Rysunek do zadania](/cke-matura/m23-przykladowa/z05-3.png) C) ![Rysunek do zadania](/cke-matura/m23-przykladowa/z05-4.png) D) ![Rysunek do zadania](/cke-matura/m23-przykladowa/z05-5.png) E) ![Rysunek do zadania](/cke-matura/m23-przykladowa/z05-6.png) F) ![Rysunek do zadania](/cke-matura/m23-przykladowa/z05-7.png) 2 pkt – wybranie dwóch poprawnych odpowiedzi. 1 pkt – wybranie jednej lub dwóch odpowiedzi, z których jedna jest poprawna: B albo E. 0 pkt – odpowiedź całkowicie niepoprawna albo brak odpowiedzi.",
       "rozwiazanie": "1. Kąty o miarach $\\alpha+\\beta$ i $2\\alpha-\\beta$ są kątami wierzchołkowymi, więc $\\alpha+\\beta=2\\alpha-\\beta$.\n2. Kąty o miarach $\\alpha+\\beta$ i $\\beta$ są przyległe, więc $(\\alpha+\\beta)+\\beta=180^\\circ$.\n3. Kąty $\\beta$ i $2\\alpha-\\beta$ też są przyległe, więc $\\beta+(2\\alpha-\\beta)=180^\\circ$, czyli $180^\\circ-(2\\alpha-\\beta)=\\beta$.\n4. Oba prawidłowe układy to B i E.\n\nOdpowiedź: B i E.",
       "tekst": "Dane są dwie przecinające się proste. Miary kątów utworzonych przez te proste zapisano za pomocą wyrażeń algebraicznych (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m23-przykladowa/z05-fig1.png)\n\nDokończ zdanie. Wybierz dwie odpowiedzi, tak aby dla każdej z nich dokończenie poniższego zdania było prawdziwe.\n\nUkładem równań, w którym zapisano prawidłowe zależności między miarami kątów utworzonych przez te proste, jest układ\n\nA) $\\begin{cases}(\\alpha+\\beta)+\\beta=90^\\circ\\\\ \\alpha+\\beta=2\\alpha-\\beta\\end{cases}$\nB) $\\begin{cases}(\\alpha+\\beta)+\\beta=180^\\circ\\\\ \\alpha+\\beta=2\\alpha-\\beta\\end{cases}$\nC) $\\begin{cases}(\\alpha+\\beta)+\\beta=180^\\circ\\\\ \\beta=2\\alpha-\\beta\\end{cases}$\nD) $\\begin{cases}\\alpha+\\beta=90^\\circ\\\\ \\beta=2\\alpha-\\beta\\end{cases}$\nE) $\\begin{cases}\\alpha+\\beta=2\\alpha-\\beta\\\\ 180^\\circ-(2\\alpha-\\beta)=\\beta\\end{cases}$\nF) $\\begin{cases}3\\alpha+2\\beta=360^\\circ\\\\ 2\\alpha-\\beta=2\\beta\\end{cases}$",
@@ -55,7 +55,7 @@
     },
     {
       "numer": 6,
-      "dzial": "Równania",
+      "dzial": "Algebra",
       "tresc": "Dany jest wielomian 𝑊(𝑥) = 3𝑥 3 + 𝑘𝑥 2 − 12𝑥 − 7𝑘 + 12 gdzie 𝑘 jest pewną liczbą rzeczywistą. Wiadomo, że liczba (−2) jest pierwiastkiem tego wielomianu. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Liczba 𝑘 jest równa A) 2 B) 4 C) 6 D) 8 1 pkt – odpowiedź poprawna. 0 pkt – odpowiedź niepoprawna albo brak odpowiedzi.",
       "rozwiazanie": "1. Liczba $(-2)$ jest pierwiastkiem wielomianu, więc $W(-2)=0$.\n2. $W(-2)=3\\cdot(-8)+k\\cdot4-12\\cdot(-2)-7k+12=-24+4k+24-7k+12$.\n3. Otrzymujemy $-3k+12=0$, czyli $k=4$.\n\nOdpowiedź: B.",
       "tekst": "Dany jest wielomian\n\n$$W(x)=3x^3+kx^2-12x-7k+12$$\n\ngdzie $k$ jest pewną liczbą rzeczywistą. Wiadomo, że liczba $(-2)$ jest pierwiastkiem tego wielomianu.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nLiczba $k$ jest równa\n\nA) $2$\nB) $4$\nC) $6$\nD) $8$",
@@ -132,7 +132,7 @@
     },
     {
       "numer": 14,
-      "dzial": "Algebra",
+      "dzial": "Procenty",
       "tresc": "Klient wpłacił do banku 20 000 zł na lokatę dwuletnią. Po każdym rocznym okresie oszczędzania bank dolicza odsetki w wysokości 3% od kwoty bieżącego kapitału znajdującego się na lokacie. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Po 2 latach oszczędzania w tym banku kwota na lokacie (bez uwzględniania podatków) jest równa A) 20 000∙(1,12) 2 B) 20 000∙2⋅1,03 C) 20 000∙1,06 D) 20 000∙(1,03) 2 1 pkt – odpowiedź poprawna. 0 pkt – odpowiedź niepoprawna albo brak odpowiedzi.",
       "rozwiazanie": "1. Po pierwszym roku kwota na lokacie wynosi $20\\,000\\cdot1{,}03$.\n2. Po drugim roku odsetki naliczane są od tej kwoty, więc kwota jest równa $20\\,000\\cdot(1{,}03)^2$.\n\nOdpowiedź: D.",
       "tekst": "Klient wpłacił do banku $20\\,000$ zł na lokatę dwuletnią. Po każdym rocznym okresie oszczędzania bank dolicza odsetki w wysokości $3\\%$ od kwoty bieżącego kapitału znajdującego się na lokacie.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPo $2$ latach oszczędzania w tym banku kwota na lokacie (bez uwzględniania podatków) jest równa\n\nA) $20\\,000\\cdot(1{,}12)^2$\nB) $20\\,000\\cdot2\\cdot1{,}03$\nC) $20\\,000\\cdot1{,}06$\nD) $20\\,000\\cdot(1{,}03)^2$",
@@ -160,7 +160,7 @@
     },
     {
       "numer": 17,
-      "dzial": "Funkcje",
+      "dzial": "Geometria",
       "tresc": "Na płaszczyźnie, w kartezjańskim układzie współrzędnych (𝑥,𝑦), dany jest okrąg o środku 𝑆 = (2,−5 ) i promieniu 𝑟 = 3. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Równanie tego okręgu ma postać A) (𝑥−2) 2 + (𝑦+5) 2 = 9 B) (𝑥+2) 2 + (𝑦−5) 2 = 3 C) (𝑥−2) 2 + (𝑦+5) 2 = 3 D) (𝑥+2) 2 + (𝑦−3) 2 = 9 1 pkt – odpowiedź poprawna. 0 pkt – odpowiedź niepełna lub niepoprawna albo brak odpowiedzi.",
       "rozwiazanie": "1. Równanie okręgu o środku $(a,b)$ i promieniu $r$ ma postać $(x-a)^2+(y-b)^2=r^2$.\n2. Dla $a=2$, $b=-5$ i $r=3$ otrzymujemy $(x-2)^2+(y+5)^2=9$.\n\nOdpowiedź: A.",
       "tekst": "Na płaszczyźnie, w kartezjańskim układzie współrzędnych $(x,y)$, dany jest okrąg o środku $S=(2,-5)$ i promieniu $r=3$.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nRównanie tego okręgu ma postać\n\nA) $(x-2)^2+(y+5)^2=9$\nB) $(x+2)^2+(y-5)^2=3$\nC) $(x-2)^2+(y+5)^2=3$\nD) $(x+2)^2+(y-3)^2=9$",
@@ -179,7 +179,7 @@
     },
     {
       "numer": 19,
-      "dzial": "Funkcje",
+      "dzial": "Geometria",
       "tresc": "Na płaszczyźnie, w kartezjańskim układzie współrzędnych (𝑥,𝑦), dana jest prosta 𝑘 o równaniu 𝑦 = −3𝑥 + 1. Dokończ zdania. Wybierz odpowiedź spośród A–D oraz odpowiedź spośród E–H. Zadanie 19.1. Jedną z prostych równoległych do prostej 𝑘 jest prosta o równaniu A) 𝑦 = 3𝑥 + 2 B) 𝑦 = −3𝑥 + 2 C) 𝑦 = 1 &frasl; 3 𝑥 + 1 D) 𝑦 = − 1 &frasl; 3 𝑥 + 1 Zadanie 19.2. Jedną z prostych prostopadłych do prostej 𝑘 jest prosta o równaniu A) 𝑦 = 1 &frasl; 3 𝑥 + 2 B) 𝑦 = − 1 &frasl; 3 𝑥 + 2 C) 𝑦 = 3𝑥 + 1 D) 𝑦 = −3𝑥 + 1 2 pkt – poprawne dokończenia dwóch zdań. 1 pkt – poprawne dokończenie jednego zdania. 0 pkt – odpowiedź całkowicie niepoprawna albo brak odpowiedzi.",
       "rozwiazanie": "**Zadanie 19.1.**\n\n1. Proste równoległe mają równe współczynniki kierunkowe. Prosta $k$ ma współczynnik kierunkowy $-3$.\n2. Wśród odpowiedzi A–D tylko prosta $y=-3x+2$ ma współczynnik kierunkowy $-3$.\n\n**Odpowiedź 19.1:** B.\n\n**Zadanie 19.2.**\n\n1. Iloczyn współczynników kierunkowych prostych prostopadłych jest równy $-1$.\n2. Dla $a_1=-3$ mamy $a_2=\\frac13$.\n3. Wśród odpowiedzi E–H tylko prosta $y=\\frac13x+2$ ma współczynnik kierunkowy $\\frac13$.\n\n**Odpowiedź 19.2:** E.\n\nOdpowiedź: 19.1 B; 19.2 E.",
       "tekst": "Na płaszczyźnie, w kartezjańskim układzie współrzędnych $(x,y)$, dana jest prosta $k$ o równaniu $y=-3x+1$.\n\nDokończ zdania. Wybierz odpowiedź spośród A–D oraz odpowiedź spośród E–H.\n\n**Zadanie 19.1.** Jedną z prostych równoległych do prostej $k$ jest prosta o równaniu\n\nA) $y=3x+2$\nB) $y=-3x+2$\nC) $y=\\frac13x+1$\nD) $y=-\\frac13x+1$\n\n**Zadanie 19.2.** Jedną z prostych prostopadłych do prostej $k$ jest prosta o równaniu\n\nE) $y=\\frac13x+2$\nF) $y=-\\frac13x+2$\nG) $y=3x+1$\nH) $y=-3x+1$",
@@ -188,7 +188,7 @@
     },
     {
       "numer": 20,
-      "dzial": "Funkcje",
+      "dzial": "Geometria",
       "tresc": "W kartezjańskim układzie współrzędnych (𝑥,𝑦) dany jest kwadrat 𝐴𝐵𝐶𝐷. Wierzchołki 𝐴 = (−2,1) i 𝐶 = (4,5) są końcami przekątnej tego kwadratu. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Długość przekątnej kwadratu 𝐴𝐵𝐶𝐷 jest równa A) 10 B) 2√ 13 C) 2√ 10 D) 8 1 pkt – odpowiedź poprawna. 0 pkt – odpowiedź niepoprawna albo brak odpowiedzi",
       "rozwiazanie": "1. $|AC|=\\sqrt{(4-(-2))^2+(5-1)^2}=\\sqrt{6^2+4^2}$.\n2. $|AC|=\\sqrt{36+16}=\\sqrt{52}=2\\sqrt{13}$.\n\nOdpowiedź: B.",
       "tekst": "W kartezjańskim układzie współrzędnych $(x,y)$ dany jest kwadrat $ABCD$. Wierzchołki $A=(-2,1)$ i $C=(4,5)$ są końcami przekątnej tego kwadratu.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nDługość przekątnej kwadratu $ABCD$ jest równa\n\nA) $10$\nB) $2\\sqrt{13}$\nC) $2\\sqrt{10}$\nD) $8$",
@@ -198,7 +198,7 @@
     },
     {
       "numer": 21,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "tresc": "Odcinek 𝐴𝐵 jest średnicą okręgu o środku w punkcie 𝑂 i promieniu 𝑟 = 8 (zobacz rysunek). Cięciwa 𝐴𝐶 ma długość 8√ 3 . ![Rysunek do zadania](/cke-matura/m23-przykladowa/z21-1.png) Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Miara kąta 𝐵𝐴𝐶 jest równa A) 30° B) 45° C) 15° D) 60° 1 pkt – odpowiedź poprawna. 0 pkt – odpowiedź niepoprawna albo brak odpowiedzi",
       "rozwiazanie": "1. Kąt $ACB$ jest oparty na średnicy, więc jest kątem prostym.\n2. $|AB|=2r=16$ oraz $|AC|=8\\sqrt3$.\n3. $\\cos\\angle BAC=\\frac{|AC|}{|AB|}=\\frac{8\\sqrt3}{16}=\\frac{\\sqrt3}{2}$, więc $\\angle BAC=30^\\circ$.\n\nOdpowiedź: A.",
       "tekst": "Odcinek $AB$ jest średnicą okręgu o środku w punkcie $O$ i promieniu $r=8$ (zobacz rysunek). Cięciwa $AC$ ma długość $8\\sqrt3$.\n\n![Rysunek 1](/cke-matura/m23-przykladowa/z21-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nMiara kąta $BAC$ jest równa\n\nA) $30^\\circ$\nB) $45^\\circ$\nC) $15^\\circ$\nD) $60^\\circ$",
@@ -228,7 +228,7 @@
     },
     {
       "numer": 24,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "tresc": "Punkty 𝐴 oraz 𝐵 leżą na okręgu o środku 𝑂. Proste 𝑘 i 𝑙 są styczne do tego okręgu w punktach – odpowiednio – 𝐴 i 𝐵. Te proste przecinają się w punkcie 𝑆 i tworzą kąt o mierze 76° (zobacz rysunek). ![Rysunek do zadania](/cke-matura/m23-przykladowa/z24-1.png) Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Miara kąta 𝑂𝐵𝐴 jest równa A) 52° B) 26° C) 14° D) 38° 1 pkt – odpowiedź poprawna. 0 pkt – odpowiedź niepoprawna albo brak odpowiedzi.",
       "rozwiazanie": "1. Promienie $OA$ i $OB$ są prostopadłe do stycznych, więc $\\angle OAS=\\angle OBS=90^\\circ$.\n2. W czworokącie $OASB$ suma kątów jest równa $360^\\circ$, więc $\\angle AOB=360^\\circ-90^\\circ-90^\\circ-76^\\circ=104^\\circ$.\n3. Trójkąt $AOB$ jest równoramienny, więc $\\angle OBA=\\frac{180^\\circ-104^\\circ}{2}=38^\\circ$.\n\nOdpowiedź: D.",
       "tekst": "Punkty $A$ oraz $B$ leżą na okręgu o środku $O$. Proste $k$ i $l$ są styczne do tego okręgu w punktach - odpowiednio - $A$ i $B$. Te proste przecinają się w punkcie $S$ i tworzą kąt o mierze $76^\\circ$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m23-przykladowa/z24-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nMiara kąta $OBA$ jest równa\n\nA) $52^\\circ$\nB) $26^\\circ$\nC) $14^\\circ$\nD) $38^\\circ$",

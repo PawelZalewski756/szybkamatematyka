@@ -6,7 +6,7 @@
   "tasks": [
     {
       "numer": 1,
-      "dzial": "Algebra",
+      "dzial": "Pierwiastki",
       "tresc": "Liczba (√ 6 − √ 2 ) 2 − 2√ 3 jest równa A) 8 – 6√ 3 B) 8 – 2√ 3 C) 4 – 2√ 3 D) 8 – 4√ 3 pokaż wskazówkę &raquo;",
       "rozwiazanie": "1. $(\\sqrt6-\\sqrt2)^2=6-2\\sqrt{12}+2=8-4\\sqrt3$.\n2. $8-4\\sqrt3-2\\sqrt3=8-6\\sqrt3$.\n\nOdpowiedź: A.",
       "tekst": "Liczba $(\\sqrt6-\\sqrt2)^2-2\\sqrt3$ jest równa\n\nA) $8-6\\sqrt3$\nB) $8-2\\sqrt3$\nC) $4-2\\sqrt3$\nD) $8-4\\sqrt3$",
@@ -15,7 +15,7 @@
     },
     {
       "numer": 2,
-      "dzial": "Potęgi",
+      "dzial": "Logarytmy",
       "tresc": "Liczba 2 log 5 4 − 3 log 5 1 &frasl; 2 jest równa A) –log 5 7 &frasl; 2 B) 7 log 5 2 C) –log 5 2 D) log 5 2 pokaż wskazówkę &raquo;",
       "rozwiazanie": "1. $2\\log_5 4=\\log_5 16$; $3\\log_5\\frac12=\\log_5\\frac18$.\n2. $\\log_5 16-\\log_5\\frac18=\\log_5 128=7\\log_5 2$.\n\nOdpowiedź: B.",
       "tekst": "Liczba $2\\log_5 4-3\\log_5\\frac12$ jest równa\n\nA) $-\\log_5\\frac72$\nB) $7\\log_5 2$\nC) $-\\log_5 2$\nD) $\\log_5 2$",
@@ -24,7 +24,7 @@
     },
     {
       "numer": 3,
-      "dzial": "Algebra",
+      "dzial": "Procenty",
       "tresc": "Medyczna maseczka ochronna wielokrotnego użytku z wymiennymi filtrami wskutek podwyżki zdrożała o 40% i kosztuje obecnie 106,40 zł . Cena maseczki przed podwyżką była równa A) 63,84 zł B) 65,40 zł C) 76,00 zł D) 66,40 zł",
       "rozwiazanie": "1. $1{,}4x=106{,}40$.\n2. $x=76$ zł.\n\nOdpowiedź: C.",
       "tekst": "Medyczna maseczka ochronna wielokrotnego użytku z wymiennymi filtrami wskutek podwyżki zdrożała o $40\\%$ i kosztuje obecnie $106{,}40$ zł. Cena maseczki przed podwyżką była równa\n\nA) $63{,}84$ zł\nB) $65{,}40$ zł\nC) $76{,}00$ zł\nD) $66{,}40$ zł",
@@ -33,7 +33,7 @@
     },
     {
       "numer": 4,
-      "dzial": "Algebra",
+      "dzial": "Potęgi",
       "tresc": "Dla każdej dodatniej liczby b wyrażenie ![Rysunek do zadania](/cke-matura/m21-probna/z04-1.png) jest równe A) b 2 B) b 0,25 C) b 8 &frasl; 3 D) b 4 &frasl; 3 pokaż wskazówkę &raquo;",
       "rozwiazanie": "1. $\\sqrt b=b^{1/2}$, $\\sqrt[4]b=b^{1/4}$.\n2. $b^{1/2+1/4}=b^{3/4}$; $(b^{3/4})^{1/3}=b^{1/4}=b^{0,25}$.\n\nOdpowiedź: B.",
       "tekst": "Dla każdej dodatniej liczby $b$ wyrażenie $\\left(\\sqrt b\\cdot\\sqrt[4]b\\right)^{\\frac13}$ jest równe\n\nA) $b^2$\nB) $b^{0{,}25}$\nC) $b^{\\frac83}$\nD) $b^{\\frac43}$",
@@ -42,7 +42,7 @@
     },
     {
       "numer": 5,
-      "dzial": "Algebra",
+      "dzial": "Równania",
       "tresc": "Para liczb x = 1 , y = –3 spełnia układ równań ![Rysunek do zadania](/cke-matura/m21-probna/z05-1.png) Wtedy a jest równe A) 2 B) –2 C) √ 2 D) –√ 2",
       "rozwiazanie": "1. $1-(-3)=4=a^2$.\n2. $(1+a)\\cdot1-3(-3)=-4a$, więc $10+a=-4a$ i $a=-2$.\n\nOdpowiedź: B.",
       "tekst": "Para liczb $x=1$, $y=-3$ spełnia układ równań\n\n$$x-y=a^2 \\qquad (1+a)x-3y=-4a.$$\n\nWtedy $a$ jest równe\n\nA) $2$\nB) $-2$\nC) $\\sqrt2$\nD) $-\\sqrt2$",
@@ -60,7 +60,7 @@
     },
     {
       "numer": 7,
-      "dzial": "Algebra",
+      "dzial": "Równania",
       "tresc": "Zbiorem rozwiązań nierówności ![Rysunek do zadania](/cke-matura/m21-probna/z07-1.png) jest A) (−∞, 2 &frasl; 7 ) B) ( 2 &frasl; 7 ,+∞) C) (−∞, 3 &frasl; 8 ) D) ( 3 &frasl; 8 ,+∞)",
       "rozwiazanie": "1. $6-\\frac52x<3-\\frac32x+7x=3+\\frac{11}{2}x$.\n2. $3<8x$, więc $x>\\frac38$.\n\nOdpowiedź: D.",
       "tekst": "Zbiorem rozwiązań nierówności $\\frac{12-5x}{2}<3\\left(1-\\frac12x\\right)+7x$ jest\n\nA) $\\left(-\\infty,\\frac27\\right)$\nB) $\\left(\\frac27,+\\infty\\right)$\nC) $\\left(-\\infty,\\frac38\\right)$\nD) $\\left(\\frac38,+\\infty\\right)$",
@@ -159,7 +159,7 @@
     },
     {
       "numer": 18,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "tresc": "Końcami odcinka PR są punkty P = (4,7) i R = (−2,−3) . Odległość punktu T = (3,−1) od środka odcinka PR jest równa A) √ 3 B) √ 13 C) √ 17 D) 6√ 2 pokaż wskazówkę &raquo;",
       "rozwiazanie": "1. Środek $PR$: $S=(1,2)$.\n2. $|ST|=\\sqrt{(3-1)^2+(-1-2)^2}=\\sqrt{4+9}=\\sqrt{13}$.\n\nOdpowiedź: B.",
       "tekst": "Końcami odcinka $PR$ są punkty $P=(4,7)$ i $R=(-2,-3)$. Odległość punktu $T=(3,-1)$ od środka odcinka $PR$ jest równa\n\nA) $\\sqrt3$\nB) $\\sqrt{13}$\nC) $\\sqrt{17}$\nD) $6\\sqrt2$",
@@ -177,7 +177,7 @@
     },
     {
       "numer": 20,
-      "dzial": "Algebra",
+      "dzial": "Trygonometria",
       "tresc": "Dane są punkty M = (6,0) , N = (6,8) oraz O = (0,0) . Tangens kąta ostrego MON jest równy A) 4 &frasl; 3 B) 6 &frasl; 10 C) 3 &frasl; 4 D) 8 &frasl; 10 pokaż wskazówkę &raquo;",
       "rozwiazanie": "1. $|OM|=6$, $|MN|=8$.\n2. $\\operatorname{tg}\\angle MON=\\frac86=\\frac43$.\n\nOdpowiedź: A.",
       "tekst": "Dane są punkty $M=(6,0)$, $N=(6,8)$ oraz $O=(0,0)$. Tangens kąta ostrego $MON$ jest równy\n\nA) $\\frac43$\nB) $\\frac6{10}$\nC) $\\frac34$\nD) $\\frac8{10}$",
@@ -186,7 +186,7 @@
     },
     {
       "numer": 21,
-      "dzial": "Równania",
+      "dzial": "Geometria",
       "tresc": "Proste o równaniach y = 3 ax − 2 i y = 2 x + 3 a są prostopadłe. Wtedy a jest równe A) 2 &frasl; 3 B) – 1 &frasl; 6 C) 3 &frasl; 2 D) –5 pokaż wskazówkę &raquo;",
       "rozwiazanie": "1. $3a\\cdot2=-1$.\n2. $6a=-1$, więc $a=-\\frac16$.\n\nOdpowiedź: B.",
       "tekst": "Proste o równaniach $y=3ax-2$ i $y=2x+3a$ są prostopadłe. Wtedy $a$ jest równe\n\nA) $\\frac23$\nB) $-\\frac16$\nC) $\\frac32$\nD) $-5$",
@@ -195,7 +195,7 @@
     },
     {
       "numer": 22,
-      "dzial": "Równania",
+      "dzial": "Geometria",
       "tresc": "Dany jest trapez ABCD , w którym boki AB i CD są równoległe oraz C = (3,5) . Wierzchołki A i B tego trapezu leżą na prostej o równaniu y = 5 x + 3 . Wtedy bok CD tego trapezu zawiera się w prostej o równaniu A) y = 3 x + 5 B) y = – 1 &frasl; 5 x + 3 C) y = 5 x – 10 D) y = – 1 &frasl; 5 x + 28 &frasl; 5 pokaż wskazówkę &raquo;",
       "rozwiazanie": "1. $CD\\parallel AB$, więc $CD$ ma współczynnik $5$.\n2. Przez $C=(3,5)$: $y-5=5(x-3)$, więc $y=5x-10$.\n\nOdpowiedź: C.",
       "tekst": "Dany jest trapez $ABCD$, w którym boki $AB$ i $CD$ są równoległe oraz $C=(3,5)$. Wierzchołki $A$ i $B$ tego trapezu leżą na prostej o równaniu $y=5x+3$. Wtedy bok $CD$ tego trapezu zawiera się w prostej o równaniu\n\nA) $y=3x+5$\nB) $y=-\\frac15x+3$\nC) $y=5x-10$\nD) $y=-\\frac15x+\\frac{28}{5}$",
@@ -204,7 +204,7 @@
     },
     {
       "numer": 23,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "tresc": "W trapezie równoramiennym ABCD podstawy AB i CD mają długości równe odpowiednio a i b (przy czym a > b ). Miara kąta ostrego trapezu jest równa 30°. Wtedy wysokość tego trapezu jest równa A) ![Rysunek do zadania](/cke-matura/m21-probna/z23-1.png) B) ![Rysunek do zadania](/cke-matura/m21-probna/z23-2.png) C) ![Rysunek do zadania](/cke-matura/m21-probna/z23-3.png) D) ![Rysunek do zadania](/cke-matura/m21-probna/z23-4.png)",
       "rozwiazanie": "1. Rzut wysokości tworzy trójkąt o przyprostokątnej $\\frac{a-b}{2}$ i kącie $30^\\circ$.\n2. $\\operatorname{tg}30^\\circ=\\frac{h}{\\frac{a-b}{2}}$, więc $h=\\frac{a-b}{2}\\cdot\\frac{\\sqrt3}{3}=\\frac{a-b}{6}\\sqrt3$.\n\nOdpowiedź: B.",
       "tekst": "W trapezie równoramiennym $ABCD$ podstawy $AB$ i $CD$ mają długości równe odpowiednio $a$ i $b$ (przy czym $a>b$). Miara kąta ostrego trapezu jest równa $30^\\circ$. Wtedy wysokość tego trapezu jest równa\n\nA) $\\frac{a-b}{2}\\cdot\\sqrt3$\nB) $\\frac{a-b}{6}\\cdot\\sqrt3$\nC) $\\frac{a+b}{2}$\nD) $\\frac{a+b}{4}$",
@@ -213,7 +213,7 @@
     },
     {
       "numer": 24,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "tresc": "Przekątna sześcianu ma długość 5√ 3 . Wtedy objętość tego sześcianu jest równa A) 125 B) 75 C) 375√ 3 D) 125√ 3",
       "rozwiazanie": "1. $a\\sqrt3=5\\sqrt3$, więc $a=5$.\n2. $V=5^3=125$.\n\nOdpowiedź: A.",
       "tekst": "Przekątna sześcianu ma długość $5\\sqrt3$. Wtedy objętość tego sześcianu jest równa\n\nA) $125$\nB) $75$\nC) $375\\sqrt3$\nD) $125\\sqrt3$",
@@ -274,7 +274,7 @@
     },
     {
       "numer": 31,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "tresc": "Dany jest trójkąt prostokątny, którego przyprostokątne mają długości a i b . Punkt O leży na przeciwprostokątnej tego trójkąta i jest środkiem okręgu stycznego do przyprostokątnych tego trójkąta (zobacz rysunek). ![Rysunek do zadania](/cke-matura/m21-probna/z31-1.png) Wykaż, że promień r tego okręgu jest równy ![Rysunek do zadania](/cke-matura/m21-probna/z31-2.png) .",
       "rozwiazanie": "1. Niech $P$ i $Q$ będą punktami styczności z przyprostokątnymi. $OP\\perp AC$, $OQ\\perp BC$, $|OP|=|OQ|=r$.\n2. Trójkąty $AOP$ i $ABC$ są podobne; $\\frac{r}{b}=\\frac{|AP|}{a}$.\n3. Trójkąty $BOQ$ i $BAC$ są podobne; $\\frac{r}{a}=\\frac{|BQ|}{b}$.\n4. Z styczności i podobieństwa otrzymujemy $r(a+b)=ab$, więc $r=\\frac{ab}{a+b}$.",
       "tekst": "Dany jest trójkąt prostokątny, którego przyprostokątne mają długości $a$ i $b$. Punkt $O$ leży na przeciwprostokątnej tego trójkąta i jest środkiem okręgu stycznego do przyprostokątnych tego trójkąta (zobacz rysunek). Wykaż, że promień $r$ tego okręgu jest równy $\\frac{ab}{a+b}$.\n\n![Rysunek 1](/cke-matura/m21-probna/z31-fig1.png)",
@@ -298,7 +298,7 @@
     },
     {
       "numer": 34,
-      "dzial": "Algebra",
+      "dzial": "Funkcje",
       "tresc": "Funkcja kwadratowa &fnof;( x ) = x 2 + bx + c nie ma miejsc zerowych. Wykaż, że 1 + c > b .",
       "rozwiazanie": "1. Brak miejsc zerowych: $\\Delta=b^2-4c<0$, więc $c>\\frac{b^2}{4}$.\n2. $1+c>1+\\frac{b^2}{4}$.\n3. $1+\\frac{b^2}{4}-b=\\frac{(b-2)^2}{4}\\ge0$, więc $1+\\frac{b^2}{4}\\ge b$.\n4. Zatem $1+c>b$.",
       "tekst": "Funkcja kwadratowa $f(x)=x^2+bx+c$ nie ma miejsc zerowych. Wykaż, że $1+c>b$.",
