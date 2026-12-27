@@ -2,7 +2,11 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 
-import { loadDiagnosticResult, subscribeDiagnostic } from "@/lib/diagnostyka";
+import {
+  getWeakCategories,
+  loadDiagnosticResult,
+  subscribeDiagnostic,
+} from "@/lib/diagnostyka";
 import { loadExamDate, subscribeExamDate } from "@/lib/exam-date";
 import {
   loadSchoolClass,
@@ -35,15 +39,7 @@ export type WeeklyPlanState = {
 
 function weakestCategoryLabel(): string | null {
   const result = loadDiagnosticResult();
-  if (!result || result.categories.length === 0) return null;
-
-  const sorted = [...result.categories].sort((a, b) => {
-    const aRatio = a.total > 0 ? a.correct / a.total : 1;
-    const bRatio = b.total > 0 ? b.correct / b.total : 1;
-    return aRatio - bRatio;
-  });
-
-  return sorted[0]?.label ?? null;
+  return result ? (getWeakCategories(result)[0]?.label ?? null) : null;
 }
 
 function buildPlanForUser(userId: string | null): WeeklyPlan {

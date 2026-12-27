@@ -4,10 +4,12 @@ import { MathText } from "@/components/trening/MathText";
 import { useLearningPath } from "@/components/LearningPathProvider";
 import {
   buildDiagnosticResult,
+  getWeakCategories,
   saveDiagnosticResult,
   type DiagnosticResult,
   type DiagnosticTask,
 } from "@/lib/diagnostyka";
+import { diagnosticTopicFor } from "@/lib/diagnostyka-topics";
 import { learningPathLabel, type LearningPath } from "@/lib/learning-path";
 import { recordTaskCompletion } from "@/lib/progress/task-completion";
 import { ArrowRight, CheckCircle2, RotateCcw, XCircle } from "lucide-react";
@@ -138,9 +140,11 @@ export function DiagnosticQuiz({ tasksByPath }: DiagnosticQuizProps) {
   if (result) {
     const percent =
       result.total > 0 ? Math.round((result.correct / result.total) * 100) : 0;
-    const weakest = [...result.categories].sort(
-      (a, b) => a.correct / a.total - b.correct / b.total,
-    )[0];
+    const weakTopics = getWeakCategories(result).map((category) => ({
+      ...category,
+      topic: diagnosticTopicFor(result.path, category.category),
+    }));
+    const firstTopic = weakTopics.find((item) => item.topic)?.topic ?? null;
 
     return (
       <div className="mx-auto w-full max-w-2xl px-4 py-12 sm:px-6 sm:py-16">
@@ -174,16 +178,57 @@ export function DiagnosticQuiz({ tasksByPath }: DiagnosticQuizProps) {
           })}
         </div>
 
-        {weakest ? (
-          <p className="mt-4 text-sm text-muted">
-            Najwięcej do powtórki:{" "}
-            <strong className="text-foreground">{weakest.label}</strong>.
+        {weakTopics.length > 0 ? (
+          <section className="mt-6" aria-labelledby="diagnostic-weak-heading">
+            <h2
+              id="diagnostic-weak-heading"
+              className="text-sm font-extrabold text-foreground"
+            >
+              Do powtórki
+            </h2>
+            <ul className="mt-2 space-y-2" data-testid="diagnostic-weak-topics">
+              {weakTopics.map((item) => (
+                <li key={item.category}>
+                  <Link
+                    href={item.topic?.href ?? "/trening"}
+                    className="group flex items-center justify-between gap-3 rounded-xl border border-surface-border bg-surface px-4 py-3 text-sm transition hover:border-accent/50"
+                  >
+                    <span className="min-w-0">
+                      <span className="block font-bold text-foreground">
+                        {item.label}
+                      </span>
+                      {item.topic ? (
+                        <span className="block text-xs text-muted">
+                          Temat: {item.topic.name}
+                        </span>
+                      ) : null}
+                    </span>
+                    <ArrowRight
+                      className="h-4 w-4 shrink-0 text-muted transition group-hover:text-accent"
+                      aria-hidden
+                    />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : (
+          <p
+            className="mt-4 text-sm text-muted"
+            data-testid="diagnostic-all-correct"
+          >
+            Wszystkie odpowiedzi poprawne. Diagnoza nie wskazała działu do
+            powtórki, więc wybierz w treningu dowolny temat.
           </p>
-        ) : null}
+        )}
 
         <div className="mt-6 flex flex-wrap gap-3">
-          <Link href="/trening" className="btn-chunky inline-flex items-center gap-2 px-5 py-3 text-sm">
-            Przejdź do treningu
+          <Link
+            href={firstTopic?.href ?? "/trening"}
+            data-testid="diagnostic-primary-cta"
+            className="btn-chunky inline-flex items-center gap-2 px-5 py-3 text-sm"
+          >
+            {firstTopic ? `Zacznij od: ${firstTopic.name}` : "Przejdź do treningu"}
             <ArrowRight className="h-4 w-4" aria-hidden />
           </Link>
           <Link

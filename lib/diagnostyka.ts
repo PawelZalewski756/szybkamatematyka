@@ -58,6 +58,20 @@ function hasImage(value: string): boolean {
   return value.includes("![");
 }
 
+function toDiagnosticTask(
+  task: Task,
+  category: TaskCategory = task.category,
+): DiagnosticTask {
+  return {
+    id: task.id,
+    category,
+    categoryLabel: CATEGORY_LABELS[category],
+    prompt: task.prompt,
+    choices: [...task.choices],
+    correctIndex: task.correctIndex,
+  };
+}
+
 /**
  * Wybiera po jednym zadaniu z każdego działu (max 8). Celowo pomija zadania
  * trudne, obrazkowe i kategorie ogólne `matura`/`egzamin-8`, żeby diagnoza
@@ -93,17 +107,46 @@ export function selectDiagnosticTasks(
         a.title.localeCompare(b.title, "pl"),
     )[0]!;
 
-    selected.push({
-      id: task.id,
-      category: task.category,
-      categoryLabel: CATEGORY_LABELS[task.category],
-      prompt: task.prompt,
-      choices: [...task.choices],
-      correctIndex: task.correctIndex,
-    });
+    selected.push(toDiagnosticTask(task));
   }
 
   return selected;
+}
+
+/**
+ * Pytania diagnozy maturalnej, po jednym na dział, wybrane ręcznie z arkuszy CKE.
+ *
+ * Automat się tu nie sprawdza: ścieżka `srednia` zawiera też zadania
+ * ósmoklasisty, a działy w archiwum są przybliżone (np. logarytmy mają kategorię
+ * `potegi`). Dlatego dział podajemy tutaj, zamiast brać go z zadania.
+ * Tematy w `diagnostyka-topics.ts` odpowiadają treści tych pytań.
+ */
+export const MATURA_DIAGNOSTIC_PICKS: readonly {
+  category: TaskCategory;
+  taskId: string;
+}[] = [
+  { category: "procenty", taskId: "cke-m18-maj-z04" },
+  { category: "logarytmy", taskId: "cke-m23-przykladowa-z02" },
+  { category: "algebra", taskId: "cke-m24-maj-z05" },
+  { category: "rownania", taskId: "cke-m23-maj-z08" },
+  { category: "funkcje", taskId: "cke-m18-maj-z10" },
+  { category: "ciagi", taskId: "cke-m22-maj-z14" },
+  { category: "trygonometria", taskId: "cke-m19-maj-z13" },
+  { category: "geometria", taskId: "cke-m22-maj-z19" },
+];
+
+/** Pytania diagnozy dla ścieżki: ręczny zestaw na maturę, automat dla SP. */
+export function getDiagnosticTasks(
+  path: LearningPath,
+  tasks: readonly Task[],
+): DiagnosticTask[] {
+  if (path === "sp") return selectDiagnosticTasks(tasks);
+
+  const byId = new Map(tasks.map((task) => [task.id, task]));
+  return MATURA_DIAGNOSTIC_PICKS.flatMap(({ category, taskId }) => {
+    const task = byId.get(taskId);
+    return task ? [toDiagnosticTask(task, category)] : [];
+  });
 }
 
 export function buildDiagnosticResult(
@@ -141,6 +184,18 @@ export function buildDiagnosticResult(
       ...value,
     })),
   };
+}
+
+/**
+ * Działy z co najmniej jednym błędem, od najsłabszego. Przy remisie zostaje
+ * kolejność pytań. Pusta lista oznacza, że nie ma czego wskazać do powtórki.
+ */
+export function getWeakCategories(
+  result: Pick<DiagnosticResult, "categories">,
+): DiagnosticCategoryScore[] {
+  return result.categories
+    .filter((item) => item.total > 0 && item.correct < item.total)
+    .sort((a, b) => a.correct / a.total - b.correct / b.total);
 }
 
 export function saveDiagnosticResult(result: DiagnosticResult): void {
