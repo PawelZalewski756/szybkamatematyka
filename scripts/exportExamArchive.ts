@@ -119,7 +119,7 @@ function buildTask(sheet: CachedSheet, task: CachedTask): Task | null {
       typeof task.punkty === "number" &&
       Number.isInteger(task.punkty) &&
       task.punkty >= 1 &&
-      task.punkty <= 6
+      task.punkty <= 10
         ? task.punkty
         : undefined,
     examSource: {

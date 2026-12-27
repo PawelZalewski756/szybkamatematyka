@@ -206,6 +206,23 @@ describe("potęgi i indeksy Unicode", () => {
     expect(formatCkeMathText("30 cm²")).toBe("30 cm²");
   });
 
+  it("nie robi indeksu z „w 200-gramowych” ani potęgi przez nową linię", () => {
+    expect(
+      formatCkeMathText("śmietana w 200-gramowych opakowaniach"),
+    ).toBe("śmietana w 200-gramowych opakowaniach");
+    expect(formatCkeMathText("worki w 10-kilogramowych")).toBe(
+      "worki w 10-kilogramowych",
+    );
+    expect(formatCkeMathText("1. P\n2. F")).toBe("1. P\n2. F");
+  });
+
+  it("zostawia spację przed jednostką", () => {
+    expect(formatCkeMathText("Długość pociągu wynosi 210 m.")).toBe(
+      "Długość pociągu wynosi 210 m.",
+    );
+    expect(formatCkeMathText("wymiary 46 m i 30 m.")).toContain("30 m.");
+  });
+
   it("nie robi indeksu z polskiego nawiasu", () => {
     expect(formatCkeMathText("x = 3 (z definicji)")).toBe(
       "$x = 3$ (z definicji)",

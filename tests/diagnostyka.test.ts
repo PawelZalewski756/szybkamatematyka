@@ -70,7 +70,7 @@ describe("getDiagnosticTasks", () => {
       "$1000{,}00$ zł",
       "$2$",
       "$8ab$",
-      "ma dokładnie dwa rozwiązania: $-1$ oraz $1$.",
+      "nie ma rozwiązania.",
       "$-1$",
       "$-7$",
       "$\\cos\\alpha=\\frac{3}{5}$",

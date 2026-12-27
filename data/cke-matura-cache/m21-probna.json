@@ -11,7 +11,8 @@
       "rozwiazanie": "1. $(\\sqrt6-\\sqrt2)^2=6-2\\sqrt{12}+2=8-4\\sqrt3$.\n2. $8-4\\sqrt3-2\\sqrt3=8-6\\sqrt3$.\n\nOdpowiedź: A.",
       "tekst": "Liczba $(\\sqrt6-\\sqrt2)^2-2\\sqrt3$ jest równa\n\nA) $8-6\\sqrt3$\nB) $8-2\\sqrt3$\nC) $4-2\\sqrt3$\nD) $8-4\\sqrt3$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 2,
@@ -20,7 +21,8 @@
       "rozwiazanie": "1. $2\\log_5 4=\\log_5 16$; $3\\log_5\\frac12=\\log_5\\frac18$.\n2. $\\log_5 16-\\log_5\\frac18=\\log_5 128=7\\log_5 2$.\n\nOdpowiedź: B.",
       "tekst": "Liczba $2\\log_5 4-3\\log_5\\frac12$ jest równa\n\nA) $-\\log_5\\frac72$\nB) $7\\log_5 2$\nC) $-\\log_5 2$\nD) $\\log_5 2$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 3,
@@ -29,7 +31,8 @@
       "rozwiazanie": "1. $1{,}4x=106{,}40$.\n2. $x=76$ zł.\n\nOdpowiedź: C.",
       "tekst": "Medyczna maseczka ochronna wielokrotnego użytku z wymiennymi filtrami wskutek podwyżki zdrożała o $40\\%$ i kosztuje obecnie $106{,}40$ zł. Cena maseczki przed podwyżką była równa\n\nA) $63{,}84$ zł\nB) $65{,}40$ zł\nC) $76{,}00$ zł\nD) $66{,}40$ zł",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 4,
@@ -38,7 +41,8 @@
       "rozwiazanie": "1. $\\sqrt b=b^{1/2}$, $\\sqrt[4]b=b^{1/4}$.\n2. $b^{1/2+1/4}=b^{3/4}$; $(b^{3/4})^{1/3}=b^{1/4}=b^{0,25}$.\n\nOdpowiedź: B.",
       "tekst": "Dla każdej dodatniej liczby $b$ wyrażenie $\\left(\\sqrt b\\cdot\\sqrt[4]b\\right)^{\\frac13}$ jest równe\n\nA) $b^2$\nB) $b^{0{,}25}$\nC) $b^{\\frac83}$\nD) $b^{\\frac43}$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 5,
@@ -47,7 +51,8 @@
       "rozwiazanie": "1. $1-(-3)=4=a^2$.\n2. $(1+a)\\cdot1-3(-3)=-4a$, więc $10+a=-4a$ i $a=-2$.\n\nOdpowiedź: B.",
       "tekst": "Para liczb $x=1$, $y=-3$ spełnia układ równań\n\n$$x-y=a^2 \\qquad (1+a)x-3y=-4a.$$\n\nWtedy $a$ jest równe\n\nA) $2$\nB) $-2$\nC) $\\sqrt2$\nD) $-\\sqrt2$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 6,
@@ -56,7 +61,8 @@
       "rozwiazanie": "1. $x=4$, $x=1$, $x=-1$.\n2. Iloczyn $4\\cdot1\\cdot(-1)=-4$.\n\nOdpowiedź: B.",
       "tekst": "Iloczyn wszystkich rozwiązań równania $2(x-4)(x^2-1)=0$ jest równy\n\nA) $-8$\nB) $-4$\nC) $4$\nD) $8$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 7,
@@ -65,7 +71,8 @@
       "rozwiazanie": "1. $6-\\frac52x<3-\\frac32x+7x=3+\\frac{11}{2}x$.\n2. $3<8x$, więc $x>\\frac38$.\n\nOdpowiedź: D.",
       "tekst": "Zbiorem rozwiązań nierówności $\\frac{12-5x}{2}<3\\left(1-\\frac12x\\right)+7x$ jest\n\nA) $\\left(-\\infty,\\frac27\\right)$\nB) $\\left(\\frac27,+\\infty\\right)$\nC) $\\left(-\\infty,\\frac38\\right)$\nD) $\\left(\\frac38,+\\infty\\right)$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 8,
@@ -74,7 +81,8 @@
       "rozwiazanie": "1. Funkcja liniowa ma minimum równe $3$ tylko wtedy, gdy jest stała.\n2. $a-1=0$, więc $a=1$.\n\nOdpowiedź: C.",
       "tekst": "Funkcja liniowa $f(x)=(a-1)x+3$ osiąga wartość najmniejszą równą $3$. Wtedy\n\nA) $a=-1$\nB) $a=0$\nC) $a=1$\nD) $a=3$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 9,
@@ -83,7 +91,8 @@
       "rozwiazanie": "1. Z wykresu zbiór wartości to $(-4,5\\rangle$.\n2. Pozostałe zdania są fałszywe.\n\nOdpowiedź: D.",
       "tekst": "Na wykresie przedstawiono wykres funkcji $f$.\n\n![Rysunek 1](/cke-matura/m21-probna/z09-fig1.png)\n\nWskaż zdanie prawdziwe.\n\nA) Dziedziną funkcji $f$ jest przedział $(-4,5)$.\nB) Funkcja $f$ ma dwa miejsca zerowe.\nC) Funkcja $f$ dla argumentu $1$ przyjmuje wartość $-1$.\nD) Zbiorem wartości funkcji $f$ jest przedział $(-4,5]$.",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 10,
@@ -92,7 +101,8 @@
       "rozwiazanie": "1. $f(1)=\\frac{8-7}{2+1}=\\frac13$.\n\nOdpowiedź: B.",
       "tekst": "Funkcja $f$ jest określona wzorem $f(x)=\\frac{8x-7}{2x^2+1}$ dla każdej liczby rzeczywistej $x$. Wartość funkcji $f$ dla argumentu $1$ jest równa\n\nA) $\\frac15$\nB) $\\frac13$\nC) $1$\nD) $2$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 11,
@@ -101,7 +111,8 @@
       "rozwiazanie": "1. $xyz=y^3$.\n2. $y^3=64$, więc $y=4$.\n\nOdpowiedź: C.",
       "tekst": "Ciąg $(x,y,z)$ jest geometryczny. Iloczyn wszystkich wyrazów tego ciągu jest równy $64$. Stąd wynika, że $y$ jest równe\n\nA) $3\\cdot64$\nB) $\\frac{64}{3}$\nC) $4$\nD) $3$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 12,
@@ -110,7 +121,8 @@
       "rozwiazanie": "1. $a_n=-3+(n-1)5=5n-8$.\n2. $a_4=12$, $a_2=2$, więc $\\frac{a_4}{a_2}=6$.\n\nOdpowiedź: C.",
       "tekst": "Ciąg $(a_n)$, określony dla każdej liczby naturalnej $n\\ge1$, jest arytmetyczny. Różnica tego ciągu jest równa $5$, a pierwszy wyraz tego ciągu jest równy $-3$. Wtedy iloraz $\\frac{a_4}{a_2}$ jest równy\n\nA) $\\frac53$\nB) $2$\nC) $6$\nD) $25$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 13,
@@ -119,7 +131,8 @@
       "rozwiazanie": "1. $\\angle ACO=\\angle CAO=70^\\circ$, więc $\\angle COA=40^\\circ$.\n2. $\\angle ABC=\\frac12\\angle COA=20^\\circ$.\n\nOdpowiedź: A.",
       "tekst": "Trójkąt $ABC$ jest wpisany w okrąg o środku $O$. Miara kąta $CAO$ jest równa $70^\\circ$ (zobacz rysunek). Wtedy miara kąta $ABC$ jest równa\n\n![Rysunek 1](/cke-matura/m21-probna/z13-fig1.png)\n\nA) $20^\\circ$\nB) $25^\\circ$\nC) $30^\\circ$\nD) $35^\\circ$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 14,
@@ -128,7 +141,8 @@
       "rozwiazanie": "1. $b_n=2n+13$ ma stałą różnicę $2$.\n2. $(a_n)$ i $(c_n)$ nie są arytmetyczne.\n\nOdpowiedź: B.",
       "tekst": "Ciągi $(a_n)$, $(b_n)$ oraz $(c_n)$ są określone dla każdej liczby naturalnej $n\\ge1$ następująco: $a_n=6n^2-n^3$, $b_n=2n+13$, $c_n=2n$. Wskaż zdanie prawdziwe.\n\nA) Ciąg $(a_n)$ jest arytmetyczny.\nB) Ciąg $(b_n)$ jest arytmetyczny.\nC) Ciąg $(c_n)$ jest arytmetyczny.\nD) Wśród ciągów $(a_n)$, $(b_n)$, $(c_n)$ nie ma ciągu arytmetycznego.",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 15,
@@ -137,7 +151,8 @@
       "rozwiazanie": "1. $a_3=(-2)^3\\cdot3+1=-24+1=-23$.\n\nOdpowiedź: D.",
       "tekst": "Ciąg $(a_n)$ jest określony wzorem $a_n=(-2)^n\\cdot n+1$ dla każdej liczby naturalnej $n\\ge1$. Wtedy trzeci wyraz tego ciągu jest równy\n\nA) $-24$\nB) $-17$\nC) $-32$\nD) $-23$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 16,
@@ -146,7 +161,8 @@
       "rozwiazanie": "1. Wysokość rombu: $h=2\\sqrt3\\cdot\\sin60^\\circ=3$.\n2. Promień okręgu wpisanego: $r=\\frac h2=\\frac32$.\n\nOdpowiedź: D.",
       "tekst": "W romb o boku $2\\sqrt3$ i kącie $60^\\circ$ wpisano okrąg. Promień tego okręgu jest równy\n\nA) $3$\nB) $\\frac12$\nC) $\\frac34$\nD) $\\frac32$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 17,
@@ -155,7 +171,8 @@
       "rozwiazanie": "1. Punkt przecięcia wysokości dzieli wysokość w stosunku $2:1$ od wierzchołka.\n2. Skala podobieństwa $CDE$ do $ABC$ wynosi $\\frac23$, więc stosunek pól $=\\left(\\frac32\\right)^2=\\frac94$.\n\nOdpowiedź: A.",
       "tekst": "Przez punkt przecięcia wysokości trójkąta równobocznego $ABC$ poprowadzono prostą $DE$ równoległą do podstawy $AB$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m21-probna/z17-fig1.png)\n\nStosunek pola trójkąta $ABC$ do pola trójkąta $CDE$ jest równy\n\nA) $9:4$\nB) $4:1$\nC) $4:9$\nD) $3:2$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 18,
@@ -164,7 +181,8 @@
       "rozwiazanie": "1. Środek $PR$: $S=(1,2)$.\n2. $|ST|=\\sqrt{(3-1)^2+(-1-2)^2}=\\sqrt{4+9}=\\sqrt{13}$.\n\nOdpowiedź: B.",
       "tekst": "Końcami odcinka $PR$ są punkty $P=(4,7)$ i $R=(-2,-3)$. Odległość punktu $T=(3,-1)$ od środka odcinka $PR$ jest równa\n\nA) $\\sqrt3$\nB) $\\sqrt{13}$\nC) $\\sqrt{17}$\nD) $6\\sqrt2$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 19,
@@ -173,7 +191,8 @@
       "rozwiazanie": "1. $\\cos^2\\alpha=1-\\frac{16}{25}=\\frac9{25}$.\n2. $\\cos\\alpha=\\frac35$.\n\nOdpowiedź: D.",
       "tekst": "Kąt $\\alpha$ jest ostry oraz $\\sin\\alpha=\\frac45$. Wtedy\n\nA) $\\cos\\alpha=\\frac15$\nB) $\\cos\\alpha=-\\frac15$\nC) $\\cos\\alpha=-\\frac35$\nD) $\\cos\\alpha=\\frac35$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 20,
@@ -182,7 +201,8 @@
       "rozwiazanie": "1. $|OM|=6$, $|MN|=8$.\n2. $\\operatorname{tg}\\angle MON=\\frac86=\\frac43$.\n\nOdpowiedź: A.",
       "tekst": "Dane są punkty $M=(6,0)$, $N=(6,8)$ oraz $O=(0,0)$. Tangens kąta ostrego $MON$ jest równy\n\nA) $\\frac43$\nB) $\\frac6{10}$\nC) $\\frac34$\nD) $\\frac8{10}$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 21,
@@ -191,7 +211,8 @@
       "rozwiazanie": "1. $3a\\cdot2=-1$.\n2. $6a=-1$, więc $a=-\\frac16$.\n\nOdpowiedź: B.",
       "tekst": "Proste o równaniach $y=3ax-2$ i $y=2x+3a$ są prostopadłe. Wtedy $a$ jest równe\n\nA) $\\frac23$\nB) $-\\frac16$\nC) $\\frac32$\nD) $-5$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 22,
@@ -200,7 +221,8 @@
       "rozwiazanie": "1. $CD\\parallel AB$, więc $CD$ ma współczynnik $5$.\n2. Przez $C=(3,5)$: $y-5=5(x-3)$, więc $y=5x-10$.\n\nOdpowiedź: C.",
       "tekst": "Dany jest trapez $ABCD$, w którym boki $AB$ i $CD$ są równoległe oraz $C=(3,5)$. Wierzchołki $A$ i $B$ tego trapezu leżą na prostej o równaniu $y=5x+3$. Wtedy bok $CD$ tego trapezu zawiera się w prostej o równaniu\n\nA) $y=3x+5$\nB) $y=-\\frac15x+3$\nC) $y=5x-10$\nD) $y=-\\frac15x+\\frac{28}{5}$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 23,
@@ -209,7 +231,8 @@
       "rozwiazanie": "1. Rzut wysokości tworzy trójkąt o przyprostokątnej $\\frac{a-b}{2}$ i kącie $30^\\circ$.\n2. $\\operatorname{tg}30^\\circ=\\frac{h}{\\frac{a-b}{2}}$, więc $h=\\frac{a-b}{2}\\cdot\\frac{\\sqrt3}{3}=\\frac{a-b}{6}\\sqrt3$.\n\nOdpowiedź: B.",
       "tekst": "W trapezie równoramiennym $ABCD$ podstawy $AB$ i $CD$ mają długości równe odpowiednio $a$ i $b$ (przy czym $a>b$). Miara kąta ostrego trapezu jest równa $30^\\circ$. Wtedy wysokość tego trapezu jest równa\n\nA) $\\frac{a-b}{2}\\cdot\\sqrt3$\nB) $\\frac{a-b}{6}\\cdot\\sqrt3$\nC) $\\frac{a+b}{2}$\nD) $\\frac{a+b}{4}$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 24,
@@ -218,7 +241,8 @@
       "rozwiazanie": "1. $a\\sqrt3=5\\sqrt3$, więc $a=5$.\n2. $V=5^3=125$.\n\nOdpowiedź: A.",
       "tekst": "Przekątna sześcianu ma długość $5\\sqrt3$. Wtedy objętość tego sześcianu jest równa\n\nA) $125$\nB) $75$\nC) $375\\sqrt3$\nD) $125\\sqrt3$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 25,
@@ -227,7 +251,8 @@
       "rozwiazanie": "1. Pola podstaw są w stosunku $9:1$.\n2. Wysokości równe, więc objętości $9:1$.\n\nOdpowiedź: C.",
       "tekst": "Ostrosłupy prawidłowe trójkątne $O_1$ i $O_2$ mają takie same wysokości. Długość krawędzi podstawy ostrosłupa $O_1$ jest trzy razy dłuższa od długości krawędzi podstawy ostrosłupa $O_2$. Stosunek objętości ostrosłupa $O_1$ do objętości ostrosłupa $O_2$ jest równy\n\nA) $3:1$\nB) $1:3$\nC) $9:1$\nD) $1:9$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 26,
@@ -236,7 +261,8 @@
       "rozwiazanie": "**Krok 1.** Liczba jest trzycyfrowa i parzysta, więc jej cyfra jedności należy do $\\{0,2,4,6,8\\}$.\n**Krok 2.** Cyfra $7$ występuje dokładnie raz. Rozpatrujemy położenie tej cyfry.\n**Krok 3.** $7$ na miejscu setek: cyfra dziesiątek - $9$ możliwości (bez $7$), cyfra jedności - $5$ możliwości. Razem $1\\cdot 9\\cdot 5=45$.\n**Krok 4.** $7$ na miejscu dziesiątek: cyfra setek - $8$ możliwości (bez $0$ i $7$), cyfra jedności - $5$ możliwości. Razem $8\\cdot 1\\cdot 5=40$.\n**Krok 5.** $7$ na miejscu jedności nie daje liczby parzystej, więc ten przypadek odpada.\n**Krok 6.** Łącznie $45+40=85$ liczb.\n\nOdpowiedź: A.",
       "tekst": "Wszystkich liczb naturalnych trzycyfrowych parzystych, w których cyfra $7$ występuje dokładnie jeden raz, jest\n\nA) $85$\nB) $90$\nC) $100$\nD) $150$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 27,
@@ -245,7 +271,8 @@
       "rozwiazanie": "1. Liczb dwucyfrowych jest $90$.\n2. Podzielnych przez $5$: $10,15,\\ldots,95$ — $18$.\n3. $P=\\frac{18}{90}$.\n\nOdpowiedź: D.",
       "tekst": "Ze zbioru liczb naturalnych dwucyfrowych losujemy jedną liczbę. Prawdopodobieństwo zdarzenia polegającego na tym, że wylosowana liczba jest podzielna przez $5$, jest równe\n\nA) $\\frac25$\nB) $\\frac5{100}$\nC) $\\frac5{90}$\nD) $\\frac{18}{90}$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 28,
@@ -254,7 +281,8 @@
       "rozwiazanie": "1. Mediana to średnia $1+x$ i $1+2x$.\n2. $\\frac{2+3x}{2}=10$, więc $x=6$.\n\nOdpowiedź: A.",
       "tekst": "Liczba $x$ jest dodatnia. Mediana zestawu czterech liczb: $1+x$, $1+2x$, $4+3x$, $1$, jest równa $10$. Wtedy\n\nA) $x=6$\nB) $x=5{,}5$\nC) $x=2{,}5$\nD) $x=1$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 29,
@@ -262,7 +290,8 @@
       "tresc": "Rozwiąż nierówność: 3 x ( x + 1) > x 2 + x + 24",
       "rozwiazanie": "1. $3x^2+3x>x^2+x+24$, więc $2x^2+2x-24>0$.\n2. $x^2+x-12>0$, czyli $(x+4)(x-3)>0$.\n3. $x\\in(-\\infty,-4)\\cup(3,+\\infty)$.\n\nOdpowiedź: $x\\in(-\\infty,-4)\\cup(3,+\\infty)$.",
       "tekst": "Rozwiąż nierówność: $3x(x+1)>x^2+x+24$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 30,
@@ -270,7 +299,8 @@
       "tresc": "Rozwiąż równanie: ![Rysunek do zadania](/cke-matura/m21-probna/z30-1.png)",
       "rozwiazanie": "1. $6x-1=(3x+2)(3x-2)=9x^2-4$.\n2. $9x^2-6x-3=0$, czyli $3x^2-2x-1=0$.\n3. $x=1$ lub $x=-\\frac13$ (obie wartości spełniają $x\\ne\\frac23$).\n\nOdpowiedź: $x=1$ lub $x=-\\frac13$.",
       "tekst": "Rozwiąż równanie $\\frac{6x-1}{3x-2}=3x+2$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 31,
@@ -278,7 +308,8 @@
       "tresc": "Dany jest trójkąt prostokątny, którego przyprostokątne mają długości a i b . Punkt O leży na przeciwprostokątnej tego trójkąta i jest środkiem okręgu stycznego do przyprostokątnych tego trójkąta (zobacz rysunek). ![Rysunek do zadania](/cke-matura/m21-probna/z31-1.png) Wykaż, że promień r tego okręgu jest równy ![Rysunek do zadania](/cke-matura/m21-probna/z31-2.png) .",
       "rozwiazanie": "1. Niech $P$ i $Q$ będą punktami styczności z przyprostokątnymi. $OP\\perp AC$, $OQ\\perp BC$, $|OP|=|OQ|=r$.\n2. Trójkąty $AOP$ i $ABC$ są podobne; $\\frac{r}{b}=\\frac{|AP|}{a}$.\n3. Trójkąty $BOQ$ i $BAC$ są podobne; $\\frac{r}{a}=\\frac{|BQ|}{b}$.\n4. Z styczności i podobieństwa otrzymujemy $r(a+b)=ab$, więc $r=\\frac{ab}{a+b}$.",
       "tekst": "Dany jest trójkąt prostokątny, którego przyprostokątne mają długości $a$ i $b$. Punkt $O$ leży na przeciwprostokątnej tego trójkąta i jest środkiem okręgu stycznego do przyprostokątnych tego trójkąta (zobacz rysunek). Wykaż, że promień $r$ tego okręgu jest równy $\\frac{ab}{a+b}$.\n\n![Rysunek 1](/cke-matura/m21-probna/z31-fig1.png)",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 32,
@@ -286,7 +317,8 @@
       "tresc": "Kąt &alpha; jest ostry i sin &alpha; + cos &alpha; = 7 &frasl; 5 . Oblicz wartość wyrażenia 2 sin &alpha; cos &alpha; .",
       "rozwiazanie": "1. $(\\sin\\alpha+\\cos\\alpha)^2=\\frac{49}{25}$.\n2. $1+2\\sin\\alpha\\cos\\alpha=\\frac{49}{25}$.\n3. $2\\sin\\alpha\\cos\\alpha=\\frac{24}{25}$.",
       "tekst": "Kąt $\\alpha$ jest ostry i $\\sin\\alpha+\\cos\\alpha=\\frac75$. Oblicz wartość wyrażenia $2\\sin\\alpha\\cos\\alpha$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 33,
@@ -294,7 +326,8 @@
       "tresc": "Dany jest czworokąt ABCD , w którym | BC | = | CD | =| AD | = 13 (zobacz rysunek). Przekątna BD tego czworokąta ma długość 10 i jest prostopadła do boku AD . Oblicz pole czworokąta ABCD . ![Rysunek do zadania](/cke-matura/m21-probna/z33-1.png)",
       "rozwiazanie": "1. $AD\\perp BD$, więc $P_{ABD}=\\frac12\\cdot10\\cdot13=65$.\n2. Trójkąt $BCD$ jest równoramienny: wysokość do $BD$ ma $\\sqrt{13^2-5^2}=12$.\n3. $P_{BCD}=\\frac12\\cdot10\\cdot12=60$.\n4. $P_{ABCD}=65+60=125$.",
       "tekst": "Dany jest czworokąt $ABCD$, w którym $|BC|=|CD|=|AD|=13$ (zobacz rysunek). Przekątna $BD$ tego czworokąta ma długość $10$ i jest prostopadła do boku $AD$. Oblicz pole czworokąta $ABCD$.\n\n![Rysunek 1](/cke-matura/m21-probna/z33-fig1.png)",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 34,
@@ -302,7 +335,8 @@
       "tresc": "Funkcja kwadratowa &fnof;( x ) = x 2 + bx + c nie ma miejsc zerowych. Wykaż, że 1 + c > b .",
       "rozwiazanie": "1. Brak miejsc zerowych: $\\Delta=b^2-4c<0$, więc $c>\\frac{b^2}{4}$.\n2. $1+c>1+\\frac{b^2}{4}$.\n3. $1+\\frac{b^2}{4}-b=\\frac{(b-2)^2}{4}\\ge0$, więc $1+\\frac{b^2}{4}\\ge b$.\n4. Zatem $1+c>b$.",
       "tekst": "Funkcja kwadratowa $f(x)=x^2+bx+c$ nie ma miejsc zerowych. Wykaż, że $1+c>b$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 35,
@@ -310,7 +344,8 @@
       "tresc": "Rosnący ciąg arytmetyczny ( a n ) jest określony dla każdej liczby naturalnej n ≥ 1 . Suma pierwszych pięciu wyrazów tego ciągu jest równa 10. Wyrazy a 3 , a 5 , a 13 tworzą – w podanej kolejności – ciąg geometryczny. Wyznacz wzór na n -ty wyraz ciągu arytmetycznego ( a n ). <ul class=\"",
       "rozwiazanie": "1. $S_5=10$, więc $a_1+2r=2$.\n2. $a_5^2=a_3a_{13}$: $(a_1+4r)^2=(a_1+2r)(a_1+12r)$.\n3. Po podstawieniu $a_1=2-2r$: $(2+2r)^2=2(2+10r)$, więc $4r^2-12r=0$ i $r=3$.\n4. $a_1=2-6=-4$, więc $a_n=-4+(n-1)3=3n-7$.\n\nOdpowiedź: $a_n=3n-7$.",
       "tekst": "Rosnący ciąg arytmetyczny $(a_n)$ jest określony dla każdej liczby naturalnej $n\\ge1$. Suma pierwszych pięciu wyrazów tego ciągu jest równa $10$. Wyrazy $a_3$, $a_5$, $a_{13}$ tworzą – w podanej kolejności – ciąg geometryczny. Wyznacz wzór na $n$-ty wyraz ciągu arytmetycznego $(a_n)$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 5
     }
   ],
   "fetchedAt": "2026-08-07T16:30:26.994Z"

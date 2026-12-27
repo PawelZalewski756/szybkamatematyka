@@ -4888,7 +4888,7 @@ Potrzebujemy około 31,4 metrów bieżących kamieni.
 2.  Promień okręgu $r=5$ cm. (Narysuj trójkąt prostokątny, gdzie przyprostokątne to promień poprowadzony do końca cięciwy, połowa cięciwy i odległość środka od cięciwy. $r^2 = 3^2 + (8/2)^2 = 9 + 16 = 25 \\implies r=5$)
 3.  Długość łuku $l = 2\\pi$ cm. ($l = \\frac{60}{360} \\cdot 2\\pi \\cdot 6 = \\frac{1}{6} \\cdot 12\\pi = 2\\pi$)
 4.  Pole wycinka $P_{wycinka} \\approx 78.50 \\text{ cm}^2$. ($P_{wycinka} = \\frac{90}{360} \\cdot \\pi \\cdot 10^2 = \\frac{1}{4} \\cdot 100\\pi = 25\\pi \\approx 25 \\cdot 3.14 = 78.50$)
-5.  Punkt $P$ leży na zewnątrz okręgu. (Środek okręgu $O(1, 5)$, promień $r=5$. Odległość $OP = \\sqrt{(-2-1)^2 + (1-5)^2} = \\sqrt{(-3)^2 + (-4)^2} = \\sqrt{9+16} = \\sqrt{25} = 5$. Ojej, błąd w liczeniu, odległość jest równa promieniowi, więc punkt leży **na** okręgu. *Korekta:* Odległość $OP = \\sqrt{(-2-1)^2+(1-5)^2} = \\sqrt{(-3)^2+(-4)^2} = \\sqrt{9+16} = \\sqrt{25} = 5$. Ponieważ $OP=r$, punkt leży **na** okręgu.)
+5.  Punkt $P$ leży na okręgu. (Środek okręgu $O(1, 5)$, promień $r=5$. Odległość $OP = \\sqrt{(-2-1)^2+(1-5)^2} = \\sqrt{(-3)^2+(-4)^2} = \\sqrt{9+16} = \\sqrt{25} = 5$. Ponieważ $OP=r$, punkt leży **na** okręgu.)
 6.  Pole okręgu $P=18\\pi \\text{ cm}^2$. (Przekątna kwadratu jest średnicą okręgu. $d = 6\\sqrt{2}$ cm, $r=3\\sqrt{2}$ cm. $P = \\pi r^2 = \\pi (3\\sqrt{2})^2 = \\pi \\cdot 18 = 18\\pi$)
 7.  Odległość między środkami $O_1O_2 = 10$ cm. (Dla okręgów stycznych zewnętrznie, odległość między środkami jest sumą ich promieni: $r_1+r_2 = 4+6=10$)
 
@@ -9118,10 +9118,10 @@ Zaznacz na płaszczyźnie kartezjańskiej punkty $A = (3, 2)$, $B = (-4, 1)$, $C
         |
       1 +
         |
-------+-+---+-+--+-----> x
+------+-+-+-+---+-+--+-----> x
      -4 -3 -2 -1 | 1  2  3  4  5
-        |       |
-     -1 +       . D
+        | P .   |
+     -1 + -+----. D
         |     .
      -2 + . C
         |
@@ -9134,28 +9134,9 @@ Zaznacz na płaszczyźnie kartezjańskiej punkty $A = (3, 2)$, $B = (-4, 1)$, $C
 **Krok 3.** Aby zaznaczyć punkt $B = (-4, 1)$: znajdź liczbę -4 na osi x, a następnie przesuń się pionowo w górę do poziomu liczby 1 na osi y. Zaznacz punkt.
 **Krok 4.** Aby zaznaczyć punkt $C = (-2, -3)$: znajdź liczbę -2 na osi x, a następnie przesuń się pionowo w dół do poziomu liczby -3 na osi y. Zaznacz punkt.
 **Krok 5.** Aby zaznaczyć punkt $D = (5, -2)$: znajdź liczbę 5 na osi x, a następnie przesuń się pionowo w dół do poziomu liczby -2 na osi y. Zaznacz punkt.
-**Krok 6.** Aby odczytać współrzędne punktu $P$: zlokalizuj punkt $P$ na rysunku. Opuszczając prostopadłą z punktu $P$ na oś x, odczytaj liczbę, w której się ona spotka z osią x (to będzie odcięta). Podobnie postępując z osią y, odczytaj rzędną. Z rysunku wynika, że punkt $P$ ma współrzędne $(-3, 0)$. (Uwaga: W zadaniu nie było podanego punktu P na rysunku, ale pozwoliłem sobie dodać go na potrzeby demonstracji odczytu). **Poprawiony rysunek z punktem P:**
+**Krok 6.** Aby odczytać współrzędne punktu $P$: zlokalizuj punkt $P$ na rysunku. Opuszczając prostopadłą z punktu $P$ na oś x, odczytaj liczbę, w której się ona spotka z osią x (to będzie odcięta). Podobnie postępując z osią y, odczytaj rzędną. Na rysunku z punktem $P$ widać, że punkt $P$ ma współrzędne $(-3, 0)$.
 
-\`\`\`text
-        ^ y
-        |
-      3 +       . B
-        |     .
-      2 + . A
-        |
-      1 +
-        |
-------+-+-+-+---+-+--+-----> x
-     -4 -3 -2 -1 | 1  2  3  4  5
-        | P .   |
-     -1 + -+----. D
-        |     .
-     -2 + . C
-        |
-     -3 +
-        |
-\`\`\`
-**Krok 7.** Zaznaczonego punktu $P$ na rysunku wynika, że jego współrzędne to $P = (-3, 0)$.
+**Krok 7.** Z rysunku wynika, że punkt $P$ ma współrzędne $P = (-3, 0)$.
 
 **Sprawdzenie:** Punkty zostały zaznaczone zgodnie z definicją współrzędnych. Punkt $A=(3,2)$ ma $x=3$ (na prawo od osi y) i $y=2$ (nad osią x). Punkt $B=(-4,1)$ ma $x=-4$ (na lewo od osi y) i $y=1$ (nad osią x). Punkt $C=(-2,-3)$ ma $x=-2$ (na lewo od osi y) i $y=-3$ (pod osią x). Punkt $D=(5,-2)$ ma $x=5$ (na prawo od osi y) i $y=-2$ (pod osią x). Odczytane współrzędne punktu $P=(-3,0)$ są zgodne z jego położeniem na osi x.
 

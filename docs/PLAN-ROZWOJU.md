@@ -121,6 +121,16 @@ albo usunięcia.
 
 ## 5. Dziennik zmian
 
+- **27.12.2026** - poprawione błędy w arkuszach i lekcjach. Maj 2023 zadania 1 i 8
+  miały złą odpowiedź, a zadanie 19 zgubione potęgi. Maj 2019 zadanie 29 miało
+  zepsute rozwiązanie. Arkusz opisany jako czerwiec 2024 był drugim egzemplarzem
+  matury z 8 maja 2024 i znika z listy. Punktacja starszych matur i rozszerzenia
+  zgadza się z arkuszem CKE, także na stronie zadania. Arkusz przykładowy 2015
+  też ma punkty z zasad oceniania CKE (razem 50). Wzory nie zamieniają już
+  „w 200-gramowych” ani „210 m” na matematykę. Z dwóch lekcji zniknął komentarz
+  autora, a w lekcji o układzie współrzędnych poprawione jest zdanie o punkcie P.
+  Te same poprawki w bazie są w
+  `docs/bledy-tresci-cke-2026-12-27.sql`.
 - **27.12.2026** - zadania ósmoklasisty z arkuszy CKE (159) są w bazie zadań
   w „Szkole podstawowej”, a nie w „Szkole średniej”. Poprawione 5 odpowiedzi
   niezgodnych z kluczem CKE (`e8-2020-maj` 9, `e8-2022-maj` 10, `e8-2023-maj` 13,

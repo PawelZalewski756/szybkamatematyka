@@ -11,7 +11,8 @@
       "rozwiazanie": "**Krok 1.** Zastosuj wzór skróconego mnożenia $(a-b)^2 = a^2 - 2ab + b^2$, gdzie $a = \\sqrt{32}$ i $b = \\sqrt{2}$. Otrzymujemy $(\\sqrt{32})^2 - 2 \\cdot \\sqrt{32} \\cdot \\sqrt{2} + (\\sqrt{2})^2$.\n**Krok 2.** Uprość wyrażenie: $32 - 2 \\cdot \\sqrt{32 \\cdot 2} + 2 = 32 - 2 \\cdot \\sqrt{64} + 2$.\n**Krok 3.** Oblicz wartość pierwiastka i dokończ obliczenia: $32 - 2 \\cdot 8 + 2 = 32 - 16 + 2 = 16 + 2 = 18$.\n\n**Odpowiedź:** B, czyli 18",
       "tekst": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nLiczba $(\\sqrt{32}-\\sqrt{2})^2$ jest równa\n\nA) $16$\nB) $18$\nC) $30$\nD) $34$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 2,
@@ -20,7 +21,8 @@
       "rozwiazanie": "**Krok 1.** Wyłącz wspólny czynnik $5^{12}$ w liczniku: $\\frac{5^{12}+5^{13}+5^{14}}{5^{12}}=\\frac{5^{12}\\left(1+5+25\\right)}{5^{12}}$.\n**Krok 2.** Skróć ułamek przez $5^{12}$ – zostaje $1+5+25$.\n**Krok 3.** Oblicz wartość wyrażenia: $1+5+25=31$.\n\n**Odpowiedź:** B, czyli $31$",
       "tekst": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nLiczba $\\frac{5^{12}+5^{13}+5^{14}}{5^{12}}$ jest równa\n\nA) $30$\nB) $31$\nC) $5^{12}$\nD) $5^{27}$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 3,
@@ -29,7 +31,8 @@
       "rozwiazanie": "**Krok 1.** Zamień $2\\log_3 2$ na logarytm potęgi: $2\\log_3 2=\\log_3\\left(2^2\\right)=\\log_3 4$.\n**Krok 2.** Skorzystaj z różnicy logarytmów o tej samej podstawie: $\\log_3 108-\\log_3 4=\\log_3\\frac{108}{4}=\\log_3 27$.\n**Krok 3.** Oblicz $\\log_3 27=3$, ponieważ $3^3=27$.\n\n**Odpowiedź:** A, czyli $3$",
       "tekst": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nLiczba $\\log_3 108-2\\log_3 2$ jest równa\n\nA) $3$\nB) $9$\nC) $\\log_3 104$\nD) $2\\log_3 54$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 4,
@@ -38,7 +41,8 @@
       "rozwiazanie": "**Krok 1.** Rozwiń oba kwadraty, stosując wzory skróconego mnożenia: $(3x+2)^2=9x^2+12x+4$ oraz $(2x-3)^2=4x^2-12x+9$.\n**Krok 2.** Odejmij drugie wyrażenie od pierwszego, zmieniając znaki w opuszczanym nawiasie: $9x^2+12x+4-4x^2+12x-9$.\n**Krok 3.** Zredukuj wyrazy podobne: $(9x^2-4x^2)+(12x+12x)+(4-9)=5x^2+24x-5$.\n\n**Odpowiedź:** C, czyli $5x^2+24x-5$",
       "tekst": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nDla każdej liczby rzeczywistej $x$ wartość wyrażenia $(3x+2)^2-(2x-3)^2$ jest równa wartości wyrażenia\n\nA) $5x^2-5$\nB) $5x^2+13$\nC) $5x^2+24x-5$\nD) $5x^2+24x-13$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 5,
@@ -46,7 +50,8 @@
       "tresc": "Wykaż, że dla każdej nieparzystej liczby naturalnej 𝒏 liczba 𝟑𝒏 𝟐 + 𝟐𝒏 + 𝟕 jest podzielna przez 𝟒.",
       "rozwiazanie": "**Krok 1.** Liczbę nieparzystą $n$ zapisz w postaci $n=2k+1$, gdzie $k$ jest liczbą całkowitą nieujemną.\n**Krok 2.** Podstaw $n=2k+1$ do wyrażenia $3n^2+2n+7$ i uprość: $3(2k+1)^2+2(2k+1)+7=3(4k^2+4k+1)+4k+2+7=12k^2+12k+3+4k+9=12k^2+16k+12$.\n**Krok 3.** Wyłącz wspólny czynnik $4$: $12k^2+16k+12=4\\left(3k^2+4k+3\\right)$. Ponieważ $3k^2+4k+3$ jest liczbą całkowitą, otrzymana liczba jest podzielna przez $4$.\n\n**Odpowiedź:** Wykazano, że $3n^2+2n+7$ jest podzielne przez $4$.",
       "tekst": "Wykaż, że dla każdej nieparzystej liczby naturalnej $n$ liczba $3n^2+2n+7$ jest podzielna przez $4$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 6,
@@ -55,7 +60,8 @@
       "rozwiazanie": "**Krok 1.** Uprość lewą stronę nierówności, mnożąc nawias: $3-2(1-2x)=3-2+4x=1+4x$, czyli $1+4x\\ge 2x-17$.\n**Krok 2.** Przenieś wyrazy zawierające $x$ na lewą stronę, a liczby na prawą: $4x-2x\\ge -17-1$, co daje $2x\\ge -18$.\n**Krok 3.** Podziel obie strony przez $2$: $x\\ge -9$. Rozwiązaniem jest półprosta od $-9$ w prawo z zamalowanym kółkiem w punkcie $-9$ – jest to rysunek D.\n\n**Odpowiedź:** D, czyli $x\\ge -9$",
       "tekst": "Dana jest nierówność\n\n$$3-2(1-2x)\\ge 2x-17$$\n\nNa którym rysunku poprawnie zaznaczono na osi liczbowej zbiór wszystkich liczb rzeczywistych spełniających powyższą nierówność? Wybierz właściwą odpowiedź spośród podanych.\n\nA) ![Rysunek 1](/cke-matura/m25-maj/z06-fig1.png)\nB) ![Rysunek 2](/cke-matura/m25-maj/z06-fig2.png)\nC) ![Rysunek 3](/cke-matura/m25-maj/z06-fig3.png)\nD) ![Rysunek 4](/cke-matura/m25-maj/z06-fig4.png)",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 7,
@@ -64,7 +70,8 @@
       "rozwiazanie": "**Krok 1.** Iloczyn jest równy zero wtedy i tylko wtedy, gdy co najmniej jeden z czynników jest równy zero: $2x=0$, $x+3=0$ lub $x^2+25=0$.\n**Krok 2.** Rozwiąż pierwsze dwa równania: $x=0$ oraz $x=-3$.\n**Krok 3.** Równanie $x^2+25=0$ nie ma rozwiązań w zbiorze liczb rzeczywistych, bo $x^2=-25$ jest niemożliwe. Zatem równanie ma dokładnie dwa rozwiązania: $-3$ oraz $0$.\n\n**Odpowiedź:** A, czyli dwa rozwiązania: $-3$ oraz $0$.",
       "tekst": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nRównanie $2x(x+3)(x^2+25)=0$ w zbiorze liczb rzeczywistych ma dokładnie\n\nA) dwa rozwiązania: $-3$ oraz $0$.\nB) dwa rozwiązania: $-3$ oraz $2$.\nC) trzy rozwiązania: $-5$, $-3$ oraz $0$.\nD) cztery rozwiązania: $-5$, $-3$, $0$ oraz $5$.",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 8,
@@ -73,7 +80,8 @@
       "rozwiazanie": "**Krok 1.** Rozłóż licznik i mianownik na czynniki: $x^2+x=x(x+1)$ oraz $x^2+4x+4=(x+2)^2$.\n**Krok 2.** Zapisz iloczyn i skróć wspólne czynniki (wolno to zrobić, bo $x\\ne -2$ i $x\\ne 0$): $\\frac{x(x+1)}{(x+2)^2}\\cdot\\frac{x+2}{x}=\\frac{x+1}{x+2}$.\n**Krok 3.** Porównaj wynik z odpowiedziami – otrzymane wyrażenie to $\\frac{x+1}{x+2}$, czyli odpowiedź C.\n\n**Odpowiedź:** C, czyli $\\frac{x+1}{x+2}$",
       "tekst": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nDla każdej liczby rzeczywistej $x$ różnej od $-2$ oraz różnej od $0$ wartość wyrażenia\n\n$$\\frac{x^2+x}{x^2+4x+4}\\cdot\\frac{x+2}{x}$$\n\njest równa wartości wyrażenia\n\nA) $\\frac{x+2}{4x+4}$\nB) $\\frac{x+1}{4x+5}$\nC) $\\frac{x+1}{x+2}$\nD) $\\frac{2x}{x+2}$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 9,
@@ -81,7 +89,8 @@
       "tresc": "Zarząd firmy wydzielił z budżetu kwotę 1 200 000 złotych łącznie na projekty badawcze dla dwóch zespołów: A i B. W pierwszym półroczu realizacji tych projektów oba zespoły wykorzystały łącznie 146 700 złotych – zespół A wykorzystał 13% przyznanych mu środków, a zespół B wykorzystał 11% przyznanych mu środków. Oblicz kwotę przyznaną zespołowi A na realizację projektu badawczego. Zapisz obliczenia.",
       "rozwiazanie": "**Krok 1.** Oznacz przez $A$ kwotę przyznaną zespołowi A, a przez $B$ kwotę przyznaną zespołowi B. Z treści zadania: $A+B=1\\,200\\,000$.\n**Krok 2.** Zespół A wykorzystał $0{,}13A$, a zespół B – $0{,}11B$. Łącznie wykorzystano $146\\,700$ zł, więc $0{,}13A+0{,}11B=146\\,700$.\n**Krok 3.** Wyznacz $B=1\\,200\\,000-A$ i podstaw do drugiego równania: $0{,}13A+0{,}11(1\\,200\\,000-A)=146\\,700$.\n**Krok 4.** Rozwiąż równanie: $0{,}13A+132\\,000-0{,}11A=146\\,700$, czyli $0{,}02A=14\\,700$, skąd $A=\\frac{14\\,700}{0{,}02}=735\\,000$.\n\n**Odpowiedź:** Zespołowi A przyznano $735\\,000$ zł.",
       "tekst": "Zarząd firmy wydzielił z budżetu kwotę $1\\,200\\,000$ złotych łącznie na projekty badawcze dla dwóch zespołów: A i B. W pierwszym półroczu realizacji tych projektów oba zespoły wykorzystały łącznie $146\\,700$ złotych – zespół A wykorzystał $13\\%$ przyznanych mu środków, a zespół B wykorzystał $11\\%$ przyznanych mu środków. Oblicz kwotę przyznaną zespołowi A na realizację projektu badawczego. Zapisz obliczenia.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 10,
@@ -89,7 +98,8 @@
       "tresc": "Rozwiąż nierówność 𝟑(𝟐𝒙 𝟐 + 𝟏) Zapisz obliczenia.",
       "rozwiazanie": "**Krok 1.** Wymnóż lewą stronę i przenieś wszystkie wyrazy na jedną stronę: $6x^2+3<11x$, czyli $6x^2-11x+3<0$.\n**Krok 2.** Oblicz wyróżnik i pierwiastki trójmianu: $\\Delta=(-11)^2-4\\cdot 6\\cdot 3=121-72=49$, $\\sqrt{\\Delta}=7$, więc $x_1=\\frac{11-7}{12}=\\frac{1}{3}$ oraz $x_2=\\frac{11+7}{12}=\\frac{3}{2}$.\n**Krok 3.** Ramiona paraboli $y=6x^2-11x+3$ są skierowane do góry, więc wartości ujemne przyjmuje ona między pierwiastkami: $x\\in\\left(\\frac{1}{3},\\frac{3}{2}\\right)$.\n\n**Odpowiedź:** $x\\in\\left(\\frac{1}{3},\\frac{3}{2}\\right)$",
       "tekst": "Rozwiąż nierówność\n\n$$3\\left(2x^2+1\\right)<11x$$\n\nZapisz obliczenia.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 11,
@@ -97,7 +107,8 @@
       "tresc": "Funkcja 𝑓 jest określona następująco: ![Rysunek do zadania](/cke-matura/m25-maj/z11-1.jpg) Wykres funkcji 𝑦=𝑓(𝑥) przedstawiono w kartezjańskim układzie współrzędnych (𝑥,𝑦) na rysunku poniżej. ![Rysunek do zadania](/cke-matura/m25-maj/z11-2.jpg) 1. Dziedziną funkcji 𝑓 jest przedział ......................... 2. Zbiorem wartości funkcji 𝑓 jest przedział ......................... 3. Zbiorem wszystkich argumentów, dla których funkcja 𝑓 przyjmuje wartości dodatnie, jest przedział ......................... 4. Zbiorem wszystkich rozwiązań równania 𝑓(𝑥) = 3 jest przedział .........................",
       "rozwiazanie": "**Krok 1.** Dziedzinę odczytujemy z osi $Ox$: wykres zaczyna się w punkcie $x=-4$ (kropka zamalowana) i kończy w punkcie $x=4$ (kropka otwarta), więc dziedziną jest przedział $[-4,4)$.\n**Krok 2.** Zbiór wartości odczytujemy z osi $Oy$: największa wartość to $3$, a najmniejsza $-3$ (nieosiągnięta, bo w punkcie $x=4$ jest kropka otwarta), więc zbiorem wartości jest przedział $(-3,3]$.\n**Krok 3.** Funkcja przyjmuje wartości dodatnie: na przedziale $[-4,-2]$ (wtedy $x+5>0$), na przedziale $(-2,2]$ (wtedy $f(x)=3>0$) oraz na przedziale $(2,3)$ (wtedy $-3x+9>0$). Łącznie $x\\in[-4,3)$.\n**Krok 4.** Rozwiązaniami równania $f(x)=3$ są: $x=-2$ (z pierwszego wzoru), wszystkie $x\\in(-2,2]$ (z drugiego wzoru) oraz $x=2$ (z trzeciego wzoru, ale $2\\notin(2,4)$). Zatem $x\\in[-2,2]$.\n\n**Odpowiedź:** 1. $[-4,4)$; 2. $(-3,3]$; 3. $[-4,3)$; 4. $[-2,2]$",
       "tekst": "Funkcja $f$ jest określona następująco:\n\n$$f(x)=\\begin{cases}x+5 & \\text{dla } x\\in[-4,-2]\\\\ 3 & \\text{dla } x\\in(-2,2]\\\\ -3x+9 & \\text{dla } x\\in(2,4)\\end{cases}$$\n\nWykres funkcji $y=f(x)$ przedstawiono w kartezjańskim układzie współrzędnych $(x,y)$ na rysunku poniżej.\n\n![Rysunek 1](/cke-matura/m25-maj/z11-fig1.png)\n\nUzupełnij zdania. Wpisz odpowiednie przedziały w wykropkowanych miejscach, aby zdania były prawdziwe.\n\n1. Dziedziną funkcji $f$ jest przedział .........................\n2. Zbiorem wartości funkcji $f$ jest przedział .........................\n3. Zbiorem wszystkich argumentów, dla których funkcja $f$ przyjmuje wartości dodatnie, jest przedział .........................\n4. Zbiorem wszystkich rozwiązań równania $f(x)=3$ jest przedział .........................",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 4
     },
     {
       "numer": 12,
@@ -105,7 +116,8 @@
       "tresc": "W kartezjańskim układzie współrzędnych (𝑥,𝑦) przedstawiono fragment paraboli, która jest wykresem funkcji kwadratowej 𝑓 (zobacz rysunek). Wierzchołek tej paraboli ma współrzędne (3,6). Ta parabola przecina oś 𝑂𝑦 w punkcie o współrzędnych (0,3). ![Rysunek do zadania](/cke-matura/m25-maj/z12-1.png)",
       "rozwiazanie": "**Krok 1.** Postać kanoniczna funkcji kwadratowej o wierzchołku $(p,q)=(3,6)$ to $f(x)=a(x-3)^2+6$.\n**Krok 2.** Wykorzystaj punkt $(0,3)$: $3=a(0-3)^2+6$, czyli $9a=-3$, skąd $a=-\\frac{1}{3}$. Zatem $f(x)=-\\frac{1}{3}(x-3)^2+6$, co kończy część 12.1.\n**Krok 3.** Osią symetrii paraboli jest prosta przechodząca przez wierzchołek, równoległa do osi $Oy$: $x=3$, czyli odpowiedź A w części 12.2.\n**Krok 4.** $g(x)=f(x)-3=-\\frac{1}{3}(x-3)^2+3$. Miejsca zerowe: $-\\frac{1}{3}(x-3)^2+3=0$, czyli $(x-3)^2=9$, skąd $x=0$ lub $x=6$. Suma $x_1+x_2=0+6=6$, co kończy część 12.3.\n\n**Odpowiedź:** 12.1: $f(x)=-\\frac{1}{3}(x-3)^2+6$; 12.2: A; 12.3: $6$",
       "tekst": "W kartezjańskim układzie współrzędnych $(x,y)$ przedstawiono fragment paraboli, która jest wykresem funkcji kwadratowej $f$ (zobacz rysunek). Wierzchołek tej paraboli ma współrzędne $(3,6)$. Ta parabola przecina oś $Oy$ w punkcie o współrzędnych $(0,3)$.\n\n![Rysunek 1](/cke-matura/m25-maj/z12-fig1.png)\n\n**Zadanie 12.1.** Wyznacz wzór funkcji $f$ w postaci kanonicznej. Zapisz obliczenia.\n\n**Zadanie 12.2.** Osią symetrii wykresu funkcji $f$ jest prosta o równaniu\n\nA) $x=3$\nB) $x=-3$\nC) $y=6$\nD) $y=-6$\n\n**Zadanie 12.3.** Funkcja $g$ jest określona dla każdej liczby rzeczywistej $x$ wzorem $g(x)=f(x)-3$. Liczby $x_1$ oraz $x_2$ są różnymi miejscami zerowymi funkcji $g$. Uzupełnij zdanie. Wpisz odpowiednią liczbę w wykropkowanym miejscu, aby zdanie było prawdziwe.\n\nSuma $x_1+x_2$ jest równa .........................",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 4
     },
     {
       "numer": 13,
@@ -114,7 +126,8 @@
       "rozwiazanie": "**Krok 1.** Funkcja liniowa $f(x)=ax+b$ nie ma miejsca zerowego wtedy i tylko wtedy, gdy jest funkcją stałą różną od zera, czyli gdy $a=0$ i $b\\ne 0$.\n**Krok 2.** Współczynnik kierunkowy to $3-m$, więc $3-m=0$, skąd $m=3$.\n**Krok 3.** Dla $m=3$ funkcja ma postać $f(x)=-4$ – jest stała i nie ma miejsca zerowego.\n\n**Odpowiedź:** C, czyli $m=3$",
       "tekst": "Funkcja liniowa $f$ jest określona wzorem $f(x)=(3-m)x-4$. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nFunkcja $f$ nie ma miejsca zerowego dla $m$ równego\n\nA) $-3$\nB) $0$\nC) $3$\nD) $4$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 14,
@@ -122,7 +135,8 @@
       "tresc": "Ciąg (𝑎𝑛) jest określony następująco: ![Rysunek do zadania](/cke-matura/m25-maj/z14-1.png) dla każdej liczby naturalnej 𝑛 ≥ 1",
       "rozwiazanie": "**Krok 1.** Oblicz kolejne wyrazy, korzystając ze wzoru rekurencyjnego: $a_2=2\\cdot 2+1=5$.\n**Krok 2.** Oblicz trzeci wyraz: $a_3=2\\cdot 5+1=11$, więc poprawna jest odpowiedź D w części 14.1.\n**Krok 3.** Oblicz jeszcze dwa wyrazy: $a_4=2\\cdot 11+1=23$ oraz $a_5=2\\cdot 23+1=47$. Różnice kolejnych wyrazów ($3$, $6$, $12$, $24$) nie są równe, więc ciąg nie jest arytmetyczny (F) – część 14.2.\n**Krok 4.** Ilorazy kolejnych wyrazów ($\\frac{5}{2}$, $\\frac{11}{5}$, $\\frac{23}{11}$) nie są równe, więc ciąg nie jest geometryczny (F).\n\n**Odpowiedź:** 14.1: D, czyli $11$; 14.2: F, F",
       "tekst": "Ciąg $(a_n)$ jest określony następująco:\n\n$$\\begin{cases}a_1=2\\\\ a_{n+1}=2a_n+1\\end{cases}$$\n\ndla każdej liczby naturalnej $n\\ge 1$.\n\n**Zadanie 14.1.** Trzeci wyraz ciągu $(a_n)$ jest równy\n\nA) $4$\nB) $5$\nC) $7$\nD) $11$\n\n**Zadanie 14.2.** Oceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n\n1. Ciąg $(a_n)$ jest arytmetyczny. P / F\n2. Ciąg $(a_n)$ jest geometryczny. P / F",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 15,
@@ -130,7 +144,8 @@
       "tresc": "Wyznacz wartość 𝒎 , dla której trzywyrazowy ciąg (𝟐𝒎 + 𝟏𝟏, 𝒎 𝟐 + 𝟑, 𝟓 − 𝒎) jest arytmetyczny i malejący. Zapisz obliczenia.",
       "rozwiazanie": "**Krok 1.** W ciągu arytmetycznym środkowy wyraz jest średnią arytmetyczną wyrazów skrajnych: $2\\left(m^2+3\\right)=(2m+11)+(5-m)$.\n**Krok 2.** Rozwiąż otrzymane równanie: $2m^2+6=m+16$, czyli $2m^2-m-10=0$. Wyróżnik $\\Delta=1+80=81$, więc $m_1=\\frac{1-9}{4}=-2$ oraz $m_2=\\frac{1+9}{4}=\\frac{5}{2}$.\n**Krok 3.** Sprawdź, dla której wartości ciąg jest malejący. Dla $m=-2$ otrzymujemy ciąg $(7,7,7)$ – jest stały, nie malejący. Dla $m=\\frac{5}{2}$ otrzymujemy ciąg $\\left(16,\\frac{37}{4},\\frac{5}{2}\\right)$, którego różnica wynosi $-\\frac{27}{4}<0$, więc jest malejący.\n\n**Odpowiedź:** $m=\\frac{5}{2}$",
       "tekst": "Wyznacz wartość $m$, dla której trzywyrazowy ciąg $\\left(2m+11,\\ m^2+3,\\ 5-m\\right)$ jest arytmetyczny i malejący. Zapisz obliczenia.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 3
     },
     {
       "numer": 16,
@@ -139,7 +154,8 @@
       "rozwiazanie": "**Krok 1.** Oblicz iloraz ciągu: $q=\\frac{a_2}{a_1}=\\frac{9}{27}=\\frac{1}{3}$.\n**Krok 2.** Skorzystaj ze wzoru na $n$-ty wyraz: $a_4=a_1\\cdot q^{4-1}=27\\cdot\\left(\\frac{1}{3}\\right)^3$.\n**Krok 3.** Oblicz: $27\\cdot\\frac{1}{27}=1$.\n\n**Odpowiedź:** B, czyli $1$",
       "tekst": "Dany jest ciąg geometryczny $(a_n)$ określony dla każdej liczby naturalnej $n\\ge 1$, w którym $a_1=27$ oraz $a_2=9$. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nCzwarty wyraz ciągu $(a_n)$ jest równy\n\nA) $\\frac{1}{3}$\nB) $1$\nC) $3$\nD) $729$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 17,
@@ -148,7 +164,8 @@
       "rozwiazanie": "**Krok 1.** Zapisz tangens jako iloraz sinusa i cosinusa: $\\sqrt{3}\\cdot\\frac{\\sin\\alpha}{\\cos\\alpha}=2\\sin\\alpha$.\n**Krok 2.** Kąt $\\alpha$ jest ostry, więc $\\sin\\alpha\\ne 0$ – podziel obie strony przez $\\sin\\alpha$: $\\frac{\\sqrt{3}}{\\cos\\alpha}=2$.\n**Krok 3.** Wyznacz cosinus: $\\cos\\alpha=\\frac{\\sqrt{3}}{2}$.\n\n**Odpowiedź:** C, czyli $\\frac{\\sqrt{3}}{2}$",
       "tekst": "Kąt $\\alpha$ jest ostry i spełnia warunek $\\sqrt{3}\\operatorname{tg}\\alpha=2\\sin\\alpha$. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nCosinus kąta $\\alpha$ jest równy\n\nA) $\\frac{1}{2}$\nB) $\\frac{\\sqrt{2}}{2}$\nC) $\\frac{\\sqrt{3}}{2}$\nD) $\\frac{\\sqrt{3}}{3}$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 18,
@@ -156,7 +173,8 @@
       "tresc": "Dany jest trójkąt prostokątny 𝐴𝐵𝐶, w którym bok 𝐵𝐶 jest przeciwprostokątną, przyprostokątna 𝐴𝐵 ma długość 6, a środkowa 𝐶𝐷 ma długość 5. Oznaczmy kąt 𝐴𝐷𝐶 przez 𝛼, natomiast kąt 𝐴𝐵𝐶 – przez 𝛽 (zobacz rysunek). ![Rysunek do zadania](/cke-matura/m25-maj/z18-1.png)",
       "rozwiazanie": "**Krok 1.** Środkowa $CD$ łączy wierzchołek $C$ ze środkiem $D$ boku $AB$, więc $|AD|=|DB|=\\frac{1}{2}|AB|=3$.\n**Krok 2.** Trójkąt $ADC$ jest prostokątny (kąt prosty przy $A$), więc z twierdzenia Pitagorasa: $|AC|=\\sqrt{|CD|^2-|AD|^2}=\\sqrt{25-9}=\\sqrt{16}=4$.\n**Krok 3.** W trójkącie $ADC$: $\\operatorname{tg}\\alpha=\\frac{|AC|}{|AD|}=\\frac{4}{3}$, czyli odpowiedź D w części 18.1.\n**Krok 4.** Przeciwprostokątna $|BC|=\\sqrt{|AB|^2+|AC|^2}=\\sqrt{36+16}=\\sqrt{52}=2\\sqrt{13}$. W trójkącie $ABC$: $\\sin\\beta=\\frac{|AC|}{|BC|}=\\frac{4}{2\\sqrt{13}}=\\frac{2}{\\sqrt{13}}$, czyli odpowiedź A w części 18.2.\n\n**Odpowiedź:** 18.1: D, czyli $\\frac{4}{3}$; 18.2: A, czyli $\\frac{2}{\\sqrt{13}}$",
       "tekst": "Dany jest trójkąt prostokątny $ABC$, w którym bok $BC$ jest przeciwprostokątną, przyprostokątna $AB$ ma długość $6$, a środkowa $CD$ ma długość $5$. Oznaczmy kąt $ADC$ przez $\\alpha$, natomiast kąt $ABC$ – przez $\\beta$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m25-maj/z18-fig1.png)\n\n**Zadanie 18.1.** Tangens kąta $\\alpha$ jest równy\n\nA) $\\frac{2}{3}$\nB) $\\frac{3}{4}$\nC) $\\frac{4}{5}$\nD) $\\frac{4}{3}$\n\n**Zadanie 18.2.** Sinus kąta $\\beta$ jest równy\n\nA) $\\frac{2}{\\sqrt{13}}$\nB) $\\frac{3}{\\sqrt{13}}$\nC) $\\frac{5}{2\\sqrt{13}}$\nD) $\\frac{4}{5}$",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 19,
@@ -165,7 +183,8 @@
       "rozwiazanie": "**Krok 1.** Kąt wpisany $BCA$ opiera się na łuku $AB$, więc kąt środkowy $AOB$ jest dwa razy większy: $|\\angle AOB|=2\\cdot 50^\\circ=100^\\circ$.\n**Krok 2.** Trójkąt $AOB$ jest równoramienny, bo $|OA|=|OB|$ (promienie okręgu). Kąty przy podstawie $AB$ są równe: $|\\angle ABO|=|\\angle BAO|=\\frac{180^\\circ-100^\\circ}{2}=40^\\circ$.\n\n**Odpowiedź:** C, czyli $40^\\circ$",
       "tekst": "Punkty $A$, $B$ oraz $C$ leżą na okręgu o środku w punkcie $O$. Miara kąta $BCA$ jest równa $50^\\circ$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m25-maj/z19-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nMiara kąta ostrego $ABO$ jest równa\n\nA) $20^\\circ$\nB) $35^\\circ$\nC) $40^\\circ$\nD) $50^\\circ$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 20,
@@ -174,7 +193,8 @@
       "rozwiazanie": "**Krok 1.** Z podobieństwa $\\triangle ABC\\sim\\triangle BDA$ wynika proporcja odpowiednich boków: $\\frac{|AB|}{|BD|}=\\frac{|BC|}{|DA|}=\\frac{|CA|}{|AB|}$.\n**Krok 2.** Wykorzystaj pierwszą i trzecią część proporcji: $\\frac{|AB|}{|BD|}=\\frac{|CA|}{|AB|}$, czyli $\\frac{3}{|BD|}=\\frac{4}{3}$.\n**Krok 3.** Rozwiąż proporcję: $4\\cdot|BD|=9$, skąd $|BD|=\\frac{9}{4}=2{,}25$.\n\n**Odpowiedź:** B, czyli $2{,}25$",
       "tekst": "W trójkącie równoramiennym $ABC$ dane są: $|AC|=|BC|=4$ i $|AB|=3$. Na boku $BC$, między punktami $B$ i $C$, wybrano taki punkt $D$, że trójkąty $ABC$ i $BDA$ są podobne (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m25-maj/z20-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nOdcinek $BD$ ma długość\n\nA) $2$\nB) $2{,}25$\nC) $2{,}5$\nD) $3$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 21,
@@ -182,7 +202,8 @@
       "tresc": "Dany jest trójkąt 𝐴𝐵𝐶, w którym |𝐴𝐵| = 11, |𝐵𝐶| = 12 oraz |∡𝐴𝐵𝐶| = 60° (zobacz rysunek). ![Rysunek do zadania](/cke-matura/m25-maj/z21-1.png) Oceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe. Trójkąt 𝐴𝐵𝐶 jest równoramienny. A) prawda B) fałsz Pole trójkąta 𝐴𝐵𝐶 jest równe 33√ 3 . A) prawda B) fałsz SCHEMAT PUNKTACJI 1 pkt – odpowiedź poprawna. 0 pkt – odpowiedź niepełna lub niepoprawna albo brak odpowiedzi.",
       "rozwiazanie": "**Krok 1.** Oblicz długość boku $AC$ z twierdzenia cosinusów: $|AC|^2=11^2+12^2-2\\cdot 11\\cdot 12\\cdot\\cos 60^\\circ=121+144-132=133$, więc $|AC|=\\sqrt{133}\\approx 11{,}53$.\n**Krok 2.** Boki trójkąta mają długości $11$, $12$ i $\\sqrt{133}$ – wszystkie są różne, więc trójkąt nie jest równoramienny. Pierwsze stwierdzenie jest fałszywe (F).\n**Krok 3.** Oblicz pole ze wzoru z sinusem: $P=\\frac{1}{2}\\cdot 11\\cdot 12\\cdot\\sin 60^\\circ=\\frac{1}{2}\\cdot 132\\cdot\\frac{\\sqrt{3}}{2}=33\\sqrt{3}$. Drugie stwierdzenie jest prawdziwe (P).\n\n**Odpowiedź:** 1. F; 2. P",
       "tekst": "Dany jest trójkąt $ABC$, w którym $|AB|=11$, $|BC|=12$ oraz $|\\angle ABC|=60^\\circ$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m25-maj/z21-fig1.png)\n\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n\n1. Trójkąt $ABC$ jest równoramienny. P / F\n2. Pole trójkąta $ABC$ jest równe $33\\sqrt{3}$. P / F",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 1
     },
     {
       "numer": 22,
@@ -191,7 +212,8 @@
       "rozwiazanie": "**Krok 1.** Punkt przecięcia przekątnych $S$ jest środkiem każdej z przekątnych, więc długość przekątnej jest dwa razy większa od $|AS|$.\n**Krok 2.** Oblicz $|AS|=\\sqrt{(1-4)^2+(3-(-1))^2}=\\sqrt{(-3)^2+4^2}=\\sqrt{9+16}=5$.\n**Krok 3.** Długość przekątnej wynosi $2\\cdot 5=10$.\n\n**Odpowiedź:** C, czyli $10$",
       "tekst": "W kartezjańskim układzie współrzędnych $(x,y)$ dany jest kwadrat $ABCD$, w którym $A=(4,-1)$. Przekątne tego kwadratu przecinają się w punkcie $S=(1,3)$. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPrzekątna kwadratu $ABCD$ ma długość\n\nA) $5$\nB) $7$\nC) $10$\nD) $14$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 23,
@@ -200,7 +222,8 @@
       "rozwiazanie": "**Krok 1.** Dwie proste w postaci kierunkowej są równoległe, gdy mają równe współczynniki kierunkowe.\n**Krok 2.** Współczynnik kierunkowy prostej $k$ to $m-2$, a prostej $l$ to $-4$. Zatem $m-2=-4$.\n**Krok 3.** Rozwiąż równanie: $m=-4+2=-2$.\n\n**Odpowiedź:** B, czyli $m=-2$",
       "tekst": "W kartezjańskim układzie współrzędnych $(x,y)$ proste $k$ oraz $l$ są określone równaniami\n\n$$k:\\ y=(m-2)x+5 \\qquad l:\\ y=-4x+(m+3)$$\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nProste $k$ oraz $l$ są równoległe, gdy liczba $m$ jest równa\n\nA) $-4$\nB) $-2$\nC) $2$\nD) $5$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 24,
@@ -209,7 +232,8 @@
       "rozwiazanie": "**Krok 1.** Równanie okręgu o środku $(a,b)$ i promieniu $r$ ma postać $(x-a)^2+(y-b)^2=r^2$. Dla $S=(2,4)$ mamy $(x-2)^2+(y-4)^2=r^2$.\n**Krok 2.** Promień to odległość $|SP|$: $r=\\sqrt{(0-2)^2+(0-4)^2}=\\sqrt{4+16}=\\sqrt{20}$.\n**Krok 3.** Podnieś promień do kwadratu: $r^2=20$. Równanie okręgu to $(x-2)^2+(y-4)^2=20$.\n\n**Odpowiedź:** B, czyli $(x-2)^2+(y-4)^2=20$",
       "tekst": "W kartezjańskim układzie współrzędnych $(x,y)$ punkt $P=(0,0)$ leży na okręgu $\\mathcal{O}$ o środku w punkcie $S=(2,4)$. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nOkrąg $\\mathcal{O}$ jest określony równaniem\n\nA) $(x-2)^2+(y-4)^2=2\\sqrt{5}$\nB) $(x-2)^2+(y-4)^2=20$\nC) $(x+2)^2+(y+4)^2=2\\sqrt{5}$\nD) $(x+2)^2+(y+4)^2=20$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 25,
@@ -217,7 +241,8 @@
       "tresc": "Tworząca stożka ma długość 8. Kąt rozwarcia tego stożka ma miarę 120°. Oblicz objętość tego stożka. Zapisz obliczenia.",
       "rozwiazanie": "**Krok 1.** W przekroju osiowym stożka otrzymujemy trójkąt równoramienny o ramionach $l=8$. Kąt między ramionami to kąt rozwarcia $120^\\circ$, więc kąt między tworzącą a wysokością stożka wynosi $60^\\circ$.\n**Krok 2.** Oblicz promień podstawy oraz wysokość stożka: $r=l\\cdot\\sin 60^\\circ=8\\cdot\\frac{\\sqrt{3}}{2}=4\\sqrt{3}$ oraz $H=l\\cdot\\cos 60^\\circ=8\\cdot\\frac{1}{2}=4$.\n**Krok 3.** Oblicz objętość: $V=\\frac{1}{3}\\pi r^2H=\\frac{1}{3}\\pi\\cdot\\left(4\\sqrt{3}\\right)^2\\cdot 4=\\frac{1}{3}\\pi\\cdot 48\\cdot 4=64\\pi$.\n\n**Odpowiedź:** $V=64\\pi$",
       "tekst": "Tworząca stożka ma długość $8$. Kąt rozwarcia tego stożka ma miarę $120^\\circ$. Oblicz objętość tego stożka. Zapisz obliczenia.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 3
     },
     {
       "numer": 26,
@@ -226,7 +251,8 @@
       "rozwiazanie": "**Krok 1.** Objętość sześcianu to $V=a^3$, więc $a^3=729$, skąd $a=\\sqrt[3]{729}=9$.\n**Krok 2.** Przekątna sześcianu ma długość $d=a\\sqrt{3}$.\n**Krok 3.** Podstaw $a=9$: $d=9\\sqrt{3}$.\n\n**Odpowiedź:** A, czyli $9\\sqrt{3}$",
       "tekst": "Objętość sześcianu jest równa $729$. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nDługość przekątnej tego sześcianu jest równa\n\nA) $9\\sqrt{3}$\nB) $9\\sqrt{2}$\nC) $3\\sqrt{3}$\nD) $3\\sqrt{2}$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 27,
@@ -235,7 +261,8 @@
       "rozwiazanie": "**Krok 1.** Liczba trzycyfrowa nieparzysta ma postać $\\overline{abc}$, gdzie $a\\in\\{1,\\dots,9\\}$ oraz $c\\in\\{1,3,5,7,9\\}$.\n**Krok 2.** Cyfra $0$ nie może stać na miejscu setek (liczba nie byłaby trzycyfrowa) ani na miejscu jedności (liczba nie byłaby nieparzysta). Zatem $0$ może być tylko cyfrą dziesiątek.\n**Krok 3.** Dla $b=0$ cyfrę setek wybieramy na $9$ sposobów, a cyfrę jedności na $5$ sposobów: $9\\cdot 5=45$.\n\n**Odpowiedź:** A, czyli $45$",
       "tekst": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWszystkich liczb naturalnych trzycyfrowych nieparzystych, w których zapisie dziesiętnym występuje dokładnie jeden raz cyfra $0$, jest\n\nA) $45$\nB) $50$\nC) $54$\nD) $81$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 28,
@@ -244,7 +271,8 @@
       "rozwiazanie": "**Krok 1.** Wszystkich wyników dwukrotnego rzutu kostką jest $|\\Omega|=6\\cdot 6=36$.\n**Krok 2.** Sumę $11$ otrzymujemy tylko w dwóch przypadkach: $(5,6)$ oraz $(6,5)$, więc $|A|=2$.\n**Krok 3.** Oblicz prawdopodobieństwo: $P(A)=\\frac{2}{36}$.\n\n**Odpowiedź:** D, czyli $\\frac{2}{36}$",
       "tekst": "Doświadczenie losowe polega na dwukrotnym rzucie symetryczną sześcienną kostką do gry, która na każdej ściance ma inną liczbę oczek – od jednego oczka do sześciu oczek. Zdarzenie $A$ polega na tym, że suma liczb wyrzuconych oczek będzie równa $11$. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPrawdopodobieństwo zdarzenia $A$ jest równe\n\nA) $\\frac{1}{36}$\nB) $\\frac{6}{36}$\nC) $\\frac{11}{36}$\nD) $\\frac{2}{36}$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 29,
@@ -253,7 +281,8 @@
       "rozwiazanie": "**Krok 1.** Zapisz warunek na średnią: $\\frac{1+2+3+4+5+x+y}{7}=3$.\n**Krok 2.** Pomnóż obie strony przez $7$ i zsumuj znane liczby: $15+x+y=21$.\n**Krok 3.** Oblicz $x+y=21-15=6$.\n\n**Odpowiedź:** C, czyli $x+y=6$",
       "tekst": "Średnia arytmetyczna siedmiu liczb: $1,2,3,4,5,x,y$, jest równa $3$. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nSuma $x+y$ jest równa\n\nA) $4$\nB) $5$\nC) $6$\nD) $7$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 30,
@@ -261,7 +290,8 @@
       "tresc": "Na diagramie przedstawiono wyniki sprawdzianu z matematyki w pewnej klasie maturalnej liczącej 24 uczniów. Na osi poziomej podano oceny, które uzyskali uczniowie tej klasy, a na osi pionowej podano liczbę uczniów, którzy otrzymali daną ocenę. ![Rysunek do zadania](/cke-matura/m25-maj/z30-1.png) Uzupełnij zdania. Wpisz odpowiednie liczby w wykropkowanych miejscach, aby zdania były prawdziwe. 1. Mediana ocen uzyskanych z tego sprawdzianu przez uczniów tej klasy jest równa ......................... 2. Dominanta ocen uzyskanych z tego sprawdzianu przez uczniów tej klasy jest równa .........................",
       "rozwiazanie": "**Krok 1.** Odczytaj z diagramu liczebności ocen: ocena $1$ – $1$ uczeń, $2$ – $3$ uczniów, $3$ – $4$, $4$ – $4$, $5$ – $5$, $6$ – $7$. Razem $1+3+4+4+5+7=24$ uczniów.\n**Krok 2.** Ponieważ liczba uczniów jest parzysta, mediana to średnia arytmetyczna $12$. i $13$. oceny w porządku niemalejącym. Oceny od $1$ do $3$ otrzymało $1+3+4=8$ uczniów, a oceny od $1$ do $4$ – $12$ uczniów. Zatem $12$. ocena to $4$, a $13$. ocena to $5$, więc mediana jest równa $\\frac{4+5}{2}=4{,}5$.\n**Krok 3.** Dominanta to ocena występująca najczęściej – najwięcej uczniów ($7$) otrzymało ocenę $6$.\n\n**Odpowiedź:** 1. $4{,}5$; 2. $6$",
       "tekst": "Na diagramie przedstawiono wyniki sprawdzianu z matematyki w pewnej klasie maturalnej liczącej $24$ uczniów. Na osi poziomej podano oceny, które uzyskali uczniowie tej klasy, a na osi pionowej podano liczbę uczniów, którzy otrzymali daną ocenę.\n\n![Rysunek 1](/cke-matura/m25-maj/z30-fig1.png)\n\nUzupełnij zdania. Wpisz odpowiednie liczby w wykropkowanych miejscach, aby zdania były prawdziwe.\n\n1. Mediana ocen uzyskanych z tego sprawdzianu przez uczniów tej klasy jest równa .........................\n2. Dominanta ocen uzyskanych z tego sprawdzianu przez uczniów tej klasy jest równa .........................",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 31,
@@ -269,7 +299,8 @@
       "tresc": "Rozważamy wszystkie prostopadłościany 𝐴𝐵𝐶𝐷𝐸𝐹𝐺𝐻, w których krawędź 𝐵𝐶 ma długość 4 oraz suma długości wszystkich krawędzi wychodzących z wierzchołka 𝐵 jest równa 15 (zobacz rysunek). Niech 𝑃(𝑥) oznacza funkcję pola powierzchni całkowitej takiego prostopadłościanu w zależności od długości 𝑥 krawędzi 𝐴𝐵. ![Rysunek do zadania](/cke-matura/m25-maj/z31-1.png) Wyznacz wzór i dziedzinę funkcji 𝑷 . Oblicz długość 𝒙 krawędzi 𝑨𝑩 tego z rozważanych prostopadłościanów, którego pole powierzchni całkowitej jest największe. Zapisz obliczenia. <ul class=\"",
       "rozwiazanie": "**Krok 1.** Oznacz krawędzie wychodzące z wierzchołka $B$: $|BC|=4$, $|AB|=x$ oraz $|BF|=y$. Z warunku zadania $x+4+y=15$, więc $y=11-x$.\n**Krok 2.** Pole powierzchni całkowitej: $P(x)=2(4x+xy+4y)$. Po podstawieniu $y=11-x$ otrzymujemy $P(x)=2\\left(4x+x(11-x)+4(11-x)\\right)=2\\left(-x^2+11x+44\\right)=-2x^2+22x+88$.\n**Krok 3.** Dziedzina: długości krawędzi muszą być dodatnie, więc $x>0$ oraz $y=11-x>0$, czyli $x\\in(0,11)$.\n**Krok 4.** Funkcja $P(x)=-2x^2+22x+88$ jest funkcją kwadratową o ramionach skierowanych w dół, więc największą wartość przyjmuje w wierzchołku: $x=\\frac{-22}{2\\cdot(-2)}=\\frac{22}{4}=5{,}5$. Liczba $5{,}5$ należy do dziedziny $(0,11)$.\n\n**Odpowiedź:** $P(x)=-2x^2+22x+88$, dziedzina $x\\in(0,11)$; pole jest największe dla $x=5{,}5$.",
       "tekst": "Rozważamy wszystkie prostopadłościany $ABCDEFGH$, w których krawędź $BC$ ma długość $4$ oraz suma długości wszystkich krawędzi wychodzących z wierzchołka $B$ jest równa $15$ (zobacz rysunek). Niech $P(x)$ oznacza funkcję pola powierzchni całkowitej takiego prostopadłościanu w zależności od długości $x$ krawędzi $AB$.\n\n![Rysunek 1](/cke-matura/m25-maj/z31-fig1.png)\n\nWyznacz wzór i dziedzinę funkcji $P$. Oblicz długość $x$ krawędzi $AB$ tego z rozważanych prostopadłościanów, którego pole powierzchni całkowitej jest największe. Zapisz obliczenia.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 4
     }
   ],
   "fetchedAt": "2026-05-24T14:01:27.658Z"

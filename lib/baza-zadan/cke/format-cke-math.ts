@@ -205,8 +205,10 @@ function compactSpacedMath(text: string): string {
 
   // Potęgi / indeksy: x 2, a 4 (tylko samotna litera - nie środek polskiego słowa)
   out = out.replace(
-    /(?<![A-Za-zĄąĆćĘęŁłŃńÓóŚśŹźŻż])([a-zA-Z])\s+(\d+)(?![A-Za-zĄąĆćĘęŁłŃńÓóŚśŹźŻż])/g,
+    /(?<![A-Za-zĄąĆćĘęŁłŃńÓóŚśŹźŻż])([a-zA-Z])[^\S\n]+(\d+)(?![A-Za-zĄąĆćĘęŁłŃńÓóŚśŹźŻż])/g,
     (full, base: string, exp: string, offset: number, whole: string) => {
+      // „w 200-gramowych opakowaniach” to zwykły tekst, a nie indeks w_{200}.
+      if (/^-[a-ząćęłńóśźż]{2}/i.test(whole.slice(offset + full.length))) return full;
       if (base === "z") {
         // „z 150” bywa zwykłym polskim tekstem - wymagamy operatora matematycznego w pobliżu.
         const before = whole.slice(0, offset);
@@ -251,7 +253,11 @@ function compactSpacedMath(text: string): string {
   // Współczynnik: 2 x → 2x, tylko gdy dalej operator/koniec (nie "0 z niewiadomą")
   out = out.replace(
     /\b(\d+)\s+([a-zA-Z](?:_\{[^}]+\}|\^\{[^}]+\})?)(?=\s*[+\-=<>≤≥).,]|\s*$)/g,
-    "$1$2",
+    (full, n: string, v: string, offset: number, whole: string) =>
+      // „210 m.” to jednostka - spacja zostaje.
+      /^[mglsht]$/.test(v) && /^(?:[.,)]|\s*$)/.test(whole.slice(offset + full.length))
+        ? full
+        : `${n}${v}`,
   );
 
   // Znak przy liczbie: "- 1" → "-1" (tylko unarny minus przed cyfrą)

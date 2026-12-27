@@ -32,13 +32,13 @@ function parsePointsFromMarking(text: string): number | null {
   const full = text.match(FULL_CREDIT_RE);
   if (full) {
     const value = Number(full[1]);
-    if (value >= 1 && value <= 6) return value;
+    if (value >= 1 && value <= 10) return value;
   }
 
   const found: number[] = [];
   for (const match of text.matchAll(ANY_PKT_RE)) {
     const value = Number(match[1]);
-    if (value >= 1 && value <= 6) found.push(value);
+    if (value >= 1 && value <= 10) found.push(value);
   }
   if (found.length === 0) return null;
   return Math.max(...found);
@@ -70,7 +70,7 @@ export function examTaskPoints(task: Task): number {
     typeof task.points === "number" &&
     Number.isInteger(task.points) &&
     task.points >= 1 &&
-    task.points <= 6
+    task.points <= 10
   ) {
     return task.points;
   }

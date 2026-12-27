@@ -82,7 +82,9 @@ function isCompositeOrExtendedChoiceTask(tresc: string): boolean {
   return (
     /(?:^|\s)[EF]\)\s/i.test(tresc) ||
     /\bZadanie\s+\d+\.\d+\b/i.test(tresc) ||
-    /\bwybierz\s+(?:dwie|dwa|więcej niż jedną)\b/i.test(tresc)
+    /\bwybierz\s+(?:dwie|dwa|więcej niż jedną)\b/i.test(tresc) ||
+    // „A albo B oraz uzasadnienie 1., 2. albo 3.” nie mieści się w jednym wyborze.
+    /\balbo\s+B\s+oraz\b/i.test(tresc)
   );
 }
 

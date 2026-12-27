@@ -347,7 +347,8 @@ test.describe("Smoke", () => {
     page,
   }) => {
     // Indeksy poprawnych odpowiedzi; szóste pytanie (ciągi) celowo błędnie.
-    const picks = [2, 1, 1, 3, 3, 1, 3, 3];
+    // Czwarte pytanie to maj 2023 zad. 8: poprawna jest odpowiedź A.
+    const picks = [2, 1, 1, 0, 3, 1, 3, 3];
 
     await page.goto("/diagnostyka");
     await page.getByRole("button", { name: "Matura podstawowa" }).click();

@@ -50,6 +50,15 @@ describe("parseAbcd", () => {
     expect(parsed.prompt).toContain("Oceń prawdziwość");
   });
 
+  it("zostawia otwarte zadanie A albo B oraz uzasadnienie", () => {
+    const parsed = parseAbcd(
+      "Wybierz odpowiedź A albo B oraz jej uzasadnienie 1., 2. albo 3. A) $\\sqrt2\\cdot x$ B) $2x$",
+    );
+    expect(parsed.hasChoices).toBe(false);
+    expect(parsed.prompt).toContain("uzasadnienie");
+    expect(parsed.prompt).toContain("2x");
+  });
+
   it("parsuje zwykłe ABCD", () => {
     const parsed = parseAbcd(
       "Wartość wyrażenia jest równa A) 1 B) 2 C) 3 D) 4",

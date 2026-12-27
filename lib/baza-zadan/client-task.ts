@@ -18,5 +18,6 @@ export function toClientTask(task: Task): TaskForClient {
     hint: task.hint,
     examTags: task.examTags,
     examSource: task.examSource,
+    points: task.points,
   };
 }

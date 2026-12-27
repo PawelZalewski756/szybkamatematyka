@@ -17,13 +17,4 @@ export const CKE_MATURA_P_SESSIONS: CkeE8Session[] = [
     zasadyUrl: `${NEW}/2026/Matematyka/poziom_podstawowy/MMAP-P0-100-2605-zasady.pdf`,
     typ: "matura",
   },
-  {
-    id: "mp-2024-cze",
-    nazwa: "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy",
-    rok: 2024,
-    miesiac: 6,
-    arkuszUrl: `${NEW}/2024/Matematyka/poziom_podstawowy/MMAP-P0-200-A-2405-arkusz.pdf`,
-    zasadyUrl: `${NEW}/2024/Matematyka/poziom_podstawowy/MMAP-P0-200-2405-zasady.pdf`,
-    typ: "matura",
-  },
 ];
