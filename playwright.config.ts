@@ -9,8 +9,7 @@ const browserChannel =
 /**
  * E2E smoke tests - uruchamiane lokalnie: `npm run test:e2e`.
  *
- * Świadomie NIE dodajemy tego kroku do `.github/workflows/ci.yml` na razie
- * (wolne uruchomienie build+start, potencjalna flakiness przy dev-serverze).
+ * W CI ten krok jest w `.github/workflows/ci.yml` (`npm run test:e2e`).
  */
 export default defineConfig({
   testDir: "./e2e",

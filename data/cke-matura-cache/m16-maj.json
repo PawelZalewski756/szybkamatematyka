@@ -11,7 +11,8 @@
       "rozwiazanie": "1. Korzystamy z własności dzielenia potęg o tej samej podstawie: $\\frac{a^m}{a^n}=a^{m-n}$.\n2. $\\frac{a^{-2,6}}{a^{1,3}}=a^{-2,6-1,3}=a^{-3,9}$.\n\nOdpowiedź: A.",
       "tekst": "Dla każdej dodatniej liczby $a$ iloraz $\\frac{a^{-2,6}}{a^{1,3}}$ jest równy\n\nA) $a^{-3,9}$\nB) $a^{-2}$\nC) $a^{-1,3}$\nD) $a^{1,3}$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 2,
@@ -20,7 +21,8 @@
       "rozwiazanie": "1. Zapisujemy podstawę i liczbę logarytmowaną jako potęgi dwójki: $\\sqrt{2}=2^{\\frac{1}{2}}$, $2\\sqrt{2}=2^{\\frac{3}{2}}$.\n2. $\\log_{\\sqrt{2}}(2\\sqrt{2})=\\frac{\\frac{3}{2}}{\\frac{1}{2}}=3$.\n\nOdpowiedź: D.",
       "tekst": "Liczba $\\log_{\\sqrt{2}}(2\\sqrt{2})$ jest równa\n\nA) $\\frac{3}{2}$\nB) $2$\nC) $\\frac{5}{2}$\nD) $3$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 3,
@@ -29,7 +31,8 @@
       "rozwiazanie": "**Krok 1.** Zapisz podane informacje w postaci równań: $b = 0,48a$ oraz $b = 0,32c$. Ponieważ obie zależności są równe $b$, możemy je przyrównać: $0,48a = 0,32c$.\n**Krok 2.** Przekształć równanie, aby wyznaczyć zależność między $c$ a $a$. Podziel obie strony przez $0,32$: $c = \\frac{0,48}{0,32}a$.\n**Krok 3.** Oblicz stosunek $\\frac{0,48}{0,32}$: $\\frac{48}{32} = \\frac{3 \\cdot 16}{2 \\cdot 16} = \\frac{3}{2} = 1,5$. Zatem $c = 1,5a$.\n\n**Odpowiedź:** A, czyli $c = 1,5a$.",
       "tekst": "Liczby $a$ i $c$ są dodatnie. Liczba $b$ stanowi $48\\%$ liczby $a$ oraz $32\\%$ liczby $c$. Wynika stąd, że\n\nA) $c=1,5a$\nB) $c=1,6a$\nC) $c=0,8a$\nD) $c=0,16a$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 4,
@@ -38,7 +41,8 @@
       "rozwiazanie": "1. Rozwijamy lewą stronę: $(2\\sqrt{2}-a)^2=8-4a\\sqrt{2}+a^2$.\n2. Porównujemy części wymierne: $a^2+8=17$, więc $a^2=9$, czyli $a=3$ lub $a=-3$.\n3. Porównujemy części z $\\sqrt{2}$: $-4a=-12$, więc $a=3$.\n\nOdpowiedź: A.",
       "tekst": "Równość $(2\\sqrt{2}-a)^2=17-12\\sqrt{2}$ jest prawdziwa dla\n\nA) $a=3$\nB) $a=1$\nC) $a=-2$\nD) $a=-3$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 5,
@@ -47,7 +51,8 @@
       "rozwiazanie": "Sprawdzamy kolejne liczby:\n- $x=1$: $-1+1-1=-1$, a $-1<-2$ jest fałszem.\n- $x=-1$: $1-1+1=1$, fałsz.\n- $x=2$: $-32+8-2=-26<-2$ - prawda.\n- $x=-2$: $32-8+2=26$, fałsz.\n\nOdpowiedź: C.",
       "tekst": "Jedną z liczb, które spełniają nierówność $-x^5+x^3-x<-2$, jest\n\nA) $1$\nB) $-1$\nC) $2$\nD) $-2$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 6,
@@ -56,7 +61,8 @@
       "rozwiazanie": "**Krok 1.** Rozwiążemy układ równań z danych prostych, mnożąc pierwsze równanie przez $-2$, aby wyeliminować $y$. Otrzymamy: $-4x + 6y = -8$ oraz $5x - 6y = 7$.\n\n**Krok 2.** Dodamy stronami oba równania, aby wyznaczyć $x$: $(-4x + 5x) + (6y - 6y) = -8 + 7$, co daje $x = -1$.\n\n**Krok 3.** Podstawimy $x = -1$ do pierwszego równania $2x - 3y = 4$, aby wyznaczyć $y$: $2(-1) - 3y = 4$, czyli $-2 - 3y = 4$. Stąd $-3y = 6$, a więc $y = -2$.\n\n**Odpowiedź:** C, czyli P = (− 1, − 2)",
       "tekst": "Proste o równaniach $2x-3y=4$ i $5x-6y=7$ przecinają się w punkcie $P$. Stąd wynika, że\n\nA) $P=(1,2)$\nB) $P=(-1,2)$\nC) $P=(-1,-2)$\nD) $P=(1,-2)$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 7,
@@ -65,7 +71,8 @@
       "rozwiazanie": "1. Kąt środkowy $ASC$ ma miarę $118^\\circ$, więc kąt wpisany $ADC$ oparty na tym samym łuku ma miarę $\\frac{118^\\circ}{2}=59^\\circ$.\n2. Kąt $ADB$ ma miarę $27^\\circ$, a półprosta $DB$ leży wewnątrz kąta $ADC$.\n3. $|\\angle BDC|=|\\angle ADC|-|\\angle ADB|=59^\\circ-27^\\circ=32^\\circ$.\n\nOdpowiedź: D.",
       "tekst": "Punkty $A$, $B$, $C$, $D$ leżą na okręgu o środku $S$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m16-maj/z07-fig1.png)\n\nMiara kąta $BDC$ jest równa\n\nA) $91^\\circ$\nB) $72{,}5^\\circ$\nC) $18^\\circ$\nD) $32^\\circ$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 8,
@@ -74,7 +81,8 @@
       "rozwiazanie": "**Krok 1.** Miejsce zerowe funkcji to wartość $x$, dla której $f(x) = 0$. Przyrównujemy więc wyrażenie definiujące funkcję do zera: $\\frac{3}{4}x + 6 = 0$.\n\n**Krok 2.** Rozwiązujemy równanie liniowe: odejmujemy 6 od obu stron, co daje $\\frac{3}{4}x = -6$. Następnie mnożymy obie strony przez $\\frac{4}{3}$, aby wyznaczyć $x$: $x = -6 \\cdot \\frac{4}{3}$.\n\n**Krok 3.** Obliczamy wartość $x$: $x = -\\frac{24}{3} = -8$.\n\n**Odpowiedź:** D, czyli – 8",
       "tekst": "Dana jest funkcja liniowa $f(x)=\\frac{3}{4}x+6$. Miejscem zerowym tej funkcji jest liczba\n\nA) $8$\nB) $6$\nC) $-6$\nD) $-8$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 9,
@@ -83,7 +91,8 @@
       "rozwiazanie": "1. Mnożymy obie strony przez $x+5$ (przy $x\\ne-5$): $3x-1=3(x+5)$.\n2. $3x-1=3x+15$, czyli $-1=15$ - sprzeczność.\n3. Równanie nie ma rozwiązań rzeczywistych.\n\nOdpowiedź: A.",
       "tekst": "Równanie $\\frac{3x-1}{x+5}=3$, gdzie $x\\ne-5$,\n\nA) nie ma rozwiązań rzeczywistych.\nB) ma dokładnie jedno rozwiązanie rzeczywiste.\nC) ma dokładnie dwa rozwiązania rzeczywiste.\nD) ma dokładnie trzy rozwiązania rzeczywiste.",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 10,
@@ -92,7 +101,8 @@
       "rozwiazanie": "1. Miejsca zerowe $-2$ i $4$ dają postać iloczynową $f(x)=a(x+2)(x-4)$.\n2. Wierzchołek $W=(1,9)$: $9=a(1+2)(1-4)=-9a$, więc $a=-1$.\n3. $f(x)=-(x+2)(x-4)$ ma ramiona skierowane w dół, a największa wartość to $9$. Zbiór wartości to $(-\\infty,9\\rangle$.\n\nOdpowiedź: D.",
       "tekst": "Informacja do zadań 10. i 11.\n\nNa rysunku przedstawiony jest fragment paraboli będącej wykresem funkcji kwadratowej $f$. Wierzchołkiem tej paraboli jest punkt $W=(1,9)$. Liczby $-2$ i $4$ to miejsca zerowe funkcji $f$.\n\n![Rysunek 1](/cke-matura/m16-maj/z10-fig1.png)\n\nZbiorem wartości funkcji $f$ jest przedział\n\nA) $(-\\infty,-2)$\nB) $\\langle -2,4\\rangle$\nC) $\\langle 4,+\\infty)$\nD) $(-\\infty,9\\rangle$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 11,
@@ -101,7 +111,8 @@
       "rozwiazanie": "1. $f(x)=-(x+2)(x-4)$.\n2. $f(-1)=5$, $f(2)=8$, a wartość w wierzchołku $f(1)=9$.\n3. Najmniejsza wartość w przedziale $\\langle-1,2\\rangle$ to $5$.\n\nOdpowiedź: B.",
       "tekst": "Informacja do zadań 10. i 11.\n\nNa rysunku przedstawiony jest fragment paraboli będącej wykresem funkcji kwadratowej $f$. Wierzchołkiem tej paraboli jest punkt $W=(1,9)$. Liczby $-2$ i $4$ to miejsca zerowe funkcji $f$.\n\n![Rysunek 1](/cke-matura/m16-maj/z10-fig1.png)\n\nNajmniejsza wartość funkcji $f$ w przedziale $\\langle -1,2\\rangle$ jest równa\n\nA) $2$\nB) $5$\nC) $8$\nD) $9$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 12,
@@ -110,7 +121,8 @@
       "rozwiazanie": "1. Niech $x=-\\sqrt[3]{3}$. Wtedy $x^3=-3$ oraz $x^6=9$.\n2. $f(x)=\\frac{2x^3}{x^6+1}=\\frac{2\\cdot(-3)}{9+1}=-\\frac{6}{10}=-\\frac{3}{5}$.\n\nOdpowiedź: B.",
       "tekst": "Funkcja $f$ określona jest wzorem $f(x)=\\frac{2x^3}{x^6+1}$ dla każdej liczby rzeczywistej $x$. Wtedy $f(-\\sqrt[3]{3})$ jest równa\n\nA) $-\\frac{\\sqrt[3]{9}}{2}$\nB) $-\\frac{3}{5}$\nC) $\\frac{3}{5}$\nD) $\\frac{\\sqrt[3]{3}}{2}$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 13,
@@ -119,7 +131,8 @@
       "rozwiazanie": "1. Niech $K$ będzie rzutem $S$ na cięciwę $AB$. Trójkąt $ASK$ jest prostokątny, a $|AS|=10$.\n2. $|SK|=10\\sin31^\\circ\\approx10\\cdot0{,}515=5{,}15$.\n3. $5{,}15\\in\\left(\\frac{9}{2},\\frac{11}{2}\\right)$.\n\nOdpowiedź: A.",
       "tekst": "W okręgu o środku $S$ poprowadzono cięciwę $AB$, która utworzyła z promieniem $AS$ kąt o mierze $31^\\circ$ (zobacz rysunek). Promień tego okręgu ma długość $10$. Odległość punktu $S$ od cięciwy $AB$ jest liczbą z przedziału\n\n![Rysunek 1](/cke-matura/m16-maj/z13-fig1.png)\n\nA) $\\left(\\frac{9}{2},\\frac{11}{2}\\right)$\nB) $\\left(\\frac{11}{2},\\frac{13}{2}\\right)$\nC) $\\left(\\frac{13}{2},\\frac{19}{2}\\right)$\nD) $\\left(\\frac{19}{2},\\frac{37}{2}\\right)$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 14,
@@ -128,7 +141,8 @@
       "rozwiazanie": "1. $a_7=a_{14}-7r=8-7\\cdot\\left(-\\frac{3}{2}\\right)=8+\\frac{21}{2}=\\frac{37}{2}$.\n\nOdpowiedź: A.",
       "tekst": "Czternasty wyraz ciągu arytmetycznego jest równy $8$, a różnica tego ciągu jest równa $-\\frac{3}{2}$. Siódmy wyraz tego ciągu jest równy\n\nA) $\\frac{37}{2}$\nB) $-\\frac{37}{2}$\nC) $-\\frac{5}{2}$\nD) $\\frac{5}{2}$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 15,
@@ -137,7 +151,8 @@
       "rozwiazanie": "**Krok 1.** W ciągu geometrycznym iloraz dwóch kolejnych wyrazów jest stały. Zapiszemy tę zależność dla podanego ciągu: $\\frac{2x+3}{x} = \\frac{4x+3}{2x+3}$.\n**Krok 2.** Rozwiążemy otrzymane równanie, mnożąc na krzyż: $(2x+3)^2 = x(4x+3)$, co po rozwinięciu daje $4x^2 + 12x + 9 = 4x^2 + 3x$.\n**Krok 3.** Uprościmy równanie, redukując wyrazy podobne: $12x + 9 = 3x$, co daje $9x = -9$, a stąd $x = -1$.\n**Krok 4.** Wyraz pierwszy ciągu jest równy $x$, zatem jego wartość wynosi $-1$.\n\n**Odpowiedź:** D, czyli – 1",
       "tekst": "Ciąg $(x, 2x+3, 4x+3)$ jest geometryczny. Pierwszy wyraz tego ciągu jest równy\n\nA) $-4$\nB) $1$\nC) $0$\nD) $-1$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 16,
@@ -146,7 +161,8 @@
       "rozwiazanie": "1. Kąty: $\\angle A=70^\\circ$, $\\angle C=62^\\circ$, więc $\\angle B=48^\\circ$. W trójkącie $PQR$: $\\angle P=70^\\circ$, $\\angle R=62^\\circ$, więc $\\angle Q=48^\\circ$.\n2. Odpowiednie boki: $AC$ i $PR$ oraz $AB$ i $PQ$. Skala podobieństwa $\\frac{|AC|}{|PR|}=\\frac{9}{18}=\\frac{1}{2}$.\n3. $|AB|=\\frac{1}{2}|PQ|=\\frac{17}{2}=8{,}5$.\n\nOdpowiedź: B.",
       "tekst": "Przedstawione na rysunku trójkąty $ABC$ i $PQR$ są podobne.\n\n![Rysunek 1](/cke-matura/m16-maj/z16-fig1.png)\n\nBok $AB$ trójkąta $ABC$ ma długość\n\nA) $8$\nB) $8{,}5$\nC) $9{,}5$\nD) $10$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 17,
@@ -155,7 +171,8 @@
       "rozwiazanie": "1. $\\operatorname{tg}\\alpha=\\frac{2}{3}$, więc przyprostokątne mają długości $2$ i $3$, a przeciwprostokątna $\\sqrt{2^2+3^2}=\\sqrt{13}$.\n2. $\\sin\\alpha=\\frac{2}{\\sqrt{13}}=\\frac{2\\sqrt{13}}{13}$.\n\nOdpowiedź: C.",
       "tekst": "Kąt $\\alpha$ jest ostry i $\\operatorname{tg}\\alpha=\\frac{2}{3}$. Wtedy\n\nA) $\\sin\\alpha=\\frac{3\\sqrt{13}}{26}$\nB) $\\sin\\alpha=\\frac{\\sqrt{13}}{13}$\nC) $\\sin\\alpha=\\frac{2\\sqrt{13}}{13}$\nD) $\\sin\\alpha=\\frac{3\\sqrt{13}}{13}$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 18,
@@ -164,7 +181,8 @@
       "rozwiazanie": "**Krok 1.** Sprawdzamy odpowiedzi, podstawiając $a$ i badając, czy z odcinków da się zbudować trójkąt równoramienny.\n**Krok 2.** $a=2$: boki $5$, $5$, $1$ - dwa boki równe i $5+1>5$, więc trójkąt istnieje.\n**Krok 3.** $a=3$: boki $5$, $7$, $2$ - $5+2=7$, trójkąt zdegenerowany.\n**Krok 4.** $a=4$: boki $5$, $9$, $3$ - $5+3<9$, brak trójkąta.\n**Krok 5.** $a=6$: boki $5$, $13$, $5$ - $5+5<13$, brak trójkąta.\n**Krok 6.** Tylko $a=2$ daje trójkąt równoramienny.\n\n**Odpowiedź:** D, czyli $a=2$",
       "tekst": "Z odcinków o długościach: $5$, $2a+1$, $a-1$ można zbudować trójkąt równoramienny. Wynika stąd, że\n\nA) $a=6$\nB) $a=4$\nC) $a=3$\nD) $a=2$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 19,
@@ -173,7 +191,8 @@
       "rozwiazanie": "1. $|O_1O_2|=3+4=7$, $|O_2P|=4$.\n2. Kąt $O_1PO_2$ jest prosty, więc $|O_1P|=\\sqrt{7^2-4^2}=\\sqrt{33}$.\n3. Pole trójkąta $O_1O_2P$: $\\frac{1}{2}\\cdot4\\cdot\\sqrt{33}=2\\sqrt{33}$.\n\nOdpowiedź: B.",
       "tekst": "Okręgi o promieniach $3$ i $4$ są styczne zewnętrznie. Prosta styczna do okręgu o promieniu $4$ w punkcie $P$ przechodzi przez środek okręgu o promieniu $3$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m16-maj/z19-fig1.png)\n\nPole trójkąta, którego wierzchołkami są środki okręgów i punkt styczności $P$, jest równe\n\nA) $14$\nB) $2\\sqrt{33}$\nC) $4\\sqrt{33}$\nD) $12$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 20,
@@ -182,7 +201,8 @@
       "rozwiazanie": "1. Współczynniki kierunkowe: $a_1=\\frac{2}{m-1}$, $a_2=m$.\n2. Prostopadłość: $a_1a_2=-1$, więc $\\frac{2m}{m-1}=-1$.\n3. $2m=-m+1$, czyli $3m=1$ i $m=\\frac{1}{3}$.\n\nOdpowiedź: C.",
       "tekst": "Proste opisane równaniami $y=\\frac{2}{m-1}x+m-2$ oraz $y=mx+\\frac{1}{m+1}$ są prostopadłe, gdy\n\nA) $m=2$\nB) $m=\\frac{1}{2}$\nC) $m=\\frac{1}{3}$\nD) $m=-2$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 21,
@@ -191,7 +211,8 @@
       "rozwiazanie": "**Krok 1.** Użyj wzoru na środek odcinka, gdzie $M = (\\frac{x_A + x_B}{2}, \\frac{y_A + y_B}{2})$. Podstaw dane: $(3,4) = (\\frac{a+7}{2}, \\frac{6+b}{2})$.\n**Krok 2.** Rozwiąż równania z tego wzoru: $3 = \\frac{a+7}{2}$ oraz $4 = \\frac{6+b}{2}$. Otrzymujemy $6 = a+7$ i $8 = 6+b$.\n**Krok 3.** Oblicz wartości $a$ i $b$: $a = 6-7 = -1$ oraz $b = 8-6 = 2$.\n**Odpowiedź:** B, czyli $a = -1$ i $b = 2$.",
       "tekst": "W układzie współrzędnych dane są punkty $A=(a,6)$ oraz $B=(7,b)$. Środkiem odcinka $AB$ jest punkt $M=(3,4)$. Wynika stąd, że\n\nA) $a=5$ i $b=5$\nB) $a=-1$ i $b=2$\nC) $a=4$ i $b=10$\nD) $a=-4$ i $b=-2$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 22,
@@ -200,7 +221,8 @@
       "rozwiazanie": "1. Wszystkich wyników trzech rzutów monetą jest $2^3=8$.\n2. Dokładnie dwa orły otrzymujemy w wynikach $OOR$, $ORO$, $ROO$ - są $3$ takie wyniki.\n3. Zatem $p=\\frac{3}{8}=0{,}375$, czyli $0{,}35\\lt p\\le0{,}5$.\n\nOdpowiedź: C.",
       "tekst": "Rzucamy trzy razy symetryczną monetą. Niech $p$ oznacza prawdopodobieństwo otrzymania dokładnie dwóch orłów w tych trzech rzutach. Wtedy\n\nA) $0\\le p\\lt0{,}2$\nB) $0{,}2\\le p\\le0{,}35$\nC) $0{,}35\\lt p\\le0{,}5$\nD) $0{,}5\\lt p\\le1$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 23,
@@ -209,7 +231,8 @@
       "rozwiazanie": "**Krok 1.** Podziel kąt rozwarcia stożka przez 2, aby otrzymać kąt między tworzącą a osią stożka ($\\alpha$). W tym przypadku $\\alpha = \\frac{120^\\circ}{2} = 60^\\circ$.\n\n**Krok 2.** Oblicz promień podstawy ($r$) i wysokość ($h$) stożka, korzystając z trygonometrii: $r = l \\cdot \\sin(\\alpha)$ i $h = l \\cdot \\cos(\\alpha)$, gdzie $l=4$. Zatem $r = 4 \\cdot \\sin(60^\\circ) = 4 \\cdot \\frac{\\sqrt{3}}{2} = 2\\sqrt{3}$ oraz $h = 4 \\cdot \\cos(60^\\circ) = 4 \\cdot \\frac{1}{2} = 2$.\n\n**Krok 3.** Oblicz objętość stożka ($V$) ze wzoru $V = \\frac{1}{3} \\pi r^2 h$. Podstawiając obliczone wartości: $V = \\frac{1}{3} \\pi (2\\sqrt{3})^2 \\cdot 2 = \\frac{1}{3} \\pi (12) \\cdot 2 = 8\\pi$.\n\n**Odpowiedź:** D, czyli $8\\pi$",
       "tekst": "Kąt rozwarcia stożka ma miarę $120^\\circ$, a tworząca tego stożka ma długość $4$. Objętość tego stożka jest równa\n\nA) $36\\pi$\nB) $18\\pi$\nC) $24\\pi$\nD) $8\\pi$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 24,
@@ -218,7 +241,8 @@
       "rozwiazanie": "1. Niech $d=2h$. Przekrój ma wysokość $h$, a rzut tej wysokości na podstawę to połowa przekątnej, czyli $\\frac{d}{2}$.\n2. $\\operatorname{tg}\\alpha=\\frac{h}{\\frac{d}{2}}=\\frac{2h}{d}=1$, więc $\\alpha=45^\\circ$.\n\nOdpowiedź: B.",
       "tekst": "Przekątna podstawy graniastosłupa prawidłowego czworokątnego jest dwa razy dłuższa od wysokości graniastosłupa. Graniastosłup przecięto płaszczyzną przechodzącą przez przekątną podstawy i jeden wierzchołek drugiej podstawy (patrz rysunek).\n\n![Rysunek 1](/cke-matura/m16-maj/z24-fig1.png)\n\nPłaszczyzna przekroju tworzy z podstawą graniastosłupa kąt $\\alpha$ o mierze\n\nA) $30^\\circ$\nB) $45^\\circ$\nC) $60^\\circ$\nD) $75^\\circ$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 25,
@@ -227,7 +251,8 @@
       "rozwiazanie": "**Krok 1.** Zapisz równanie wynikające z definicji średniej arytmetycznej: $\\frac{31+16+25+29+27+x}{6} = \\frac{x}{2}$. Po uproszczeniu otrzymujemy $\\frac{128+x}{6} = \\frac{x}{2}$.\n\n**Krok 2.** Rozwiąż równanie, aby znaleźć wartość $x$: pomnóż obie strony przez 6, co daje $128+x = 3x$. Po przekształceniu otrzymujemy $128 = 2x$, czyli $x=64$.\n\n**Krok 3.** Uporządkuj liczby i wyznacz medianę: liczby to 16, 25, 27, 29, 31, 64. Mediana zbioru o parzystej liczbie elementów to średnia arytmetyczna dwóch środkowych liczb, czyli $\\frac{27+29}{2} = \\frac{56}{2} = 28$.\n\n**Odpowiedź:** C, czyli 28",
       "tekst": "Średnia arytmetyczna sześciu liczb naturalnych: $31,16,25,29,27,x$, jest równa $\\frac{x}{2}$. Mediana tych liczb jest równa\n\nA) $26$\nB) $27$\nC) $28$\nD) $29$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 26,
@@ -235,7 +260,8 @@
       "tresc": "W tabeli przedstawiono roczne przyrosty wysokości pewnej sosny w ciągu sześciu kolejnych lat. kolejne lata 1 2 3 4 5 6 przyrost (w cm) 10 10 7 8 8 7 Oblicz średni roczny przyrost wysokości tej sosny w badanym okresie sześciu lat. Otrzymany wynik zaokrąglij do 1 cm. Oblicz błąd względny otrzymanego przybliżenia. Podaj ten błąd w procentach.",
       "rozwiazanie": "1. Suma przyrostów: $10+10+7+8+8+7=50$ cm.\n2. Średni roczny przyrost: $\\frac{50}{6}=\\frac{25}{3}\\approx8{,}33$ cm.\n3. Po zaokrągleniu do $1$ cm: $8$ cm.\n4. Błąd względny: $\\frac{\\left|8-\\frac{25}{3}\\right|}{\\frac{25}{3}}=\\frac{\\frac{1}{3}}{\\frac{25}{3}}=\\frac{1}{25}=0{,}04=4\\%$.\n\nOdpowiedź: $4\\%$.",
       "tekst": "W tabeli przedstawiono roczne przyrosty wysokości pewnej sosny w ciągu sześciu kolejnych lat.\n\n| Kolejne lata | 1 | 2 | 3 | 4 | 5 | 6 |\n| --- | ---: | ---: | ---: | ---: | ---: | ---: |\n| Przyrost (cm) | 10 | 10 | 7 | 8 | 8 | 7 |\n\nOblicz średni roczny przyrost wysokości tej sosny w badanym okresie sześciu lat. Otrzymany wynik zaokrąglij do $1$ cm. Oblicz błąd względny otrzymanego przybliżenia. Podaj ten błąd w procentach.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 27,
@@ -243,7 +269,8 @@
       "tresc": "Rozwiąż nierówność 2x 2 − 4x > 3x 2 − 6x .",
       "rozwiazanie": "**Krok 1.** Przenieś wszystkie wyrazy na jedną stronę, aby otrzymać nierówność kwadratową w postaci standardowej $ax^2 + bx + c > 0$. Otrzymujemy: $-x^2 + 2x > 0$.\n\n**Krok 2.** Znajdź pierwiastki równania kwadratowego $-x^2 + 2x = 0$, wyciągając $x$ przed nawias: $x(-x+2) = 0$. Pierwiastki to $x_1 = 0$ oraz $x_2 = 2$.\n\n**Krok 3.** Narysuj parabolę dla funkcji $f(x) = -x^2 + 2x$. Ponieważ współczynnik $a = -1$ jest ujemny, ramiona paraboli są skierowane w dół. Nierówność jest spełniona, gdy wartości funkcji są dodatnie (czyli dla $x$ między pierwiastkami).\n\n**Odpowiedź:** $x \\in (0, 2)$",
       "tekst": "Rozwiąż nierówność $2x^2-4x>3x^2-6x$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 28,
@@ -251,7 +278,8 @@
       "tresc": "Rozwiąż równanie (4 − x)(x 2 + 2x − 15) = 0 .",
       "rozwiazanie": "**Krok 1.** Aby iloczyn był równy zero, przynajmniej jeden z czynników musi być równy zero. Rozważamy dwa przypadki: pierwszy nawias równy zero lub drugi nawias równy zero.\n**Krok 2.** Przyrównujemy pierwszy nawias do zera: $4 - x = 0$, co daje $x_1 = 4$.\n**Krok 3.** Przyrównujemy drugi nawias do zera: $x^2 + 2x - 15 = 0$. Obliczamy wyróżnik $\\Delta = 2^2 - 4 \\cdot 1 \\cdot (-15) = 4 + 60 = 64$, a następnie pierwiastki $x_2 = \\frac{-2 - \\sqrt{64}}{2} = \\frac{-2 - 8}{2} = -5$ oraz $x_3 = \\frac{-2 + \\sqrt{64}}{2} = \\frac{-2 + 8}{2} = 3$.\n**Odpowiedź:** $x \\in \\{-5, 3, 4\\}$",
       "tekst": "Rozwiąż równanie $(4-x)(x^2+2x-15)=0$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 29,
@@ -259,7 +287,8 @@
       "tresc": "Dany jest trójkąt prostokątny ABC. Na przyprostokątnych AC i AB tego trójkąta obrano odpowiednio punkty D i G . Na przeciwprostokątnej BC wyznaczono punkty E i F takie, że |&#8738;DEC| = |&#8738;BGF| = 90° (zobacz rysunek). Wykaż, że trójkąt CDE jest podobny do trójkąta FBG. ![Rysunek do zadania](/cke-matura/m16-maj/z29-1.gif)",
       "rozwiazanie": "**Krok 1.** Zauważ, że trójkąty $CDE$ i $ABC$ mają wspólny kąt przy wierzchołku $C$ (kąt $\\alpha$). Dodatkowo, oba są prostokątne, więc kąty przy wierzchołkach $D$ i $B$ są równe $90^\\circ$.\n\n**Krok 2.** Zauważ, że trójkąty $BGF$ i $ABC$ mają wspólny kąt przy wierzchołku $B$ (kąt $\\beta$). Dodatkowo, oba są prostokątne, więc kąty przy wierzchołkach $G$ i $C$ są równe $90^\\circ$.\n\n**Krok 3.** Ponieważ trójkąty $CDE$ i $ABC$ mają dwa wspólne kąty ( $\\alpha$ oraz $90^\\circ$), są podobne na mocy cechy podobieństwa kąt-kąt (kk). Analogicznie, trójkąty $BGF$ i $ABC$ są podobne (kąt $\\beta$ oraz $90^\\circ$). Zatem trójkąt $CDE$ jest podobny do trójkąta $ABC$, a trójkąt $BGF$ jest podobny do trójkąta $ABC$.\n\n**Krok 4.** Skoro oba trójkąty ($CDE$ i $BGF$) są podobne do tego samego trójkąta ($ABC$), to są one podobne również do siebie nawzajem.\n\n**Odpowiedź:** Wykazano podobieństwo trójkątów CDE i FBG.",
       "tekst": "Dany jest trójkąt prostokątny $ABC$. Na przyprostokątnych $AC$ i $AB$ tego trójkąta obrano odpowiednio punkty $D$ i $G$. Na przeciwprostokątnej $BC$ wyznaczono punkty $E$ i $F$ takie, że $|\\angle DEC|=|\\angle BGF|=90^\\circ$ (zobacz rysunek). Wykaż, że trójkąt $CDE$ jest podobny do trójkąta $FBG$.\n\n![Rysunek 1](/cke-matura/m16-maj/z29-fig1.png)",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 30,
@@ -267,7 +296,8 @@
       "tresc": "Ciąg (a n ) jest określony wzorem a n = 2n 2 + 2n dla n ≥ 1 . Wykaż, że suma każdych dwóch kolejnych wyrazów tego ciągu jest kwadratem liczby naturalnej.",
       "rozwiazanie": "**Krok 1.** Zapisz wzór na sumę dwóch kolejnych wyrazów ciągu: $a_n + a_{n+1}$. Podstaw wzór ogólny ciągu $a_n = 2n^2 + 2n$.\n$a_n + a_{n+1} = (2n^2 + 2n) + (2(n+1)^2 + 2(n+1))$.\n\n**Krok 2.** Uprość wyrażenie, rozwijając $(n+1)^2$ oraz porządkując wyrazy.\n$a_n + a_{n+1} = 2n^2 + 2n + 2(n^2 + 2n + 1) + 2n + 2 = 2n^2 + 2n + 2n^2 + 4n + 2 + 2n + 2 = 4n^2 + 8n + 4$.\n\n**Krok 3.** Wykaż, że otrzymane wyrażenie jest kwadratem liczby naturalnej, grupując i wyłączając wspólny czynnik.\n$4n^2 + 8n + 4 = 4(n^2 + 2n + 1) = 4(n+1)^2 = [2(n+1)]^2$. Ponieważ $n \\ge 1$, to $n+1$ jest liczbą naturalną, a zatem $2(n+1)$ jest również liczbą naturalną.\n\n**Odpowiedź:** Suma każdych dwóch kolejnych wyrazów ciągu jest kwadratem liczby naturalnej $[2(n+1)]^2$.",
       "tekst": "Ciąg $(a_n)$ jest określony wzorem $a_n=2n^2+2n$ dla $n\\ge1$. Wykaż, że suma każdych dwóch kolejnych wyrazów tego ciągu jest kwadratem liczby naturalnej.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 31,
@@ -275,7 +305,8 @@
       "tresc": "Skala Richtera służy do określania siły trzęsień ziemi. Siła ta opisana jest wzorem ![Rysunek do zadania](/cke-matura/m16-maj/z31-1.png) , gdzie A oznacza amplitudę trzęsienia wyrażoną w centymetrach, A 0 =10 -4 cm jest stałą, nazywaną amplitudą wzorcową. 5 maja 2014 roku w Tajlandii miało miejsce trzęsienie ziemi o sile 6,2 w skali Richtera. Oblicz amplitudę trzęsienia ziemi w Tajlandii i rozstrzygnij, czy jest ona większa, czy – mniejsza od 100 cm.",
       "rozwiazanie": "**Krok 1.** Zapisz wzór na skalę Richtera i podstaw dane z zadania: $M = \\log_{10} \\frac{A}{A_0}$. Wiemy, że $M = 6,2$ i $A_0 = 10^{-4}$ cm. Otrzymujemy: $6,2 = \\log_{10} \\frac{A}{10^{-4}}$.\n\n**Krok 2.** Rozwiąż równanie logarytmiczne, przekształcając je do postaci wykładniczej: $\\frac{A}{10^{-4}} = 10^{6,2}$. Stąd $A = 10^{6,2} \\cdot 10^{-4}$.\n\n**Krok 3.** Oblicz wartość amplitudy $A$: $A = 10^{6,2 - 4} = 10^{2,2}$. Ponieważ $10^2 = 100$, a $10^{2,2}$ jest większe od $10^2$, to $A > 100$ cm.\n\n**Odpowiedź:** $A = 10^{2,2}$ cm, jest większa od 100 cm.",
       "tekst": "Skala Richtera służy do określania siły trzęsień ziemi. Siła ta opisana jest wzorem $R=\\log\\frac{A}{A_0}$, gdzie $A$ oznacza amplitudę trzęsienia wyrażoną w centymetrach, $A_0=10^{-4}$ cm jest stałą, nazywaną amplitudą wzorcową. 5 maja 2014 roku w Tajlandii miało miejsce trzęsienie ziemi o sile $6{,}2$ w skali Richtera. Oblicz amplitudę trzęsienia ziemi w Tajlandii i rozstrzygnij, czy jest ona większa, czy mniejsza od $100$ cm.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 32,
@@ -283,7 +314,8 @@
       "tresc": "Jeden z kątów trójkąta jest trzy razy większy od mniejszego z dwóch pozostałych kątów, które różnią się o 50°. Oblicz kąty tego trójkąta.",
       "rozwiazanie": "**Krok 1.** Oznaczmy mniejszy z dwóch pozostałych kątów jako $x$. Wtedy drugi z tych kątów wynosi $x + 50^\\circ$. Trzeci kąt jest trzy razy większy od mniejszego z tych dwóch kątów, czyli $3x$.\n**Krok 2.** Suma kątów w trójkącie wynosi $180^\\circ$. Zapisujemy równanie: $x + (x + 50^\\circ) + 3x = 180^\\circ$.\n**Krok 3.** Rozwiązujemy równanie: $5x + 50^\\circ = 180^\\circ$, co daje $5x = 130^\\circ$, czyli $x = 26^\\circ$. Kąty to: $x = 26^\\circ$, $x + 50^\\circ = 76^\\circ$ oraz $3x = 3 \\cdot 26^\\circ = 78^\\circ$.\n**Odpowiedź:** Kąty trójkąta wynoszą $26^\\circ$, $76^\\circ$ i $78^\\circ$.",
       "tekst": "Jeden z kątów trójkąta jest trzy razy większy od mniejszego z dwóch pozostałych kątów, które różnią się o $50^\\circ$. Oblicz kąty tego trójkąta.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 4
     },
     {
       "numer": 33,
@@ -291,7 +323,8 @@
       "tresc": "Podstawą ostrosłupa prawidłowego trójkątnego ABCS jest trójkąt równoboczny ABC . Wysokość SO tego ostrosłupa jest równa wysokości jego podstawy. Objętość tego ostrosłupa jest równa 27. Oblicz pole powierzchni bocznej ostrosłupa ABCS oraz cosinus kąta, jaki tworzą wysokość ściany bocznej i płaszczyzna podstawy ostrosłupa.",
       "rozwiazanie": "**Krok 1.** Oznaczmy wysokość podstawy jako $h_p$, a wysokość ostrosłupa jako $H$. Z treści zadania wiemy, że $H = h_p$. Objętość ostrosłupa $V = \\frac{1}{3} P_p \\cdot H$, gdzie $P_p$ to pole podstawy. Mamy $V = 27$. W trójkącie równobocznym o boku $a$, $h_p = \\frac{a\\sqrt{3}}{2}$, a $P_p = \\frac{a^2\\sqrt{3}}{4}$. Podstawiając $H = h_p$ i $V = 27$, otrzymujemy $\\frac{1}{3} \\cdot \\frac{a^2\\sqrt{3}}{4} \\cdot \\frac{a\\sqrt{3}}{2} = 27$.\n**Krok 2.** Rozwiązujemy równanie z kroku 1: $\\frac{a^3 \\cdot 3}{24} = 27 \\implies \\frac{a^3}{8} = 27 \\implies a^3 = 216 \\implies a = 6$. Obliczamy wysokość podstawy: $h_p = \\frac{6\\sqrt{3}}{2} = 3\\sqrt{3}$. Zatem wysokość ostrosłupa $H = 3\\sqrt{3}$.\n**Krok 3.** Obliczamy pole powierzchni bocznej. Ściana boczna jest trójkątem równoramiennym o podstawie $a=6$. Obliczamy wysokość ściany bocznej $h_s$ z twierdzenia Pitagorasa w trójkącie prostokątnym o przyprostokątnych $H=3\\sqrt{3}$ i $\\frac{a}{2} = 3$: $h_s^2 = H^2 + (\\frac{a}{2})^2 = (3\\sqrt{3})^2 + 3^2 = 27 + 9 = 36$, więc $h_s = 6$. Pole jednej ściany bocznej $P_{sc} = \\frac{1}{2} a \\cdot h_s = \\frac{1}{2} \\cdot 6 \\cdot 6 = 18$. Pole powierzchni bocznej $P_b = 3 \\cdot P_{sc} = 3 \\cdot 18 = 54$.\n**Krok 4.** Obliczamy cosinus kąta między wysokością ściany bocznej a płaszczyzną podstawy. Jest to kąt $\\alpha$ w trójkącie prostokątnym o przyprostokątnych $H=3\\sqrt{3}$ (wysokość ostrosłupa) i promieniu okręgu wpisanego w podstawę $r_w = \\frac{1}{3} h_p = \\frac{1}{3} \\cdot 3\\sqrt{3} = \\sqrt{3}$, oraz przeciwprostokątnej $h_s=6$. $\\cos \\alpha = \\frac{r_w}{h_s} = \\frac{\\sqrt{3}}{6}$.\n\n**Odpowiedź:** Pole powierzchni bocznej jest równe 54, a cosinus kąta wynosi $\\frac{\\sqrt{3}}{6}$.",
       "tekst": "Podstawą ostrosłupa prawidłowego trójkątnego $ABCS$ jest trójkąt równoboczny $ABC$. Wysokość $SO$ tego ostrosłupa jest równa wysokości jego podstawy. Objętość tego ostrosłupa jest równa $27$. Oblicz pole powierzchni bocznej ostrosłupa $ABCS$ oraz cosinus kąta, jaki tworzą wysokość ściany bocznej i płaszczyzna podstawy ostrosłupa.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 5
     },
     {
       "numer": 34,
@@ -299,7 +332,8 @@
       "tresc": "Ze zbioru wszystkich liczb naturalnych dwucyfrowych losujemy kolejno dwa razy po jednej liczbie bez zwracania. Oblicz prawdopodobieństwo zdarzenia polegającego na tym, że suma wylosowanych liczb będzie równa 30. Wynik zapisz w postaci ułamka zwykłego nieskracalnego. <ul class=\"",
       "rozwiazanie": "1. Liczb dwucyfrowych jest $90$. Losujemy dwie bez zwracania, więc wszystkich uporządkowanych par jest $90\\cdot89=8010$.\n2. Warunek $a+b=30$ przy $a,b$ dwucyfrowych daje $a=10,11,\\ldots,20$ oraz $b=30-a$. Jest $11$ par, ale para $(15,15)$ odpada, bo losujemy bez zwracania. Zostaje $10$ par.\n3. $P=\\frac{10}{8010}=\\frac{1}{801}$.\n\nOdpowiedź: $\\frac{1}{801}$.",
       "tekst": "Ze zbioru wszystkich liczb naturalnych dwucyfrowych losujemy kolejno dwa razy po jednej liczbie bez zwracania. Oblicz prawdopodobieństwo zdarzenia polegającego na tym, że suma wylosowanych liczb będzie równa $30$. Wynik zapisz w postaci ułamka zwykłego nieskracalnego.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 4
     }
   ],
   "fetchedAt": "2026-08-07T16:30:26.985Z"

@@ -11,7 +11,8 @@
       "rozwiazanie": "1. $2\\log_3 6=\\log_3 36$.\n2. $\\log_3 36-\\log_3 4=\\log_3 9=2$.\n\nOdpowiedź: B.",
       "tekst": "Liczba $2\\log_3 6-\\log_3 4$ jest równa\n\nA) $4$\nB) $2$\nC) $2\\log_3 2$\nD) $\\log_3 8$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 2,
@@ -20,7 +21,8 @@
       "rozwiazanie": "1. $\\sqrt[3]{\\frac{7}{3}}\\cdot\\sqrt[3]{\\frac{81}{56}}=\\sqrt[3]{\\frac{7\\cdot81}{3\\cdot56}}=\\sqrt[3]{\\frac{27}{8}}$.\n2. $\\sqrt[3]{\\frac{27}{8}}=\\frac{3}{2}$.\n\nOdpowiedź: C.",
       "tekst": "Liczba $\\sqrt[3]{\\frac{7}{3}}\\cdot\\sqrt[3]{\\frac{81}{56}}$ jest równa\n\nA) $\\frac{\\sqrt{3}}{2}$\nB) $\\frac{3}{\\sqrt[3]{21}}$\nC) $\\frac{3}{2}$\nD) $\\frac{9}{4}$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 3,
@@ -29,7 +31,8 @@
       "rozwiazanie": "1. $\\frac{3{,}6}{2{,}4}=1{,}5$ oraz $10^{-12-(-20)}=10^8$.\n2. $\\frac{a}{b}=1{,}5\\cdot10^8$.\n\nOdpowiedź: C.",
       "tekst": "Dane są liczby $a=3{,}6\\cdot10^{-12}$ oraz $b=2{,}4\\cdot10^{-20}$. Wtedy iloraz $\\frac{a}{b}$ jest równy\n\nA) $8{,}64\\cdot10^{-32}$\nB) $1{,}5\\cdot10^{-8}$\nC) $1{,}5\\cdot10^{8}$\nD) $8{,}64\\cdot10^{32}$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 4,
@@ -38,7 +41,8 @@
       "rozwiazanie": "1. $0{,}85x=850$.\n2. $x=1000$ zł.\n\nOdpowiedź: C.",
       "tekst": "Cena roweru po obniżce o $15\\%$ była równa $850$ zł. Przed obniżką ten rower kosztował\n\nA) $865{,}00$ zł\nB) $850{,}15$ zł\nC) $1000{,}00$ zł\nD) $977{,}50$ zł",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 5,
@@ -47,7 +51,8 @@
       "rozwiazanie": "1. $\\frac{1-2x}{2}>\\frac{1}{3}$, więc $1-2x>\\frac{2}{3}$.\n2. $-2x>-\\frac{1}{3}$, czyli $x<\\frac{1}{6}$.\n3. $x\\in\\left(-\\infty,\\frac{1}{6}\\right)$.\n\nOdpowiedź: A.",
       "tekst": "Zbiorem wszystkich rozwiązań nierówności $\\frac{1-2x}{2}>\\frac{1}{3}$ jest przedział\n\nA) $\\left(-\\infty,\\frac{1}{6}\\right)$\nB) $\\left(-\\infty,\\frac{2}{3}\\right)$\nC) $\\left(\\frac{1}{6},+\\infty\\right)$\nD) $\\left(\\frac{2}{3},+\\infty\\right)$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 6,
@@ -56,7 +61,8 @@
       "rozwiazanie": "1. Miejsca zerowe to $-3$ i $5$.\n2. $x_1+x_2=2$.\n\nOdpowiedź: C.",
       "tekst": "Funkcja kwadratowa jest określona wzorem $f(x)=-2(x+3)(x-5)$. Liczby $x_1$, $x_2$ są różnymi miejscami zerowymi funkcji $f$. Zatem\n\nA) $x_1+x_2=-8$\nB) $x_1+x_2=-2$\nC) $x_1+x_2=2$\nD) $x_1+x_2=8$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 7,
@@ -65,7 +71,8 @@
       "rozwiazanie": "**Krok 1.** Zauważ, że równanie ma postać iloczynową. Aby iloczyn był równy zero, co najmniej jeden z czynników musi być równy zero.\n**Krok 2.** Przyrównaj każdy z czynników do zera i rozwiąż proste równania: $x=0$, $x-2=0$, $x+2=0$. Rozwiązaniami są odpowiednio $x=0$, $x=2$ oraz $x=-2$.\n**Krok 3.** Równanie ma dokładnie trzy rozwiązania: $x=-2$, $x=0$ i $x=2$.\n\n**Odpowiedź:** A, czyli ma trzy rozwiązania: $x=-2$, $x=0$, $x=2$",
       "tekst": "Równanie ![Rysunek do zadania](/cke-matura/m18-maj/z07-fig1.png) A) ma trzy rozwiązania: x = − 2 , x = 0 , x = 2 B) ma dwa rozwiązania: x = 0 , x = − 2 C) ma dwa rozwiązania: x = − 2 , x = 2 D) ma jedno rozwiązanie: x = 0",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 8,
@@ -74,7 +81,8 @@
       "rozwiazanie": "**Krok 1.** Funkcja liniowa $f(x) = ax + b$ jest rosnąca, gdy $a > 0$, a malejąca, gdy $a < 0$. Wykres funkcji liniowej przecina oś Oy w punkcie $(0, b)$.\n**Krok 2.** W funkcji $f(x) = \\frac{1}{3}x - 1$ współczynnik kierunkowy $a = \\frac{1}{3}$ i wyraz wolny $b = -1$. Ponieważ $a = \\frac{1}{3} > 0$, funkcja jest rosnąca. Punkt przecięcia z osią Oy to $(0, -1)$.\n**Odpowiedź:** D, czyli Funkcja ƒ jest rosnąca i jej wykres przecina oś Oy w punkcie P = (0, -1)",
       "tekst": "Funkcja liniowa ƒ określona jest wzorem ![Rysunek do zadania](/cke-matura/m18-maj/z08-fig1.png) , dla wszystkich liczb rzeczywistych x. Wskaż zdanie prawdziwe. A) Funkcja ƒ jest malejąca i jej wykres przecina oś Oy w punkcie P = (0, 1 &frasl; 3 ) B) Funkcja ƒ jest malejąca i jej wykres przecina oś Oy w punkcie P = (0, -1) C) Funkcja ƒ jest rosnąca i jej wykres przecina oś Oy w punkcie P = (0, 1 &frasl; 3 ) D) Funkcja ƒ jest rosnąca i jej wykres przecina oś Oy w punkcie P = (0, -1)",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 9,
@@ -83,7 +91,8 @@
       "rozwiazanie": "1. $x_w=\\frac{6}{2}=3$.\n2. $f(3)=9-18-3=-12$.\n\nOdpowiedź: C.",
       "tekst": "Wykresem funkcji kwadratowej $f(x)=x^2-6x-3$ jest parabola, której wierzchołkiem jest punkt o współrzędnych\n\nA) $(-6,-3)$\nB) $(-6,69)$\nC) $(3,-12)$\nD) $(6,-3)$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 10,
@@ -92,7 +101,8 @@
       "rozwiazanie": "1. $a+b=0$ oraz $3a+b=-2$.\n2. Odejmując: $2a=-2$, więc $a=-1$? Sprawdzenie: $b=1$, $3(-1)+1=-2$ - tak.  3. $a=-1$.\n\nOdpowiedź: D.",
       "tekst": "Liczba $1$ jest miejscem zerowym funkcji liniowej $f(x)=ax+b$, a punkt $M=(3,-2)$ należy do wykresu tej funkcji. Współczynnik $a$ we wzorze tej funkcji jest równy\n\nA) $1$\nB) $\\frac{3}{2}$\nC) $-\\frac{3}{2}$\nD) $-1$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 11,
@@ -101,7 +111,8 @@
       "rozwiazanie": "1. $a_n=\\frac{5-2n}{6}=-\\frac{1}{3}n+\\frac{5}{6}$.\n2. Różnica $a_{n+1}-a_n=-\\frac{1}{3}$, więc ciąg jest arytmetyczny.\n\nOdpowiedź: A.",
       "tekst": "Dany jest ciąg ( a n ) określony wzorem ![Rysunek do zadania](/cke-matura/m18-maj/z11-fig1.png) dla n ≥ 1 . Ciąg ten jest A) arytmetyczny i jego różnica jest równa r = – 1 &frasl; 3 B) arytmetyczny i jego różnica jest równa r = –2 C) geometryczny i jego iloraz jest równy q = – 1 &frasl; 3 D) geometryczny i jego iloraz jest równy q = 5 &frasl; 6",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 12,
@@ -110,7 +121,8 @@
       "rozwiazanie": "1. $a_4+a_6=2a_5$, więc $3a_5=12$.\n2. $a_5=4$.\n\nOdpowiedź: A.",
       "tekst": "Dla ciągu arytmetycznego $(a_n)$, określonego dla $n\\ge1$, jest spełniony warunek $a_4+a_5+a_6=12$. Wtedy\n\nA) $a_5=4$\nB) $a_5=3$\nC) $a_5=6$\nD) $a_5=5$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 13,
@@ -119,7 +131,8 @@
       "rozwiazanie": "1. $q=\\frac{a_2}{a_1}=\\frac{2\\sqrt{2}}{\\sqrt{2}}=2$.\n2. $a_n=\\sqrt{2}\\cdot2^{n-1}=2^{n-\\frac{1}{2}}=\\frac{2^n}{\\sqrt{2}}$.\n\nOdpowiedź: B.",
       "tekst": "Dany jest ciąg geometryczny $(a_n)$, określony dla $n\\ge1$, w którym $a_1=\\sqrt{2}$, $a_2=2\\sqrt{2}$, $a_3=4\\sqrt{2}$. Wzór na $n$-ty wyraz tego ciągu ma postać\n\nA) $a_n=(\\sqrt{2})^n$\nB) $a_n=\\frac{2^n}{\\sqrt{2}}$\nC) $a_n=\\left(\\frac{\\sqrt{2}}{2}\\right)^n$\nD) $a_n=\\frac{(\\sqrt{2})^n}{2}$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 14,
@@ -128,7 +141,8 @@
       "rozwiazanie": "**Krok 1.** W zadaniu mamy trójkąt prostokątny KLM, gdzie znamy długość przyprostokątnej $LM = 3$ oraz przeciwprostokątnej $KL = 8$. Chcemy znaleźć miarę kąta $\\alpha$, czyli kąta LKM. W trójkącie prostokątnym sinus kąta ostrego to stosunek długości przyprostokątnej przeciwległej temu kątowi do długości przeciwprostokątnej.\n\n**Krok 2.** Korzystając z definicji sinusa kąta, otrzymujemy zależność: $\\sin(\\alpha) = \\frac{LM}{KL} = \\frac{3}{8}$.\n\n**Krok 3.** Aby znaleźć miarę kąta $\\alpha$, obliczamy wartość odwrotnej funkcji sinus (arcsin) dla stosunku $\\frac{3}{8}$: $\\alpha = \\arcsin\\left(\\frac{3}{8}\\right)$. Używając kalkulatora, otrzymujemy przybliżoną wartość $\\alpha \\approx 22.02^\\circ$. Porównując z podanymi opcjami, najbliższą wartością jest 21°.\n\n**Odpowiedź:** C, czyli 21°",
       "tekst": "Przyprostokątna LM trójkąta prostokątnego KLM ma długość 3, a przeciwprostokątna KL ma długość 8 (zobacz rysunek). ![Rysunek do zadania](/cke-matura/m18-maj/z14-fig1.png) Wtedy miara α kąta ostrego LKM tego trójkąta spełnia warunek A) 27° B) 24° C) 21° D) 18°",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 15,
@@ -137,7 +151,8 @@
       "rozwiazanie": "1. Stosunek boków: $2\\sqrt5:3\\sqrt5:4\\sqrt5=2:3:4$.\n2. Boki $10,15,20$ dają ten sam stosunek.\n\nOdpowiedź: A.",
       "tekst": "Dany jest trójkąt o bokach długości: $2\\sqrt{5}$, $3\\sqrt{5}$, $4\\sqrt{5}$. Trójkątem podobnym do tego trójkąta jest trójkąt, którego boki mają długości\n\nA) $10,15,20$\nB) $20,45,80$\nC) $\\sqrt{2},\\sqrt{3},\\sqrt{4}$\nD) $\\sqrt{5},2\\sqrt{5},3\\sqrt{5}$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 16,
@@ -146,7 +161,8 @@
       "rozwiazanie": "**Krok 1.** Kąt środkowy KSL (oznaczony jako $\\alpha$) jest dwa razy większy od kąta wpisanego KML (oznaczonego jako $\\beta$), ponieważ oba kąty są oparte na tym samym łuku KL. Zapisujemy to jako $\\alpha = 2\\beta$.\n\n**Krok 2.** Mamy dane dwa równania: $\\alpha = 2\\beta$ oraz $\\alpha + \\beta = 111^\\circ$. Podstawiamy pierwsze równanie do drugiego: $2\\beta + \\beta = 111^\\circ$, co daje $3\\beta = 111^\\circ$.\n\n**Krok 3.** Rozwiązujemy dla $\\beta$: $\\beta = \\frac{111^\\circ}{3} = 37^\\circ$. Następnie obliczamy $\\alpha$: $\\alpha = 2\\beta = 2 \\cdot 37^\\circ = 74^\\circ$.\n\n**Odpowiedź:** A, czyli $\\alpha=74^\\circ$",
       "tekst": "Dany jest okrąg o środku S. Punkty K, L i M leżą na tym okręgu. Na łuku KL tego okręgu są oparte kąty KSL i KML (zobacz rysunek), których miary α i β spełniają warunek α + β = 111° . Wynika stąd, że ![Rysunek do zadania](/cke-matura/m18-maj/z16-fig1.png) A) α=74° B) α=76° C) α=70° D) α=72°",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 17,
@@ -155,7 +171,8 @@
       "rozwiazanie": "**Krok 1.** Zauważ, że po poprowadzeniu wysokości z wierzchołka M do podstawy KL, powstaje trójkąt prostokątny o jednym z kątów 60° i przyprostokątnym równym $a-b$.\n**Krok 2.** W tym trójkącie prostokątnym, przyprostokątna oznaczona jako $a-b$ leży naprzeciwko kąta 60°, a ramię trapezu (przeciwprostokątna) jest szukaną długością. Korzystając z definicji sinusa ($\\sin(60^\\circ) = \\frac{\\text{przyprostokątna naprzeciwko}}{\\text{przeciwprostokątna}}$), otrzymujemy $\\sin(60^\\circ) = \\frac{a-b}{|LM|}$.\n**Krok 3.** Ponieważ $\\sin(60^\\circ) = \\frac{\\sqrt{3}}{2}$, możemy zapisać równanie $\\frac{\\sqrt{3}}{2} = \\frac{a-b}{|LM|}$. Przekształcając je, aby wyznaczyć $|LM|$, otrzymujemy $|LM| = \\frac{2(a-b)}{\\sqrt{3}}$. Jednakże, przyprostokątna *obok* kąta 60° to $a-b$, a ramię trapezu to przeciwprostokątna. Z definicji cosinusa ($\\cos(60^\\circ) = \\frac{\\text{przyprostokątna przy}}{\\text{przeciwprostokątna}}$), otrzymujemy $\\cos(60^\\circ) = \\frac{a-b}{|LM|}$.\n**Krok 4.** Ponieważ $\\cos(60^\\circ) = \\frac{1}{2}$, mamy $\\frac{1}{2} = \\frac{a-b}{|LM|}$. Stąd $|LM| = 2(a-b)$.\n\n**Odpowiedź:** B, czyli $2(a - b)$",
       "tekst": "Dany jest trapez prostokątny KLMN, którego podstawy mają długości |KL| = a , |MN| = b , a > b . Kąt KLM ma miarę 60° . Długość ramienia LM tego trapezu jest równa ![Rysunek do zadania](/cke-matura/m18-maj/z17-fig1.png) A) a − b B) 2(a − b) C) a + 1 &frasl; 2 b D) a+b &frasl; 2",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 18,
@@ -164,7 +181,8 @@
       "rozwiazanie": "1. $N$ jest środkiem podstawy $KL$, więc $L=2N-K=(8-2,6-2)=(6,4)$.\n\nOdpowiedź: B.",
       "tekst": "Punkt $K=(2,2)$ jest wierzchołkiem trójkąta równoramiennego $KLM$, w którym $|KM|=|LM|$. Odcinek $MN$ jest wysokością trójkąta i $N=(4,3)$. Zatem\n\nA) $L=(5,3)$\nB) $L=(6,4)$\nC) $L=(3,5)$\nD) $L=(4,6)$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 19,
@@ -173,7 +191,8 @@
       "rozwiazanie": "1. $m+2=2m-1$.\n2. $m=3$.\n\nOdpowiedź: B.",
       "tekst": "Proste o równaniach $y=(m+2)x+3$ oraz $y=(2m-1)x-3$ są równoległe, gdy\n\nA) $m=2$\nB) $m=3$\nC) $m=0$\nD) $m=1$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 20,
@@ -182,7 +201,8 @@
       "rozwiazanie": "**Krok 1.** W trójkącie prostokątnym KNS mamy przyprostokątne KN i NS o długości 4. Obliczamy długość przeciwprostokątnej KS z twierdzenia Pitagorasa: $KS^2 = KN^2 + NS^2 = 4^2 + 4^2 = 16 + 16 = 32$, więc $KS = \\sqrt{32} = 4\\sqrt{2}$.\n**Krok 2.** Trójkąt KSM jest równoramienny, bo $KS = MS = 4\\sqrt{2}$. Krawędź KM jest przekątną kwadratu KLMN, więc $KM = \\sqrt{4^2 + 4^2} = \\sqrt{32} = 4\\sqrt{2}$. Ponieważ $KS = MS = KM$, trójkąt KSM jest równoboczny.\n**Krok 3.** Kąt α jest kątem przy wierzchołku S w trójkącie równobocznym KSM. Wszystkie kąty w trójkącie równobocznym mają miarę 60°.\n\n**Odpowiedź:** D, czyli α=60°",
       "tekst": "Podstawą ostrosłupa jest kwadrat $KLMN$ o boku długości $4$. Wysokością tego ostrosłupa jest krawędź $NS$, a jej długość też jest równa $4$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m18-maj/z20-fig1.png)\n\nKąt $\\alpha$, jaki tworzą krawędzie $KS$ i $MS$, spełnia warunek\n\nA) $\\alpha=45^\\circ$\nB) $45^\\circ<\\alpha<60^\\circ$\nC) $\\alpha>60^\\circ$\nD) $\\alpha=60^\\circ$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 21,
@@ -191,7 +211,8 @@
       "rozwiazanie": "**Krok 1.** Oblicz długość przekątnej podstawy graniastosłupa. Podstawa jest prostokątem o bokach 3 i 4, więc przekątną (d) obliczamy z twierdzenia Pitagorasa: $d^2 = 3^2 + 4^2 = 9 + 16 = 25$, co daje $d = 5$.\n\n**Krok 2.** Skorzystaj z informacji o kącie α. Kąt między przekątną graniastosłupa (p), przekątną podstawy (d) i wysokością graniastosłupa (h) wynosi 45°. Tworzą one trójkąt prostokątny, gdzie $tg(\\alpha) = \\frac{h}{d}$.\n\n**Krok 3.** Oblicz wysokość graniastosłupa. Skoro $tg(45^\\circ) = 1$, to $1 = \\frac{h}{5}$, czyli $h = 5$.\n\n**Odpowiedź:** A, czyli 5",
       "tekst": "Podstawą graniastosłupa prostego jest prostokąt o bokach długości 3 i 4. Kąt α , jaki przekątna tego graniastosłupa tworzy z jego podstawą, jest równy 45° (zobacz rysunek). ![Rysunek do zadania](/cke-matura/m18-maj/z21-fig1.png) Wysokość graniastosłupa jest równa A) 5 B) 3√ 2 C) 5√ 2 D) 5√ 3 &frasl; 3",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 22,
@@ -200,7 +221,8 @@
       "rozwiazanie": "**Krok 1.** Oblicz objętość walca, którego promień podstawy wynosi $r$ i wysokość $h=r$. Wzór na objętość walca to $V_{walca} = \\pi r^2 h$. Podstawiając dane, otrzymujemy $V_{walca} = \\pi r^2 \\cdot r = \\pi r^3$.\n\n**Krok 2.** Oblicz objętość półkuli, której promień wynosi $r$. Wzór na objętość kuli to $\\frac{4}{3} \\pi r^3$, więc objętość półkuli to połowa tej wartości: $V_{półkuli} = \\frac{1}{2} \\cdot \\frac{4}{3} \\pi r^3 = \\frac{2}{3} \\pi r^3$.\n\n**Krok 3.** Dodaj objętość walca i półkuli, aby otrzymać objętość całej bryły. $V_{bryły} = V_{walca} + V_{półkuli} = \\pi r^3 + \\frac{2}{3} \\pi r^3 = \\frac{3}{3} \\pi r^3 + \\frac{2}{3} \\pi r^3 = \\frac{5}{3} \\pi r^3$.\n\n**Odpowiedź:** A, czyli $\\frac{5}{3} \\pi r^3$",
       "tekst": "Na rysunku przedstawiono bryłę zbudowaną z walca i półkuli. Wysokość walca jest równa r i jest taka sama jak promień półkuli oraz taka sama jak promień podstawy walca. ![Rysunek do zadania](/cke-matura/m18-maj/z22-fig1.png) Objętość tej bryły jest równa A) 5 &frasl; 3 πr 3 B) 4 &frasl; 3 πr 3 C) 2 &frasl; 3 πr 3 D) 1 &frasl; 3 πr 3",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 23,
@@ -209,7 +231,8 @@
       "rozwiazanie": "**Krok 1.** Obliczamy średnią arytmetyczną zestawu liczb. Mamy $m$ dwójek i $m$ czwórek, czyli $2m$ liczb. Średnia to $\\frac{m \\cdot 2 + m \\cdot 4}{2m} = \\frac{2m + 4m}{2m} = \\frac{6m}{2m} = 3$.\n\n**Krok 2.** Obliczamy wariancję. Jest to średnia kwadratów odchyleń od średniej: $\\frac{m \\cdot (2-3)^2 + m \\cdot (4-3)^2}{2m} = \\frac{m \\cdot (-1)^2 + m \\cdot 1^2}{2m} = \\frac{m \\cdot 1 + m \\cdot 1}{2m} = \\frac{2m}{2m} = 1$.\n\n**Krok 3.** Odchylenie standardowe jest pierwiastkiem z wariancji. $\\sigma = \\sqrt{1} = 1$.\n\n**Odpowiedź:** B, czyli 1",
       "tekst": "W zestawie ![Rysunek do zadania](/cke-matura/m18-maj/z23-fig1.png) jest 2 m liczb ( m ≥ 1) , w tym m liczb 2 i m liczb 4. Odchylenie standardowe tego zestawu liczb jest równe A) 2 B) 1 C) 1 &frasl; √ 2 D) √ 2",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 24,
@@ -218,7 +241,8 @@
       "rozwiazanie": "1. Liczby $1000,1005,\\ldots,2015$.\n2. $n=\\frac{2015-1000}{5}+1=204$.\n\nOdpowiedź: D.",
       "tekst": "Ile jest wszystkich liczb naturalnych czterocyfrowych mniejszych od $2018$ i podzielnych przez $5$?\n\nA) $402$\nB) $403$\nC) $203$\nD) $204$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 25,
@@ -227,7 +251,8 @@
       "rozwiazanie": "1. Wygrywających: $50-15=35$.\n2. $P=\\frac{35}{50}$.\n\nOdpowiedź: D.",
       "tekst": "W pudełku jest $50$ kuponów, wśród których jest $15$ kuponów przegrywających, a pozostałe kupony są wygrywające. Z tego pudełka w sposób losowy wyciągamy jeden kupon. Prawdopodobieństwo zdarzenia polegającego na tym, że wyciągniemy kupon wygrywający, jest równe\n\nA) $\\frac{15}{35}$\nB) $\\frac{1}{50}$\nC) $\\frac{15}{50}$\nD) $\\frac{35}{50}$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 26,
@@ -235,7 +260,8 @@
       "tresc": "Rozwiąż nierówność 2x 2 − 3x > 5 .",
       "rozwiazanie": "1. $2x^2-3x-5>0$.\n2. Pierwiastki: $x=-1$ i $x=\\frac{5}{2}$.\n3. $x\\in(-\\infty,-1)\\cup\\left(\\frac{5}{2},+\\infty\\right)$.\n\nOdpowiedź: $x\\in(-\\infty,-1)\\cup\\left(\\frac{5}{2},+\\infty\\right)$.",
       "tekst": "Rozwiąż nierówność $2x^2-3x>5$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 27,
@@ -243,7 +269,8 @@
       "tresc": "Rozwiąż równanie (x 3 + 125)(x 2 − 64) = 0 .",
       "rozwiazanie": "1. $x^3+125=0$, więc $x=-5$.\n2. $x^2-64=0$, więc $x=8$ lub $x=-8$.\n3. Rozwiązania: $-8,-5,8$.",
       "tekst": "Rozwiąż równanie $(x^3+125)(x^2-64)=0$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 28,
@@ -251,7 +278,8 @@
       "tresc": "Udowodnij, że dla dowolnych liczb dodatnich a, b prawdziwa jest nierówność ![Rysunek do zadania](/cke-matura/m18-maj/z28-1.png)",
       "rozwiazanie": "**Krok 1.** Przekształć nierówność do postaci, w której jedną stronę stanowi zero. Pomnóż obie strony przez $2 \\sqrt{ab}$ (liczba dodatnia, więc znak nierówności się nie zmienia).\n$$ \\frac{a+b}{2} \\ge \\sqrt{ab} \\quad | \\cdot 2\\sqrt{ab} $$\n$$ (a+b)\\sqrt{ab} \\ge 2\\sqrt{ab}\\sqrt{ab} $$\n$$ a\\sqrt{ab} + b\\sqrt{ab} \\ge 2ab $$\n\n**Krok 2.** Przenieś wszystkie wyrazy na jedną stronę, aby uzyskać nierówność postaci $f(a,b) \\ge 0$.\n$$ a\\sqrt{ab} + b\\sqrt{ab} - 2ab \\ge 0 $$\nZauważmy, że $\\sqrt{ab} \\cdot \\sqrt{ab} = ab$.\n$$ a\\sqrt{a}\\sqrt{b} + b\\sqrt{a}\\sqrt{b} - 2ab \\ge 0 $$\n\n**Krok 3.** Zastosuj podstawienie: $x = \\sqrt{a}$ oraz $y = \\sqrt{b}$. Ponieważ $a, b$ są dodatnie, $x, y$ również są dodatnie. Podstawienie to pozwoli na uproszczenie nierówności do znanej formy.\n$$ x^2 \\cdot x \\cdot y + y^2 \\cdot x \\cdot y - 2 x^2 y^2 \\ge 0 $$\n$$ x^3y + xy^3 - 2x^2y^2 \\ge 0 $$\nWyłącz wspólny czynnik $xy$:\n$$ xy(x^2 + y^2 - 2xy) \\ge 0 $$\nZauważ, że $x^2 + y^2 - 2xy = (x-y)^2$.\n$$ xy(x-y)^2 \\ge 0 $$\n\n**Krok 4.** Zinterpretuj wynik. Ponieważ $a, b$ są liczbami dodatnimi, $x = \\sqrt{a}$ i $y = \\sqrt{b}$ również są dodatnie. Zatem $xy > 0$. Kwadrat liczby rzeczywistej jest zawsze nieujemny, czyli $(x-y)^2 \\ge 0$. Iloczyn liczby dodatniej i liczby nieujemnej jest zawsze nieujemny.\n$$ xy(x-y)^2 \\ge 0 $$\nNierówność jest prawdziwa dla dowolnych dodatnich $a, b$.\n\n**Odpowiedź:** Dowód przeprowadzono.",
       "tekst": "Udowodnij, że dla dowolnych liczb dodatnich a, b prawdziwa jest nierówność ![Rysunek do zadania](/cke-matura/m18-maj/z28-fig1.png)",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 29,
@@ -259,7 +287,8 @@
       "tresc": "Okręgi o środkach odpowiednio A i B są styczne zewnętrznie i każdy z nich jest styczny do obu ramion danego kąta prostego (zobacz rysunek). Promień okręgu o środku A jest równy 2. ![Rysunek do zadania](/cke-matura/m18-maj/z29-1.gif) Uzasadnij, że promień okręgu o środku B jest mniejszy od √ 2 –1.",
       "rozwiazanie": "**Krok 1.** Przyjmijmy promień okręgu o środku A jako $r_A = 2$. Ponieważ okrąg jest styczny do obu ramion kąta prostego, środek A leży na dwusiecznej tego kąta. Odległość środka A od każdego ramienia wynosi $r_A = 2$. Z twierdzenia Pitagorasa dla trójkąta utworzonego przez środek A i punkty styczności na ramionach otrzymujemy, że odległość środka A od wierzchołka kąta (nazwijmy go O) wynosi $OA = \\sqrt{r_A^2 + r_A^2} = \\sqrt{2^2 + 2^2} = \\sqrt{8} = 2\\sqrt{2}$.\n\n**Krok 2.** Analogicznie, dla okręgu o środku B i promieniu $r_B$, odległość środka B od wierzchołka kąta wynosi $OB = \\sqrt{r_B^2 + r_B^2} = r_B\\sqrt{2}$. Ponieważ okręgi są styczne zewnętrznie, odległość między ich środkami wynosi $AB = r_A + r_B = 2 + r_B$.\n\n**Krok 3.** Środki A i B leżą na dwusiecznej kąta. Odległość między nimi jest różnicą ich odległości od wierzchołka kąta: $AB = |OA - OB|$. Ponieważ okrąg o środku B jest mniejszy, przyjmujemy $AB = OA - OB$. Podstawiamy wartości: $2 + r_B = 2\\sqrt{2} - r_B\\sqrt{2}$.\n\n**Krok 4.** Rozwiązujemy równanie względem $r_B$: $2 + r_B = 2\\sqrt{2} - r_B\\sqrt{2} \\implies r_B(1 + \\sqrt{2}) = 2\\sqrt{2} - 2 \\implies r_B = \\frac{2\\sqrt{2} - 2}{\\sqrt{2} + 1}$. Mnożymy licznik i mianownik przez sprzężenie mianownika ($\\sqrt{2}-1$): $r_B = \\frac{(2\\sqrt{2} - 2)(\\sqrt{2} - 1)}{(\\sqrt{2} + 1)(\\sqrt{2} - 1)} = \\frac{4 - 2\\sqrt{2} - 2\\sqrt{2} + 2}{2 - 1} = 6 - 4\\sqrt{2}$. Obliczamy przybliżoną wartość: $\\sqrt{2} \\approx 1.414$, więc $r_B \\approx 6 - 4(1.414) = 6 - 5.656 = 0.344$. Sprawdzamy warunek: $\\sqrt{2} - 1 \\approx 1.414 - 1 = 0.414$. Ponieważ $0.344 < 0.414$, promień okręgu o środku B jest mniejszy od $\\sqrt{2} - 1$.\n\n**Odpowiedź:** Uzasadnione w Kroku 4.",
       "tekst": "Okręgi o środkach odpowiednio A i B są styczne zewnętrznie i każdy z nich jest styczny do obu ramion danego kąta prostego (zobacz rysunek). Promień okręgu o środku A jest równy 2. ![Rysunek do zadania](/cke-matura/m18-maj/z29-fig1.png) Uzasadnij, że promień okręgu o środku B jest mniejszy od √ 2 –1.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 30,
@@ -267,7 +296,8 @@
       "tresc": "Do wykresu funkcji wykładniczej, określonej dla każdej liczby rzeczywistej x wzorem ƒ(x)=a x (gdzie a>0 i a≠1), należy punkt P=(2,9) . Oblicz a i zapisz zbiór wartości funkcji g , określonej wzorem g (x)=ƒ(x)−2 .",
       "rozwiazanie": "1. $9=a^2$ i $a>0$, więc $a=3$.\n2. $g(x)=3^x-2$, a $3^x>0$, więc $g(x)>-2$.\n3. Zbiór wartości: $(-2,+\\infty)$.",
       "tekst": "Do wykresu funkcji wykładniczej, określonej dla każdej liczby rzeczywistej $x$ wzorem $f(x)=a^x$ (gdzie $a>0$ i $a\\ne1$), należy punkt $P=(2,9)$. Oblicz $a$ i zapisz zbiór wartości funkcji $g$, określonej wzorem $g(x)=f(x)-2$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 31,
@@ -275,7 +305,8 @@
       "tresc": "Dwunasty wyraz ciągu arytmetycznego (a n ), określonego dla n≥1, jest równy 30, a suma jego dwunastu początkowych wyrazów jest równa 162. Oblicz pierwszy wyraz tego ciągu.",
       "rozwiazanie": "1. $S_{12}=\\frac{a_1+a_{12}}{2}\\cdot12=162$.\n2. $6(a_1+30)=162$, więc $a_1+30=27$.\n3. $a_1=-3$.",
       "tekst": "Dwunasty wyraz ciągu arytmetycznego $(a_n)$, określonego dla $n\\ge1$, jest równy $30$, a suma jego dwunastu początkowych wyrazów jest równa $162$. Oblicz pierwszy wyraz tego ciągu.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 32,
@@ -283,7 +314,8 @@
       "tresc": "W układzie współrzędnych punkty A=(4,3) i B=(10,5) są wierzchołkami trójkąta ABC. Wierzchołek C leży na prostej o równaniu y = 2x + 3 . Oblicz współrzędne punktu C, dla którego kąt ABC jest prosty.",
       "rozwiazanie": "1. $m_{AB}=\\frac{2}{6}=\\frac{1}{3}$, więc $m_{BC}=-3$.\n2. Prosta $BC$: $y=-3x+35$.\n3. Przecięcie z $y=2x+3$: $-3x+35=2x+3$, więc $x=\\frac{32}{5}$, $y=\\frac{79}{5}$.\n4. $C=\\left(\\frac{32}{5},\\frac{79}{5}\\right)$.",
       "tekst": "W układzie współrzędnych punkty $A=(4,3)$ i $B=(10,5)$ są wierzchołkami trójkąta $ABC$. Wierzchołek $C$ leży na prostej o równaniu $y=2x+3$. Oblicz współrzędne punktu $C$, dla którego kąt $ABC$ jest prosty.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 5
     },
     {
       "numer": 33,
@@ -291,7 +323,8 @@
       "tresc": "Dane są dwa zbiory: A = {100, 200, 300, 400, 500, 600, 700} i B = {10,11, 12, 13,14,15, 16}. Z każdego z nich losujemy jedną liczbę. Oblicz prawdopodobieństwo zdarzenia polegającego na tym, że suma wylosowanych liczb będzie podzielna przez 3. Obliczone prawdopodobieństwo zapisz w postaci nieskracalnego ułamka zwykłego.",
       "rozwiazanie": "1. Wszystkich par: $7\\cdot7=49$.\n2. Reszty w $A$: $(0,2)$, $(1,3)$, $(2,2)$; w $B$: $(0,2)$, $(1,3)$, $(2,2)$.\n3. Sprzyjające: $(0,0)$: $2\\cdot2=4$, $(1,2)$: $3\\cdot2=6$, $(2,1)$: $2\\cdot3=6$ - razem $16$.\n4. $P=\\frac{16}{49}$.",
       "tekst": "Dane są dwa zbiory: $A=\\{100,200,300,400,500,600,700\\}$ i $B=\\{10,11,12,13,14,15,16\\}$. Z każdego z nich losujemy jedną liczbę. Oblicz prawdopodobieństwo zdarzenia polegającego na tym, że suma wylosowanych liczb będzie podzielna przez $3$. Obliczone prawdopodobieństwo zapisz w postaci nieskracalnego ułamka zwykłego.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 4
     },
     {
       "numer": 34,
@@ -299,7 +332,8 @@
       "tresc": "Dany jest graniastosłup prawidłowy trójkątny (zobacz rysunek). Pole powierzchni całkowitej tego graniastosłupa jest równe 45√ 3 . Pole podstawy graniastosłupa jest równe polu jednej ściany bocznej. Oblicz objętość tego graniastosłupa. ![Rysunek do zadania](/cke-matura/m18-maj/z34-1.gif) <ul class=\"",
       "rozwiazanie": "**Krok 1.** Oznaczmy przez $a$ długość krawędzi podstawy, a przez $h$ wysokość graniastosłupa. Pole podstawy $P_p = \\frac{a^2\\sqrt{3}}{4}$. Pole jednej ściany bocznej $P_s = a \\cdot h$. Z treści zadania $P_p = P_s$, czyli $\\frac{a^2\\sqrt{3}}{4} = a \\cdot h$. Po skróceniu przez $a$ (zakładamy $a>0$) otrzymujemy $h = \\frac{a\\sqrt{3}}{4}$.\n\n**Krok 2.** Pole powierzchni całkowitej $P_c = 2P_p + 3P_s$. Podstawiając dane z treści zadania i zależności między $a$ i $h$: $45\\sqrt{3} = 2 \\cdot \\frac{a^2\\sqrt{3}}{4} + 3 \\cdot a \\cdot \\frac{a\\sqrt{3}}{4}$. Upraszczamy: $45\\sqrt{3} = \\frac{a^2\\sqrt{3}}{2} + \\frac{3a^2\\sqrt{3}}{4} = \\frac{2a^2\\sqrt{3} + 3a^2\\sqrt{3}}{4} = \\frac{5a^2\\sqrt{3}}{4}$.\n\n**Krok 3.** Rozwiązujemy równanie z Kroku 2 względem $a$. Dzielimy obie strony przez $\\sqrt{3}$ i mnożymy przez 4: $45 = \\frac{5a^2}{4}$, czyli $180 = 5a^2$, co daje $a^2 = 36$. Stąd $a=6$. Obliczamy $h$: $h = \\frac{6\\sqrt{3}}{4} = \\frac{3\\sqrt{3}}{2}$.\n\n**Krok 4.** Obliczamy objętość graniastosłupa $V = P_p \\cdot h$. Podstawiamy obliczone wartości: $V = \\frac{6^2\\sqrt{3}}{4} \\cdot \\frac{3\\sqrt{3}}{2} = \\frac{36\\sqrt{3}}{4} \\cdot \\frac{3\\sqrt{3}}{2} = 9\\sqrt{3} \\cdot \\frac{3\\sqrt{3}}{2} = \\frac{27 \\cdot 3}{2} = \\frac{81}{2}$.\n\n**Odpowiedź:** $\\frac{81}{2}$",
       "tekst": "Dany jest graniastosłup prawidłowy trójkątny (zobacz rysunek). Pole powierzchni całkowitej tego graniastosłupa jest równe 45√ 3 . Pole podstawy graniastosłupa jest równe polu jednej ściany bocznej. Oblicz objętość tego graniastosłupa. ![Rysunek do zadania](/cke-matura/m18-maj/z34-fig1.png)",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 4
     }
   ],
   "fetchedAt": "2026-05-24T14:02:05.469Z"

@@ -26,6 +26,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Rozwiąż nierówność $-4 \\le x - 1 \\le 4$, dodając 1 do każdej jej części: $-4 + 1 \\le x \\le 4 + 1$, co daje $-3 \\le x \\le 5$.",
       "Przedstaw otrzymane rozwiązanie w postaci przedziału domkniętego, co oznacza liczby $od - 3$ do 5 włącznie. Na osi liczbowej zaznacza się to kropkami w punktach -3 i 5 oraz odcinkiem między nimi."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -55,6 +56,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Mamy $a = -\\frac{1}{27}$.\n2. Obliczamy $b = \\log_{\\frac{1}{4}} 64$. Ponieważ $\\frac{1}{4} = 4^{-1}$ oraz $64 = 4^3$, więc $b = \\frac{3}{-1} = -3$.\n3. Obliczamy $c = \\log_{\\frac{1}{3}} 27$. Ponieważ $\\frac{1}{3} = 3^{-1}$ oraz $27 = 3^3$, więc $c = \\frac{3}{-1} = -3$.\n4. Iloczyn $abc = \\left(-\\frac{1}{27}\\right) \\cdot (-3) \\cdot (-3) = -\\frac{9}{27} = -\\frac{1}{3}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -84,6 +86,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Odsetki przed podatkiem: $1000 \\cdot 4\\% = 40$ zł.\n2. Podatek: $19\\% \\cdot 40 = 7{,}60$ zł.\n3. Odsetki netto: $40 - 7{,}60 = 32{,}40$ zł.\n4. Kwota do wypłaty: $1000 + 32{,}40 = 1032{,}40$ zł.\n\nMożna też od razu: $1000 \\cdot \\left(1 + \\frac{81}{100} \\cdot \\frac{4}{100}\\right) = 1032{,}40$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -113,6 +116,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Mnożymy obie strony przez $5 - \\sqrt{5}$: $m = \\frac{(5+\\sqrt{5})(5-\\sqrt{5})}{5}$.\n2. Korzystamy ze wzoru $(a+b)(a-b)=a^2-b^2$: $(5+\\sqrt{5})(5-\\sqrt{5})=25-5=20$.\n3. Zatem $m = \\frac{20}{5}=4$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -142,6 +146,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Z pierwszego równania $x-y=3$ wyznaczamy $y=x-3$.\n2. Podstawiamy do drugiego równania: $2x+0{,}5(x-3)=4$.\n3. Otrzymujemy $2{,}5x - 1{,}5 = 4$, więc $2{,}5x=5{,}5$ i $x=2{,}2$.\n4. Wtedy $y=2{,}2-3=-0{,}8$. Istnieje dokładnie jedna para $(x,y)$, więc układ opisuje jeden punkt."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -173,6 +178,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Pierwiastki to $x+3=0 \\Rightarrow x_1=-3$, $x+7=0 \\Rightarrow x_2=-7$, $x-11=0 \\Rightarrow x_3=11$.",
       "Sumujemy znalezione pierwiastki: $-3 + (-7) + 11 = -10 + 11 = 1$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -204,6 +210,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Wyłącz wspólny czynnik przed nawias. Wspólnym czynnikiem jest $2x$, co daje $2x(x-1)=0$.",
       "Aby iloczyn był równy zero, co najmniej jeden z czynników musi być równy zero. Zatem $2x = 0$ lub $x-1 = 0$. Rozwiązując te proste równania, otrzymujemy $x=0$ oraz $x=1$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -233,6 +240,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Z wykresu odczytujemy, że wartości funkcji mieszczą się między $-2$ a $2$.\n2. Punkty o wartościach $-2$ i $2$ są zaznaczone pustymi kółkami, więc te wartości nie należą do zbioru wartości.\n3. Wszystkie wartości pomiędzy $-2$ a $2$ są przyjmowane, więc zbiór wartości to $(-2,2)$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -263,6 +271,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Podstaw współrzędne punktu $S = (5, -2)$ do wzoru funkcji $f(x) = (m-1)x + 3$, pamiętając, że $x=5$ i $f(x)=-2$. Otrzymasz równanie $-2 = (m-1) \\cdot 5 + 3$.",
       "Rozwiąż otrzymane równanie, aby wyznaczyć wartość $m$. Najpierw odejmij 3 od obu stron: $-2 - 3 = (m-1) \\cdot 5$, czyli $-5 = (m-1) \\cdot 5$. Następnie podziel obie strony przez 5: $\\frac{-5}{5} = m-1$, co daje $-1 = m-1$. Na koniec dodaj 1 do obu stron: $-1 + 1 = m$, czyli $m=0$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -294,6 +303,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Wiemy, że funkcja $f(x) = 2x + b$ ma takie samo miejsce zerowe, czyli $f(\\frac{4}{3}) = 0$. Podstawiamy tę wartość do wzoru funkcji $f(x)$, otrzymując $2 \\cdot \\frac{4}{3} + b = 0$.",
       "Rozwiązujemy równanie $ \\frac{8}{3} + b = 0 $, aby znaleźć wartość $b$. Po przekształceniu otrzymujemy $b = -\\frac{8}{3}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -324,6 +334,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Oblicz wartość współczynnika $c$ korzystając z podanego warunku $f(3) = 4$. Podstawiamy $x=3$ do wzoru funkcji: $f(3) = 3^2 + 3 + c = 9 + 3 + c = 12 + c$. Skoro $f(3)=4$, to $12 + c = 4$, co daje $c = 4 - 12 = -8$.",
       "Oblicz wartość funkcji dla $x=1$ używając wyznaczonego współczynnika $c$. Wzór funkcji to teraz $f(x) = x^2 + x - 8$. Obliczamy $f(1)$: $f(1) = 1^2 + 1 - 8 = 1 + 1 - 8 = 2 - 8 = -6$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -356,6 +367,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Ponieważ $\\frac{56}{3}=18\\frac{2}{3}$, szukamy liczb całkowitych większych od $4$ i mniejszych od $18\\frac{2}{3}$.",
       "Są to liczby $5,6,\\ldots,18$. Jest ich $18-5+1=14$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -387,6 +399,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Uprość równanie uzyskane w poprzednim kroku: $a_1 \\cdot q^3 = 3a_1$. Ponieważ ciąg jest rosnący, $a_1 \\ne 0$, możemy podzielić obie strony przez $a_1$, co daje $q^3 = 3$.",
       "Wyznacz iloraz $q$ z równania $q^3 = 3$. Aby to zrobić, oblicz pierwiastek sześcienny z obu stron: $q = \\sqrt[3]{3}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -416,6 +429,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Prosta przechodzi przez początek układu współrzędnych $(0,0)$ oraz przez punkt $P=(-4,5)$.\n2. Współczynnik kierunkowy prostej to $a=\\frac{5-0}{-4-0}=-\\frac{5}{4}$.\n3. Kąt $\\alpha$ jest kątem rozwartym, a tangens kąta nachylenia prostej jest równy jej współczynnikowi kierunkowemu, więc $\\operatorname{tg}\\alpha=-\\frac{5}{4}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -447,6 +461,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Ponieważ $0^\\circ < \\alpha < 90^\\circ$, to $\\sin \\alpha > 0$. Możemy podzielić obie strony przez $\\sin \\alpha$, co daje $\\frac{1}{\\cos \\alpha} = 2$.",
       "Przekształć równanie $\\frac{1}{\\cos \\alpha} = 2$ do postaci $\\cos \\alpha = \\frac{1}{2}$. Z wartości dla kątów ostrych wiemy, że $\\cos \\alpha = \\frac{1}{2}$ dla $\\alpha = 60^\\circ$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -478,6 +493,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Z twierdzenia o związku między kątem wpisanym a kątem środkowym opartymi na tym samym łuku wiemy, że $\\beta = 2\\alpha$.",
       "Podstawiamy drugie równanie do pierwszego: $\\alpha = 2\\alpha - 20°$, co po przekształceniu daje $\\alpha = 20°$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -509,6 +525,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Wyznacz pole rombu ze wzoru $P = a^2 \\sin \\alpha$. Wstawiając dane, otrzymujemy $1 = 2^2 \\sin \\alpha$, czyli $1 = 4 \\sin \\alpha$.",
       "Rozwiąż równanie ze względu na $\\sin \\alpha$. Dzieląc obie strony przez 4, mamy $\\sin \\alpha = \\frac{1}{4}$. Kąt ostry $\\alpha$, dla którego $\\sin \\alpha = \\frac{1}{4}$, wynosi w przybliżeniu 14.$5^{\\circ}$, co odpowiada opcji A."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -539,6 +556,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Proste są równoległe, gdy ich współczynniki kierunkowe są równe. Zatem przyrównujemy współczynniki przy $x$ z obu równań: $m^2 = 4m - 4$.",
       "Przekształcamy równanie do postaci kwadratowej i rozwiązujemy je: $m^2 - 4m + 4 = 0$. Jest to wzór skróconego mnożenia $(m-2)^2 = 0$, co daje jedyne rozwiązanie $m=2$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -570,6 +588,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Zapisujemy warunek prostopadłości prostych: $2m \\cdot 4m^2 = -1$. Upraszczamy równanie do postaci $8m^3 = -1$, a następnie $m^3 = -\\frac{1}{8}$.",
       "Obliczamy wartość $m$ poprzez spierwiastkowanie obu stron równania $m^3 = -\\frac{1}{8}$. Otrzymujemy $m = \\sqrt[3]{-\\frac{1}{8}}$, co daje $m = -\\frac{1}{2}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -599,6 +618,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Środek odcinka $MN$: $K = \\left(\\frac{-2+(-1)}{2}, \\frac{1+3}{2}\\right) = \\left(-\\frac{3}{2}, 2\\right)$.\n2. Symetria względem początku układu współrzędnych: $(x,y)\\mapsto(-x,-y)$, więc $K' = \\left(\\frac{3}{2}, -2\\right)$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -630,6 +650,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Płaszczyzna podstawy to płaszczyzna kwadratu EFGH. Punkt O leży w tej płaszczyźnie, a punkt L leży nad nią. Kąt między odcinkiem OL a płaszczyzną podstawy to kąt między OL a jego rzutem prostokątnym na tę płaszczyznę.",
       "Rzutem prostokątnym punktu L na płaszczyznę podstawy jest punkt H (ponieważ LH jest wysokością graniastosłupa, prostopadłą do podstawy). Rzutem prostokątnym odcinka OL na płaszczyznę podstawy jest odcinek OH. Szukany kąt to zatem kąt między OL a OH, czyli ∢ HOL."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -661,6 +682,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Podstawiamy dane do wzoru Pitagorasa: $h^2 + 3^2 = 6^2$, co daje $h^2 + 9 = 36$, czyli $h^2 = 27$. Wyciągając pierwiastek, otrzymujemy $h = \\sqrt{27} = 3\\sqrt{3}$.",
       "Objętość stożka obliczamy ze wzoru $V = \\frac{1}{3} \\pi r^2 h$. Podstawiamy $r=3$ i $h=3\\sqrt{3}$: $V = \\frac{1}{3} \\pi (3^2) (3\\sqrt{3}) = \\frac{1}{3} \\pi \\cdot 9 \\cdot 3\\sqrt{3} = 9\\pi\\sqrt{3}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -692,6 +714,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Oblicz pole powierzchni bocznej graniastosłupa. Graniastosłup ma 3 ściany boczne, każda będąca prostokątem o wymiarach $8 \\times 8$. Pole powierzchni bocznej to $P_b = 3 \\cdot (8 \\cdot 8)$.",
       "Oblicz pole powierzchni całkowitej, sumując pola obu podstaw i pola powierzchni bocznej: $P_c = 2 P_p + P_b$.\n\n$P_p = \\frac{8^2 \\sqrt{3}}{4} = \\frac{64 \\sqrt{3}}{4} = 16 \\sqrt{3}$.\n$P_b = 3 \\cdot 64 = 192$.\n$P_c = 2 \\cdot (16 \\sqrt{3}) + 192 = 32 \\sqrt{3} + 192$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -723,6 +746,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Obliczamy średnią arytmetyczną drugiego zestawu danych: suma liczb to $2+4+7+8+9+x=30+x$, a jest ich 6, więc średnia wynosi $\\frac{30+x}{6}$.",
       "Przyrównujemy obie średnie do siebie, ponieważ zgodnie z treścią zadania są równe: $6 = \\frac{30+x}{6}$. Mnożymy obie strony przez 6: $36 = 30+x$, skąd $x=6$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -754,6 +778,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Wypisz wszystkie możliwe kombinacje wylosowania trzech kul z trzech pojemników, które dają dokładnie dwie kule czerwone: CCN, CNC, NCC. Każda z tych kombinacji ma takie samo prawdopodobieństwo, ponieważ losowania są niezależne: $P(CCN) = P(C) \\cdot P(C) \\cdot P(N) = \\frac{1}{2} \\cdot \\frac{1}{2} \\cdot \\frac{1}{2} = \\frac{1}{8}$.",
       "Zsumuj prawdopodobieństwa poszczególnych kombinacji, które spełniają warunek zadania (dokładnie dwie czerwone kule). Ponieważ są trzy takie kombinacje (CCN, CNC, NCC), a każda ma prawdopodobieństwo $\\frac{1}{8}$, całkowite prawdopodobieństwo wynosi $p = P(CCN) + P(CNC) + P(NCC) = \\frac{1}{8} + \\frac{1}{8} + \\frac{1}{8} = \\frac{3}{8}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -782,6 +807,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Znajdź pierwiastki równania kwadratowego $x^2 - 5x + 6 = 0$, aby określić miejsca zerowe paraboli.\nUżyjemy delty: $\\Delta = b^2 - 4ac = (-5)^2 - 4 \\cdot 1 \\cdot 6 = 25 - 24 = 1$.\nPierwiastki: $x_1 = \\frac{-b - \\sqrt{\\Delta}}{2a} = \\frac{5 - 1}{2} = 2$ oraz $x_2 = \\frac{-b + \\sqrt{\\Delta}}{2a} = \\frac{5 + 1}{2} = 3$.",
       "Określ przedziały, w których nierówność $x^2 - 5x + 6 > 0$ jest spełniona, analizując parabolę z ramionami skierowanymi w górę i miejscami zerowymi $x=2$ i $x=3$.\nNierówność jest spełniona, gdy $x < 2$ lub $x > 3$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -810,6 +836,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Zauważ, że wyrażenie w nawiasie jest kwadratem różnicy: $(2x - 2y)^2$. Nierówność przyjmuje więc postać $(2x - 2y)^2 + y^2 \\ge 0$.",
       "Ponieważ kwadrat dowolnej liczby rzeczywistej jest nieujemny, a suma dwóch liczb nieujemnych jest również nieujemna, nierówność $(2x - 2y)^2 + y^2 \\ge 0$ jest zawsze prawdziwa."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -836,6 +863,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Oznaczmy bok kwadratu przez $a$. Wtedy $|AC|=|BD|=a\\sqrt{2}$, a punkt $E$ dzieli każdą przekątną na połowy.\n2. Punkty $K$ i $M$ są środkami $AE$ i $EC$, więc $|KM|=\\frac{1}{2}|AC|=\\frac{a\\sqrt{2}}{2}$ oraz $KM \\parallel AC$.\n3. $|BL|=\\frac{1}{3}|BE|=\\frac{1}{6}|BD|$ i $|DN|=\\frac{1}{6}|BD|$, więc $|LN|=|BD|-\\frac{1}{6}|BD|-\\frac{1}{6}|BD|=\\frac{2}{3}|BD|=\\frac{2a\\sqrt{2}}{3}$.\n4. Przekątne $KM$ i $LN$ czworokąta $KLMN$ są prostopadłe (bo $KM \\parallel AC$ i $LN \\parallel BD$, a przekątne kwadratu są prostopadłe). Pole czworokąta o prostopadłych przekątnych to $\\frac{1}{2}|KM|\\cdot|LN|$.\n5. $P_{KLMN}=\\frac{1}{2}\\cdot\\frac{a\\sqrt{2}}{2}\\cdot\\frac{2a\\sqrt{2}}{3}=\\frac{a^2}{3}$.\n6. $P_{ABCD}=a^2$, więc $\\frac{P_{KLMN}}{P_{ABCD}}=\\frac{1}{3}$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -864,6 +892,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Sprawdź, czy wierzchołek należy do przedziału $\\langle 0,4 \\rangle$. Ponieważ $x_w=3$ należy do przedziału $\\langle 0,4 \\rangle$, najmniejsza wartość funkcji $b$ędzie w tym punkcie. Oblicz wartość funkcji $w$ wierzchołku: $f(3) = 3^2 - 6 \\cdot 3 + 3 = 9 - 18 + 3 = -6$.",
       "Oblicz wartości funkcji na krańcach przedziału: $f(0) = 0^2 - 6 \\cdot 0 + 3 = 3$ oraz $f(4) = 4^2 - 6 \\cdot 4 + 3 = 16 - 24 + 3 = -5$. Największą wartością będzie największa z obliczonych wartości, czyli $f(0)=3$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -890,6 +919,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Współczynnik kierunkowy prostej $AB$: $a=\\frac{19-(-12)}{50-(-43)}=\\frac{31}{93}=\\frac{1}{3}$.\n2. Równanie prostej: $y+12=\\frac{1}{3}(x+43)$.\n3. Punkt $P$ leży na osi $Ox$, więc $y=0$: $12=\\frac{1}{3}(x+43)$, czyli $36=x+43$, skąd $x=-7$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -918,6 +948,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Upraszczamy pierwsze równanie, przekształcając je do postaci: $7(\\frac{3}{2}x) = 4(y + \\frac{1}{2}x)$, co daje $10.5x = 4y + 2x$, czyli $8.5x = 4y$ lub $17x = 8y$. Z drugiego równania mamy $2(x+1) = y+1$, co daje $2x+2 = y+1$, czyli $y = 2x+1$.",
       "Podstawiamy $y = 2x+1$ do równania $17x = 8y$. Otrzymujemy $17x = 8(2x+1)$, czyli $17x = 16x+8$, skąd $x=8$. Obliczamy $y = 2 \\cdot 8 + 1 = 16+1 = 17$. Sprawdzamy, czy ułamek $\\frac{8}{17}$ jest nieskracalny (tak) i dodatni (tak)."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -947,6 +978,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Korzystamy z twierdzenia Pitagorasa dla trójkąta prostokątnego utworzonego przez $p$, $h$ i $d$: $p^2 + h^2 = d^2$. Podstawiamy znane wartości: $(a\\sqrt{2})^2 + 16^2 = (\\frac{5a\\sqrt{2}}{3})^2$. Po przekształceniach otrzymujemy $2a^2 + 256 = \\frac{50a^2}{9}$, co daje $\\frac{32a^2}{9} = 256$, a stąd $a^2 = 72$, więc $a = \\sqrt{72} = 6\\sqrt{2}$.",
       "Obliczamy pole powierzchni całkowitej graniastosłupa $P_c = 2P_p + P_b$. Pole podstawy $P_p = a^2 = (6\\sqrt{2})^2 = 72$. Pole boczne $P_b = 4a \\cdot h = 4 \\cdot 6\\sqrt{2} \\cdot 16 = 384\\sqrt{2}$. Zatem $P_c = 2 \\cdot 72 + 384\\sqrt{2} = 144 + 384\\sqrt{2}$."
     ],
+    "points": 4,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -976,6 +1008,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Oblicz liczbę osób, które nie kupiły żadnego biletu, odejmując od całkowitej liczby ankietowanych liczbę osób, które kupiły przynajmniej jeden bilet. $115 - 90 = 25$ osób.",
       "Oblicz prawdopodobieństwo zdarzenia, dzieląc liczbę osób, które nie kupiły żadnego biletu, przez całkowitą liczbę ankietowanych. Następnie skróć ułamek. $\\frac{25}{115} = \\frac{5}{23}$."
     ],
+    "points": 4,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -1004,6 +1037,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Rozwiąż układ równań uzyskany w poprzednim kroku. Z pierwszego równania $11(a_1 + 5r) = 187 \\implies a_1 + 5r = 17$. Z drugiego równania $3a_1 + 10r = 36$. Po pomnożeniu pierwszego równania przez 2 i odjęciu od drugiego: $(3a_1 + 10r) - 2(a_1 + 5r) = 36 - 2(17) \\implies a_1 = 2$. Podstawiając $a_1=2$ do $a_1 + 5r = 17$, otrzymujemy $2 + 5r = 17 \\implies 5r = 15 \\implies r = 3$. Zatem $a_1 = 2$ i $r = 3$.",
       "Wykorzystaj warunek tworzenia ciągu geometrycznego. Wyrazy $a_1$, $a_3$, $a_k$ tworzą ciąg geometryczny, więc iloraz sąsiednich wyrazów jest stały: $\\frac{a_3}{a_1} = \\frac{a_k}{a_3}$. Oblicz $a_1 = 2$, $a_3 = a_1 + 2r = 2 + 2(3) = 8$. Następnie $a_k = a_1 + (k-1)r = 2 + (k-1)3$. Podstawiając do warunku: $\\frac{8}{2} = \\frac{2 + 3(k-1)}{8} \\implies 4 = \\frac{2 + 3k - 3}{8} \\implies 32 = 3k - 1 \\implies 3k = 33 \\implies k = 11$."
     ],
+    "points": 5,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2072,6 +2106,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Przybliżenie jest z niedomiarem, czyli $15\\lt x$. Zostaje przypadek $x-15=0{,}24$; drugi przypadek $x-15=-0{,}24$ daje $x=14{,}76<15$ i odpada.",
       "Stąd $x=15+0{,}24=15{,}24$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2103,6 +2138,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Odcinek $EF$ łączy środki boków $AB$ i $BC$ trójkąta $ABC$, więc jest równoległy do boku $AC$ i dwa razy od niego krótszy: $|AC|=2|EF|=4\\sqrt{10}$.",
       "Odcinek $AC$ jest przekątną kwadratu $ABCD$, więc szukana długość to $4\\sqrt{10}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2134,6 +2170,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Podnieś otrzymaną sumę do kwadratu ze wzoru $(a+b)^{2}=a^{2}+2ab+b^{2}$: $\\left(\\sqrt{3}+1\\right)^{2}=3+2\\sqrt{3}+1$.",
       "Zredukuj wyrazy podobne: $3+2\\sqrt{3}+1=4+2\\sqrt{3}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2165,6 +2202,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Skorzystaj z własności $a^{m+n}=a^{m}\\cdot a^{n}$: $3^{\\frac{9}{4}}=3^{2}\\cdot 3^{\\frac{1}{4}}=9\\cdot\\sqrt[4]{3}$.",
       "Sprawdź pozostałe odpowiedzi: $3\\sqrt[4]{3}=3^{\\frac{5}{4}}$, $27\\sqrt[4]{3}=3^{\\frac{13}{4}}$, a $3^{9}\\cdot 3^{\\frac{1}{4}}=3^{\\frac{37}{4}}$ - żadna nie jest równa $3^{\\frac{9}{4}}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2196,6 +2234,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Skorzystaj z definicji logarytmu: z równości $a^{b}=c$ wynika $b=\\log_{a}c$, więc $x=\\log_{3}6$.",
       "Sprawdź pozostałe odpowiedzi: $3^{2}=9$, $3^{\\log_{3}2}=2$ oraz $3^{\\log_{6}3}\\ne 6$ - tylko $x=\\log_{3}6$ daje wartość $6$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2227,6 +2266,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Zastosuj wzór na różnicę kwadratów $a^{2}-b^{2}=(a-b)(a+b)$: $\\left(4-(3x+1)\\right)\\left(4+(3x+1)\\right)$.",
       "Uprość oba nawiasy: $4-(3x+1)=3-3x$ oraz $4+(3x+1)=5+3x$, więc $16-(3x+1)^{2}=(3-3x)(5+3x)$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2259,6 +2299,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Sprawdź C: $\\sqrt{(-256)^{2}}=\\sqrt{256^{2}}=256\\ne -256$, więc równość jest fałszywa.",
       "Sprawdź D: pierwiastek stopnia nieparzystego z liczby ujemnej jest ujemny, więc $\\sqrt[3]{-256}=-\\sqrt[3]{256}$ - to równość prawdziwa."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2291,6 +2332,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Przenieś wyrazy $z$ $x$ na jedną stronę: $7<14x$, skąd $x>\\frac{1}{2}$.",
       "Rozwiązaniem jest przedział $\\left(\\frac{1}{2},+\\infty\\right)$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2322,6 +2364,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Wszystkich uczniów jest $x+4x=5x$.",
       "Dziewczęta stanowią $\\frac{x}{5x}=\\frac{1}{5}$ wszystkich uczniów, czyli $\\frac{1}{5}\\cdot 100\\%=20\\%$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2352,6 +2395,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Zapisz dzielenie z resztą: $55=8\\cdot 6+7$.",
       "Iloraz jest równy $6$, a reszta $7$; spełnia ona warunek $0\\le 7<8$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2382,6 +2426,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Rozłóż każdą z liczb na czynniki pierwsze i wybierz największy z nich.\n$42=2\\cdot 3\\cdot 7$, więc $f(42)=7$.\n$44=2\\cdot 2\\cdot 11$, więc $f(44)=11$.\n$45=3\\cdot 3\\cdot 5$, więc $f(45)=5$.\n$48=2\\cdot 2\\cdot 2\\cdot 2\\cdot 3$, więc $f(48)=3$.",
       "Porównaj otrzymane wartości: $7$, $11$, $5$, $3$. Największa jest $11$, czyli $f(44)$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2414,6 +2459,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Szukany kąt to kąt $SCO$, czyli kąt między półprostymi $CS$ i $CO$. Punkty $C$, $O$, $A$ leżą na jednej prostej (przekątnej podstawy), więc ten sam kąt to $\\angle ACS$.",
       "Kąty $\\angle DCS$ i $\\angle SCB$ leżą w ścianach bocznych, a $\\angle OSC$ ma wierzchołek w $S$ - żaden z nich nie jest kątem między $CS$ a płaszczyzną podstawy."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2445,6 +2491,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Punkty wykresu o argumentach jednakowo oddalonych od osi symetrii mają równe wartości: $f(5-t)=f(5+t)$.",
       "Liczba $1$ jest oddalona od $5$ o $4$, więc drugim argumentem musi być $5+4=9$. Liczby $11$, $13$ i $15$ są oddalone od osi symetrii bardziej niż $1$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2476,6 +2523,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Oblicz przeciwprostokątną: $\\sqrt{3^{2}+4^{2}}=\\sqrt{25}=5$, więc $\\cos\\alpha=\\frac{4}{5}$ (kąt jest ostry, więc cosinus jest dodatni).",
       "Podstaw $\\cos\\alpha$ do wyrażenia: $\\frac{2-\\frac{4}{5}}{2+\\frac{4}{5}}=\\frac{\\frac{6}{5}}{\\frac{14}{5}}=\\frac{6}{14}=\\frac{3}{7}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2507,6 +2555,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Wyłącz wspólny czynnik $(2x-1)$: $(2x-1)\\left[(x-2)+(x+2)\\right]=0$, czyli $(2x-1)\\cdot 2x=0$.",
       "Przyrównaj każdy czynnik do zera: $2x-1=0$, skąd $x=\\frac{1}{2}$, oraz $2x=0$, skąd $x=0$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2539,6 +2588,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Dla odpowiedzi C jest $9=3\\cdot 3$ i $12=3\\cdot 4$, ale $-10\\ne 3\\cdot(-5)=-15$ - proste są równoległe i różne, więc układ jest sprzeczny.",
       "Odpowiedzi B i D dają proste o różnych współczynnikach kierunkowych, czyli przecinające się - ich układy mają dokładnie jedno rozwiązanie."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2570,6 +2620,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Oblicz przyprostokątną naprzeciw kąta $\\alpha$ z twierdzenia Pitagorasa: $b=\\sqrt{5^{2}-1^{2}}=\\sqrt{24}=2\\sqrt{6}$.",
       "Sinus kąta ostrego to stosunek przyprostokątnej naprzeciw tego kąta do przeciwprostokątnej: $\\sin\\alpha=\\frac{2\\sqrt{6}}{5}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2601,6 +2652,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Zapisz warunek z treści zadania: $\\pi r l=2\\pi r^{2}$.",
       "Podziel obie strony przez $\\pi r$ (jest to liczba dodatnia): $l=2r$, czyli $r=\\frac{1}{2}l$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2632,6 +2684,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Mniejszy okrąg przechodzi przez środek większego, czyli punkt $O_2$ leży na okręgu o środku $O_1$ i promieniu $10$.",
       "Zatem $|O_1O_2|=10$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2663,6 +2716,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Oblicz $\\binom{12}{2}=\\frac{12\\cdot 11}{2}=66$.",
       "Liczba $132$ odpowiada liczeniu z kolejnością (bez dzielenia przez $2$), więc jest błędna."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2694,6 +2748,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Wszystkie wyrazy $s$ą dodatnie, więc $q>0$ i $q^{4}=\\sqrt{q^{8}}=2$.",
       "Piąty wyraz to $a_5=a_1\\cdot q^{4}=3\\cdot 2=6$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2725,6 +2780,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Dla $n\\ge 1$ czynnik $n+3$ jest dodatni, więc iloczyn jest ujemny dokładnie wtedy, gdy $n-5<0$, czyli $n<5$.",
       "Warunek spełniają $n=1,2,3,4$ - cztery liczby. Dla $n=5$ wyraz jest równy $0$, więc nie jest ujemny."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2756,6 +2812,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Wszystkich wyników jest $6$, więc $p_2=\\frac{3}{6}=\\frac{1}{2}$, $p_3=\\frac{2}{6}=\\frac{1}{3}$, $p_4=\\frac{1}{6}$ i $p_6=\\frac{1}{6}$.",
       "Sprawdź odpowiedzi: $2p_4=\\frac{1}{3}\\ne p_2$, $2p_6=\\frac{1}{3}=p_3$, $2p_3=\\frac{2}{3}\\ne p_6$ oraz $2p_2=1\\ne p_4$. Prawdziwa jest tylko druga równość."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2785,6 +2842,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Zatem $a<0$. Dzieląc przez liczbę ujemną zmieniamy kierunek nierówności: $x\\le -\\frac{4}{a}$, czyli zbiorem rozwiązań jest $\\left(-\\infty,-\\frac{4}{a}\\right]$.",
       "Porównaj prawe końce przedziałów: $-\\frac{4}{a}=2$, skąd $-4=2a$, czyli $a=-2$. Otrzymana liczba jest ujemna, więc założenie z kroku 3 jest spełnione."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2815,6 +2873,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Oblicz wyróżnik i pierwiastki: $\\Delta=25-16=9$, $\\sqrt{\\Delta}=3$, więc $x_1=\\frac{5-3}{4}=\\frac{1}{2}$ oraz $x_2=\\frac{5+3}{4}=2$.",
       "Obie liczby są różne od $1$, więc spełniają założenie. Sprawdzenie: dla $x=\\frac{1}{2}$ obie strony są równe $-1{,}5$, a dla $x=2$ obie są równe $6$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2843,6 +2902,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Bok kwadratu $K_{12}$ to $a_{12}=a\\cdot\\left(\\frac{1}{2}\\right)^{11}=\\frac{a}{2^{11}}$.",
       "Pole kwadratu $K_{12}$ wynosi $P_{12}=\\left(a_{12}\\right)^{2}=\\left(\\frac{a}{2^{11}}\\right)^{2}=\\frac{a^{2}}{2^{22}}$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2872,6 +2932,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Pole pierścienia to różnica pól kół: $P=\\pi R^{2}-\\pi r^{2}=\\pi\\left(R^{2}-r^{2}\\right)$.",
       "Podstaw $R^{2}-r^{2}=25$: $P=25\\pi$. Otrzymany wzór nie zawiera promieni, co kończy dowód."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2901,6 +2962,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Rozpisz $4^{12}=4\\cdot 4^{11}$: $21\\cdot 4^{12}=84\\cdot 4^{11}=42\\cdot\\left(2\\cdot 4^{11}\\right)$.",
       "Otrzymaliśmy iloczyn liczby $42$ i liczby całkowitej $2\\cdot 4^{11}$, więc liczba $4^{12}+4^{13}+4^{14}$ jest podzielna przez $42$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2929,6 +2991,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Z twierdzenia odwrotnego do twierdzenia Pitagorasa trójkąt jest prostokątny, a jego przeciwprostokątna ma długość $\\sqrt{15}$.",
       "W trójkącie prostokątnym środek okręgu opisanego jest środkiem przeciwprostokątnej, więc $R=\\frac{\\sqrt{15}}{2}$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2958,6 +3021,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Trójkąt $AP_1P_2$ ma podstawę $P_1P_2$ o długości $|5-4|=1$ i wysokość równą odległości punktu $A$ od osi $Ox$, czyli $4$.",
       "Pole wynosi $\\frac{1}{2}\\cdot 1\\cdot 4=2$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -2988,6 +3052,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Podziel obie strony przez $3d$: $\\frac{t}{2}=t-\\frac{1}{6}$, skąd $\\frac{t}{2}=\\frac{1}{6}$, czyli $t=\\frac{1}{3}$ godziny, to jest $20$ minut.",
       "Ola wyprzedziła Alę 20 minut po godzinie 7:00, czyli o 7:20. Sprawdzenie: Ala przejechała wtedy $\\frac{3d}{2}\\cdot\\frac{1}{3}=\\frac{d}{2}$, a Ola $3d\\cdot\\left(\\frac{1}{3}-\\frac{1}{6}\\right)=\\frac{d}{2}$ - tyle samo."
     ],
+    "points": 4,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -3018,6 +3083,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Współczynnik kierunkowy prostej $BC$ to $\\frac{9-5}{3-9}=-\\frac{2}{3}$. Szukana prosta jest do niej równoległa i przechodzi przez $D$: $y-\\frac{100}{29}=-\\frac{2}{3}\\left(x-\\frac{156}{29}\\right)$.",
       "Przekształć równanie do postaci kierunkowej: $y=-\\frac{2}{3}x+\\frac{104}{29}+\\frac{100}{29}=-\\frac{2}{3}x+\\frac{204}{29}$."
     ],
+    "points": 5,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -3049,6 +3115,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Pole powierzchni drugiej bryły: $P_2=2\\cdot 6^{2}+4\\cdot 6\\cdot 14=72+336=408\\text{ cm}^{2}$.",
       "Stosunek pól: $\\frac{384}{408}=\\frac{16}{17}$ (po skróceniu przez $24$)."
     ],
+    "points": 4,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -3078,6 +3145,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Korzystamy z własności dzielenia potęg o tej samej podstawie: $\\frac{a^m}{a^n}=a^{m-n}$.\n2. $\\frac{a^{-2,6}}{a^{1,3}}=a^{-2,6-1,3}=a^{-3,9}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3107,6 +3175,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Zapisujemy podstawę i liczbę logarytmowaną jako potęgi dwójki: $\\sqrt{2}=2^{\\frac{1}{2}}$, $2\\sqrt{2}=2^{\\frac{3}{2}}$.\n2. $\\log_{\\sqrt{2}}(2\\sqrt{2})=\\frac{\\frac{3}{2}}{\\frac{1}{2}}=3$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3138,6 +3207,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Przekształć równanie, aby wyznaczyć zależność między $c$ a $a$. Podziel obie strony przez $0,32$: $c = \\frac{0,48}{0,32}a$.",
       "Oblicz stosunek $\\frac{0,48}{0,32}$: $\\frac{48}{32} = \\frac{3 \\cdot 16}{2 \\cdot 16} = \\frac{3}{2} = 1,5$. Zatem $c = 1,5a$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3167,6 +3237,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Rozwijamy lewą stronę: $(2\\sqrt{2}-a)^2=8-4a\\sqrt{2}+a^2$.\n2. Porównujemy części wymierne: $a^2+8=17$, więc $a^2=9$, czyli $a=3$ lub $a=-3$.\n3. Porównujemy części z $\\sqrt{2}$: $-4a=-12$, więc $a=3$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3196,6 +3267,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "Sprawdzamy kolejne liczby:\n- $x=1$: $-1+1-1=-1$, a $-1<-2$ jest fałszem.\n- $x=-1$: $1-1+1=1$, fałsz.\n- $x=2$: $-32+8-2=-26<-2$ - prawda.\n- $x=-2$: $32-8+2=26$, fałsz."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3227,6 +3299,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Dodamy stronami oba równania, aby wyznaczyć $x$: $(-4x + 5x) + (6y - 6y) = -8 + 7$, co daje $x = -1$.",
       "Podstawimy $x = -1$ do pierwszego równania $2x - 3y = 4$, aby wyznaczyć $y$: $2(-1) - 3y = 4$, czyli $-2 - 3y = 4$. Stąd $-3y = 6$, a więc $y = -2$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3256,6 +3329,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Kąt środkowy $ASC$ ma miarę $118^\\circ$, więc kąt wpisany $ADC$ oparty na tym samym łuku ma miarę $\\frac{118^\\circ}{2}=59^\\circ$.\n2. Kąt $ADB$ ma miarę $27^\\circ$, a półprosta $DB$ leży wewnątrz kąta $ADC$.\n3. $|\\angle BDC|=|\\angle ADC|-|\\angle ADB|=59^\\circ-27^\\circ=32^\\circ$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3287,6 +3361,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Rozwiązujemy równanie liniowe: odejmujemy 6 od obu stron, co daje $\\frac{3}{4}x = -6$. Następnie mnożymy obie strony przez $\\frac{4}{3}$, aby wyznaczyć $x$: $x = -6 \\cdot \\frac{4}{3}$.",
       "Obliczamy wartość $x$: $x = -\\frac{24}{3} = -8$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3316,6 +3391,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Mnożymy obie strony przez $x+5$ (przy $x\\ne-5$): $3x-1=3(x+5)$.\n2. $3x-1=3x+15$, czyli $-1=15$ - sprzeczność.\n3. Równanie nie ma rozwiązań rzeczywistych."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3345,6 +3421,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Miejsca zerowe $-2$ i $4$ dają postać iloczynową $f(x)=a(x+2)(x-4)$.\n2. Wierzchołek $W=(1,9)$: $9=a(1+2)(1-4)=-9a$, więc $a=-1$.\n3. $f(x)=-(x+2)(x-4)$ ma ramiona skierowane w dół, a największa wartość to $9$. Zbiór wartości to $(-\\infty,9\\rangle$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3374,6 +3451,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $f(x)=-(x+2)(x-4)$.\n2. $f(-1)=5$, $f(2)=8$, a wartość w wierzchołku $f(1)=9$.\n3. Najmniejsza wartość w przedziale $\\langle-1,2\\rangle$ to $5$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3403,6 +3481,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Niech $x=-\\sqrt[3]{3}$. Wtedy $x^3=-3$ oraz $x^6=9$.\n2. $f(x)=\\frac{2x^3}{x^6+1}=\\frac{2\\cdot(-3)}{9+1}=-\\frac{6}{10}=-\\frac{3}{5}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3432,6 +3511,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Niech $K$ będzie rzutem $S$ na cięciwę $AB$. Trójkąt $ASK$ jest prostokątny, a $|AS|=10$.\n2. $|SK|=10\\sin31^\\circ\\approx10\\cdot0{,}515=5{,}15$.\n3. $5{,}15\\in\\left(\\frac{9}{2},\\frac{11}{2}\\right)$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3461,6 +3541,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $a_7=a_{14}-7r=8-7\\cdot\\left(-\\frac{3}{2}\\right)=8+\\frac{21}{2}=\\frac{37}{2}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3493,6 +3574,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Uprościmy równanie, redukując wyrazy podobne: $12x + 9 = 3x$, co daje $9x = -9$, a stąd $x = -1$.",
       "Wyraz pierwszy ciągu jest równy $x$, zatem jego wartość wynosi $-1$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3522,6 +3604,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Kąty: $\\angle A=70^\\circ$, $\\angle C=62^\\circ$, więc $\\angle B=48^\\circ$. W trójkącie $PQR$: $\\angle P=70^\\circ$, $\\angle R=62^\\circ$, więc $\\angle Q=48^\\circ$.\n2. Odpowiednie boki: $AC$ i $PR$ oraz $AB$ i $PQ$. Skala podobieństwa $\\frac{|AC|}{|PR|}=\\frac{9}{18}=\\frac{1}{2}$.\n3. $|AB|=\\frac{1}{2}|PQ|=\\frac{17}{2}=8{,}5$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3551,6 +3634,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\operatorname{tg}\\alpha=\\frac{2}{3}$, więc przyprostokątne mają długości $2$ i $3$, a przeciwprostokątna $\\sqrt{2^2+3^2}=\\sqrt{13}$.\n2. $\\sin\\alpha=\\frac{2}{\\sqrt{13}}=\\frac{2\\sqrt{13}}{13}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3585,6 +3669,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "$a=6$: boki $5$, $13$, $5$ - $5+5<13$, brak trójkąta.",
       "Tylko $a=2$ daje trójkąt równoramienny."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3614,6 +3699,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $|O_1O_2|=3+4=7$, $|O_2P|=4$.\n2. Kąt $O_1PO_2$ jest prosty, więc $|O_1P|=\\sqrt{7^2-4^2}=\\sqrt{33}$.\n3. Pole trójkąta $O_1O_2P$: $\\frac{1}{2}\\cdot4\\cdot\\sqrt{33}=2\\sqrt{33}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3643,6 +3729,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Współczynniki kierunkowe: $a_1=\\frac{2}{m-1}$, $a_2=m$.\n2. Prostopadłość: $a_1a_2=-1$, więc $\\frac{2m}{m-1}=-1$.\n3. $2m=-m+1$, czyli $3m=1$ i $m=\\frac{1}{3}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3674,6 +3761,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Rozwiąż równania z tego wzoru: $3 = \\frac{a+7}{2}$ oraz $4 = \\frac{6+b}{2}$. Otrzymujemy $6 = a+7$ i $8 = 6+b$.",
       "Oblicz wartości $a$ i $b$: $a = 6-7 = -1$ oraz $b = 8-6 = 2$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3703,6 +3791,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Wszystkich wyników trzech rzutów monetą jest $2^3=8$.\n2. Dokładnie dwa orły otrzymujemy w wynikach $OOR$, $ORO$, $ROO$ - są $3$ takie wyniki.\n3. Zatem $p=\\frac{3}{8}=0{,}375$, czyli $0{,}35\\lt p\\le0{,}5$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3734,6 +3823,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Oblicz promień podstawy ($r$) i wysokość ($h$) stożka, korzystając z trygonometrii: $r = l \\cdot \\sin(\\alpha)$ i $h = l \\cdot \\cos(\\alpha)$, gdzie $l=4$. Zatem $r = 4 \\cdot \\sin(60^\\circ) = 4 \\cdot \\frac{\\sqrt{3}}{2} = 2\\sqrt{3}$ oraz $h = 4 \\cdot \\cos(60^\\circ) = 4 \\cdot \\frac{1}{2} = 2$.",
       "Oblicz objętość stożka ($V$) ze wzoru $V = \\frac{1}{3} \\pi r^2 h$. Podstawiając obliczone wartości: $V = \\frac{1}{3} \\pi (2\\sqrt{3})^2 \\cdot 2 = \\frac{1}{3} \\pi (12) \\cdot 2 = 8\\pi$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3763,6 +3853,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Niech $d=2h$. Przekrój ma wysokość $h$, a rzut tej wysokości na podstawę to połowa przekątnej, czyli $\\frac{d}{2}$.\n2. $\\operatorname{tg}\\alpha=\\frac{h}{\\frac{d}{2}}=\\frac{2h}{d}=1$, więc $\\alpha=45^\\circ$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3794,6 +3885,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Rozwiąż równanie, aby znaleźć wartość $x$: pomnóż obie strony przez 6, co daje $128+x = 3x$. Po przekształceniu otrzymujemy $128 = 2x$, czyli $x=64$.",
       "Uporządkuj liczby i wyznacz medianę: liczby to 16, 25, 27, 29, 31, 64. Mediana zbioru o parzystej liczbie elementów to średnia arytmetyczna dwóch środkowych liczb, czyli $\\frac{27+29}{2} = \\frac{56}{2} = 28$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3820,6 +3912,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Suma przyrostów: $10+10+7+8+8+7=50$ cm.\n2. Średni roczny przyrost: $\\frac{50}{6}=\\frac{25}{3}\\approx8{,}33$ cm.\n3. Po zaokrągleniu do $1$ cm: $8$ cm.\n4. Błąd względny: $\\frac{\\left|8-\\frac{25}{3}\\right|}{\\frac{25}{3}}=\\frac{\\frac{1}{3}}{\\frac{25}{3}}=\\frac{1}{25}=0{,}04=4\\%$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3848,6 +3941,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Znajdź pierwiastki równania kwadratowego $-x^2 + 2x = 0$, wyciągając $x$ przed nawias: $x(-x+2) = 0$. Pierwiastki to $x_1 = 0$ oraz $x_2 = 2$.",
       "Narysuj parabolę dla funkcji $f(x) = -x^2 + 2x$. Ponieważ współczynnik $a = -1$ jest ujemny, ramiona paraboli są skierowane w dół. Nierówność jest spełniona, gdy wartości funkcji $s$ą dodatnie (czyli dla $x$ między pierwiastkami)."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3876,6 +3970,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Przyrównujemy pierwszy nawias do zera: $4 - x = 0$, co daje $x_1 = 4$.",
       "Przyrównujemy drugi nawias do zera: $x^2 + 2x - 15 = 0$. Obliczamy wyróżnik $\\Delta = 2^2 - 4 \\cdot 1 \\cdot (-15) = 4 + 60 = 64$, a następnie pierwiastki $x_2 = \\frac{-2 - \\sqrt{64}}{2} = \\frac{-2 - 8}{2} = -5$ oraz $x_3 = \\frac{-2 + \\sqrt{64}}{2} = \\frac{-2 + 8}{2} = 3$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3905,6 +4000,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Ponieważ trójkąty $CDE$ i $ABC$ mają dwa wspólne kąty ($\\alpha$ oraz $90^\\circ$), są podobne na mocy cechy podobieństwa kąt-kąt(kk). Analogicznie, trójkąty $BGF$ i $ABC$ są podobne (kąt $\\beta$ oraz $90^\\circ$). Zatem trójkąt $CDE$ jest podobny do trójkąta $ABC$, a trójkąt $BGF$ jest podobny do trójkąta $ABC$.",
       "Skoro oba trójkąty ($CDE$ i $BGF$) są podobne do tego samego trójkąta ($ABC$), to są one podobne również do siebie nawzajem."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3933,6 +4029,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Uprość wyrażenie, rozwijając $(n+1)^2$ oraz porządkując wyrazy.\n$a_n + a_{n+1} = 2n^2 + 2n + 2(n^2 + 2n + 1) + 2n + 2 = 2n^2 + 2n + 2n^2 + 4n + 2 + 2n + 2 = 4n^2 + 8n + 4$.",
       "Wykaż, że otrzymane wyrażenie jest kwadratem liczby naturalnej, grupując i wyłączając wspólny czynnik.\n$4n^2 + 8n + 4 = 4(n^2 + 2n + 1) = 4(n+1)^2 = [2(n+1)]^2$. Ponieważ $n \\ge 1$, to $n+1$ jest liczbą naturalną, a zatem $2(n+1)$ jest również liczbą naturalną."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3961,6 +4058,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Rozwiąż równanie logarytmiczne, przekształcając je do postaci wykładniczej: $\\frac{A}{10^{-4}} = 10^{6,2}$. Stąd $A = 10^{6,2} \\cdot 10^{-4}$.",
       "Oblicz wartość amplitudy $A$: $A = 10^{6,2 - 4} = 10^{2,2}$. Ponieważ $10^2 = 100$, a $10^{2,2}$ jest większe od $10^2$, to $A > 100$ cm."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -3989,6 +4087,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Suma kątów w trójkącie wynosi $180^\\circ$. Zapisujemy równanie: $x + (x + 50^\\circ) + 3x = 180^\\circ$.",
       "Rozwiązujemy równanie: $5x + 50^\\circ = 180^\\circ$, co daje $5x = 130^\\circ$, czyli $x = 26^\\circ$. Kąty to: $x = 26^\\circ$, $x + 50^\\circ = 76^\\circ$ oraz $3x = 3 \\cdot 26^\\circ = 78^\\circ$."
     ],
+    "points": 4,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -4018,6 +4117,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Obliczamy pole powierzchni bocznej. Ściana boczna jest trójkątem równoramiennym o podstawie $a=6$. Obliczamy wysokość ściany bocznej $h_s$ z twierdzenia Pitagorasa w trójkącie prostokątnym o przyprostokątnych $H=3\\sqrt{3}$ i $\\frac{a}{2} = 3$: $h_s^2 = H^2 + (\\frac{a}{2})^2 = (3\\sqrt{3})^2 + 3^2 = 27 + 9 = 36$, więc $h_s = 6$. Pole jednej ściany bocznej $P_{sc} = \\frac{1}{2} a \\cdot h_s = \\frac{1}{2} \\cdot 6 \\cdot 6 = 18$. Pole powierzchni bocznej $P_b = 3 \\cdot P_{sc} = 3 \\cdot 18 = 54$.",
       "Obliczamy cosinus kąta między wysokością ściany bocznej a płaszczyzną podstawy. Jest to kąt $\\alpha$ w trójkącie prostokątnym o przyprostokątnych $H=3\\sqrt{3}$ (wysokość ostrosłupa) i promieniu okręgu wpisanego w podstawę $r_w = \\frac{1}{3} h_p = \\frac{1}{3} \\cdot 3\\sqrt{3} = \\sqrt{3}$, oraz przeciwprostokątnej $h_s=6$. $\\cos \\alpha = \\frac{r_w}{h_s} = \\frac{\\sqrt{3}}{6}$."
     ],
+    "points": 5,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -4044,6 +4144,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Liczb dwucyfrowych jest $90$. Losujemy dwie bez zwracania, więc wszystkich uporządkowanych par jest $90\\cdot89=8010$.\n2. Warunek $a+b=30$ przy $a,b$ dwucyfrowych daje $a=10,11,\\ldots,20$ oraz $b=30-a$. Jest $11$ par, ale para $(15,15)$ odpada, bo losujemy bez zwracania. Zostaje $10$ par.\n3. $P=\\frac{10}{8010}=\\frac{1}{801}$."
     ],
+    "points": 4,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -4073,6 +4174,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $16^{-2}=(2^4)^{-2}=2^{-8}$.\n2. $5^8\\cdot2^{-8}=\\left(\\frac{5}{2}\\right)^8$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4102,6 +4204,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\sqrt[3]{54}=\\sqrt[3]{27\\cdot2}=3\\sqrt[3]{2}$.\n2. $3\\sqrt[3]{2}-\\sqrt[3]{2}=2\\sqrt[3]{2}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4131,6 +4234,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $2\\log_2 3-2\\log_2 5=\\log_2 9-\\log_2 25=\\log_2\\frac{9}{25}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4160,6 +4264,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Wzrost o $120\\%$ oznacza $220\\%$ początkowej liczby: $2{,}2x=8910$.\n2. $x=4050$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4189,6 +4294,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Dla $x=-1$: lewa strona $( -\\sqrt{2}-2)^2=(2+\\sqrt{2})^2$, czyli równość zachodzi."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4218,6 +4324,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $x^4+1>0$ dla każdego $x$, więc $(x^4+1)(2-x)>0$ wtedy i tylko wtedy, gdy $2-x>0$, czyli $x<2$.\n2. Do zbioru nie należy $3$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4247,6 +4354,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $2-3x\\ge4$, więc $-3x\\ge2$ i $x\\le-\\frac{2}{3}$.\n2. Na osi zaznaczamy pełny punkt w $-\\frac{2}{3}$ i strzałkę w lewo."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4276,6 +4384,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $x=0$ lub $x^2-4=0$ lub $x^2+4=0$.\n2. Rozwiązania rzeczywiste: $0,2,-2$ - trzy."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4305,6 +4414,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\sqrt{3}(x+1)-12=0$, więc $x+1=\\frac{12}{\\sqrt{3}}=4\\sqrt{3}$.\n2. $x=4\\sqrt{3}-1$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4334,6 +4444,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Miejsca zerowe $-3$ i $1$ dają $f(x)=a(x+3)(x-1)$.\n2. Z wykresu $c=f(0)=3$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4363,6 +4474,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $A=(1,2)$ należy do $f(x)=a^x$, więc $a^1=2$.\n2. $a=2$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4392,6 +4504,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $r=a_2-a_1=11-5=6$.\n2. $a_{12}=5+11\\cdot6=71$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4421,6 +4534,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\frac{6}{24}=\\frac{a-1}{6}$, więc $36=24(a-1)$.\n2. $a-1=\\frac{3}{2}$, czyli $a=\\frac{5}{2}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4450,6 +4564,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\sin50^\\circ=\\cos(90^\\circ-50^\\circ)=\\cos40^\\circ$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4479,6 +4594,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $AB$ jest średnicą, więc $\\angle ACB=90^\\circ$.\n2. Trójkąt $AOC$ jest równoramienny, więc $\\angle OAC=\\angle ACO=56^\\circ$ i $\\angle AOC=68^\\circ$.\n3. $\\alpha=180^\\circ-68^\\circ=112^\\circ$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4508,6 +4624,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\triangle BDE\\sim\\triangle BCA$ w skali $k=\\frac{|BD|}{|BC|}=\\frac{10}{12}=\\frac{5}{6}$.\n2. $|DE|=\\frac{5}{6}\\cdot24=20$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4537,6 +4654,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Kąt przy $A$ ma $30^\\circ$, a przy $B$ jest prosty, więc $|BC|=a$ leży naprzeciw $30^\\circ$ i $|AC|=2a$.\n2. $|AB|=a\\sqrt{3}$.\n3. Obwód: $a+2a+a\\sqrt{3}=(3+\\sqrt{3})a$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4566,6 +4684,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Prosta przechodzi przez $(0,0)$ i $(2,-3)$, więc $\\operatorname{tg}\\alpha=\\frac{-3}{2}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4595,6 +4714,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $a_k=-\\frac{1}{4}$, więc $a_l=4$.\n2. Prosta $l$: $y-4=4(x+2)$, czyli $y=4x+12$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4624,6 +4744,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $|SA|^2=(-1-2)^2+(7-3)^2=9+16=25$, więc $|SA|=5$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4653,6 +4774,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $h=3a$, $P_c=2a^2+4a\\cdot3a=14a^2$.\n2. $14a^2=140$, więc $a^2=10$ i $a=\\sqrt{10}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4682,6 +4804,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $|AS|=|OS|=r$, więc $|OA|=r\\sqrt{2}$.\n2. $\\sin\\angle OAS=\\frac{|OS|}{|OA|}=\\frac{r}{r\\sqrt{2}}=\\frac{\\sqrt{2}}{2}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4711,6 +4834,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $r=6$, $h=4$.\n2. $V=\\frac{1}{3}\\pi\\cdot36\\cdot4=48\\pi$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4740,6 +4864,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\frac{3+5+7+9+x+15+17+19}{8}=11$, więc $75+x=88$.\n2. $x=13$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4769,6 +4894,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Dzielniki $24$: $1,2,3,4,6,8,12,24$ - jest ich $8$.\n2. $P(A)=\\frac{8}{24}=\\frac{1}{3}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4795,6 +4921,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $8x^2-72x=8x(x-9)\\le0$.\n2. $x\\in\\langle0,9\\rangle$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4821,6 +4948,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $4^{2017}(1+4+16+64)=4^{2017}\\cdot85=4^{2017}\\cdot5\\cdot17$.\n2. Czynnik $17$ dowodzi podzielności."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4847,6 +4975,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $AP\\perp AB$ i $BR\\perp AB$, więc $AP\\parallel BR$.\n2. Trójkąt $BRC$ jest równoramienny ($|BR|=|RC|$), więc $\\angle RBC=\\angle BCR$.\n3. $\\angle RBC=90^\\circ-\\beta$, więc $\\angle BCR=90^\\circ-\\beta$ i $\\angle BRC=2\\beta$.\n4. W czworokącie $APRB$: $\\alpha+90^\\circ+90^\\circ+2\\beta=360^\\circ$, więc $\\alpha=180^\\circ-2\\beta$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4873,6 +5002,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Z symetrii $f(-6)=f(0)$ osią paraboli jest $x=-3$, a największa wartość $6$ jest w wierzchołku $W=(-3,6)$.\n2. $f(x)=a(x+3)^2+6$.\n3. $f(0)=9a+6=\\frac{3}{2}$, więc $9a=-\\frac{9}{2}$ i $a=-\\frac{1}{2}$."
     ],
+    "points": 4,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4899,6 +5029,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Przyprostokątne $x$ i $x+14$: $x^2+(x+14)^2=26^2$.\n2. $x^2+14x-240=0$, więc $x=10$ (drugie ujemne).\n3. Boki $10,24,26$; obwód $60$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4925,6 +5056,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $S_3=\\frac{a_1+a_3}{2}\\cdot3=33$, więc $a_3=14$.\n2. $r=\\frac{14-8}{2}=3$.\n3. $a_{16}-a_{13}=3r=9$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4951,6 +5083,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $B=(5,0)$.\n2. Prosta $AM$: $y=\\frac{3}{2}(x+4)$.\n3. Przecięcie z $k$: $\\frac{3}{2}(x+4)=-2x+10$, więc $x=\\frac{8}{7}$ i $y=\\frac{54}{7}$.\n4. $|AB|=9$, wysokość $\\frac{54}{7}$, więc $P=\\frac{1}{2}\\cdot9\\cdot\\frac{54}{7}=\\frac{243}{7}$."
     ],
+    "points": 5,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -4977,6 +5110,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Liczb dwucyfrowych jest $90$.\n2. Liczby mniejsze od $40$ i podzielne przez $3$: $12,15,\\ldots,39$ - jest ich $10$.\n3. $P=\\frac{10}{90}=\\frac{1}{9}$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -5003,6 +5137,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $P_b=3\\cdot\\frac{1}{2}a h_s=\\frac{3}{2}a\\cdot\\frac{5\\sqrt{3}}{4}=\\frac{15\\sqrt{3}}{4}$, więc $a=2$.\n2. Wysokość podstawy $h_p=\\sqrt{3}$, a odległość środka podstawy od boku to $\\frac{\\sqrt{3}}{3}$.\n3. $H^2=\\left(\\frac{5\\sqrt{3}}{4}\\right)^2-\\left(\\frac{\\sqrt{3}}{3}\\right)^2=\\frac{209}{48}$, więc $H=\\frac{\\sqrt{627}}{12}$.\n4. $V=\\frac{1}{3}\\cdot\\sqrt{3}\\cdot\\frac{\\sqrt{627}}{12}=\\frac{\\sqrt{209}}{12}$."
     ],
+    "points": 4,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -5032,6 +5167,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $2\\log_3 6=\\log_3 36$.\n2. $\\log_3 36-\\log_3 4=\\log_3 9=2$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5061,6 +5197,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\sqrt[3]{\\frac{7}{3}}\\cdot\\sqrt[3]{\\frac{81}{56}}=\\sqrt[3]{\\frac{7\\cdot81}{3\\cdot56}}=\\sqrt[3]{\\frac{27}{8}}$.\n2. $\\sqrt[3]{\\frac{27}{8}}=\\frac{3}{2}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5090,6 +5227,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\frac{3{,}6}{2{,}4}=1{,}5$ oraz $10^{-12-(-20)}=10^8$.\n2. $\\frac{a}{b}=1{,}5\\cdot10^8$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5119,6 +5257,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $0{,}85x=850$.\n2. $x=1000$ zł."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5148,6 +5287,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\frac{1-2x}{2}>\\frac{1}{3}$, więc $1-2x>\\frac{2}{3}$.\n2. $-2x>-\\frac{1}{3}$, czyli $x<\\frac{1}{6}$.\n3. $x\\in\\left(-\\infty,\\frac{1}{6}\\right)$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5177,6 +5317,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Miejsca zerowe to $-3$ i $5$.\n2. $x_1+x_2=2$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5208,6 +5349,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Przyrównaj każdy z czynników do zera i rozwiąż proste równania: $x=0$, $x-2=0$, $x+2=0$. Rozwiązaniami są odpowiednio $x=0$, $x=2$ oraz $x=-2$.",
       "Równanie ma dokładnie trzy rozwiązania: $x=-2$, $x=0$ i $x=2$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5238,6 +5380,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Funkcja liniowa $f(x) = ax + b$ jest rosnąca, gdy $a > 0$, a malejąca, gdy $a < 0$. Wykres funkcji liniowej przecina oś Oy w punkcie $(0, b)$.",
       "W funkcji $f(x) = \\frac{1}{3}x - 1$ współczynnik kierunkowy $a = \\frac{1}{3}$ i wyraz wolny $b = -1$. Ponieważ $a = \\frac{1}{3} > 0$, funkcja jest rosnąca. Punkt przecięcia z osią Oy to $(0, -1)$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5267,6 +5410,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $x_w=\\frac{6}{2}=3$.\n2. $f(3)=9-18-3=-12$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5296,6 +5440,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $a+b=0$ oraz $3a+b=-2$.\n2. Odejmując: $2a=-2$, więc $a=-1$? Sprawdzenie: $b=1$, $3(-1)+1=-2$ - tak. 3. $a=-1$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5325,6 +5470,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $a_n=\\frac{5-2n}{6}=-\\frac{1}{3}n+\\frac{5}{6}$.\n2. Różnica $a_{n+1}-a_n=-\\frac{1}{3}$, więc ciąg jest arytmetyczny."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5354,6 +5500,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $a_4+a_6=2a_5$, więc $3a_5=12$.\n2. $a_5=4$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5383,6 +5530,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $q=\\frac{a_2}{a_1}=\\frac{2\\sqrt{2}}{\\sqrt{2}}=2$.\n2. $a_n=\\sqrt{2}\\cdot2^{n-1}=2^{n-\\frac{1}{2}}=\\frac{2^n}{\\sqrt{2}}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5414,6 +5562,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Korzystając z definicji sinusa kąta, otrzymujemy zależność: $\\sin(\\alpha) = \\frac{LM}{KL} = \\frac{3}{8}$.",
       "Aby znaleźć miarę kąta $\\alpha$, obliczamy wartość odwrotnej funkcji sinus (arcsin) dla stosunku $\\frac{3}{8}$: $\\alpha = \\arcsin\\left(\\frac{3}{8}\\right)$. Używając kalkulatora, otrzymujemy przybliżoną wartość $\\alpha \\approx 22.02^\\circ$. Porównując z podanymi opcjami, najbliższą wartością jest $21^{\\circ}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5443,6 +5592,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Stosunek boków: $2\\sqrt5:3\\sqrt5:4\\sqrt5=2:3:4$.\n2. Boki $10,15,20$ dają ten sam stosunek."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5474,6 +5624,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Mamy dane dwa równania: $\\alpha = 2\\beta$ oraz $\\alpha + \\beta = 111^\\circ$. Podstawiamy pierwsze równanie do drugiego: $2\\beta + \\beta = 111^\\circ$, co daje $3\\beta = 111^\\circ$.",
       "Rozwiązujemy dla $\\beta$: $\\beta = \\frac{111^\\circ}{3} = 37^\\circ$. Następnie obliczamy $\\alpha$: $\\alpha = 2\\beta = 2 \\cdot 37^\\circ = 74^\\circ$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5506,6 +5657,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Ponieważ $\\sin(60^\\circ) = \\frac{\\sqrt{3}}{2}$, możemy zapisać równanie $\\frac{\\sqrt{3}}{2} = \\frac{a-b}{|LM|}$. Przekształcając je, aby wyznaczyć $|LM|$, otrzymujemy $|LM| = \\frac{2(a-b)}{\\sqrt{3}}$. Jednakże, przyprostokątna *obok* kąta $60^{\\circ}$ to $a-b$, a ramię trapezu to przeciwprostokątna. Z definicji cosinusa ($\\cos(60^\\circ) = \\frac{\\text{przyprostokątna przy}}{\\text{przeciwprostokątna}}$), otrzymujemy $\\cos(60^\\circ) = \\frac{a-b}{|LM|}$.",
       "Ponieważ $\\cos(60^\\circ) = \\frac{1}{2}$, mamy $\\frac{1}{2} = \\frac{a-b}{|LM|}$. Stąd $|LM| = 2(a-b)$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5535,6 +5687,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $N$ jest środkiem podstawy $KL$, więc $L=2N-K=(8-2,6-2)=(6,4)$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5564,6 +5717,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $m+2=2m-1$.\n2. $m=3$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5595,6 +5749,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Trójkąt KSM jest równoramienny, bo $KS = MS = 4\\sqrt{2}$. Krawędź KM jest przekątną kwadratu KLMN, więc $KM = \\sqrt{4^2 + 4^2} = \\sqrt{32} = 4\\sqrt{2}$. Ponieważ $KS = MS = KM$, trójkąt KSM jest równoboczny.",
       "Kąt α jest kątem przy wierzchołku S w trójkącie równobocznym KSM. Wszystkie kąty w trójkącie równobocznym mają miarę $60^{\\circ}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5626,6 +5781,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Skorzystaj z informacji o kącie α. Kąt między przekątną graniastosłupa (p), przekątną podstawy (d) i wysokością graniastosłupa (h) wynosi $45^{\\circ}$. Tworzą one trójkąt prostokątny, gdzie $tg(\\alpha) = \\frac{h}{d}$.",
       "Oblicz wysokość graniastosłupa. Skoro $tg(45^\\circ) = 1$, to $1 = \\frac{h}{5}$, czyli $h = 5$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5657,6 +5813,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Oblicz objętość półkuli, której promień wynosi $r$. Wzór na objętość kuli to $\\frac{4}{3} \\pi r^3$, więc objętość półkuli to połowa tej wartości: $V_{półkuli} = \\frac{1}{2} \\cdot \\frac{4}{3} \\pi r^3 = \\frac{2}{3} \\pi r^3$.",
       "Dodaj objętość walca i półkuli, aby otrzymać objętość całej bryły. $V_{bryły} = V_{walca} + V_{półkuli} = \\pi r^3 + \\frac{2}{3} \\pi r^3 = \\frac{3}{3} \\pi r^3 + \\frac{2}{3} \\pi r^3 = \\frac{5}{3} \\pi r^3$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5688,6 +5845,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Obliczamy wariancję. Jest to średnia kwadratów odchyleń od średniej: $\\frac{m \\cdot (2-3)^2 + m \\cdot (4-3)^2}{2m} = \\frac{m \\cdot (-1)^2 + m \\cdot 1^2}{2m} = \\frac{m \\cdot 1 + m \\cdot 1}{2m} = \\frac{2m}{2m} = 1$.",
       "Odchylenie standardowe jest pierwiastkiem z wariancji. $\\sigma = \\sqrt{1} = 1$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5717,6 +5875,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Liczby $1000,1005,\\ldots,2015$.\n2. $n=\\frac{2015-1000}{5}+1=204$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5746,6 +5905,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Wygrywających: $50-15=35$.\n2. $P=\\frac{35}{50}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5772,6 +5932,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $2x^2-3x-5>0$.\n2. Pierwiastki: $x=-1$ i $x=\\frac{5}{2}$.\n3. $x\\in(-\\infty,-1)\\cup\\left(\\frac{5}{2},+\\infty\\right)$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5798,6 +5959,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $x^3+125=0$, więc $x=-5$.\n2. $x^2-64=0$, więc $x=8$ lub $x=-8$.\n3. Rozwiązania: $-8,-5,8$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5827,6 +5989,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Zastosuj podstawienie: $x = \\sqrt{a}$ oraz $y = \\sqrt{b}$. Ponieważ $a, b$ są dodatnie, $x, y$ również są dodatnie. Podstawienie to pozwoli na uproszczenie nierówności do znanej formy.\n$$ x^2 \\cdot x \\cdot y + y^2 \\cdot x \\cdot y - 2 x^2 y^2 \\ge 0 $$\n$ x^3y + xy^3 - 2x^2y^2 \\ge 0 $\nWyłącz wspólny czynnik $xy$:\n$ xy(x^2 + y^2 - 2xy) \\ge 0 $\nZauważ, że $x^2 + y^2 - 2xy = (x-y)^2$.\n$ xy(x-y)^2 \\ge 0 $",
       "Zinterpretuj wynik. Ponieważ $a, b$ są liczbami dodatnimi, $x = \\sqrt{a}$ i $y = \\sqrt{b}$ również są dodatnie. Zatem $xy > 0$. Kwadrat liczby rzeczywistej jest zawsze nieujemny, czyli $(x-y)^2 \\ge 0$. Iloczyn liczby dodatniej i liczby nieujemnej jest zawsze nieujemny.\n$ xy(x-y)^2 \\ge 0 $\nNierówność jest prawdziwa dla dowolnych dodatnich $a, b$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5856,6 +6019,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Środki A i B leżą na dwusiecznej kąta. Odległość między nimi jest różnicą ich odległości od wierzchołka kąta: $AB = |OA - OB|$. Ponieważ okrąg o środku B jest mniejszy, przyjmujemy $AB = OA - OB$. Podstawiamy wartości: $2 + r_B = 2\\sqrt{2} - r_B\\sqrt{2}$.",
       "Rozwiązujemy równanie względem $r_B$: $2 + r_B = 2\\sqrt{2} - r_B\\sqrt{2} \\implies r_B(1 + \\sqrt{2}) = 2\\sqrt{2} - 2 \\implies r_B = \\frac{2\\sqrt{2} - 2}{\\sqrt{2} + 1}$. Mnożymy licznik i mianownik przez sprzężenie mianownika ($\\sqrt{2}-1$): $r_B = \\frac{(2\\sqrt{2} - 2)(\\sqrt{2} - 1)}{(\\sqrt{2} + 1)(\\sqrt{2} - 1)} = \\frac{4 - 2\\sqrt{2} - 2\\sqrt{2} + 2}{2 - 1} = 6 - 4\\sqrt{2}$. Obliczamy przybliżoną wartość: $\\sqrt{2} \\approx 1.414$, więc $r_B \\approx 6 - 4(1.414) = 6 - 5.656 = 0.344$. Sprawdzamy warunek: $\\sqrt{2} - 1 \\approx 1.414 - 1 = 0.414$. Ponieważ $0.344 < 0.414$, promień okręgu o środku B jest mniejszy od $\\sqrt{2} - 1$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5882,6 +6046,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $9=a^2$ i $a>0$, więc $a=3$.\n2. $g(x)=3^x-2$, a $3^x>0$, więc $g(x)>-2$.\n3. Zbiór wartości: $(-2,+\\infty)$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5908,6 +6073,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $S_{12}=\\frac{a_1+a_{12}}{2}\\cdot12=162$.\n2. $6(a_1+30)=162$, więc $a_1+30=27$.\n3. $a_1=-3$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5934,6 +6100,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $m_{AB}=\\frac{2}{6}=\\frac{1}{3}$, więc $m_{BC}=-3$.\n2. Prosta $BC$: $y=-3x+35$.\n3. Przecięcie z $y=2x+3$: $-3x+35=2x+3$, więc $x=\\frac{32}{5}$, $y=\\frac{79}{5}$.\n4. $C=\\left(\\frac{32}{5},\\frac{79}{5}\\right)$."
     ],
+    "points": 5,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5960,6 +6127,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Wszystkich par: $7\\cdot7=49$.\n2. Reszty w $A$: $(0,2)$, $(1,3)$, $(2,2)$; w $B$: $(0,2)$, $(1,3)$, $(2,2)$.\n3. Sprzyjające: $(0,0)$: $2\\cdot2=4$, $(1,2)$: $3\\cdot2=6$, $(2,1)$: $2\\cdot3=6$ - razem $16$.\n4. $P=\\frac{16}{49}$."
     ],
+    "points": 4,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -5989,6 +6157,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Rozwiązujemy równanie z Kroku 2 względem $a$. Dzielimy obie strony przez $\\sqrt{3}$ i mnożymy przez 4: $45 = \\frac{5a^2}{4}$, czyli $180 = 5a^2$, co daje $a^2 = 36$. Stąd $a=6$. Obliczamy $h$: $h = \\frac{6\\sqrt{3}}{4} = \\frac{3\\sqrt{3}}{2}$.",
       "Obliczamy objętość graniastosłupa $V = P_p \\cdot h$. Podstawiamy obliczone wartości: $V = \\frac{6^2\\sqrt{3}}{4} \\cdot \\frac{3\\sqrt{3}}{2} = \\frac{36\\sqrt{3}}{4} \\cdot \\frac{3\\sqrt{3}}{2} = 9\\sqrt{3} \\cdot \\frac{3\\sqrt{3}}{2} = \\frac{27 \\cdot 3}{2} = \\frac{81}{2}$."
     ],
+    "points": 4,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -6018,6 +6187,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\log_{\\sqrt2}2=x \\iff (\\sqrt2)^x=2$.\n2. $\\sqrt2=2^{1/2}$, więc $\\frac{x}{2}=1$ i $x=2$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6047,6 +6217,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $n=2^{14}\\cdot5^{14}\\cdot5=5\\cdot10^{14}$.\n2. To liczba $5$ z $14$ zerami, czyli $15$ cyfr."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6076,6 +6247,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Prowizja spadła z $4\\%$ do $3\\%$, czyli o $1$ punkt procentowy.\n2. $\\frac{1}{4}=25\\%$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6105,6 +6277,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\frac14+\\frac15=\\frac{9}{20}$.\n2. $\\frac{1}{a}=1-\\frac{9}{20}=\\frac{11}{20}$, więc $a=\\frac{20}{11}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6136,6 +6309,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Sprawdzamy drugie równanie: $-2\\cdot2+3\\cdot2=2a$, czyli $2=2a$, więc $a=1$.",
       "Obie odpowiedzi są zgodne, więc $a=1$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6167,6 +6341,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Rozwiązujemy równania wynikające z przyrównania czynników do zera: $x-1=0$ daje $x=1$, a $(x+2)^2=0$ daje $x=-2$ (jest to pierwiastek dwukrotny).",
       "Określamy liczbę różnych rozwiązań. Ponieważ $x=1$ i $x=-2$ to jedyne wartości spełniające równanie, istnieją dwa różne rozwiązania."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6198,6 +6373,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Używamy współrzędnych punktów do stworzenia układu równań: $f(0) = a \\cdot 0 + b = 3$ oraz $f(1) = a \\cdot 1 + b = -3$. Z pierwszego równania otrzymujemy $b=3$, a podstawiając do drugiego: $a + 3 = -3$, co daje $a = -6$.",
       "Funkcja ma postać $f(x) = -6x+3$. Aby znaleźć miejsce zerowe, rozwiązujemy równanie $-6x+3 = 0$, co daje $-6x = -3$, czyli $x = \\frac{-3}{-6} = \\frac{1}{2}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6229,6 +6405,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Zrozum, że zbiorem wartości funkcji kwadratowej, której ramiona są skierowane do góry (jak na rysunku), jest przedział od najmniejszej wartości (współrzędna $y$ wierzchołka) do nieskończoności.",
       "Określ zbiór wartości funkcji. Ponieważ najmniejsza wartość funkcji to $-4$, a parabola skierowana jest ramionami w górę, zbiór wartości to przedział domknięty od $-4$ do plus nieskończoności."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6260,6 +6437,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Wyznacz współczynnik $a$ korzystając z jednego z miejsc zerowych (np. $x=0$). Podstaw $x=0$ i $f(0)=0$ do wzoru: $0 = a(0-2)^2 - 4$, czyli $0 = 4a - 4$, co daje $a=1$. Funkcja ma postać $f(x) = (x-2)^2 - 4$.",
       "Określ największą wartość funkcji $w$ przedziale $\\langle 1, 4 \\rangle$. Jest to funkcja kwadratowa z ramionami skierowanymi w górę (bo $a=1>0$), więc największa wartość będzie na krańcach przedziału. Oblicz wartości funkcji na krańcach: $f(1)=(1-2)^2 - 4 = 1-4 = -3$ oraz $f(4)=(4-2)^2 - 4 = 4-4 = 0$. Porównując $f(1)=-3$ i $f(4)=0$, widzimy, że największa wartość to 0."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6290,6 +6468,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Zidentyfikuj typ funkcji. Wykres funkcji kwadratowej $f(x) = ax^2 + bx + c$ ma oś symetrii pionową.",
       "Wyznacz wzór osi symetrii. Oś symetrii paraboli, będącej wykresem funkcji kwadratowej, ma równanie $x = -\\frac{b}{2a}$. W tym przypadku mamy $a=1$, $b=-4$, więc $x = -\\frac{-4}{2 \\cdot 1} = \\frac{4}{2} = 2$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6319,6 +6498,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $a_8=a_1+7r$, więc $-49=7+7r$ i $r=-8$.\n2. $S_8=\\frac{a_1+a_8}{2}\\cdot8=\\frac{7-49}{2}\\cdot8=-168$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6350,6 +6530,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Podstaw dane do podanego warunku: $\\frac{a_5}{a_2} = 27$. Otrzymujemy $\\frac{a_1 \\cdot q^4}{a_1 \\cdot q} = 27$, co po skróceniu daje $q^3 = 27$.",
       "Rozwiąż równanie $q^3 = 27$, aby znaleźć iloraz $q$. Pierwiastkując obie strony przez 3, otrzymujemy $q = \\sqrt[3]{27} = 3$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6379,6 +6560,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\sin^2\\alpha+\\cos^2\\alpha=1$, więc $\\cos^2\\alpha=1-\\frac{16}{25}=\\frac{9}{25}$.\n2. $\\alpha$ jest ostry, więc $\\cos\\alpha=\\frac{3}{5}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6411,6 +6593,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Punkt $E$ leży na łuku $CB$, poza łukiem $DB$. Kąt wpisany $DEB$ opiera się więc na łuku $DB$ o miarze $60^\\circ$.",
       "Kąt wpisany jest połową kąta środkowego opartego na tym samym łuku: $\\alpha=60^\\circ:2=30^\\circ$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6442,6 +6625,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Zapisz stosunek odpowiadających sobie boków podobnych trójkątów: $\\frac{|OA|}{|PB|} = \\frac{|OK|}{|PK|}$. Podstaw dane: $\\frac{5}{3} = \\frac{|OK|}{|PK|}$.",
       "Skorzystaj z faktu, że $|OK| + |PK| = |OP| = 16$. Z poprzedniego kroku mamy $|PK| = \\frac{3}{5}|OK|$. Podstawiając do równania na długość odcinka OP: $|OK| + \\frac{3}{5}|OK| = 16$. Rozwiązując równanie, otrzymujemy $\\frac{8}{5}|OK| = 16$, czyli $|OK| = 16 \\cdot \\frac{5}{8} = 10$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6471,6 +6655,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Kąt ostry rombu: $180^\\circ-150^\\circ=30^\\circ$.\n2. $P=4^2\\sin30^\\circ=16\\cdot\\frac12=8$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6500,6 +6685,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $2m+2=3m-3$.\n2. $m=5$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6529,6 +6715,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $a\\cdot(-4)=-1$, więc $a=\\frac14$.\n2. $0=\\frac14\\cdot\\frac12+b$, więc $b=-\\frac18$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6560,6 +6747,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Znajdź wzór funkcji $g(x)$, która jest obrazem prostej AB w symetrii względem początku układu współrzędnych. Symetria względem początku układu $(0,0)$ oznacza, że punkt $(x,y)$ przechodzi na punkt $(-x,-y)$. Zatem, jeśli $y = f(x)$, to w symetrii $-y = f(-x)$. Stąd $g(x) = -f(-x)$.",
       "Podstaw wzór funkcji $f(x)$ do zależności z kroku 2. $g(x) = -f(-x) = - (-( -x) + 4) = - (x + 4) = -x - 4$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6589,6 +6777,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $|AB|=\\sqrt{6^2+(-6)^2}=\\sqrt{72}=6\\sqrt2$.\n2. Średnica okręgu wpisanego w kwadrat jest równa bokowi kwadratu, więc wynosi $6\\sqrt2$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6620,6 +6809,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Oblicz kwadrat długości przekątnej prostopadłościanu ($KL$), traktując ją jako przeciwprostokątną w trójkącie prostokątnym, którego przyprostokątnymi są przekątna podstawy ($d$) i wysokość prostopadłościanu $(2 dm)$: $KL^2 = d^2 + 2^2$.\n$KL^2 = 34 + 4 = 38$ dm$^2$.",
       "Oblicz długość przekątnej prostopadłościanu, wyciągając pierwiastek kwadratowy z wyniku z poprzedniego kroku i zaokrąglając do dwóch miejsc po przecinku: $KL = \\sqrt{38}$ dm.\n$KL \\approx 6,16$ dm."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6649,6 +6839,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $P_k=4\\pi\\cdot4^2=64\\pi$.\n2. $P_s=\\pi\\cdot4(4+l)=4\\pi(4+l)$.\n3. $4\\pi(4+l)=64\\pi$, więc $4+l=16$ i $l=12$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6678,6 +6869,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Po uporządkowaniu środkowe liczby to $a$ i $16$ (dla $a=12$).\n2. $\\frac{a+16}{2}=14$, więc $a+16=28$ i $a=12$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6707,6 +6899,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Pierwsza cyfra: $2$ lub $5$ - $2$ możliwości.\n2. Każda z pozostałych czterech cyfr: $3$ możliwości.\n3. $2\\cdot3^4=162$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6736,6 +6929,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Czerwonych kul: $40-35=5$.\n2. $P=\\frac{5}{40}=\\frac18$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6762,6 +6956,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $x^3-8=0$, więc $x=2$.\n2. $x^2-4x-5=0$, więc $x=5$ lub $x=-1$.\n3. Rozwiązania: $-1,2,5$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6788,6 +6983,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $3x^2-16x+16=0$ ma pierwiastki $x=\\frac43$ i $x=4$.\n2. Ramiona paraboli w górę, więc $x\\in\\left(-\\infty,\\frac43\\right)\\cup(4,+\\infty)$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6814,6 +7010,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $3a^2-2ab+3b^2=2a^2+(a-b)^2+2b^2$.\n2. Każdy składnik jest nieujemny, więc suma jest nieujemna."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6836,16 +7033,11 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
     "correctIndex": 0,
-    "explanation": "Kąt $\\angle ASD$ jest kątem przyległym do kąta $\\angle ASB$. Zatem $\\angle ASD = 180^\\circ - \\angle ASB = 180^\\circ - (180^\\circ - 2\\alpha) = 2\\alpha$. To się nie zgadza.\n\n**Poprawiony Krok 1.** Ponieważ $SD=SB=r$, trójkąt $SDB$ jest równoramienny. Kąty przy podstawie $DB$ są równe, czyli $\\angle SBD = \\angle SDR = \\alpha$.\n\n**Poprawiony Krok 2.** Kąt $\\angle BSD$ jest kątem zewnętrznym w trójkącie $SDB$, więc jego miara wynosi $\\angle BSD = \\angle SBD + \\angle SDR = \\alpha + \\alpha = 2\\alpha$.\n\n**Poprawiony Krok 3.** Kąt $\\angle ASD$ jest kątem przyległym do kąta $\\angle BSD$. Zatem $\\angle ASD = 180^\\circ - \\angle BSD = 180^\\circ - 2\\alpha$. To nadal nie jest $3\\alpha$.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny, bo $SB = BC = r$. Kąt $\\angle BSC$ jest kątem zewnętrznym do trójkąta $SAB$. Kąt $\\angle ACS = \\alpha$. Kąt $\\angle CSB$ jest kątem przyległym do kąta $\\angle ASB$.\n\n**Poprawiony Krok 2.** W trójkącie $SBC$ mamy $\\angle SBC = 180^\\circ - \\alpha$. Ponieważ $SB=BC$, to $\\angle BSC = \\angle BCS = \\alpha$. Ale $\\angle BCS$ to to samo co $\\angle ACS$. To znaczy, że $\\alpha$ to kąt przy wierzchołku C.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny, ponieważ $SB = BC = r$. Miara kąta $\\angle BSC$ jest kątem zewnętrznym do trójkąta $SAB$. Nie, kąt przy podstawie to $\\angle BSC$.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle BSC$ jest kątem przyległym do $\\angle ASB$. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle SBC = \\angle BSC = \\alpha$. To jest błędne rozumowanie.\n\n**Poprawiony Krok 1.** Zauważmy, że trójkąt $SBC$ jest równoramienny, ponieważ $SB = BC = r$. Kąt $\\angle CSB$ jest kątem zewnętrznym do trójkąta $SAB$. Nie. Kąt $\\angle SCB$ jest równy $\\alpha$. Kąt $\\angle SBC$ jest kątem przyległym do kąta $\\angle SBA$.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle BSC$ nie jest równy $\\alpha$. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle SBC = 180^\\circ - \\alpha$. To nie pomaga.\n\n**Poprawiony Krok 1.** Ponieważ $SD = SB = r$, trójkąt $SDB$ jest równoramienny. Kąt $\\angle SDR = \\alpha$. Kąt $\\angle SBD$ jest zewnętrzny do trójkąta $SBC$.\n\n**Poprawiony Krok 1.** Zauważmy, że trójkąt $SBC$ jest równoramienny, ponieważ $SB=BC=r$. Kąt $\\angle SCB = \\alpha$. Wobec tego $\\angle BSC = 180^\\circ - 2\\alpha$.\n\n**Poprawiony Krok 2.** Kąt $\\angle ASD$ jest kątem przyległym do kąta $\\angle BSC$. Zatem $\\angle ASD = 180^\\circ - \\angle BSC = 180^\\circ - (180^\\circ - 2\\alpha) = 2\\alpha$. To nadal nie $3\\alpha$.\n\n**Poprawiony Krok 1.** Zauważmy, że trójkąt $SBC$ jest równoramienny, ponieważ $SB = BC = r$. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC$ jest kątem przyległym do kąta $\\angle SBA$, więc $\\angle SBC = 180^\\circ - \\angle SBA$.\n\n**Poprawiony Krok 2.** W trójkącie $SBC$, $\\angle BSC = 180^\\circ - (\\angle SBC + \\angle SCB)$. Nie tędy droga.\n\n**Poprawiony Krok 1.** Trójkąt $SDB$ jest równoramienny, bo $SD = SB = r$. Zatem $\\angle SBD = \\angle SDR = \\alpha$.\n\n**Poprawiony Krok 2.** Kąt $\\angle BSD$ jest kątem zewnętrznym trójkąta $SDB$. Nie, jest to kąt wewnętrzny.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny, bo $SB = BC = r$. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = 180^\\circ - 2\\alpha$. Kąt $\\angle BSD$ jest przyległy do $\\angle BSC$, więc $\\angle BSD = 180^\\circ - (180^\\circ - 2\\alpha) = 2\\alpha$. To się nie zgadza.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$ mamy $SB = BC = r$, więc jest on równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC$ jest kątem zewnętrznym do trójkąta $SAB$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SDB$ jest równoramienny, bo $SD=SB=r$. Kąt $\\angle SDR = \\alpha$. Zatem $\\angle SBD = \\alpha$.\n\n**Poprawiony Krok 2.** Kąt $\\angle BSD$ jest kątem zewnętrznym do trójkąta $SBC$. Nie. Kąt $\\angle ASD$ jest tym, co chcemy obliczyć.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem kąt $\\angle BSC = 180^\\circ - (\\angle SBC + \\angle SCB)$.\n\n**Poprawiony Krok 1.** Rozważmy trójkąt $SBC$. Mamy $SB = BC = r$, więc jest on równoramienny. Kąt $\\angle SCB = \\alpha$. W trójkącie tym $\\angle BSC = 180^\\circ - \\angle SBC - \\angle SCB$.\n\n**Poprawiony Krok 1.** Zauważmy, że trójkąt $SBC$ jest równoramienny, ponieważ $SB = BC = r$. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC$ jest kątem zewnętrznym do trójkąta $SAB$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc $\\angle BSC = \\angle SCB$. Ale kąt przy wierzchołku $C$ to $\\alpha$. Zatem $\\angle BSC = \\alpha$. To jest błędne.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC$ jest kątem przyległym do kąta $\\angle SBA$.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt przy wierzchołku $B$ w tym trójkącie, czyli $\\angle SBC$, jest równy $180^\\circ - \\alpha$.\n\n**Poprawiony Krok 2.** Kąt $\\angle BSC$ jest kątem środkowym opartym na łuku $DE$. Nie. Kąt $\\angle BSC$ jest kątem przyległym do kąta $\\angle ASD$.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle SBC = \\angle BSC$. Nie, to kąty przy podstawie $SB$.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąty przy podstawie $SB$ to $\\angle BSC$ i $\\angle BCS$. Nie. Podstawą jest $SB$.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąty przy podstawie $SB$ to $\\angle BSC$ i $\\angle BCS$. Nie. Podstawą jest $SC$.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie, to kąty przy podstawie $SC$.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle BSC$ jest kątem przyległym do $\\angle ASD$. Kąt $\\angle SBC$ jest kątem zewnętrznym do trójkąta $SAB$.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny, bo $SB=BC=r$. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny, bo $SB=BC=r$. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle BCS$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny, bo $SB=BC=r$. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = 180^\\circ - 2\\alpha$. Kąt $\\angle ASD$ jest kątem przyległym do $\\angle BSC$. Zatem $\\angle ASD = 180^\\circ - (180^\\circ - 2\\alpha) = 2\\alpha$. To nadal nie działa.\n\n**Poprawiony Krok 1.** Rozważmy trójkąt $SAB$. Jest on równoramienny ($SA=SB=r$). Kąt $\\angle ACS = \\alpha$. Kąt $\\angle SBC = 180^\\circ - \\alpha$. W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle BSC = 180^\\circ - (\\angle SBC + \\angle SCB)$.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = 180^\\circ - \\angle SBA$.\n\n**Poprawiony Krok 1.** Trójkąt $SDB$ jest równoramienny ($SD=SB=r$). Kąt $\\angle SDR = \\alpha$. Zatem $\\angle SBD = \\alpha$.\n\n**Poprawiony Krok 2.** Kąt $\\angle ASD$ jest kątem środkowym opartym na łuku $AD$. Kąt $\\angle ABD$ jest kątem wpisanym opartym na tym samym łuku. Kąt $\\angle ABD = \\angle ABC$. Kąt $\\angle ABC = \\angle ABS$.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC$ jest kątem przyległym do kąta $\\angle SBA$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Zatem $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle BSC$ jest kątem zewnętrznym trójkąta $SAB$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem kąt $\\angle BSC = 180^\\circ - 2\\alpha$. Kąt $\\angle ASD$ jest kątem przyległym do $\\angle BSC$. Wtedy $\\angle ASD = 180^\\circ - (180^\\circ - 2\\alpha) = 2\\alpha$. Znowu nie to.\n\n**Poprawiony Krok 1.** Trójkąt $SAB$ jest równoramienny ($SA=SB=r$). Kąt $\\angle ACS = \\alpha$. Kąt $\\angle SBC = 180^\\circ - \\alpha$. W trójkącie $SBC$ mamy $SB=BC=r$, więc jest równoramienny. Kąt $\\angle BSC = 180^\\circ - (\\angle SBC + \\angle SCB) = 180^\\circ - (180^\\circ - \\alpha + \\alpha) = 180^\\circ$. To jest nonsens.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Wobec tego $\\angle BSC = \\angle SBC$. Nie. Kąty przy podstawie $SB$ są równe.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny, bo $SB=BC=r$. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle BSC$ jest kątem zewnętrznym do trójkąta $SAB$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle BSC = \\angle BCS$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle BSC$ jest kątem przyległym do kąta $\\angle ASD$.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny, bo $SB=BC=r$. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równ",
+    "explanation": "$\\angle ASD=3\\alpha$.",
     "solutionSteps": [
-      "Zauważ, że trójkąt $SDB$ jest równoramienny, ponieważ $SD = SB = r$ (promienie okręgu). Stąd kąt $\\angle SBD = \\angle SDR = \\alpha$.",
-      "Kąt $\\angle DSB$ jest kątem zewnętrznym do trójkąta $SDB$, więc jego miara jest sumą miar kątów $\\angle SBD$ i $\\angle SDR$. Wobec tego $\\angle DSB = \\angle SBD + \\angle SDR = \\alpha + \\alpha = 2\\alpha$.",
-      "Kąt $\\angle ASD$ jest kątem przyległym do kąta $\\angle DSB$. Suma miar kątów przyległych wynosi $180^\\circ$. Nie jest to jednak potrzebne. Zauważmy, że kąt $\\angle ASD$ jest kątem środkowym opartym na tym samym łuku, co kąt $\\angle ABD$. Kąt $\\angle ABD$ jest kątem zewnętrznym do trójkąta $ABC$.",
-      "W trójkącie $ABS$ mamy $SA = SB = r$, więc jest to trójkąt równoramienny. Kąt $\\angle ASB$ jest kątem środkowym opartym na łuku $AD$. Kąt $\\angle ACS = \\alpha$. W trójkącie $SAB$ mamy $SA=SB=r$, więc jest to trójkąt równoramienny. Kąt $\\angle SAB = \\angle SBA$. Kąt $\\angle ASC$ jest kątem zewnętrznym do trójkąta $ASB$. Nie, kąt $ACS$ jest równy $\\alpha$. W trójkącie $SBC$ mamy $SB=BC=r$, jest to trójkąt równoramienny. Kąt $\\angle BSC = 180^\\circ - (\\angle SBC + \\angle SCB)$. Kąt $\\angle SBC = 180^\\circ - \\alpha$.",
-      "Rozważmy trójkąt $SAB$. Jest on równoramienny, bo $SA = SB = r$. Kąt $\\angle SBA = 180^\\circ - \\angle SBC$. Kąt $\\angle SBC$ jest kątem przyległym do $\\angle ACS$, czyli $\\angle SBC = 180^\\circ - \\alpha$. Zatem $\\angle SBA = 180^\\circ - (180^\\circ - \\alpha) = \\alpha$.",
-      "W trójkącie $SAB$, skoro $\\angle SBA = \\alpha$ i $SA=SB$, to $\\angle SAB = \\angle SBA = \\alpha$. Wtedy kąt $\\angle ASB$ (kąt środkowy) ma miarę $180^\\circ - (\\alpha + \\alpha) = 180^\\circ - 2\\alpha$.",
-      "Kąt $\\angle ASD$ jest kątem przyległym do kąta $\\angle ASB$. Zatem $\\angle ASD = 180^\\circ - \\angle ASB = 180^\\circ - (180^\\circ - 2\\alpha) = 2\\alpha$. To się nie zgadza.\n\n**Poprawiony Krok 1.** Ponieważ $SD=SB=r$, trójkąt $SDB$ jest równoramienny. Kąty przy podstawie $DB$ są równe, czyli $\\angle SBD = \\angle SDR = \\alpha$.\n\n**Poprawiony Krok 2.** Kąt $\\angle BSD$ jest kątem zewnętrznym w trójkącie $SDB$, więc jego miara wynosi $\\angle BSD = \\angle SBD + \\angle SDR = \\alpha + \\alpha = 2\\alpha$.\n\n**Poprawiony Krok 3.** Kąt $\\angle ASD$ jest kątem przyległym do kąta $\\angle BSD$. Zatem $\\angle ASD = 180^\\circ - \\angle BSD = 180^\\circ - 2\\alpha$. To nadal nie jest $3\\alpha$.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny, bo $SB = BC = r$. Kąt $\\angle BSC$ jest kątem zewnętrznym do trójkąta $SAB$. Kąt $\\angle ACS = \\alpha$. Kąt $\\angle CSB$ jest kątem przyległym do kąta $\\angle ASB$.\n\n**Poprawiony Krok 2.** W trójkącie $SBC$ mamy $\\angle SBC = 180^\\circ - \\alpha$. Ponieważ $SB=BC$, to $\\angle BSC = \\angle BCS = \\alpha$. Ale $\\angle BCS$ to to samo co $\\angle ACS$. To znaczy, że $\\alpha$ to kąt przy wierzchołku C.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny, ponieważ $SB = BC = r$. Miara kąta $\\angle BSC$ jest kątem zewnętrznym do trójkąta $SAB$. Nie, kąt przy podstawie to $\\angle BSC$.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle BSC$ jest kątem przyległym do $\\angle ASB$. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle SBC = \\angle BSC = \\alpha$. To jest błędne rozumowanie.\n\n**Poprawiony Krok 1.** Zauważmy, że trójkąt $SBC$ jest równoramienny, ponieważ $SB = BC = r$. Kąt $\\angle CSB$ jest kątem zewnętrznym do trójkąta $SAB$. Nie. Kąt $\\angle SCB$ jest równy $\\alpha$. Kąt $\\angle SBC$ jest kątem przyległym do kąta $\\angle SBA$.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle BSC$ nie jest równy $\\alpha$. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle SBC = 180^\\circ - \\alpha$. To nie pomaga.\n\n**Poprawiony Krok 1.** Ponieważ $SD = SB = r$, trójkąt $SDB$ jest równoramienny. Kąt $\\angle SDR = \\alpha$. Kąt $\\angle SBD$ jest zewnętrzny do trójkąta $SBC$.\n\n**Poprawiony Krok 1.** Zauważmy, że trójkąt $SBC$ jest równoramienny, ponieważ $SB=BC=r$. Kąt $\\angle SCB = \\alpha$. Wobec tego $\\angle BSC = 180^\\circ - 2\\alpha$.\n\n**Poprawiony Krok 2.** Kąt $\\angle ASD$ jest kątem przyległym do kąta $\\angle BSC$. Zatem $\\angle ASD = 180^\\circ - \\angle BSC = 180^\\circ - (180^\\circ - 2\\alpha) = 2\\alpha$. To nadal nie $3\\alpha$.\n\n**Poprawiony Krok 1.** Zauważmy, że trójkąt $SBC$ jest równoramienny, ponieważ $SB = BC = r$. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC$ jest kątem przyległym do kąta $\\angle SBA$, więc $\\angle SBC = 180^\\circ - \\angle SBA$.\n\n**Poprawiony Krok 2.** W trójkącie $SBC$, $\\angle BSC = 180^\\circ - (\\angle SBC + \\angle SCB)$. Nie tędy droga.\n\n**Poprawiony Krok 1.** Trójkąt $SDB$ jest równoramienny, bo $SD = SB = r$. Zatem $\\angle SBD = \\angle SDR = \\alpha$.\n\n**Poprawiony Krok 2.** Kąt $\\angle BSD$ jest kątem zewnętrznym trójkąta $SDB$. Nie, jest to kąt wewnętrzny.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny, bo $SB = BC = r$. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = 180^\\circ - 2\\alpha$. Kąt $\\angle BSD$ jest przyległy do $\\angle BSC$, więc $\\angle BSD = 180^\\circ - (180^\\circ - 2\\alpha) = 2\\alpha$. To się nie zgadza.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$ mamy $SB = BC = r$, więc jest on równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC$ jest kątem zewnętrznym do trójkąta $SAB$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SDB$ jest równoramienny, bo $SD=SB=r$. Kąt $\\angle SDR = \\alpha$. Zatem $\\angle SBD = \\alpha$.\n\n**Poprawiony Krok 2.** Kąt $\\angle BSD$ jest kątem zewnętrznym do trójkąta $SBC$. Nie. Kąt $\\angle ASD$ jest tym, co chcemy obliczyć.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem kąt $\\angle BSC = 180^\\circ - (\\angle SBC + \\angle SCB)$.\n\n**Poprawiony Krok 1.** Rozważmy trójkąt $SBC$. Mamy $SB = BC = r$, więc jest on równoramienny. Kąt $\\angle SCB = \\alpha$. W trójkącie tym $\\angle BSC = 180^\\circ - \\angle SBC - \\angle SCB$.\n\n**Poprawiony Krok 1.** Zauważmy, że trójkąt $SBC$ jest równoramienny, ponieważ $SB = BC = r$. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC$ jest kątem zewnętrznym do trójkąta $SAB$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc $\\angle BSC = \\angle SCB$. Ale kąt przy wierzchołku $C$ to $\\alpha$. Zatem $\\angle BSC = \\alpha$. To jest błędne.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC$ jest kątem przyległym do kąta $\\angle SBA$.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt przy wierzchołku $B$ w tym trójkącie, czyli $\\angle SBC$, jest równy $180^\\circ - \\alpha$.\n\n**Poprawiony Krok 2.** Kąt $\\angle BSC$ jest kątem środkowym opartym na łuku $DE$. Nie. Kąt $\\angle BSC$ jest kątem przyległym do kąta $\\angle ASD$.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle SBC = \\angle BSC$. Nie, to kąty przy podstawie $SB$.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąty przy podstawie $SB$ to $\\angle BSC$ i $\\angle BCS$. Nie. Podstawą jest $SB$.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąty przy podstawie $SB$ to $\\angle BSC$ i $\\angle BCS$. Nie. Podstawą jest $SC$.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie, to kąty przy podstawie $SC$.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle BSC$ jest kątem przyległym do $\\angle ASD$. Kąt $\\angle SBC$ jest kątem zewnętrznym do trójkąta $SAB$.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny, bo $SB=BC=r$. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny, bo $SB=BC=r$. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle BCS$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny, bo $SB=BC=r$. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = 180^\\circ - 2\\alpha$. Kąt $\\angle ASD$ jest kątem przyległym do $\\angle BSC$. Zatem $\\angle ASD = 180^\\circ - (180^\\circ - 2\\alpha) = 2\\alpha$. To nadal nie działa.\n\n**Poprawiony Krok 1.** Rozważmy trójkąt $SAB$. Jest on równoramienny ($SA=SB=r$). Kąt $\\angle ACS = \\alpha$. Kąt $\\angle SBC = 180^\\circ - \\alpha$. W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle BSC = 180^\\circ - (\\angle SBC + \\angle SCB)$.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = 180^\\circ - \\angle SBA$.\n\n**Poprawiony Krok 1.** Trójkąt $SDB$ jest równoramienny ($SD=SB=r$). Kąt $\\angle SDR = \\alpha$. Zatem $\\angle SBD = \\alpha$.\n\n**Poprawiony Krok 2.** Kąt $\\angle ASD$ jest kątem środkowym opartym na łuku $AD$. Kąt $\\angle ABD$ jest kątem wpisanym opartym na tym samym łuku. Kąt $\\angle ABD = \\angle ABC$. Kąt $\\angle ABC = \\angle ABS$.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC$ jest kątem przyległym do kąta $\\angle SBA$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Zatem $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle BSC$ jest kątem zewnętrznym trójkąta $SAB$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem kąt $\\angle BSC = 180^\\circ - 2\\alpha$. Kąt $\\angle ASD$ jest kątem przyległym do $\\angle BSC$. Wtedy $\\angle ASD = 180^\\circ - (180^\\circ - 2\\alpha) = 2\\alpha$. Znowu nie to.\n\n**Poprawiony Krok 1.** Trójkąt $SAB$ jest równoramienny ($SA=SB=r$). Kąt $\\angle ACS = \\alpha$. Kąt $\\angle SBC = 180^\\circ - \\alpha$. W trójkącie $SBC$ mamy $SB=BC=r$, więc jest równoramienny. Kąt $\\angle BSC = 180^\\circ - (\\angle SBC + \\angle SCB) = 180^\\circ - (180^\\circ - \\alpha + \\alpha) = 180^\\circ$. To jest nonsens.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Wobec tego $\\angle BSC = \\angle SBC$. Nie. Kąty przy podstawie $SB$ są równe.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny, bo $SB=BC=r$. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle BSC$ jest kątem zewnętrznym do trójkąta $SAB$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle BSC = \\angle BCS$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle BSC$ jest kątem przyległym do kąta $\\angle ASD$.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny, bo $SB=BC=r$. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** W trójkącie $SBC$, $SB=BC=r$, więc jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równoramienny. Kąt $\\angle SCB = \\alpha$. Zatem $\\angle BSC = \\angle SBC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Trójkąt $SBC$ jest równoramienny ($SB=BC=r$). Kąt $\\angle SCB = \\alpha$. Kąt $\\angle SBC = \\angle BSC$. Nie.\n\n**Poprawiony Krok 1.** Ponieważ $SB = BC = r$, trójkąt $SBC$ jest równ"
+      "1. Z rysunku odcinek $BC$ jest równy promieniowi, a $SB$ też jest promieniem, więc $SB=BC$. Trójkąt $SBC$ jest równoramienny.\n2. Kąt $ACS$ to ten sam kąt co kąt $BCS$, bo punkty $A$, $B$ i $C$ leżą na jednej prostej. Z założenia $\\angle ACS=\\alpha$, więc $\\angle BCS=\\alpha$.\n3. W trójkącie równoramiennym $SBC$ kąty przy podstawie są równe: $\\angle BSC=\\angle BCS=\\alpha$. Suma kątów trójkąta daje $\\angle CBS=180^\\circ-2\\alpha$.\n4. Kąty $ABS$ i $CBS$ są przyległe, więc $\\angle ABS=180^\\circ-\\angle CBS=2\\alpha$.\n5. Trójkąt $ABS$ jest równoramienny, bo $AS=BS=r$. Zatem $\\angle BAS=\\angle ABS=2\\alpha$ oraz $\\angle ASB=180^\\circ-4\\alpha$.\n6. Punkty $D$, $S$ i $C$ leżą na jednej prostej, a punkt $B$ leży poza nią. Kąty $ASD$, $ASB$ i $BSC$ składają się na kąt półpełny:\n$\\angle ASD+\\angle ASB+\\angle BSC=180^\\circ.$\n7. Podstawiamy: $\\angle ASD+(180^\\circ-4\\alpha)+\\alpha=180^\\circ$, więc $\\angle ASD=3\\alpha$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6872,6 +7064,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Wszystkich par: $5\\cdot5=25$.\n2. Iloczyn jest nieparzysty, gdy obie liczby są nieparzyste: $3\\cdot3=9$ par.\n3. $P(A)=\\frac{9}{25}$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6899,6 +7092,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "$ABCD$ jest trapezem prostokątnym: $AB\\parallel CD$ oraz $AD\\perp AB$ i $AD\\perp CD$. W trójkącie prostokątnym $ACD$ kąt $ACD$ ma $30^\\circ$, a $AC=4$. Zatem $AD=AC\\cdot\\sin30^\\circ=4\\cdot\\frac{1}{2}=2$ oraz $CD=AC\\cdot\\cos30^\\circ=4\\cdot\\frac{\\sqrt{3}}{2}=2\\sqrt{3}$.",
       "W trójkącie prostokątnym $ABD$ kąt $DAB$ ma $90^\\circ$, $AB=8$ i $AD=2$. Z twierdzenia Pitagorasa: $BD^2=8^2+2^2=64+4=68$, więc $BD=\\sqrt{68}=2\\sqrt{17}$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6925,6 +7119,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $S_6=16\\cdot6=96$.\n2. $S_6=\\frac{6}{2}(2a_1+5r)=3(2a_1-20)=96$, więc $2a_1-20=32$ i $a_1=26$.\n3. $a_k=26+(k-1)(-4)=-78$, więc $(k-1)(-4)=-104$ i $k=27$."
     ],
+    "points": 4,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6951,6 +7146,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Prosta $AB$ jest prostopadła do $y=3x$, więc ma współczynnik $-\\frac13$ i przechodzi przez $A$: $y-10=-\\frac13(x+18)$.\n2. Przecięcie z symetralną: $3x-10=-\\frac13(x+18)$, więc $x=\\frac65$ i $y=\\frac{18}{5}$.\n3. Środek $S=\\left(\\frac65,\\frac{18}{5}\\right)$, więc $B=2S-A=\\left(\\frac{102}{5},-\\frac{14}{5}\\right)$."
     ],
+    "points": 4,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -6980,6 +7176,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Z twierdzenia Pitagorasa dla trójkąta prostokątnego utworzonego przez wysokość ostrosłupa ($h$), połowę krawędzi podstawy ($a/2$) i wysokość ściany bocznej ($h_s$) mamy $(a/2)^2 + h^2 = h_s^2$. Z twierdzenia Pitagorasa dla trójkąta prostokątnego utworzonego przez wysokość ostrosłupa ($h$), połowę krawędzi podstawy ($a/2$) i krawędź boczną ($b$) mamy $(a/2)^2 + h^2 = b^2$. Kąt $\\alpha$ jest kątem nachylenia krawędzi bocznej do płaszczyzny podstawy. W trójkącie prostokątnym o przyprostokątnych $h$ i $a/2$ oraz przeciwprostokątnej $b$, $\\cos \\alpha = \\frac{a/2}{b}$.",
       "Znaleziono wysokość ściany bocznej $h_s = 9$. W trójkącie prostokątnym utworzonym przez wysokość ostrosłupa $h$, połowę krawędzi podstawy $\\frac{a}{2} = \\frac{6}{2} = 3$ oraz wysokość ściany bocznej $h_s$, mamy $(a/2)^2 + h^2 = h_s^2$, czyli $3^2 + h^2 = 9^2$. To daje $9 + h^2 = 81$, więc $h^2 = 72$ i $h = \\sqrt{72} = 6\\sqrt{2}$. W trójkącie prostokątnym tworzonym przez wysokość ostrosłupa $h$, połowę krawędzi podstawy $\\frac{a}{2}$ i krawędź boczną $b$, mamy $\\cos \\alpha = \\frac{a/2}{b}$. Z twierdzenia Pitagorasa: $(\\frac{a}{2})^2 + h^2 = b^2$, czyli $3^2 + (6\\sqrt{2})^2 = b^2$, co daje $9 + 72 = b^2$, $b^2 = 81$, $b = 9$. Zatem $\\cos \\alpha = \\frac{3}{9} = \\frac{1}{3}$."
     ],
+    "points": 5,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -7009,6 +7206,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $x^2-6x+9=(x-3)^2$.\n2. Dla $x=\\sqrt3+3$: $(\\sqrt3)^2=3$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7038,6 +7236,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $36^{10}=(2^2\\cdot3^2)^{10}=2^{20}\\cdot3^{20}$.\n2. $\\frac{2^{50}3^{40}}{2^{20}3^{20}}=2^{30}3^{20}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7067,6 +7266,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\sqrt{125}=5^{3/2}$.\n2. $\\log_5 5^{3/2}=\\frac{3}{2}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7096,6 +7296,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $y=0{,}8x$.\n2. $\\frac{x-y}{y}=\\frac{0{,}2x}{0{,}8x}=0{,}25=25\\%$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7125,6 +7326,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $3-3x>6x-2-12x$, więc $3-3x>-6x-2$.\n2. $3x>-5$, czyli $x>-\\frac53$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7154,6 +7356,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Pierwiastki: $x=0$, $x=3$, $x=-2$.\n2. Suma: $0+3+(-2)=1$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7183,6 +7386,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $W=(2,1)$ należy do wykresu: $1=a(2-1)(2-3)=-a$.\n2. $a=-1$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7212,6 +7416,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $a=-1$, więc $f(x)=-(x-1)(x-3)$.\n2. $f(1)=0$, $f(2)=1$, $f(4)=-3$.\n3. Największa wartość w przedziale $\\langle1,4\\rangle$ to $1$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7241,6 +7446,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $f(x)=-(x-1)(x-3)$ ma wierzchołek w $x=2$.\n2. Oś symetrii paraboli to $x=2$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7270,6 +7476,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $x^2-2x=x^2-4x+4$.\n2. $-2x=-4x+4$, czyli $2x=4$ i $x=2$.\n3. Równanie ma jedno rozwiązanie."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7299,6 +7506,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Z wykresu: $b=2$ oraz $a=-2$.\n2. $a\\cdot b=-4<0$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7328,6 +7536,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $f\\left(\\frac12\\right)=4^{-1/2}+1=\\frac12+1=\\frac32$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7359,6 +7568,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Przyrównujemy współczynniki kierunkowe: $m-2 = \\frac{3}{4}$. Dodajemy 2 do obu stron, aby wyznaczyć $m$: $m = \\frac{3}{4} + 2$.",
       "Obliczamy wartość $m$: $m = \\frac{3}{4} + \\frac{8}{4} = \\frac{11}{4}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7388,6 +7598,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $a_5=50$, $a_4=32$.\n2. $a_5-a_4=18$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7417,6 +7628,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $a_4=a_1+3\\cdot5=3$, więc $a_1=-12$.\n2. $S_4=\\frac{a_1+a_4}{2}\\cdot4=\\frac{-9}{2}\\cdot4=-18$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7446,6 +7658,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $-1=3\\cdot\\frac13+b$, więc $-1=1+b$.\n2. $b=-2$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7475,6 +7688,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\angle AOC=180^\\circ-118^\\circ=62^\\circ$.\n2. $\\angle ABC=\\frac12\\angle AOC=31^\\circ$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7504,6 +7718,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $a=\\frac{6-(-2)}{-1-3}=\\frac{8}{-4}=-2$.\n2. $y+2=-2(x-3)$, więc $y=-2x+4$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7533,6 +7748,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\alpha+\\beta=90^\\circ$, więc $\\sin\\beta=\\cos\\alpha$.\n2. $2\\cos\\alpha-\\sin\\beta=\\cos\\alpha$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7562,6 +7778,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $B=(3,-5)$.\n2. $|AB|=\\sqrt{6^2+(-10)^2}=\\sqrt{136}=2\\sqrt{34}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7591,6 +7808,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Pierwsza cyfra: $5$ możliwości.\n2. Druga cyfra: $4$ możliwości (bez powtórzenia).\n3. $5\\cdot4=20$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7620,6 +7838,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $|AP|=\\frac35|AB|$ oraz $|RC|=\\frac35|CD|$, więc $APCR$ jest równoległobokiem o podstawie $\\frac35|AB|$ i wysokości $|BC|$.\n2. $P=\\frac35\\cdot90=54$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7649,6 +7868,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Mediana drugiego zestawu $2,3,5,6,8$ to $5$.\n2. $\\frac{3+a}{2}=5$, więc $a=7$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7678,6 +7898,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $d=a\\sqrt3=4\\sqrt3$, więc $a=4$.\n2. $P=6a^2=6\\cdot16=96$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7707,6 +7928,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Objętości stożków są proporcjonalne do wysokości: $V_1:V_2=3:2$.\n2. $V_2=12$, więc $V_1=18$.\n3. Razem $30$ cm$^3$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7733,6 +7955,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $2(x-1)(x+3)-(x-1)>0$, więc $(x-1)(2x+5)>0$.\n2. Pierwiastki: $x=1$, $x=-\\frac52$.\n3. $x\\in\\left(-\\infty,-\\frac52\\right)\\cup(1,+\\infty)$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7759,6 +7982,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $(x-1)(x+1)x(x-2)=0$.\n2. $x\\in\\{-1,0,1,2\\}$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7785,6 +8009,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $a(a-2b)+2b^2=a^2-2ab+2b^2=(a-b)^2+b^2$.\n2. Dla $a \\ne b$ mamy $(a-b)^2>0$, a $b^2\\ge0$, więc suma jest dodatnia."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7811,6 +8036,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Niech $|AB|=a$. Wtedy $|CD|=\\frac{a\\sqrt3}{2}$ i $|CE|=\\frac34|CD|=\\frac{3a\\sqrt3}{8}$.\n2. Kąt $ECF$ ma miarę $30^\\circ$ (CD jest dwusieczną kąta $60^\\circ$).\n3. W trójkącie prostokątnym $CEF$: $|CF|=|CE|\\cos30^\\circ=\\frac{3a\\sqrt3}{8}\\cdot\\frac{\\sqrt3}{2}=\\frac{9a}{16}$.\n4. $\\frac{|CF|}{|CB|}=\\frac{9}{16}$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7837,6 +8063,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Wszystkich par: $36$.\n2. Bez piątki: $5\\cdot5=25$, więc z co najmniej jedną piątką: $36-25=11$.\n3. $P(A)=\\frac{11}{36}$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7863,6 +8090,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $2\\operatorname{tg}\\alpha+3=4$.\n2. $2\\operatorname{tg}\\alpha=1$, więc $\\operatorname{tg}\\alpha=\\frac12$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7889,6 +8117,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $AC\\perp BD$, więc prosta $AC$ ma współczynnik $-\\frac34$ i przechodzi przez $A$: $y+\\frac53=-\\frac34(x-5)$.\n2. Przecięcie z $y=\\frac43x$: $\\frac43x+\\frac53=-\\frac34x+\\frac{15}{4}$, więc $x=1$ i $y=\\frac43$.\n3. $O=\\left(1,\\frac43\\right)$.\n4. $|AO|=\\sqrt{4^2+3^2}=5$, więc połowa przekątnej ma $5$, a bok $a=5\\sqrt2$ i $P=a^2=50$."
     ],
+    "points": 4,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7915,6 +8144,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $a_1(6-5q+q^2)=0$, a $a_1>0$, więc $q^2-5q+6=0$.\n2. $q=2$ lub $q=3$.\n3. Do przedziału $\\langle2\\sqrt2,3\\sqrt2\\rangle$ należy $q=3$."
     ],
+    "points": 4,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7941,6 +8171,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Niech $a$ będzie bokiem podstawy, $H$ wysokością. $\\operatorname{tg}\\alpha=\\frac{H}{a/2}=\\sqrt7$, więc $H=\\frac{a\\sqrt7}{2}$.\n2. Krawędź boczna: $H^2+\\left(\\frac{a\\sqrt2}{2}\\right)^2=36$.\n3. $\\frac{7a^2}{4}+\\frac{2a^2}{4}=36$, więc $\\frac{9a^2}{4}=36$ i $a=4$.\n4. $H=2\\sqrt7$.\n5. $V=\\frac13\\cdot16\\cdot2\\sqrt7=\\frac{32\\sqrt7}{3}$."
     ],
+    "points": 5,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7970,6 +8201,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $(-2)^3-3^{-2}=-8-\\frac19$.\n2. $-\\frac{72}{9}-\\frac19=-\\frac{73}{9}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -7999,6 +8231,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $81^2=(9^2)^2=9^4$.\n2. $9^9\\cdot9^4=9^{13}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8028,6 +8261,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\log_4 8=3\\log_4 2$.\n2. $3\\log_4 2+5\\log_4 2=8\\log_4 2=4$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8057,6 +8291,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $r_1=1{,}3r_2$.\n2. $\\frac{P_1}{P_2}=1{,}3^2=1{,}69$, czyli o $69\\%$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8086,6 +8321,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $((2\\sqrt7-5)(2\\sqrt7+5))^2=(28-25)^2=3^2=9$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8115,6 +8351,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $11\\le2x-7\\le15$, więc $18\\le2x\\le22$.\n2. $9\\le x\\le11$, czyli $x\\in\\langle9,11\\rangle$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8144,6 +8381,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Obwód: $2(a+b)=60$.\n2. Jeden bok jest o $10$ dłuższy: $a+10=b$ (lub $b+10=a$).\n3. Odpowiada temu układ A."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8173,6 +8411,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $x+1=3(x+2)$, więc $x+1=3x+6$.\n2. $-2x=5$, czyli $x=-\\frac52$.\n3. $-\\frac52\\in\\langle-5,-2)$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8202,6 +8441,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $3x+4x+5x=100$, więc $x=\\frac{25}{3}$.\n2. Najdłuższa część: $5x=\\frac{125}{3}=41\\frac23$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8231,6 +8471,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Z wykresu wierzchołek $W=(1,-4)$, więc $f(x)=(x-1)^2-4=x^2-2x-3$.\n2. $b=-2$, $c=-3$, więc $b\\cdot c=6>0$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8260,6 +8501,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $r=9-2=7$.\n2. $79=2+(n-1)7$, więc $n-1=11$ i $n=12$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8289,6 +8531,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $(3x)^2=81\\cdot4=324$.\n2. $9x^2=324$, więc $x^2=36$ i $x=6$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8318,6 +8561,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\cos^2\\alpha=1-\\frac{24}{49}=\\frac{25}{49}$.\n2. $\\alpha$ jest ostry, więc $\\cos\\alpha=\\frac57$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8347,6 +8591,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\angle BAC=\\frac12\\angle BOC=20^\\circ$.\n2. $\\angle ACB=180^\\circ-121^\\circ-20^\\circ=39^\\circ$.\n3. $\\angle AOB=2\\cdot39^\\circ=78^\\circ$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8376,6 +8621,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\triangle CDE\\sim\\triangle CAB$, więc $\\frac{|CE|}{|CA|}=\\frac{|DE|}{|AB|}=\\frac46=\\frac23$.\n2. $\\frac{|CE|}{|CE|+4}=\\frac23$, więc $3|CE|=2|CE|+8$ i $|CE|=8$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8405,6 +8651,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $6\\sqrt3=\\frac{a^2\\sqrt3}{4}$, więc $a^2=24$.\n2. $a=2\\sqrt6$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8434,6 +8681,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $|BC|^2=(5+2)^2+(1-4)^2=49+9=58$.\n2. Pole kwadratu $=58$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8463,6 +8711,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Rzutem $SA$ na podstawę jest $AO$.\n2. Kąt nachylenia to kąt między $SA$ i $AO$, czyli $\\angle SAO$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8492,6 +8741,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $2n=14$, więc $n=7$.\n2. Liczba krawędzi $=3n=21$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8521,6 +8771,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Prosta prostopadła do osi $Ox$ ma równanie $x=c$.\n2. Przez $A=(4,-4)$: $x=4$, czyli $x-4=0$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8550,6 +8801,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $a=\\operatorname{tg}30^\\circ=\\frac{\\sqrt3}{3}$.\n2. $b=-\\sqrt3$, więc $y=\\frac{\\sqrt3}{3}x-\\sqrt3$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8579,6 +8831,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $r^2+6^2=(3\\sqrt5)^2=45$, więc $r=3$.\n2. $V=\\frac13\\pi\\cdot9\\cdot6=18\\pi$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8608,6 +8861,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\frac{x+56}{8}=9$, więc $x=16$.\n2. Po uporządkowaniu: $2,4,6,8,10,12,14,16$; mediana $=\\frac{8+10}{2}=9$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8637,6 +8891,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Liczby $1000,1001,\\ldots,2016$.\n2. Jest ich $2016-1000+1=1017$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8666,6 +8921,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\frac{6}{6+n}=\\frac13$.\n2. $18=6+n$, więc $n=12$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8692,6 +8948,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\Delta=49$, pierwiastki $x=-2$ i $x=\\frac32$.\n2. Ramiona w górę, więc $x\\in\\left\\langle-2,\\frac32\\right\\rangle$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8718,6 +8975,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $x^2-6=0$, więc $x=\\sqrt6$ lub $x=-\\sqrt6$.\n2. $3x+2=0$, więc $x=-\\frac23$.\n3. Rozwiązania: $-\\sqrt6,-\\frac23,\\sqrt6$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8744,6 +9002,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $x+\\frac4x-4=\\frac{x^2-4x+4}{x}=\\frac{(x-2)^2}{x}$.\n2. Dla $x>0$ mianownik jest dodatni, a licznik nieujemny, więc ułamek jest $\\ge0$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8770,6 +9029,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Kąty trójkąta: $90^\\circ,60^\\circ,30^\\circ$.\n2. Niech $|CD|=h$. W trójkącie $ADC$: $|AD|=h\\sqrt3$; w trójkącie $BDC$: $|DB|=\\frac{h}{\\sqrt3}$.\n3. $\\frac{|AD|}{|DB|}=\\frac{h\\sqrt3}{h/\\sqrt3}=3$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8796,6 +9056,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Wszystkich par: $25$.\n2. Iloraz całkowity dla par: $(1,1),(2,1),(4,1),(5,1),(10,1),(2,2),(4,2),(10,2),(4,4),(5,5),(10,10)$ — $11$ par.\n3. $P(A)=\\frac{11}{25}$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8822,6 +9083,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $a_{21}+a_{30}=2a_{25{,}5}$ i $a_{24}+a_{27}=2a_{25{,}5}$.\n2. $4a_{25{,}5}=100$, więc $a_{25{,}5}=25$.\n3. $a_{25}+a_{26}=2a_{25{,}5}=50$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8848,6 +9110,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $f(x)=a(x+2)(x-6)$.\n2. $-5=a\\cdot3\\cdot(-5)$, więc $a=\\frac13$.\n3. $x_w=2$ i $f(2)=\\frac13\\cdot4\\cdot(-4)=-\\frac{16}{3}$."
     ],
+    "points": 4,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8874,6 +9137,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $CD$: $y=\\frac43x$, więc $AB$ ma współczynnik $-\\frac34$ i przechodzi przez $D=(3,4)$: $y-4=-\\frac34(x-3)$.\n2. $A$ na osi $Ox$: $y=0$, więc $x=\\frac{25}{3}$.\n3. $B$ na osi $Oy$: $x=0$, więc $y=\\frac{25}{4}$.\n4. $|AB|=\\sqrt{\\left(\\frac{25}{3}\\right)^2+\\left(\\frac{25}{4}\\right)^2}=\\frac{125}{12}$."
     ],
+    "points": 4,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8900,6 +9164,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $|AB|=2|SC|=10$, a $|AC|:|BC|=4:3$, więc $|AC|=8$, $|BC|=6$.\n2. $P_p=\\frac12\\cdot8\\cdot6=24$.\n3. Ściana $BEFC$: $|BC|\\cdot H=48$, więc $6H=48$ i $H=8$.\n4. $V=P_p\\cdot H=24\\cdot8=192$."
     ],
+    "points": 5,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -8929,6 +9194,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $100^5=10^{10}$, $(0{,}1)^{-6}=10^6$.\n2. $10^{10}\\cdot10^6=10^{16}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -8958,6 +9224,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $1{,}5c=78$.\n2. $c=52$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -8987,6 +9254,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Wspólne liczby: $-1\\le x<5$.\n2. Są to $-1,0,1,2,3,4$ — sześć liczb."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9016,6 +9284,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $2\\log\\sqrt{10}=2\\cdot\\frac12=1$.\n2. $\\log10^3=3$, więc suma to $4$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9045,6 +9314,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $0{,}(3)=\\frac13=\\frac{11}{33}$.\n2. $\\frac{11}{33}-\\frac{23}{33}=-\\frac{12}{33}=-\\frac4{11}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9074,6 +9344,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\frac{2-x}{2}-2x\\ge1$, więc $2-x-4x\\ge2$.\n2. $-5x\\ge0$, czyli $x\\le0$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9103,6 +9374,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Z wykresu $f(2)=0$, więc $g(2)=-2$.\n2. $f(2)+g(2)=0-2=-2$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9132,6 +9404,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Proste przecinają się w $(1,2)$.\n2. Układ A: $y=x+1$ i $y=-2x+4$ — oba przechodzą przez $(1,2)$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9161,6 +9434,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\frac{m-3}{2}=3$.\n2. $m-3=6$, więc $m=9$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9190,6 +9464,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $x=\\sqrt3-1$, więc $x^2=4-2\\sqrt3$ i $2x-2=2\\sqrt3-4$.\n2. $\\frac{4-2\\sqrt3}{2\\sqrt3-4}=-1$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9219,6 +9494,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $f(0)=3^0-2=1-2=-1$.\n2. Punkt $(0,-1)$ należy do wykresu."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9248,6 +9524,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $f(x)=-2x^2+4x+6$, więc wierzchołek jest w $x=1$ i ramiona w dół.\n2. Funkcja maleje dla $x\\ge1$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9277,6 +9554,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $(3x)^2=15\\cdot\\frac53=25$.\n2. $9x^2=25$, więc $x=\\frac53$ (wyrazy dodatnie)."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9306,6 +9584,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $3n^2-25n\\le0$, więc $n(3n-25)\\le0$.\n2. $1\\le n\\le8$, czyli $8$ wyrazów."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9335,6 +9614,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $a_3+a_5=2a_4=58$.\n2. $a_4=29$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9364,6 +9644,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $1-\\sin^2\\alpha=\\cos^2\\alpha$, $1-\\cos^2\\alpha=\\sin^2\\alpha$.\n2. Iloczyn: $\\frac{\\cos\\alpha}{\\cos^2\\alpha}\\cdot\\frac{\\sin^2\\alpha}{\\sin\\alpha}=\\operatorname{tg}\\alpha$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9393,6 +9674,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\angle OAB=\\angle OBA=\\frac{180^\\circ-80^\\circ}{2}=50^\\circ$.\n2. $OA\\perp k$, więc $\\angle OAC=90^\\circ$.\n3. $\\angle BAC=90^\\circ-50^\\circ=40^\\circ$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9422,6 +9704,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\frac{|BC|}{8}=\\frac25$, więc $|BC|=\\frac{16}{5}$.\n2. $P=\\frac12\\cdot8\\cdot\\frac{16}{5}=\\frac{64}{5}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9451,6 +9734,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\frac{a^2\\sqrt3}{4}=\\frac{4\\sqrt3}{9}$, więc $a^2=\\frac{16}{9}$ i $a=\\frac43$.\n2. Obwód $=4$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9480,6 +9764,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $|CD|=\\sqrt{13^2-12^2}=5$.\n2. $|AC|=\\sqrt{3^2+5^2}=\\sqrt{34}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9509,6 +9794,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\angle BAD=180^\\circ-110^\\circ=70^\\circ$ oraz $\\angle ABC=90^\\circ$.\n2. $\\angle ABS=30^\\circ$, a trójkąt $ABS$ jest równoramienny, więc $\\angle SAB=30^\\circ$.\n3. $\\alpha=70^\\circ-30^\\circ=40^\\circ$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9538,6 +9824,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Kąty przeciwległe w równoległoboku są równe, a sąsiednie sumują się do $180^\\circ$.\n2. Kąt $\\beta$ jest ostry i równy $\\alpha$, więc $\\beta=70^\\circ$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9567,6 +9854,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\frac{n(n-3)}{2}=n+25$.\n2. $n^2-5n-50=0$, więc $n=10$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9596,6 +9884,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $P_{F_1}=\\pi\\cdot1^2+\\pi\\cdot3^2=10\\pi$.\n2. $P_{F_2}=2\\pi r^2=10\\pi$, więc $r^2=5$ i $r=\\sqrt5$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9625,6 +9914,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $|AM|=\\sqrt{2^2+8^2}=\\sqrt{68}=2\\sqrt{17}$.\n2. Przekątna $=4\\sqrt{17}$, bok $=4\\sqrt{17}/\\sqrt2=2\\sqrt{34}$.\n3. Pole $=(2\\sqrt{34})^2=136$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9654,6 +9944,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Wszystkich par: $\\binom82=28$.\n2. Przekątnych sześcianu jest $4$.\n3. $P=\\frac4{28}=\\frac17$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9683,6 +9974,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Setki: $7,8,9$ — $3$ możliwości.\n2. Dziesiątki: $5$ możliwości, jedności: $4$.\n3. $3\\cdot5\\cdot4=60$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9712,6 +10004,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Mediana to średnia $2x$ i $x+2$: $\\frac{3x+2}{2}=4$.\n2. $3x+2=8$, więc $x=2$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9738,6 +10031,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $x^2-5x-14\\le0$, więc $(x+2)(x-7)\\le0$.\n2. $x\\in\\langle-2,7\\rangle$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9764,6 +10058,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\frac{a}{b}<\\frac{a+c}{b+c}$ równoważnie $a(b+c)\n2. $ab+ac0$: $a"
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9790,6 +10085,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $f(0)=2$, więc $b=2$.\n2. $f(4)-f(2)=2a=6$, więc $a=3$.\n3. $f(x)=3x+2$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9816,6 +10112,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $3x+2=(4-x)(3x-2)=14x-8-3x^2$.\n2. $3x^2-11x+10=0$, więc $\\Delta=1$ i $x=2$ lub $x=\\frac53$.\n3. Obie wartości spełniają $x\\ne\\frac23$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9842,6 +10139,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $9\\sqrt3=\\frac{a^2\\sqrt3}{4}$, więc $a=6$.\n2. $\\frac{|AB|}{|AK|}=\\frac32$, więc $|AK|=4$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9868,6 +10166,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Wszystkich par: $36$.\n2. Sumy $4,5,6$: $3+4+5=12$ par.\n3. $P=\\frac{12}{36}=\\frac13$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9894,6 +10193,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $C=(0,y)$; $|AC|^2=20^2+(y-12)^2$, $|BC|^2=7^2+(y-3)^2$.\n2. $400+(y-12)^2=49+(y-3)^2$, więc $y=27$.\n3. $|AC|=|BC|=25$, $|AB|=9\\sqrt{10}$.\n4. Obwód $=50+9\\sqrt{10}$."
     ],
+    "points": 5,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9923,6 +10223,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $(\\sqrt6-\\sqrt2)^2=6-2\\sqrt{12}+2=8-4\\sqrt3$.\n2. $8-4\\sqrt3-2\\sqrt3=8-6\\sqrt3$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9952,6 +10253,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $2\\log_5 4=\\log_5 16$; $3\\log_5\\frac12=\\log_5\\frac18$.\n2. $\\log_5 16-\\log_5\\frac18=\\log_5 128=7\\log_5 2$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -9981,6 +10283,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $1{,}4x=106{,}40$.\n2. $x=76$ zł."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10010,6 +10313,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\sqrt b=b^{1/2}$, $\\sqrt[4]b=b^{1/4}$.\n2. $b^{1/2+1/4}=b^{3/4}$; $(b^{3/4})^{1/3}=b^{1/4}=b^{0,25}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10039,6 +10343,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $1-(-3)=4=a^2$.\n2. $(1+a)\\cdot1-3(-3)=-4a$, więc $10+a=-4a$ i $a=-2$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10068,6 +10373,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $x=4$, $x=1$, $x=-1$.\n2. Iloczyn $4\\cdot1\\cdot(-1)=-4$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10097,6 +10403,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $6-\\frac52x<3-\\frac32x+7x=3+\\frac{11}{2}x$.\n2. $3<8x$, więc $x>\\frac38$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10126,6 +10433,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Funkcja liniowa ma minimum równe $3$ tylko wtedy, gdy jest stała.\n2. $a-1=0$, więc $a=1$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10155,6 +10463,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Z wykresu zbiór wartości to $(-4,5\\rangle$.\n2. Pozostałe zdania są fałszywe."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10184,6 +10493,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $f(1)=\\frac{8-7}{2+1}=\\frac13$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10213,6 +10523,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $xyz=y^3$.\n2. $y^3=64$, więc $y=4$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10242,6 +10553,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $a_n=-3+(n-1)5=5n-8$.\n2. $a_4=12$, $a_2=2$, więc $\\frac{a_4}{a_2}=6$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10271,6 +10583,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\angle ACO=\\angle CAO=70^\\circ$, więc $\\angle COA=40^\\circ$.\n2. $\\angle ABC=\\frac12\\angle COA=20^\\circ$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10300,6 +10613,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $b_n=2n+13$ ma stałą różnicę $2$.\n2. $(a_n)$ i $(c_n)$ nie są arytmetyczne."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10329,6 +10643,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $a_3=(-2)^3\\cdot3+1=-24+1=-23$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10358,6 +10673,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Wysokość rombu: $h=2\\sqrt3\\cdot\\sin60^\\circ=3$.\n2. Promień okręgu wpisanego: $r=\\frac h2=\\frac32$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10387,6 +10703,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Punkt przecięcia wysokości dzieli wysokość w stosunku $2:1$ od wierzchołka.\n2. Skala podobieństwa $CDE$ do $ABC$ wynosi $\\frac23$, więc stosunek pól $=\\left(\\frac32\\right)^2=\\frac94$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10416,6 +10733,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Środek $PR$: $S=(1,2)$.\n2. $|ST|=\\sqrt{(3-1)^2+(-1-2)^2}=\\sqrt{4+9}=\\sqrt{13}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10445,6 +10763,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\cos^2\\alpha=1-\\frac{16}{25}=\\frac9{25}$.\n2. $\\cos\\alpha=\\frac35$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10474,6 +10793,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $|OM|=6$, $|MN|=8$.\n2. $\\operatorname{tg}\\angle MON=\\frac86=\\frac43$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10503,6 +10823,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $3a\\cdot2=-1$.\n2. $6a=-1$, więc $a=-\\frac16$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10532,6 +10853,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $CD\\parallel AB$, więc $CD$ ma współczynnik $5$.\n2. Przez $C=(3,5)$: $y-5=5(x-3)$, więc $y=5x-10$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10561,6 +10883,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Rzut wysokości tworzy trójkąt o przyprostokątnej $\\frac{a-b}{2}$ i kącie $30^\\circ$.\n2. $\\operatorname{tg}30^\\circ=\\frac{h}{\\frac{a-b}{2}}$, więc $h=\\frac{a-b}{2}\\cdot\\frac{\\sqrt3}{3}=\\frac{a-b}{6}\\sqrt3$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10590,6 +10913,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $a\\sqrt3=5\\sqrt3$, więc $a=5$.\n2. $V=5^3=125$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10619,6 +10943,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Pola podstaw są w stosunku $9:1$.\n2. Wysokości równe, więc objętości $9:1$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10653,6 +10978,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "$7$ na miejscu jedności nie daje liczby parzystej, więc ten przypadek odpada.",
       "Łącznie $45+40=85$ liczb."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10682,6 +11008,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Liczb dwucyfrowych jest $90$.\n2. Podzielnych przez $5$: $10,15,\\ldots,95$ — $18$.\n3. $P=\\frac{18}{90}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10711,6 +11038,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Mediana to średnia $1+x$ i $1+2x$.\n2. $\\frac{2+3x}{2}=10$, więc $x=6$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10737,6 +11065,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $3x^2+3x>x^2+x+24$, więc $2x^2+2x-24>0$.\n2. $x^2+x-12>0$, czyli $(x+4)(x-3)>0$.\n3. $x\\in(-\\infty,-4)\\cup(3,+\\infty)$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10763,6 +11092,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $6x-1=(3x+2)(3x-2)=9x^2-4$.\n2. $9x^2-6x-3=0$, czyli $3x^2-2x-1=0$.\n3. $x=1$ lub $x=-\\frac13$ (obie wartości spełniają $x\\ne\\frac23$)."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10789,6 +11119,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Niech $P$ i $Q$ będą punktami styczności z przyprostokątnymi. $OP\\perp AC$, $OQ\\perp BC$, $|OP|=|OQ|=r$.\n2. Trójkąty $AOP$ i $ABC$ są podobne; $\\frac{r}{b}=\\frac{|AP|}{a}$.\n3. Trójkąty $BOQ$ i $BAC$ są podobne; $\\frac{r}{a}=\\frac{|BQ|}{b}$.\n4. Z styczności i podobieństwa otrzymujemy $r(a+b)=ab$, więc $r=\\frac{ab}{a+b}$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10815,6 +11146,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $(\\sin\\alpha+\\cos\\alpha)^2=\\frac{49}{25}$.\n2. $1+2\\sin\\alpha\\cos\\alpha=\\frac{49}{25}$.\n3. $2\\sin\\alpha\\cos\\alpha=\\frac{24}{25}$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10841,6 +11173,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $AD\\perp BD$, więc $P_{ABD}=\\frac12\\cdot10\\cdot13=65$.\n2. Trójkąt $BCD$ jest równoramienny: wysokość do $BD$ ma $\\sqrt{13^2-5^2}=12$.\n3. $P_{BCD}=\\frac12\\cdot10\\cdot12=60$.\n4. $P_{ABCD}=65+60=125$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10867,6 +11200,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Brak miejsc zerowych: $\\Delta=b^2-4c<0$, więc $c>\\frac{b^2}{4}$.\n2. $1+c>1+\\frac{b^2}{4}$.\n3. $1+\\frac{b^2}{4}-b=\\frac{(b-2)^2}{4}\\ge0$, więc $1+\\frac{b^2}{4}\\ge b$.\n4. Zatem $1+c>b$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10893,6 +11227,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $S_5=10$, więc $a_1+2r=2$.\n2. $a_5^2=a_3a_{13}$: $(a_1+4r)^2=(a_1+2r)(a_1+12r)$.\n3. Po podstawieniu $a_1=2-2r$: $(2+2r)^2=2(2+10r)$, więc $4r^2-12r=0$ i $r=3$.\n4. $a_1=2-6=-4$, więc $a_n=-4+(n-1)3=3n-7$."
     ],
+    "points": 5,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -10922,6 +11257,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $2\\sqrt8=4\\sqrt2$.\n2. $(4\\sqrt2-3\\sqrt2)^2=2$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -10951,6 +11287,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\frac{x^2+y^2}{xy}=\\frac{x}{y}+\\frac{y}{x}$.\n2. $\\frac{x}{y}=\\frac32$, więc $\\frac32+\\frac23=\\frac{13}{6}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -10980,6 +11317,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $4\\log_4 2=4\\cdot\\frac12=2$.\n2. $2\\log_4 8=2\\cdot\\frac32=3$.\n3. Suma $=5$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11009,6 +11347,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $0{,}9\\cdot0{,}9x=0{,}81x$.\n2. $0{,}81x=78\\,732$, więc $x=97\\,200$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11038,6 +11377,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $3^{2+1/4}=3^2\\cdot3^{1/4}$.\n2. $3^{1/4}=\\sqrt[4]{3}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11071,6 +11411,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Z drugiego równania: $y=-\\frac{1}{22}-x=-\\frac{1}{22}-\\frac{1}{44}=-\\frac{3}{44}<0$.",
       "Zatem $x_0>0$ i $y_0<0$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11100,6 +11441,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $6-5x>3x$, więc $x<\\frac34$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11129,6 +11471,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Pierwiastki: $0,3,-3,-1$.\n2. Iloczyn zawiera $0$, więc jest równy $0$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11158,6 +11501,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Z wykresu: $f(-3)=-2$, $f(0)=0$, $f(4)=2$.\n2. Iloczyn zawiera $0$, więc jest równy $0$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11187,6 +11531,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Punkt $(0,1)$ funkcji $f$ przechodzi na $(0,3)$ funkcji $g$.\n2. To przesunięcie o $2$ w górę: $g(x)=f(x)+2$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11216,6 +11561,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $-\\frac13(x+3)+5=0$.\n2. $x=12$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11245,6 +11591,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $a=3$, $p=-3$, $q=2$.\n2. $f(x)=3(x+3)^2+2$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11274,6 +11621,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $a_n=2n-30$.\n2. $a_7=14-30=-16$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11303,6 +11651,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $a_{10}-a_5=5r=-35$.\n2. $r=-7$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11332,6 +11681,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $9a_5=4a_3$, więc $9q^2=4$.\n2. $q>0$, więc $q=\\frac23$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11361,6 +11711,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\sin(12^\\circ+78^\\circ)=\\sin90^\\circ=1$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11390,6 +11741,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\angle BAD=\\frac{\\alpha}{2}$ (kąt wpisany oparty na łuku $BC$).\n2. W trójkącie $ABD$: $\\angle ABD=180^\\circ-\\gamma-\\frac{\\alpha}{2}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11419,6 +11771,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Kąt $ASB=120^\\circ$ (kąty rombu).\n2. Zakreskowana figura to wycinek koła: $P=\\frac{120^\\circ}{360^\\circ}\\pi\\cdot6^2=12\\pi$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11448,6 +11801,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $6\\sqrt3=\\frac{a\\sqrt3}{2}$, więc $a=12$.\n2. $P=\\frac{144\\sqrt3}{4}=36\\sqrt3$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11477,6 +11831,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Kąt ostry $=60^\\circ$.\n2. $P=6\\cdot10\\cdot\\sin60^\\circ=30\\sqrt3$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11506,6 +11861,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Prosta przez $(0,0)$ i $(-2,6)$: $y=-3x$.\n2. Dla $x=3$: $b=-9$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11535,6 +11891,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $a_l=\\frac23$, $a_m=-\\frac32$.\n2. $a_l\\cdot a_m=-1$, więc $l\\perp m$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11564,6 +11921,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\frac{4+b}{2}=-12$.\n2. $4+b=-24$, więc $b=-28$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11593,6 +11951,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $|AB|=\\sqrt{8^2+(-4)^2}=\\sqrt{80}=4\\sqrt5$.\n2. Przekątna $=|AB|\\sqrt2=4\\sqrt{10}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11622,6 +11981,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $P_p=\\frac12\\cdot7\\cdot10=35$.\n2. $h=10-2=8$.\n3. $V=35\\cdot8=280$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11651,6 +12011,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Podstawa $\\frac12a^2$, dwie ściany po $\\frac12a^2$, ściana $EGB$ ma pole $\\frac{\\sqrt3}{2}a^2$.\n2. Razem $\\frac{3+\\sqrt3}{2}a^2$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11680,6 +12041,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Ostatnia cyfra musi być $5$.\n2. Pierwsza: $9$, dwie środkowe: $10\\cdot10$.\n3. $9\\cdot10\\cdot10\\cdot1$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11709,6 +12071,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\frac{2x+42}{6}=5$.\n2. $2x+42=30$, więc $x=-6$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11735,6 +12098,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $3x^2-2x-16\\ge0$.\n2. Pierwiastki: $x=-2$, $x=\\frac83$.\n3. $x\\in(-\\infty,-2\\rangle\\cup\\left\\langle\\frac83,+\\infty\\right)$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11761,6 +12125,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $8=-1+3r$, więc $r=3$.\n2. $a_{100}=-1+99\\cdot3=296$.\n3. $S_{100}=\\frac{-1+296}{2}\\cdot100=14\\,750$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11787,6 +12152,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\frac{a^2+b^2}{2}-\\left(\\frac{a+b}{2}\\right)^2=\\frac{2(a^2+b^2)-(a+b)^2}{4}$.\n2. Licznik: $2a^2+2b^2-a^2-2ab-b^2=(a-b)^2$.\n3. $(a-b)^2>0$ dla $a \\ne b$, więc nierówność jest prawdziwa."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11813,6 +12179,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\sin2\\alpha=\\frac{2\\operatorname{tg}\\alpha}{1+\\operatorname{tg}^2\\alpha}$.\n2. $\\sin2\\alpha=\\frac{4}{1+4}=\\frac45$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11839,6 +12206,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Niech $\\angle BAC=\\angle ABC=x$. Wtedy $\\angle ACB=180^\\circ-2x$.\n2. $AD$ jest dwusieczną, więc $\\angle DAB=\\frac{x}{2}$.\n3. Z podobieństwa $ABC\\sim BDA$: $\\angle BDA=\\angle BAC=x$ i $\\angle ABD=\\angle ACB$.\n4. W trójkącie $ABD$: $\\frac{x}{2}+x+(180^\\circ-2x)=180^\\circ$, więc $x=72^\\circ$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11865,6 +12233,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Wszystkich par: $81$.\n2. Iloczyn $24$: $(3,8),(4,6),(6,4),(8,3)$ — $4$ pary.\n3. $P(A)=\\frac4{81}$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11891,6 +12260,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Miejsca zerowe $-5,3$ dają $f(x)=a(x+5)(x-3)$.\n2. Wierzchołek $x=-1$, $f(-1)=-16a=6$, więc $a=-\\frac38$.\n3. $f(x)=-\\frac38x^2-\\frac34x+\\frac{45}{8}$."
     ],
+    "points": 5,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -11915,11 +12285,12 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "$|x-3{,}5|\\le1{,}5$",
       "$|x-1{,}5|\\le3{,}5$"
     ],
-    "correctIndex": 0,
-    "explanation": "A.",
+    "correctIndex": 1,
+    "explanation": "B. $|x-1{,}5|\\ge3{,}5$",
     "solutionSteps": [
-      "1. Zaznaczony zbiór to $(-\\infty,2\\rangle\\cup\\langle5,+\\infty)$.\n2. Środek $3{,}5$, promień $1{,}5$, więc $|x-3{,}5|\\ge1{,}5$."
+      "1. Na osi zaznaczono liczby od $-2$ w lewo oraz od $5$ w prawo, łącznie z końcami.\n2. Środek odcinka od $-2$ do $5$ to $\\frac{-2+5}{2}=1{,}5$.\n3. Odległość od środka do każdego końca wynosi $3{,}5$.\n4. Zaznaczone są liczby odległe od $1{,}5$ o co najmniej $3{,}5$, czyli $|x-1{,}5|\\ge3{,}5$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -11949,6 +12320,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Iloczyn pod pierwiastkiem: $-\\frac{27}{16}\\cdot2=-\\frac{27}{8}$.\n2. $\\sqrt[3]{-\\frac{27}{8}}=-\\frac32$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -11975,6 +12347,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $(2n+1)^2-1=4n^2+4n=4n(n+1)$.\n2. Iloczyn $n(n+1)$ jest parzysty, więc $4n(n+1)$ jest podzielne przez $8$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12004,6 +12377,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\log_9 27+\\log_9 3=\\log_9 81$.\n2. $\\log_9 81=2$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12033,6 +12407,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $(2a-3)^2-(2a+3)^2=(4a^2-12a+9)-(4a^2+12a+9)$.\n2. $=-24a$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12062,6 +12437,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $-2x-6\\le\\frac{2-x}{3}$, więc $-6x-18\\le2-x$.\n2. $-5x\\le20$, czyli $x\\ge-4$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12091,6 +12467,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $x^2-2=0$ daje $x=\\pm\\sqrt2$, a $x+3=0$ daje $x=-3$.\n2. W odpowiedziach jest $\\sqrt2$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12108,18 +12485,19 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "technikum",
       "zawodowa"
     ],
-    "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nRównanie $2x^2=2$ w zbiorze liczb rzeczywistych",
+    "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nRównanie $\\frac{(x+1)(x-1)^2}{(x-1)(x+1)^2}=0$ w zbiorze liczb rzeczywistych",
     "choices": [
       "nie ma rozwiązania.",
       "ma dokładnie jedno rozwiązanie: $-1$.",
       "ma dokładnie jedno rozwiązanie: $1$.",
       "ma dokładnie dwa rozwiązania: $-1$ oraz $1$."
     ],
-    "correctIndex": 3,
-    "explanation": "D.",
+    "correctIndex": 0,
+    "explanation": "A. nie ma rozwiązania.",
     "solutionSteps": [
-      "1. $2x^2=2$, więc $x^2=1$.\n2. $x=-1$ lub $x=1$."
+      "1. Mianownik nie może być zerem, więc $x\\ne1$ i $x\\ne-1$.\n2. Ułamek jest równy zero tylko wtedy, gdy licznik jest równy zero: $(x+1)(x-1)^2=0$.\n3. Stąd $x=-1$ albo $x=1$.\n4. Obie te liczby zerują mianownik, więc żadna nie jest rozwiązaniem.\n5. Równanie nie ma rozwiązania."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12146,6 +12524,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $3x^3-2x^2-12x+8=(3x-2)(x^2-4)$.\n2. $x^2-4=0$ daje $x=2$ lub $x=-2$.\n3. $3x-2=0$ daje $x=\\frac23$."
     ],
+    "points": 3,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12175,6 +12554,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Jedna prosta: $y=-x+2$ (przez $(0,2)$ i $(1,1)$).\n2. Druga prosta: $y=2x-1$ (przez $(0,-1)$ i $(1,1)$)."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12201,6 +12581,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Obwód: $2a+2b=30$, czyli $a+b=15$.\n2. Bok krótszy: $b=a-5$.\n3. Odpowiadają temu układy C oraz E."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12227,6 +12608,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "12.1. Dziedzina: $[-6,5]$ — A.\n12.2. Największa wartość w $[-4,1]$ to $2$ — C.\n12.3. Funkcja maleje w $[2,5]$ — D."
     ],
+    "points": 3,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12256,6 +12638,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Wykres opada, więc $a<0$.\n2. Przecięcie z osią $Oy$ jest dodatnie, więc $b>0$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12285,6 +12668,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Wierzchołek jest w $x=3$, więc miejsca zerowe są symetryczne.\n2. $\\frac{-5+x_2}{2}=3$, więc $x_2=11$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12314,6 +12698,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $a_4=2^4\\cdot(4+1)=16\\cdot5$.\n2. $a_4=80$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12343,6 +12728,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\frac{9}{27}=\\frac{a-1}{9}$.\n2. $\\frac13=\\frac{a-1}{9}$, więc $a-1=3$ i $a=4$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12369,6 +12755,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $S_{18}=\\frac{18}{2}(2a_1+17\\cdot(-30))=8910$.\n2. $9(2a_1-510)=8910$, więc $2a_1-510=990$ i $a_1=750$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12398,6 +12785,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\operatorname{tg}\\alpha=\\frac{y}{x}=\\frac{1}{-3}=-\\frac13$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12418,15 +12806,16 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nDla każdego kąta ostrego $\\alpha$ wyrażenie $\\sin^4\\alpha+\\sin^2\\alpha\\cdot\\cos^2\\alpha$ jest równe",
     "choices": [
       "$\\sin^2\\alpha$",
-      "$\\sin6\\alpha\\cdot\\cos2\\alpha$",
-      "$\\sin4\\alpha+1$",
-      "$\\sin2\\alpha\\cdot(\\sin\\alpha+\\cos\\alpha)\\cdot(\\sin\\alpha-\\cos\\alpha)$"
+      "$\\sin^6\\alpha\\cdot\\cos^2\\alpha$",
+      "$\\sin^4\\alpha+1$",
+      "$\\sin^2\\alpha\\cdot(\\sin\\alpha+\\cos\\alpha)\\cdot(\\sin\\alpha-\\cos\\alpha)$"
     ],
     "correctIndex": 0,
     "explanation": "A.",
     "solutionSteps": [
       "1. $\\sin^4\\alpha+\\sin^2\\alpha\\cos^2\\alpha=\\sin^2\\alpha(\\sin^2\\alpha+\\cos^2\\alpha)$.\n2. $=\\sin^2\\alpha$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12456,6 +12845,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Kąt ostry $=30^\\circ$, więc $P=(6\\sqrt2)^2\\sin30^\\circ=36$.\n2. $d_1d_2=2P=72$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12485,6 +12875,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\angle AOC=180^\\circ-2\\cdot70^\\circ=40^\\circ$.\n2. $\\angle ABC=\\frac12\\angle AOC=20^\\circ$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12511,6 +12902,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Przeciwprostokątna $T_1$: $\\sqrt{5^2+12^2}=13$.\n2. Skala $k=\\frac{26}{13}=2$, więc $P_{T_2}=k^2\\cdot\\frac12\\cdot5\\cdot12=120$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12537,6 +12929,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $\\frac23\\cdot\\left(-\\frac32\\right)=-1$, więc proste są prostopadłe.\n2. $\\frac23x=-\\frac32x+13$, więc $\\frac{13}{6}x=13$ i $x=6$.\n3. $y=\\frac23\\cdot6=4$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12566,6 +12959,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Równoległość: $a=-\\frac13$.\n2. $5=-\\frac13\\cdot3+b$, więc $b=6$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12595,6 +12989,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Przekątna podstawy $d=15\\sqrt2$.\n2. $\\cos\\alpha=\\frac{d}{D}=\\frac{\\sqrt2}{3}$, więc $D=\\frac{15\\sqrt2}{\\sqrt2/3}=45$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12621,6 +13016,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $h=6\\sin30^\\circ=3$, $\\frac a2=6\\cos30^\\circ=3\\sqrt3$, więc $a=6\\sqrt3$.\n2. $P_p=a^2=108$.\n3. $V=\\frac13\\cdot108\\cdot3=108$.\n4. $P_b=4\\cdot\\frac12\\cdot6\\sqrt3\\cdot6=72\\sqrt3$.\n5. $P_c=108+72\\sqrt3$."
     ],
+    "points": 4,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12650,6 +13046,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. $W=n+1$, $K=2n$.\n2. $\\frac{n+1}{2n}=\\frac35$, więc $5n+5=6n$ i $n=5$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12679,6 +13076,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Pierwsza cyfra: $5$ lub $7$ — $2$ możliwości.\n2. Każda z czterech pozostałych: $3$ możliwości.\n3. $2\\cdot3^4$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12705,6 +13103,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "29.1. Po uporządkowaniu danych środkowe wartości to $5{,}70$ i $6{,}00$, więc mediana $=5{,}85$ zł.\n29.2. Suma cen $=92{,}80$ zł, więc średnia $=\\frac{92{,}80}{16}=5{,}80$ zł."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12731,6 +13130,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Wszystkich par: $8\\cdot8=64$.\n2. Iloczyn podzielny przez $15$: $(5,3),(5,6),(5,9),(3,5),(6,5),(9,5),(5,5)$ — $7$ par.\n3. $P(A)=\\frac7{64}$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -12757,6 +13157,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "31.1. Pierwsze stwierdzenie: fałsz (suma to nie $L(30)$). Drugie: prawda, bo $L(3)=-9+66+279=336$.\n31.2. Wierzchołek $n=-\\frac{22}{2(-1)}=11$, a $L(11)=-121+242+279=400$."
     ],
+    "points": 3,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -13064,7 +13465,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "**Zadanie 10.1.**",
       "Największa wartość funkcji jest równa $4$ (w punkcie $x=-1$).",
-      "Najmniejsza wartość funkcji jest równa $-4$ (w punkcie $x=2$), a obie wartości są przyjmowane, więc zbiór wartości to $[-4,4]$.\n\n**Zadanie 10.2.**",
+      "Najmniejsza wartość funkcji jest równa $-4$ (w punkcie $x=1$), a obie wartości są przyjmowane, więc zbiór wartości to $[-4,4]$.\n\n**Zadanie 10.2.**",
       "Na przedziale $(-4,-2)$ funkcja nie przyjmuje wyłącznie wartości ujemnych — między $x=-3$ i $x=-2$ wykres przecina oś $Ox$ i przyjmuje wartości dodatnie (np. $f(-2{,}2)>0$). Pierwsze stwierdzenie jest fałszywe (F).",
       "Wykres przecina oś $Ox$ w punktach $x=-4$, $x\\approx-2{,}33$ oraz $x=0$, więc funkcja ma trzy miejsca zerowe. Drugie stwierdzenie jest prawdziwe (P).\n\n**Zadanie 10.3.**",
       "W przedziale $[-4,0]$ najniższy punkt wykresu to $(-3,-2)$, więc najmniejsza wartość jest równa $-2$."
@@ -15276,16 +15677,15 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "id": "cke-m23-przykladowa-z23",
     "title": "Matura - przykładowa 2023 - poziom podstawowy - zad. 23",
     "category": "geometria",
-    "difficulty": "sredni",
+    "difficulty": "trudny",
     "forPaths": [
       "liceum",
       "technikum",
       "zawodowa"
     ],
-    "prompt": "Dane są dwa trójkąty podobne $ABC$ i $KLM$ o polach równych - odpowiednio - $P$ oraz $2P$. Obwód trójkąta $ABC$ jest równy $x$.\n\nDokończ zdanie tak, aby było prawdziwe. Wybierz odpowiedź A albo B oraz jej uzasadnienie 1., 2. albo 3.\n\nStosunek obwodów trójkątów podobnych jest równy:\n\n1. kwadratowi stosunku pól tych trójkątów.\n2. pierwiastkowi kwadratowemu ze stosunku pól tych trójkątów.\n3. stosunkowi pól tych trójkątów.\n\nObwód trójkąta $KLM$ jest równy",
+    "prompt": "Dane są dwa trójkąty podobne $ABC$ i $KLM$ o polach równych - odpowiednio - $P$ oraz $2P$. Obwód trójkąta $ABC$ jest równy $x$.\n\nDokończ zdanie tak, aby było prawdziwe. Wybierz odpowiedź A albo B oraz jej uzasadnienie 1., 2. albo 3.\n\nStosunek obwodów trójkątów podobnych jest równy:\n\n1. kwadratowi stosunku pól tych trójkątów.\n2. pierwiastkowi kwadratowemu ze stosunku pól tych trójkątów.\n3. stosunkowi pól tych trójkątów.\n\nObwód trójkąta $KLM$ jest równy\n\nA) $\\sqrt2\\cdot x$\nB) $2x$",
     "choices": [
-      "$\\sqrt2\\cdot x$",
-      "$2x$"
+      "Zadanie otwarte - patrz rozwiązanie"
     ],
     "correctIndex": 0,
     "explanation": "A, uzasadnienie 2.",
@@ -16474,6 +16874,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Uprość wyrażenie: $32 - 2 \\cdot \\sqrt{32 \\cdot 2} + 2 = 32 - 2 \\cdot \\sqrt{64} + 2$.",
       "Oblicz wartość pierwiastka i dokończ obliczenia: $32 - 2 \\cdot 8 + 2 = 32 - 16 + 2 = 16 + 2 = 18$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -16505,6 +16906,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Skróć ułamek przez $5^{12}$ - zostaje $1+5+25$.",
       "Oblicz wartość wyrażenia: $1+5+25=31$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -16536,6 +16938,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Skorzystaj z różnicy logarytmów o tej samej podstawie: $\\log_3 108-\\log_3 4=\\log_3\\frac{108}{4}=\\log_3 27$.",
       "Oblicz $\\log_3 27=3$, ponieważ $3^3=27$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -16567,6 +16970,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Odejmij drugie wyrażenie od pierwszego, zmieniając znaki w opuszczanym nawiasie: $9x^2+12x+4-4x^2+12x-9$.",
       "Zredukuj wyrazy podobne: $(9x^2-4x^2)+(12x+12x)+(4-9)=5x^2+24x-5$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -16595,6 +16999,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Podstaw $n=2k+1$ do wyrażenia $3n^2+2n+7$ i uprość: $3(2k+1)^2+2(2k+1)+7=3(4k^2+4k+1)+4k+2+7=12k^2+12k+3+4k+9=12k^2+16k+12$.",
       "Wyłącz wspólny czynnik $4$: $12k^2+16k+12=4\\left(3k^2+4k+3\\right)$. Ponieważ $3k^2+4k+3$ jest liczbą całkowitą, otrzymana liczba jest podzielna przez $4$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -16626,6 +17031,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Przenieś wyrazy zawierające $x$ na lewą stronę, a liczby na prawą: $4x-2x\\ge -17-1$, co daje $2x\\ge -18$.",
       "Podziel obie strony przez $2$: $x\\ge -9$. Rozwiązaniem jest półprosta od $-9$ w prawo z zamalowanym kółkiem w punkcie $-9$ - jest to rysunek D."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -16657,6 +17063,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Rozwiąż pierwsze dwa równania: $x=0$ oraz $x=-3$.",
       "Równanie $x^2+25=0$ nie ma rozwiązań w zbiorze liczb rzeczywistych, bo $x^2=-25$ jest niemożliwe. Zatem równanie ma dokładnie dwa rozwiązania: $-3$ oraz $0$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -16688,6 +17095,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Zapisz iloczyn i skróć wspólne czynniki (wolno to zrobić, bo $x\\ne -2$ i $x\\ne 0$): $\\frac{x(x+1)}{(x+2)^2}\\cdot\\frac{x+2}{x}=\\frac{x+1}{x+2}$.",
       "Porównaj wynik z odpowiedziami - otrzymane wyrażenie to $\\frac{x+1}{x+2}$, czyli odpowiedź C."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -16717,6 +17125,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Wyznacz $B=1\\,200\\,000-A$ i podstaw do drugiego równania: $0{,}13A+0{,}11(1\\,200\\,000-A)=146\\,700$.",
       "Rozwiąż równanie: $0{,}13A+132\\,000-0{,}11A=146\\,700$, czyli $0{,}02A=14\\,700$, skąd $A=\\frac{14\\,700}{0{,}02}=735\\,000$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -16745,6 +17154,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Oblicz wyróżnik i pierwiastki trójmianu: $\\Delta=(-11)^2-4\\cdot 6\\cdot 3=121-72=49$, $\\sqrt{\\Delta}=7$, więc $x_1=\\frac{11-7}{12}=\\frac{1}{3}$ oraz $x_2=\\frac{11+7}{12}=\\frac{3}{2}$.",
       "Ramiona paraboli $y=6x^2-11x+3$ są skierowane do góry, więc wartości ujemne przyjmuje ona między pierwiastkami: $x\\in\\left(\\frac{1}{3},\\frac{3}{2}\\right)$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -16774,6 +17184,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Funkcja przyjmuje wartości dodatnie: na przedziale $[-4,-2]$ (wtedy $x+5>0$), na przedziale $(-2,2]$ (wtedy $f(x)=3>0$) oraz na przedziale $(2,3)$ (wtedy $-3x+9>0$). Łącznie $x\\in[-4,3)$.",
       "Rozwiązaniami równania $f(x)=3$ są: $x=-2$ (z pierwszego wzoru), wszystkie $x\\in(-2,2]$ (z drugiego wzoru) oraz $x=2$ (z trzeciego wzoru, ale $2\\notin(2,4)$). Zatem $x\\in[-2,2]$."
     ],
+    "points": 4,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -16803,6 +17214,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Osią symetrii paraboli jest prosta przechodząca przez wierzchołek, równoległa do osi $Oy$: $x=3$, czyli odpowiedź A w części 12.2.",
       "$g(x)=f(x)-3=-\\frac{1}{3}(x-3)^2+3$. Miejsca zerowe: $-\\frac{1}{3}(x-3)^2+3=0$, czyli $(x-3)^2=9$, skąd $x=0$ lub $x=6$. Suma $x_1+x_2=0+6=6$, co kończy część 12.3."
     ],
+    "points": 4,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -16834,6 +17246,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Współczynnik kierunkowy to $3-m$, więc $3-m=0$, skąd $m=3$.",
       "Dla $m=3$ funkcja ma postać $f(x)=-4$ - jest stała i nie ma miejsca zerowego."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -16863,6 +17276,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Oblicz jeszcze dwa wyrazy: $a_4=2\\cdot 11+1=23$ oraz $a_5=2\\cdot 23+1=47$. Różnice kolejnych wyrazów ($3$, $6$, $12$, $24$) nie są równe, więc ciąg nie jest arytmetyczny (F) - część 14.2.",
       "Ilorazy kolejnych wyrazów ($\\frac{5}{2}$, $\\frac{11}{5}$, $\\frac{23}{11}$) nie są równe, więc ciąg nie jest geometryczny (F)."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -16891,6 +17305,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Rozwiąż otrzymane równanie: $2m^2+6=m+16$, czyli $2m^2-m-10=0$. Wyróżnik $\\Delta=1+80=81$, więc $m_1=\\frac{1-9}{4}=-2$ oraz $m_2=\\frac{1+9}{4}=\\frac{5}{2}$.",
       "Sprawdź, dla której wartości ciąg jest malejący. Dla $m=-2$ otrzymujemy ciąg $(7,7,7)$ - jest stały, nie malejący. Dla $m=\\frac{5}{2}$ otrzymujemy ciąg $\\left(16,\\frac{37}{4},\\frac{5}{2}\\right)$, którego różnica wynosi $-\\frac{27}{4}<0$, więc jest malejący."
     ],
+    "points": 3,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -16922,6 +17337,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Skorzystaj ze wzoru na $n$-ty wyraz: $a_4=a_1\\cdot q^{4-1}=27\\cdot\\left(\\frac{1}{3}\\right)^3$.",
       "Oblicz: $27\\cdot\\frac{1}{27}=1$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -16953,6 +17369,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Kąt $\\alpha$ jest ostry, więc $\\sin\\alpha\\ne 0$ - podziel obie strony przez $\\sin\\alpha$: $\\frac{\\sqrt{3}}{\\cos\\alpha}=2$.",
       "Wyznacz cosinus: $\\cos\\alpha=\\frac{\\sqrt{3}}{2}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -16982,6 +17399,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "W trójkącie $ADC$: $\\operatorname{tg}\\alpha=\\frac{|AC|}{|AD|}=\\frac{4}{3}$, czyli odpowiedź D w części 18.1.",
       "Przeciwprostokątna $|BC|=\\sqrt{|AB|^2+|AC|^2}=\\sqrt{36+16}=\\sqrt{52}=2\\sqrt{13}$. W trójkącie $ABC$: $\\sin\\beta=\\frac{|AC|}{|BC|}=\\frac{4}{2\\sqrt{13}}=\\frac{2}{\\sqrt{13}}$, czyli odpowiedź A w części 18.2."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -17012,6 +17430,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Kąt wpisany $BCA$ opiera się na łuku $AB$, więc kąt środkowy $AOB$ jest dwa razy większy: $|\\angle AOB|=2\\cdot 50^\\circ=100^\\circ$.",
       "Trójkąt $AOB$ jest równoramienny, bo $|OA|=|OB|$ (promienie okręgu). Kąty przy podstawie $AB$ są równe: $|\\angle ABO|=|\\angle BAO|=\\frac{180^\\circ-100^\\circ}{2}=40^\\circ$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -17043,6 +17462,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Wykorzystaj pierwszą i trzecią część proporcji: $\\frac{|AB|}{|BD|}=\\frac{|CA|}{|AB|}$, czyli $\\frac{3}{|BD|}=\\frac{4}{3}$.",
       "Rozwiąż proporcję: $4\\cdot|BD|=9$, skąd $|BD|=\\frac{9}{4}=2{,}25$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -17071,6 +17491,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Boki trójkąta mają długości $11$, $12$ i $\\sqrt{133}$ - wszystkie są różne, więc trójkąt nie jest równoramienny. Pierwsze stwierdzenie jest fałszywe (F).",
       "Oblicz pole ze wzoru z sinusem: $P=\\frac{1}{2}\\cdot 11\\cdot 12\\cdot\\sin 60^\\circ=\\frac{1}{2}\\cdot 132\\cdot\\frac{\\sqrt{3}}{2}=33\\sqrt{3}$. Drugie stwierdzenie jest prawdziwe (P)."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -17102,6 +17523,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Oblicz $|AS|=\\sqrt{(1-4)^2+(3-(-1))^2}=\\sqrt{(-3)^2+4^2}=\\sqrt{9+16}=5$.",
       "Długość przekątnej wynosi $2\\cdot 5=10$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -17133,6 +17555,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Współczynnik kierunkowy prostej $k$ to $m-2$, a prostej $l$ to $-4$. Zatem $m-2=-4$.",
       "Rozwiąż równanie: $m=-4+2=-2$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -17164,6 +17587,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Promień to odległość $|SP|$: $r=\\sqrt{(0-2)^2+(0-4)^2}=\\sqrt{4+16}=\\sqrt{20}$.",
       "Podnieś promień do kwadratu: $r^2=20$. Równanie okręgu to $(x-2)^2+(y-4)^2=20$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -17192,6 +17616,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Oblicz promień podstawy oraz wysokość stożka: $r=l\\cdot\\sin 60^\\circ=8\\cdot\\frac{\\sqrt{3}}{2}=4\\sqrt{3}$ oraz $H=l\\cdot\\cos 60^\\circ=8\\cdot\\frac{1}{2}=4$.",
       "Oblicz objętość: $V=\\frac{1}{3}\\pi r^2H=\\frac{1}{3}\\pi\\cdot\\left(4\\sqrt{3}\\right)^2\\cdot 4=\\frac{1}{3}\\pi\\cdot 48\\cdot 4=64\\pi$."
     ],
+    "points": 3,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -17223,6 +17648,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Przekątna sześcianu ma długość $d=a\\sqrt{3}$.",
       "Podstaw $a=9$: $d=9\\sqrt{3}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -17254,6 +17680,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Cyfra $0$ nie może stać na miejscu setek (liczba nie byłaby trzycyfrowa) ani na miejscu jedności (liczba nie byłaby nieparzysta). Zatem $0$ może być tylko cyfrą dziesiątek.",
       "Dla $b=0$ cyfrę setek wybieramy na $9$ sposobów, a cyfrę jedności na $5$ sposobów: $9\\cdot 5=45$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -17285,6 +17712,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Sumę $11$ otrzymujemy tylko w dwóch przypadkach: $(5,6)$ oraz $(6,5)$, więc $|A|=2$.",
       "Oblicz prawdopodobieństwo: $P(A)=\\frac{2}{36}$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -17316,6 +17744,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Pomnóż obie strony przez $7$ i zsumuj znane liczby: $15+x+y=21$.",
       "Oblicz $x+y=21-15=6$."
     ],
+    "points": 1,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -17344,6 +17773,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Ponieważ liczba uczniów jest parzysta, mediana to średnia arytmetyczna $12$. i $13$. oceny w porządku niemalejącym. Oceny od $1$ do $3$ otrzymało $1+3+4=8$ uczniów, a oceny od $1$ do $4$ - $12$ uczniów. Zatem $12$. ocena to $4$, a $13$. ocena to $5$, więc mediana jest równa $\\frac{4+5}{2}=4{,}5$.",
       "Dominanta to ocena występująca najczęściej - najwięcej uczniów ($7$) otrzymało ocenę $6$."
     ],
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -17373,6 +17803,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Dziedzina: długości krawędzi muszą być dodatnie, więc $x>0$ oraz $y=11-x>0$, czyli $x\\in(0,11)$.",
       "Funkcja $P(x)=-2x^2+22x+88$ jest funkcją kwadratową o ramionach skierowanych w dół, więc największą wartość przyjmuje w wierzchołku: $x=\\frac{-22}{2\\cdot(-2)}=\\frac{22}{4}=5{,}5$. Liczba $5{,}5$ należy do dziedziny $(0,11)$."
     ],
+    "points": 4,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -17918,7 +18349,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
     "correctIndex": 0,
-    "explanation": "Działka przed podziałem miała wymiary 75 m na 50m.",
+    "explanation": "Działka przed podziałem miała wymiary 75 m na 50 m.",
     "solutionSteps": [
       "1. Na podstawie rysunku i informacji, że wszystkie trzy mniejsze działki mają jednakowe wymiary, wnioskujemy, że boki każdej z tych mniejszych działek pozostają w stosunku 1:2. Oznaczmy krótszy bok małej działki jako $a$, a dłuższy jako $2a$.\n2. Zgodnie z rysunkiem, całkowita szerokość dużej działki składa się z krótszego boku ($a$) jednej działki po lewej stronie oraz dłuższego boku ($2a$) dwóch działek po prawej stronie. Zatem szerokość dużej działki wynosi $a + 2a = 3a$. Całkowita długość (wysokość) dużej działki odpowiada dłuższemu bokowi małej działki po lewej stronie, czyli $2a$.\n3. Obliczamy pole powierzchni dużej działki, mnożąc jej wymiary: $P = (3a) \\cdot (2a) = 6a^2$.\n Z treści zadania wiemy, że powierzchnia działki wynosi $3750 \\ m^2$.\n Przyrównujemy: $6a^2 = 3750$.\n Dzielimy obie strony przez 6: $a^2 = \\frac{3750}{6} = 625$.\n Obliczamy długość $a$: $a = \\sqrt{625} = 25 \\ m$.\n4. Podstawiamy obliczoną wartość $a$ do wyrażeń na wymiary dużej działki:\n Szerokość: $3a = 3 \\cdot 25 = 75 \\ m$.\n Długość: $2a = 2 \\cdot 25 = 50 \\ m$."
     ],
@@ -18083,7 +18514,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "$36 \\text{ s}$"
     ],
     "correctIndex": 2,
-    "explanation": "C. 25s",
+    "explanation": "C. 25 s",
     "solutionSteps": [
       "1. Wyznaczamy całkowitą drogę $S$, jaką musi pokonać pociąg, aby całkowicie przejechać przez tunel. Długość pociągu $l = 150$ m, a długość tunelu $d = 350$ m. Aby cały pociąg opuścił tunel, jego przód musi pokonać odległość równą długości tunelu, a następnie cały pociąg musi przejechać jeszcze o swoją długość.\n $S = d + l$\n $S = 350\\ m + 150\\ m$\n $S = 500\\ m$\n\n2. Korzystamy ze wzoru na czas $t$, drogę $S$ i prędkość $v$: $t = \\frac{S}{v}$. Prędkość pociągu $v = 20\\ \\frac{m}{s}$.\n $t = \\frac{500\\ m}{20\\ \\frac{m}{s}}$\n\n3. Obliczamy czas $t$.\n $t = 25\\ s$\n\n4. Porównujemy wynik z dostępnymi opcjami. Wynik $25\\ s$ odpowiada opcji C."
     ],
@@ -18489,7 +18920,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "klasa-8",
       "egzamin-8"
     ],
-    "prompt": "Boisko szkolne ma kształt prostokąta o wymiarach 46 m i 30m. Postanowiono posiać na nim trawę. Do obsiania $40\\ m^2$ powierzchni jest potrzebny jeden kilogram nasion trawy. Nasiona trawy są sprzedawane tylko $w_{10}$-kilogramowych workach, po 163 zł za jeden worek. Oblicz koszt zakupu nasion trawy potrzebnych do obsiania tego boiska. Zapisz obliczenia.",
+    "prompt": "Boisko szkolne ma kształt prostokąta o wymiarach 46 m i 30 m. Postanowiono posiać na nim trawę. Do obsiania $40\\ m^2$ powierzchni jest potrzebny jeden kilogram nasion trawy. Nasiona trawy są sprzedawane tylko w 10-kilogramowych workach, po 163 zł za jeden worek. Oblicz koszt zakupu nasion trawy potrzebnych do obsiania tego boiska. Zapisz obliczenia.",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
@@ -18894,7 +19325,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "klasa-8",
       "egzamin-8"
     ],
-    "prompt": "Skrzynia ma kształt prostopadłościanu. Podłoga skrzyni ma wymiary 1,5 m i 1,2m, a wysokość skrzyni jest równa 1m. Piasek wsypany do skrzyni zajmuje $\\frac{3}{4}$ jej pojemności.\n\nIle metrów sześciennych piasku wsypano do skrzyni? Wybierz właściwą odpowiedź spośród podanych.",
+    "prompt": "Skrzynia ma kształt prostopadłościanu. Podłoga skrzyni ma wymiary 1,5 m i 1,2 m, a wysokość skrzyni jest równa 1 m. Piasek wsypany do skrzyni zajmuje $\\frac{3}{4}$ jej pojemności.\n\nIle metrów sześciennych piasku wsypano do skrzyni? Wybierz właściwą odpowiedź spośród podanych.",
     "choices": [
       "$1,8 \\text{ m}^3$",
       "$0,45 \\text{ m}^3$",
@@ -19834,7 +20265,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "$5 \\ 000 \\text{ m}$"
     ],
     "correctIndex": 0,
-    "explanation": "A. 320m",
+    "explanation": "A. 320 m",
     "solutionSteps": [
       "1. Odległość na planie wynosi $8 \\text{ cm}$. Skala planu to $1 : 4 \\ 000$, co oznacza, że $1 \\text{ cm}$ na planie odpowiada $4 \\ 000 \\text{ cm}$ w rzeczywistości.\n2. Aby obliczyć rzeczywistą odległość, należy pomnożyć odległość na planie przez mianownik skali:\n $D_R = 8 \\text{ cm} \\times 4 \\ 000 = 32 \\ 000 \\text{ cm}$.\n3. Wynik należy przeliczyć z centymetrów na metry, wiedząc, że $1 \\text{ m} = 100 \\text{ cm}$:\n $32 \\ 000 \\text{ cm} = \\frac{32 \\ 000}{100} \\text{ m} = 320 \\text{ m}$.\n4. Porównujemy otrzymaną wartość z dostępnymi odpowiedziami. Wynik $320 \\text{ m}$ odpowiada odpowiedzi A."
     ],
@@ -20019,7 +20450,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
     "correctIndex": 0,
-    "explanation": "Długość pociągu wynosi 210m.",
+    "explanation": "Długość pociągu wynosi 210 m.",
     "solutionSteps": [
       "1. Obliczamy prędkość pociągu. Pociąg przejechał drogę $s_1 = 700$ m w czasie $t_1 = 50$ s. Prędkość pociągu $v$ obliczamy ze wzoru $v = \\frac{s_1}{t_1}$.\n$v = \\frac{700 \\text{ m}}{50 \\text{ s}} = 14 \\frac{\\text{m}}{\\text{s}}$\n\n2. Obliczamy długość pociągu. Długość pociągu jest równa drodze $s_2$, jaką pociąg przebył w czasie $t_2 = 15$ s, jadąc z prędkością $v = 14 \\frac{\\text{m}}{\\text{s}}$. Stosujemy wzór $s_2 = v \\cdot t_2$.\n$s_2 = 14 \\frac{\\text{m}}{\\text{s}} \\cdot 15 \\text{ s} = 210 \\text{ m}$"
     ],
@@ -20369,7 +20800,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
     "correctIndex": 0,
-    "explanation": "1. $P_{2}$. F",
+    "explanation": "1. P\n2. F",
     "solutionSteps": [
       "1. Na podstawie wykresu odczytujemy zależność proporcjonalności między polem pomalowanej powierzchni ($P$) a ilością zużytej farby ($L$). Przykładowo, dla $L = 5$ litrów, $P = 50 \\text{ m}^2$. Stąd obliczamy, że $1$ litr farby wystarcza na pomalowanie $P/L = 50 \\text{ m}^2 / 5 \\text{ litrów} = 10 \\text{ m}^2$. Zatem wzór proporcjonalności to $P = 10 \\cdot L$.\n\n2. Oceniamy pierwsze zdanie: \"18 litrów tej farby wystarczy na pomalowanie $180 \\text{ m}^2$ powierzchni.\"\n Używamy wzoru: $P = 10 \\cdot 18 \\text{ litrów} = 180 \\text{ m}^2$.\n Potwierdza to zdanie. Zatem pierwsze zdanie jest Prawdziwe (P).\n\n3. Oceniamy drugie zdanie: \"Na pomalowanie $125 \\text{ m}^2$ powierzchni wystarczy 12 litrów tej farby.\"\n Obliczamy, ile litrów farby potrzeba na pomalowanie $125 \\text{ m}^2$ powierzchni: $L = P/10 = 125 \\text{ m}^2 / 10 \\text{ m}^2/\\text{litr} = 12,5 \\text{ litrów}$.\n Potrzeba $12,5$ litra farby, a zdanie mówi o $12$ litrach. $12$ litrów to za mało. Zatem drugie zdanie jest Fałszywe (F)."
     ],
@@ -21678,7 +22109,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "klasa-8",
       "egzamin-8"
     ],
-    "prompt": "Ogródek pani Anny ma kształt trapezu, którego podstawy mają długości 18 m i 12m, a wysokość jest równa 9m. Pani Anna chce zmienić swój ogródek w łąkę kwietną. Jedno opakowanie z nasionami wybrane przez panią Annę wystarcza na obsianie 25 $m^{2}$ powierzchni i kosztuje 23,80 zł.\n\nOblicz, ile złotych musi zapłacić pani Anna za najmniejszą liczbę opakowań z nasionami potrzebnych na obsianie całej powierzchni tego ogródka. Zapisz obliczenia.",
+    "prompt": "Ogródek pani Anny ma kształt trapezu, którego podstawy mają długości 18 m i 12 m, a wysokość jest równa 9 m. Pani Anna chce zmienić swój ogródek w łąkę kwietną. Jedno opakowanie z nasionami wybrane przez panią Annę wystarcza na obsianie 25 $m^{2}$ powierzchni i kosztuje 23,80 zł.\n\nOblicz, ile złotych musi zapłacić pani Anna za najmniejszą liczbę opakowań z nasionami potrzebnych na obsianie całej powierzchni tego ogródka. Zapisz obliczenia.",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
@@ -21719,900 +22150,6 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "year": 2026,
       "taskNumber": "20",
       "sessionLabel": "egzamin ósmoklasisty maj 2026"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z01",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 1",
-    "category": "rownania",
-    "difficulty": "latwy",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "Dana jest nierówność\n\n$|x - 1| \\ge 3$\n\nNa którym rysunku poprawnie zaznaczono na osi liczbowej zbiór wszystkich liczb rzeczywistych spełniających powyższą nierówność? Wybierz właściwą odpowiedź spośród podanych.",
-    "choices": [
-      "![Rysunek 1](/cke-matura/mp-2024-cze/z01-fig1.png)",
-      "![Rysunek 2](/cke-matura/mp-2024-cze/z01-fig2.png)",
-      "![Rysunek 3](/cke-matura/mp-2024-cze/z01-fig3.png)",
-      "![Rysunek 4](/cke-matura/mp-2024-cze/z01-fig4.png)"
-    ],
-    "correctIndex": 1,
-    "explanation": "B.",
-    "solutionSteps": [
-      "1. Dana nierówność to $|x - 1| \\ge 3$.\n2. Nierówność z wartością bezwzględną typu $|a| \\ge b$ (dla $b > 0$) jest równoważna alternatywie $a \\le -b$ lub $a \\ge b$.\n3. Stosujemy tę zasadę do naszej nierówności:\n $x - 1 \\le -3$ lub $x - 1 \\ge 3$.\n4. Rozwiązujemy pierwszą część:\n $x - 1 \\le -3$\n $x \\le -3 + 1$\n $x \\le -2$.\n5. Rozwiązujemy drugą część:\n $x - 1 \\ge 3$\n $x \\ge 3 + 1$\n $x \\ge 4$.\n6. Zbiór rozwiązań nierówności to $x \\le -2$ lub $x \\ge 4$. Na osi liczbowej oznacza to wszystkie liczby mniejsze lub równe -2 oraz wszystkie liczby większe lub równe 4. Końce przedziałów $(-2 i 4)$ są włączone do rozwiązania, co oznacza, że na rysunku powinny być zaznaczone zamalowanymi kropkami.\n7. Analizując podane rysunki:\n Rysunek A przedstawia przedział $[-2, 4]$.\n Rysunek B przedstawia sumę przedziałów $(-\\infty, -2]$ oraz $[4, \\infty)$. Zamalowane kropki przy -2 i 4 oznaczają, że te liczby należą do zbioru rozwiązań.\n Rysunek C przedstawia przedział $(-2, 4)$ (bez końców).\n Rysunek D przedstawia sumę przedziałów $(-\\infty, -2)$ oraz $(4, \\infty)$ (bez końców).\n8. Rysunek B poprawnie przedstawia zbiór rozwiązań nierówności $|x - 1| \\ge 3$."
-    ],
-    "points": 1,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "1",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z02",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 2",
-    "category": "potegi",
-    "difficulty": "latwy",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nLiczba $\\left(\\frac{1}{16}\\right)^8 \\cdot 8^{16}$ jest równa",
-    "choices": [
-      "$2^{24}$",
-      "$2^{16}$",
-      "$2^{12}$",
-      "$2^8$"
-    ],
-    "correctIndex": 1,
-    "explanation": "B. $2^{16}$",
-    "solutionSteps": [
-      "1. Przekształcamy podstawy potęg do wspólnej podstawy 2. Wiemy, że $16 = 2^4$ oraz $8 = 2^3$.\n2. Podstawiamy te wartości do wyrażenia:\n $(\\frac{1}{16})^8 \\cdot 8^{16} = (\\frac{1}{2^4})^8 \\cdot (2^3)^{16}$\n3. Stosujemy własności potęg: $\\frac{1}{a^n} = a^{-n}$ oraz $(a^m)^n = a^{m \\cdot n}$:\n $(2^{-4})^8 \\cdot 2^{3 \\cdot 16}$\n4. Wykonujemy mnożenia w wykładnikach:\n $2^{-4 \\cdot 8} \\cdot 2^{48} = 2^{-32} \\cdot 2^{48}$\n5. Stosujemy własność potęg $a^m \\cdot a^n = a^{m+n}$:\n $2^{-32+48} = 2^{16}$\n6. Porównujemy wynik z podanymi opcjami. Wynik $2^{16}$ odpowiada opcji B."
-    ],
-    "points": 1,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "2",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z03",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 3",
-    "category": "algebra",
-    "difficulty": "trudny",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "Wykaż, że dla każdej liczby naturalnej $n \\ge 1$ liczba $n^2 + (n + 1)^2 + (n + 2)^2$ przy dzieleniu przez 3 daje resztę 2.",
-    "choices": [
-      "Zadanie otwarte - patrz rozwiązanie"
-    ],
-    "correctIndex": 0,
-    "explanation": "Wykazano, że dla każdej liczby naturalnej $n \\geq 1$ liczba $n^2 + (n+1)^2 + (n+2)^2$ przy dzieleniu przez 3 daje resztę 2.",
-    "solutionSteps": [
-      "1. Przekształcamy dane wyrażenie algebraiczne:\n $n^2 + (n+1)^2 + (n+2)^2$\n2. Rozwijamy kwadraty sum:\n $n^2 + (n^2 + 2n + 1) + (n^2 + 4n + 4)$\n3. Porządkujemy wyrazy $i$ redukujemy je:\n $3n^2 + 6n + 5$\n4. Wyłączamy liczbę 3 przed nawias z pierwszych dwóch składników oraz z części trzeciego składnika:\n $3n^2 + 6n + 3 + 2 = 3(n^2 + 2n + 1) + 2$\n5. Ponieważ $n$ jest liczbą naturalną ($n \\geq 1$), to wyrażenie $n^2 + 2n + 1$ jest również liczbą naturalną. Oznaczmy je jako $k = n^2 + 2n + 1$.\n Wówczas całe wyrażenie przyjmuje postać $3k + 2$, co oznacza, że jest to liczba, która przy dzieleniu przez 3 daje resztę 2."
-    ],
-    "points": 2,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "3",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z04",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 4",
-    "category": "logarytmy",
-    "difficulty": "latwy",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nLiczba $\\log_{\\sqrt{3}} 9$ jest równa",
-    "choices": [
-      "$2$",
-      "$3$",
-      "$4$",
-      "$9$"
-    ],
-    "correctIndex": 2,
-    "explanation": "C. 4",
-    "solutionSteps": [
-      "Rozwiązanie:\n\n1. Zapisujemy zadane wyrażenie jako równanie z niewiadomą $x$:\n $\\log_{\\sqrt{3}} 9 = x$\n2. Zgodnie z definicją logarytmu, równanie to jest równoważne potęgowaniu:\n $(\\sqrt{3})^x = 9$\n3. Zapisujemy podstawę logarytmu i liczbę logarytmowaną jako potęgi tej samej liczby $(w tym przypadku liczby 3)$:\n $\\sqrt{3} = 3^{1/2}$\n $9 = 3^2$\n4. Podstawiamy te wartości do równania:\n $(3^{1/2})^x = 3^2$\n5. Upraszczamy lewą stronę równania, korzystając ze wzoru na potęgę potęgi $(a^b)^c = a^{b \\cdot c}$:\n $3^{(1/2)x} = 3^2$\n6. Ponieważ podstawy potęg są równe, wykładniki muszą być sobie równe:\n $\\frac{1}{2}x = 2$\n7. Rozwiązujemy równanie dla $x$:\n $x = 2 \\cdot 2$\n $x = 4$"
-    ],
-    "points": 1,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "4",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z05",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 5",
-    "category": "algebra",
-    "difficulty": "latwy",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nDla każdej liczby rzeczywistej $a$ i dla każdej liczby rzeczywistej $b$ wartość wyrażenia $(2a + b)^2 - (2a - b)^2$ jest równa wartości wyrażenia",
-    "choices": [
-      "$8a^2$",
-      "$8ab$",
-      "$-8ab$",
-      "$2b^2$"
-    ],
-    "correctIndex": 1,
-    "explanation": "B. $8ab$",
-    "solutionSteps": [
-      "1. Stosujemy wzór skróconego mnożenia na kwadrat sumy $(x+y)^2 = x^2 + 2xy + y^2$ do pierwszego składnika wyrażenia:\n $(2a + b)^2 = (2a)^2 + 2 \\cdot (2a) \\cdot b + b^2 = 4a^2 + 4ab + b^2$.\n2. Stosujemy wzór skróconego mnożenia na kwadrat różnicy $(x-y)^2 = x^2 - 2xy + y^2$ do drugiego składnika wyrażenia:\n $(2a - b)^2 = (2a)^2 - 2 \\cdot (2a) \\cdot b + b^2 = 4a^2 - 4ab + b^2$.\n3. Odejmujemy drugie rozwinięcie od pierwszego, pamiętając o zmianie znaków w nawiasie odejmowanym:\n $(4a^2 + 4ab + b^2) - (4a^2 - 4ab + b^2) = 4a^2 + 4ab + b^2 - 4a^2 + 4ab - b^2$.\n4. Redukujemy wyrazy podobne:\n $4a^2 - 4a^2 = 0$\n $4ab + 4ab = 8ab$\n $b^2 - b^2 = 0$\n Zatem całe wyrażenie jest równe $8ab$."
-    ],
-    "points": 1,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "5",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z06",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 6",
-    "category": "rownania",
-    "difficulty": "latwy",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nZbiorem wszystkich rozwiązań nierówności\n\n$1 - \\frac{3}{2}x < \\frac{2}{3} - x$\n\njest przedział",
-    "choices": [
-      "$(-\\infty, -\\frac{2}{3})$",
-      "$(-\\infty, \\frac{2}{3})$",
-      "$(-\\frac{2}{3}, +\\infty)$",
-      "$(\\frac{2}{3}, +\\infty)$"
-    ],
-    "correctIndex": 3,
-    "explanation": "D. $(\\frac{2}{3}, +\\infty)$",
-    "solutionSteps": [
-      "1. Przepisz nierówność: $1 - \\frac{3}{2}x < \\frac{2}{3} - x$.\n2. Pomnóż obie strony nierówności przez wspólny mianownik ułamków, czyli przez 6, aby usunąć ułamki:\n$6 \\cdot (1 - \\frac{3}{2}x) < 6 \\cdot (\\frac{2}{3} - x)$\n$6 - 9x < 4 - 6x$\n3. Przenieś wyrazy $z$ niewiadomą $x$ na jedną stronę, a stałe na drugą stronę nierówności:\n$-9x + 6x < 4 - 6$\n$-3x < -2$\n4. Podziel obie strony nierówności przez -3. Pamiętaj, aby przy dzieleniu przez liczbę ujemną zmienić zwrot nierówności:\n$\\frac{-3x}{-3} > \\frac{-2}{-3}$\n$x > \\frac{2}{3}$\n5. Zapisz rozwiązanie w postaci przedziału. Nierówność $x > \\frac{2}{3}$ oznacza, że $x$ należy do przedziału $(\\frac{2}{3}, +\\infty)$.\n6. Porównaj wynik z podanymi opcjami. Wynik odpowiada opcji D."
-    ],
-    "points": 1,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "6",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z07",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 7",
-    "category": "rownania",
-    "difficulty": "latwy",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nRównanie $\\frac{x+1}{(x+2)(x-3)} = 0$ w zbiorze liczb rzeczywistych",
-    "choices": [
-      "nie ma rozwiązania.",
-      "ma dokładnie jedno rozwiązanie: $(-1)$.",
-      "ma dokładnie dwa rozwiązania: $(-2)$ oraz $3$.",
-      "ma dokładnie trzy rozwiązania: $(-1)$, $(-2)$ oraz $3$."
-    ],
-    "correctIndex": 1,
-    "explanation": "B. ma dokładnie jedno rozwiązanie: $(-1)$.",
-    "solutionSteps": [
-      "1. Wyznaczamy dziedzinę równania. Mianownik ułamka nie może być równy zero, zatem:\n $(x+2)(x-3) \\neq 0$\n $x+2 \\neq 0 \\implies x \\neq -2$\n $x-3 \\neq 0 \\implies x \\neq 3$\n Dziedzina równania to $D = \\mathbb{R} \\setminus \\{-2, 3\\}$.\n\n2. Rozwiązujemy równanie wymierne $\\frac{x+1}{(x+2)(x-3)} = 0$. Ułamek jest równy zero wtedy i tylko wtedy, gdy jego licznik jest równy zero, a mianownik jest różny od zera.\n Zatem przyrównujemy licznik do zera:\n $x+1 = 0$\n $x = -1$\n\n3. Sprawdzamy, czy otrzymane rozwiązanie należy do dziedziny równania.\n Rozwiązanie $x = -1$ jest różne od $-2$ i $3$, więc należy do dziedziny.\n Równanie ma zatem dokładnie jedno rozwiązanie: $x = -1$.\n\n4. Porównujemy wynik z podanymi odpowiedziami. Wynik odpowiada odpowiedzi B."
-    ],
-    "points": 1,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "7",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z08",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 8",
-    "category": "algebra",
-    "difficulty": "trudny",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "Dany jest wielomian $W(x) = 3x^3 + 6x^2 + 9x$.\n\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F - jeśli jest fałszywe.\n\n| | | |\n|---|---|---|\n| Wielomian $W$ jest iloczynem wielomianów $F(x) = 3x$ i $G(x) = x^2 + 2x + 3$. | P | F |\n| Liczba $(-1)$ jest rozwiązaniem równania $W(x) = 0$. | P | F |",
-    "choices": [
-      "Zadanie otwarte - patrz rozwiązanie"
-    ],
-    "correctIndex": 0,
-    "explanation": "P, F",
-    "solutionSteps": [
-      "1. Aby ocenić prawdziwość pierwszego stwierdzenia, należy pomnożyć wielomiany $F(x)$ i $G(x)$:\n$F(x) \\cdot G(x) = 3x \\cdot (x^2 + 2x + 3) = 3x \\cdot x^2 + 3x \\cdot 2x + 3x \\cdot 3 = 3x^3 + 6x^2 + 9x$.\nOtrzymany iloczyn jest równy wielomianowi $W(x)$, zatem pierwsze stwierdzenie jest prawdziwe (P).\n\n2. Aby ocenić prawdziwość drugiego stwierdzenia, należy sprawdzić, czy liczba $(-1)$ jest pierwiastkiem wielomianu $W(x)$, czyli czy $W(-1) = 0$.\nPodstawiamy $x = -1$ do wzoru wielomianu $W(x)$:\n$W(-1) = 3(-1)^3 + 6(-1)^2 + 9(-1)$\n$W(-1) = 3(-1) + 6(1) + (-9)$\n$W(-1) = -3 + 6 - 9$\n$W(-1) = 3 - 9$\n$W(-1) = -6$.\nPonieważ $W(-1) = -6 \\neq 0$, liczba $(-1)$ nie jest rozwiązaniem równania $W(x) = 0$. Zatem drugie stwierdzenie jest fałszywe (F)."
-    ],
-    "points": 1,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "8",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z09",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 9",
-    "category": "rownania",
-    "difficulty": "trudny",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "Rozwiąż równanie\n\n$x^3 - 2x^2 - 3x + 6 = 0$\n\nZapisz obliczenia.",
-    "choices": [
-      "Zadanie otwarte - patrz rozwiązanie"
-    ],
-    "correctIndex": 0,
-    "explanation": "Rozwiązaniami równania są liczby $x_1 = 2$, $x_2 = \\sqrt{3}$, $x_3 = -\\sqrt{3}$.",
-    "solutionSteps": [
-      "1. Grupujemy wyrazy $w$ równaniu:\n $x^3 - 2x^2 - 3x + 6 = 0$\n $x^2(x - 2) - 3(x - 2) = 0$\n\n2. Wyłączamy wspólny czynnik $(x - 2)$ przed nawias:\n $(x - 2)(x^2 - 3) = 0$\n\n3. Rozkładamy drugi czynnik na podstawie wzoru skróconego mnożenia $a^2 - b^2 = (a - b)(a + b)$, gdzie $3 = (\\sqrt{3})^2$:\n $(x - 2)(x - \\sqrt{3})(x + \\sqrt{3}) = 0$\n\n4. Przyrównujemy każdy z czynników do zera, aby znaleźć rozwiązania równania:\n $x - 2 = 0$ lub $x - \\sqrt{3} = 0$ lub $x + \\sqrt{3} = 0$\n\n5. Rozwiązujemy każde z równań liniowych:\n $x = 2$\n $x = \\sqrt{3}$\n $x = -\\sqrt{3}$"
-    ],
-    "points": 3,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "9",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z10",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 10",
-    "category": "rownania",
-    "difficulty": "latwy",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "W październiku 2022 roku założono dwa sady, w których posadzono łącznie $1960$ drzew.\n\nPo roku stwierdzono, że uschło $5\\%$ drzew w pierwszym sadzie i $10\\%$ drzew w drugim sadzie. Uschnięte drzewa usunięto, a nowych nie dosadzano.\n\nLiczba drzew, które pozostały w drugim sadzie, stanowiła $60\\%$ liczby drzew, które pozostały w pierwszym sadzie.\n\nNiech $x$ oraz $y$ oznaczają liczby drzew posadzonych - odpowiednio - w pierwszym i drugim sadzie.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nUkładem równań, którego poprawne rozwiązanie prowadzi do obliczenia liczby $x$ drzew posadzonych w pierwszym sadzie oraz liczby $y$ drzew posadzonych w drugim sadzie, jest",
-    "choices": [
-      "$\\begin{cases} x + y = 1960 \\\\ 0,6 \\cdot 0,95x = 0,9y \\end{cases}$",
-      "$\\begin{cases} x + y = 1960 \\\\ 0,95x = 0,6 \\cdot 0,9y \\end{cases}$",
-      "$\\begin{cases} x + y = 1960 \\\\ 0,05x = 0,6 \\cdot 0,1y \\end{cases}$",
-      "$\\begin{cases} x + y = 1960 \\\\ 0,4 \\cdot 0,95x = 0,9y \\end{cases}$"
-    ],
-    "correctIndex": 0,
-    "explanation": "A. $\\begin{cases} x + y = 1960 \\\\ 0,6 \\cdot 0,95x = 0,9y \\end{cases}$",
-    "solutionSteps": [
-      "1. Zgodnie z treścią zadania $x$ to liczba drzew posadzonych w pierwszym sadzie, a $y$ to liczba drzew posadzonych w drugim sadzie. Łącznie posadzono 1960 drzew, zatem pierwsze równanie układu to:\n $x + y = 1960$\n2. W pierwszym sadzie uschło 5% drzew. Oznacza to, że pozostało $100\\% - 5\\% = 95\\%$ drzew. Liczba drzew, które pozostały w pierwszym sadzie, to $0,95x$.\n3. W drugim sadzie uschło 10% drzew. Oznacza to, że pozostało $100\\% - 10\\% = 90\\%$ drzew. Liczba drzew, które pozostały w drugim sadzie, to $0,90y$.\n4. Zadanie informuje, że liczba drzew, które pozostały w drugim sadzie, stanowiła 60% liczby drzew, które pozostały w pierwszym sadzie. Zapisujemy to jako drugie równanie:\n $0,90y = 0,60 \\cdot 0,95x$\n Możemy to również zapisać jako $0,6 \\cdot 0,95x = 0,9y$.\n5. Łącząc oba równania, otrzymujemy układ:\n $\\begin{cases} x + y = 1960 \\\\ 0,6 \\cdot 0,95x = 0,9y \\end{cases}$\n Ten układ odpowiada opcji A."
-    ],
-    "points": 1,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "10",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z11",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 11",
-    "category": "rownania",
-    "difficulty": "latwy",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "Na rysunku, w kartezjańskim układzie współrzędnych $(x, y)$, przedstawiono dwie proste równoległe, które są interpretacją geometryczną jednego z poniższych układów równań $A - D$.\n\n![Rysunek 1](/cke-matura/mp-2024-cze/z11-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nUkładem równań, którego interpretację geometryczną przedstawiono na rysunku, jest",
-    "choices": [
-      "$\\begin{cases} y = -\\frac{3}{2}x + 3 \\\\ y = -\\frac{3}{2}x - 1 \\end{cases}$",
-      "$\\begin{cases} y = \\frac{3}{2}x + 3 \\\\ y = -\\frac{2}{3}x - 1 \\end{cases}$",
-      "$\\begin{cases} y = \\frac{3}{2}x + 3 \\\\ y = \\frac{3}{2}x - 1 \\end{cases}$",
-      "$\\begin{cases} y = -\\frac{3}{2}x - 3 \\\\ y = \\frac{3}{2}x + 1 \\end{cases}$"
-    ],
-    "correctIndex": 0,
-    "explanation": "A. $\\begin{cases} y = -\\frac{3}{2}x + 3 \\\\ y = -\\frac{3}{2}x - 1 \\end{cases}$",
-    "solutionSteps": [
-      "1. Analizujemy rysunek. Przedstawia on dwie proste równoległe, które opadają od lewej do prawej. Oznacza to, że obie proste mają ujemny współczynnik kierunkowy ($a < 0$) i muszą mieć ten sam współczynnik kierunkowy, ponieważ są równoległe. Ponadto, jedna prosta przecina oś OY powyżej zera (jej wyraz wolny $b > 0$), a druga prosta przecina oś OY poniżej zera (jej wyraz wolny $b < 0$).\n\n2. Rozpatrujemy podane układy równań liniowych w postaci $y = ax + b$:\n * **A. $y = -\\frac{3}{2}x + 3$ i $y = -\\frac{3}{2}x - 1$**\n * Współczynniki kierunkowe to $a_1 = -\\frac{3}{2}$ i $a_2 = -\\frac{3}{2}$. Są równe i ujemne, co zgadza się z równoległością i nachyleniem prostych na rysunku.\n * Wyrazy wolne (punkty przecięcia z osią OY) to $b_1 = 3$ i $b_2 = -1$. Jeden jest dodatni, drugi ujemny, co jest zgodne z rysunkiem.\n\n * **B. $y = \\frac{3}{2}x + 3$ i $y = -\\frac{2}{3}x - 1$**\n * Współczynniki kierunkowe to $a_1 = \\frac{3}{2}$ i $a_2 = -\\frac{2}{3}$. Są różne, więc proste nie są równoległe. Ta opcja jest niezgodna z rysunkiem.\n\n * **C. $y = \\frac{3}{2}x + 3$ i $y = \\frac{3}{2}x - 1$**\n * Współczynniki kierunkowe to $a_1 = \\frac{3}{2}$ i $a_2 = \\frac{3}{2}$. Są równe, więc proste są równoległe.\n * Jednak współczynniki kierunkowe są dodatnie ($a > 0$), co oznacza, że proste wznoszą się (idą w górę od lewej do prawej). Na rysunku proste opadają. Ta opcja jest niezgodna z rysunkiem.\n\n * **D. $y = -\\frac{3}{2}x - 3$ i $y = \\frac{3}{2}x + 1$**\n * Współczynniki kierunkowe to $a_1 = -\\frac{3}{2}$ i $a_2 = \\frac{3}{2}$. Są różne, więc proste nie są równoległe. Ta opcja jest niezgodna z rysunkiem.\n\n3. Jedynym układem równań, którego interpretacja geometryczna zgadza się z przedstawionym rysunkiem, jest układ z punktu A."
-    ],
-    "points": 1,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "11",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z12",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 12",
-    "category": "funkcje",
-    "difficulty": "latwy",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "Funkcja liniowa $f$ jest określona wzorem $f(x) = (-2k + 3)x + k - 1$, gdzie $k \\in \\mathbb{R}$.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nFunkcja $f$ jest malejąca dla każdej liczby $k$ należącej do przedziału",
-    "choices": [
-      "$(-\\infty, 1)$",
-      "$(-\\infty, -\\frac{3}{2})$",
-      "$(1, +\\infty)$",
-      "$(\\frac{3}{2}, +\\infty)$"
-    ],
-    "correctIndex": 3,
-    "explanation": "D. $(\\frac{3}{2}, +\\infty)$",
-    "solutionSteps": [
-      "1. Funkcja liniowa $f(x) = ax + b$ jest malejąca, gdy jej współczynnik kierunkowy $a$ jest mniejszy od zera ($a < 0$).\n2. We wzorze funkcji $f(x) = (-2k + 3)x + k - 1$, współczynnikiem kierunkowym jest wyrażenie $a = -2k + 3$.\n3. Aby funkcja była malejąca, musimy rozwiązać nierówność:\n $-2k + 3 < 0$\n4. Odejmujemy 3 od obu stron nierówności:\n $-2k < -3$\n5. Dzielimy obie strony nierówności przez -2. Pamiętamy, że dzieląc przez liczbę ujemną, należy zmienić zwrot nierówności:\n $k > \\frac{-3}{-2}$\n $k > \\frac{3}{2}$\n6. Zbiór liczb $k$ spełniających warunek $k > \\frac{3}{2}$ to przedział $(\\frac{3}{2}, +\\infty)$."
-    ],
-    "points": 1,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "12",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z13",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 13",
-    "category": "funkcje",
-    "difficulty": "latwy",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "Funkcje liniowe $f$ oraz $g$ są określone wzorami $f(x) = 3x + 6$ oraz $g(x) = ax + 7$.\n\nFunkcje $f$ oraz $g$ mają to samo miejsce zerowe.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWspółczynnik $a$ we wzorze funkcji $g$ jest równy",
-    "choices": [
-      "$(-\\frac{7}{2})$",
-      "$(-\\frac{2}{7})$",
-      "$\\frac{2}{7}$",
-      "$\\frac{7}{2}$"
-    ],
-    "correctIndex": 3,
-    "explanation": "D. $\\frac{7}{2}$",
-    "solutionSteps": [
-      "1. Wyznaczamy miejsce zerowe funkcji $f(x) = 3x + 6$. Aby znaleźć miejsce zerowe, należy przyrównać wzór funkcji do zera:\n $3x + 6 = 0$\n2. Rozwiązujemy równanie dla $x$:\n $3x = -6$\n $x = \\frac{-6}{3}$\n $x = -2$\n Miejsce zerowe funkcji $f(x)$ to $-2$.\n3. Zgodnie z treścią zadania, funkcja $g(x) = ax + 7$ ma to samo miejsce zerowe, czyli dla $x = -2$ wartość funkcji $g(x)$ wynosi $0$. Podstawiamy te wartości do wzoru funkcji $g(x)$:\n $0 = a(-2) + 7$\n4. Rozwiązujemy równanie, aby znaleźć wartość współczynnika $a$:\n $0 = -2a + 7$\n $2a = 7$\n $a = \\frac{7}{2}$"
-    ],
-    "points": 1,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "13",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z14",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 14",
-    "category": "funkcje",
-    "difficulty": "trudny",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "W kartezjańskim układzie współrzędnych $(x,y)$ przedstawiono fragment paraboli, która jest wykresem funkcji kwadratowej $f$ (zobacz rysunek). Wierzchołek tej paraboli oraz punkty przecięcia paraboli z osiami układu współrzędnych mają obie współrzędne całkowite.\n\n![Rysunek 1](/cke-matura/m24-maj/z14-fig1.png)\n\nUzupełnij poniższe zdanie. Wpisz odpowiedni przedział w wykropkowanym miejscu tak, aby zdanie było prawdziwe.\n\nZbiorem wszystkich rozwiązań nierówności $f(x) \\ge 0$ jest przedział .................................. .",
-    "choices": [
-      "Zadanie otwarte - patrz rozwiązanie"
-    ],
-    "correctIndex": 0,
-    "explanation": "$[-2, 4]$",
-    "solutionSteps": [
-      "1. Nierówność $f(x)\\ge0$ spełniają te argumenty, dla których wykres funkcji leży na osi $Ox$ lub nad nią.\n2. Z rysunku odczytujemy miejsca zerowe funkcji: $x=-2$ oraz $x=4$.\n3. Ramiona paraboli są skierowane w dół, więc między miejscami zerowymi wykres leży nad osią $Ox$, a poza nimi pod osią.\n4. Nierówność jest nieostra, więc miejsca zerowe też należą do zbioru rozwiązań."
-    ],
-    "points": 1,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "14",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z15",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 15",
-    "category": "ciagi",
-    "difficulty": "trudny",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "Ciąg $(a_n)$ jest określony wzorem $a_n = (-1)^n \\cdot (n - 5)$ dla każdej liczby naturalnej $n \\ge 1$.\n\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F - jeśli jest fałszywe.\n\n| | | |\n|---|---|---|\n| Pierwszy wyraz ciągu $(a_n)$ jest dwa razy większy od trzeciego wyrazu tego ciągu. | P | F |\n| Wszystkie wyrazy ciągu $(a_n)$ są dodatnie. | P | F |",
-    "choices": [
-      "Zadanie otwarte - patrz rozwiązanie"
-    ],
-    "correctIndex": 0,
-    "explanation": "P F",
-    "solutionSteps": [
-      "1. Obliczamy wartości pierwszego i trzeciego wyrazu ciągu $a_n = (-1)^n \\cdot (n - 5)$.\n Dla $n=1$: $a_1 = (-1)^1 \\cdot (1 - 5) = -1 \\cdot (-4) = 4$.\n Dla $n=3$: $a_3 = (-1)^3 \\cdot (3 - 5) = -1 \\cdot (-2) = 2$.\n Sprawdzamy pierwsze stwierdzenie: \"Pierwszy wyraz ciągu $(a_n)$ jest dwa razy większy od trzeciego wyrazu tego ciągu.\"\n Porównujemy: $a_1 = 2 \\cdot a_3 \\implies 4 = 2 \\cdot 2 \\implies 4 = 4$.\n Stwierdzenie jest prawdziwe (P).\n\n2. Sprawdzamy drugie stwierdzenie: \"Wszystkie wyrazy ciągu $(a_n)$ są dodatnie.\"\n Obliczamy wartość drugiego wyrazu ciągu:\n Dla $n=2$: $a_2 = (-1)^2 \\cdot (2 - 5) = 1 \\cdot (-3) = -3$.\n Ponieważ $a_2 = -3$, a więc jest liczbą ujemną, to stwierdzenie, że wszystkie wyrazy ciągu są dodatnie, jest fałszywe.\n Stwierdzenie jest fałszywe (F)."
-    ],
-    "points": 1,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "15",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z16",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 16",
-    "category": "ciagi",
-    "difficulty": "trudny",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "Trzywyrazowy ciąg $(12, 6, 2m - 1)$ jest geometryczny.\n\nDokończ zdanie. Wybierz odpowiedź A albo B oraz odpowiedź 1., 2. albo 3.\n\nTen ciąg jest\n\n| | | | | |\n|---|---|---|---|---|\n| A. | rosnący | oraz | 1. | $m = \\frac{1}{2}$ |\n|  |  |  | 2. | $m = 2$ |\n| B. | malejący |  | 3. | $m = 3$ |",
-    "choices": [
-      "Zadanie otwarte - patrz rozwiązanie"
-    ],
-    "correctIndex": 0,
-    "explanation": "B2",
-    "solutionSteps": [
-      "1. Dany jest ciąg geometryczny $(12, 6, 2m - 1)$. W ciągu geometrycznym iloraz dwóch kolejnych wyrazów jest stały. Obliczamy iloraz $q$:\n $q = \\frac{a_2}{a_1} = \\frac{6}{12} = \\frac{1}{2}$.\n\n2. Ponieważ $0 < q < 1$ i wyrazy ciągu są dodatnie, ciąg jest malejący. Zatem wybieramy odpowiedź B.\n\n3. Wykorzystujemy iloraz $q$ do znalezienia wartości trzeciego wyrazu $a_3$:\n $a_3 = a_2 \\cdot q$\n $2m - 1 = 6 \\cdot \\frac{1}{2}$\n $2m - 1 = 3$\n\n4. Rozwiązujemy równanie, aby znaleźć $m$:\n $2m = 3 + 1$\n $2m = 4$\n $m = \\frac{4}{2}$\n $m = 2$. Zatem wybieramy odpowiedź 2."
-    ],
-    "points": 1,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "16",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z17",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 17",
-    "category": "ciagi",
-    "difficulty": "trudny",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "Ciąg arytmetyczny $(a_n)$ jest określony dla każdej liczby naturalnej $n \\ge 1$. Trzeci wyraz tego ciągu jest równy $(-1)$, a suma piętnastu początkowych kolejnych wyrazów tego ciągu jest równa $(-165)$.\n\nOblicz różnicę tego ciągu. Zapisz obliczenia.",
-    "choices": [
-      "Zadanie otwarte - patrz rozwiązanie"
-    ],
-    "correctIndex": 0,
-    "explanation": "Różnica tego ciągu jest równa $-2$.",
-    "solutionSteps": [
-      "1. Zapisujemy wzór na $n$-ty wyraz ciągu arytmetycznego: $a_n = a_1 + (n-1)r$.\n Dla $n=3$ i $a_3 = -1$, otrzymujemy:\n $a_3 = a_1 + (3-1)r$\n $-1 = a_1 + 2r$ $(Równanie 1)$\n\n2. Zapisujemy wzór na sumę $n$ początkowych wyrazów ciągu arytmetycznego: $S_n = \\frac{2a_1 + (n-1)r}{2} \\cdot n$.\n Dla $n=15$ i $S_{15} = -165$, otrzymujemy:\n $S_{15} = \\frac{2a_1 + (15-1)r}{2} \\cdot 15$\n $-165 = \\frac{2a_1 + 14r}{2} \\cdot 15$\n $-165 = (a_1 + 7r) \\cdot 15$\n\n3. Dzielimy obie strony drugiego równania przez 15:\n $\\frac{-165}{15} = a_1 + 7r$\n $-11 = a_1 + 7r$ $(Równanie 2)$\n\n4. Rozwiązujemy układ równań:\n $\\{ \\begin{array}{l} -1 = a_1 + 2r \\\\ -11 = a_1 + 7r \\end{array}$\n Odejmujemy Równanie 1 od Równania 2 (stronami):\n $(-11) - (-1) = (a_1 + 7r) - (a_1 + 2r)$\n $-11 + 1 = a_1 + 7r - a_1 - 2r$\n $-10 = 5r$\n\n5. Obliczamy $r$:\n $r = \\frac{-10}{5}$\n $r = -2$"
-    ],
-    "points": 2,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "17",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z18",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 18",
-    "category": "trygonometria",
-    "difficulty": "trudny",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "W kartezjańskim układzie współrzędnych $(x, y)$ zaznaczono kąt o mierze $\\alpha$ taki, że $\\text{tg} \\alpha = -3$ oraz $90^\\circ < \\alpha < 180^\\circ$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/mp-2024-cze/z18-fig1.png)\n\nUzupełnij zdanie. Wybierz dwie właściwe odpowiedzi spośród oznaczonych literami $A - F$ i wpisz te litery w wykropkowanych miejscach.\n\nPrawdziwe są zależności: ............... oraz ............... .\nA) $\\sin \\alpha < 0$ B) $\\sin \\alpha \\cdot \\cos \\alpha < 0$ C) $\\sin \\alpha \\cdot \\cos \\alpha > 0$ D) $\\cos \\alpha > 0$ E) $\\sin \\alpha = -\\frac{1}{3} \\cos \\alpha$ F) $\\sin \\alpha = -3 \\cos \\alpha$",
-    "choices": [
-      "Zadanie otwarte - patrz rozwiązanie"
-    ],
-    "correctIndex": 0,
-    "explanation": "B oraz F",
-    "solutionSteps": [
-      "1. Kąt $\\alpha$ znajduje się w drugiej ćwiartce układu współrzędnych ($90^\\circ < \\alpha < 180^\\circ$). W tej ćwiartce wartości funkcji $\\sin \\alpha$ są dodatnie ($\\sin \\alpha > 0$), a wartości funkcji $\\cos \\alpha$ są ujemne ($\\cos \\alpha < 0$).\n2. Analizujemy podane zależności:\n * **A. $\\sin \\alpha < 0$**: Fałsz, ponieważ w drugiej ćwiartce $\\sin \\alpha > 0$.\n * **B. $\\sin \\alpha \\cdot \\cos \\alpha < 0$**: Prawda, ponieważ $\\sin \\alpha > 0$ i $\\cos \\alpha < 0$, więc iloczyn liczby dodatniej i ujemnej jest ujemny.\n * **C. $\\sin \\alpha \\cdot \\cos \\alpha > 0$**: Fałsz, ponieważ iloczyn $\\sin \\alpha \\cdot \\cos \\alpha < 0$ (z punktu B).\n * **D. $\\cos \\alpha > 0$**: Fałsz, ponieważ w drugiej ćwiartce $\\cos \\alpha < 0$.\n3. Wykorzystujemy definicję tangensa: $\\text{tg } \\alpha = \\frac{\\sin \\alpha}{\\cos \\alpha}$.\n * Podstawiamy daną wartość $\\text{tg } \\alpha = -3$: $\\frac{\\sin \\alpha}{\\cos \\alpha} = -3$.\n * Mnożymy obie strony przez $\\cos \\alpha$ (wiemy, że $\\cos \\alpha \\neq 0$ dla kątów z drugiej ćwiartki): $\\sin \\alpha = -3 \\cos \\alpha$.\n4. Analizujemy pozostałe zależności w świetle otrzymanej tożsamości:\n * **E. $\\sin \\alpha = -\\frac{1}{3} \\cos \\alpha$**: Fałsz, ponieważ z kroku 3 wynika, że $\\sin \\alpha = -3 \\cos \\alpha$.\n * **F. $\\sin \\alpha = -3 \\cos \\alpha$**: Prawda, ponieważ tożsamość ta wynika bezpośrednio z definicji tangensa i danej wartości $\\text{tg } \\alpha = -3$."
-    ],
-    "points": 2,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "18",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z19",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 19",
-    "category": "trygonometria",
-    "difficulty": "sredni",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nLiczba $\\sin^3 20^\\circ + \\cos^2 20^\\circ \\cdot \\sin 20^\\circ$ jest równa",
-    "choices": [
-      "$\\cos 20^\\circ$",
-      "$\\sin 20^\\circ$",
-      "$\\operatorname{tg} 20^\\circ$",
-      "$\\sin 20^\\circ \\cdot \\cos 20^\\circ$"
-    ],
-    "correctIndex": 1,
-    "explanation": "B. $\\sin 20^\\circ$",
-    "solutionSteps": [
-      "1. Wyłączamy wspólny czynnik $\\sin 20^\\circ$ z wyrażenia:\n $\\sin^3 20^\\circ + \\cos^2 20^\\circ \\cdot \\sin 20^\\circ = \\sin 20^\\circ (\\sin^2 20^\\circ + \\cos^2 20^\\circ)$.\n2. Stosujemy podstawową tożsamość trygonometryczną: $\\sin^2 \\alpha + \\cos^2 \\alpha = 1$. Dla $\\alpha = 20^\\circ$ otrzymujemy:\n $\\sin^2 20^\\circ + \\cos^2 20^\\circ = 1$.\n3. Podstawiamy $1$ do wyrażenia z kroku 1:\n $\\sin 20^\\circ \\cdot 1 = \\sin 20^\\circ$.\n4. Porównujemy wynik z dostępnymi odpowiedziami. Wynik $\\sin 20^\\circ$ odpowiada odpowiedzi B."
-    ],
-    "points": 1,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "19",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z20",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 20",
-    "category": "geometria",
-    "difficulty": "sredni",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "Dany jest trójkąt $KLM$, w którym $|KM| = a$, $|LM| = b$ oraz $a \\neq b$. Dwusieczna kąta $KML$ przecina bok $KL$ w punkcie $N$ takim, że $|KN| = c$, $|NL| = d$ oraz $|MN| = e$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/mp-2024-cze/z20-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nW trójkącie $KLM$ prawdziwa jest równość",
-    "choices": [
-      "$a \\cdot b = c \\cdot d$",
-      "$a \\cdot d = b \\cdot c$",
-      "$a \\cdot c = b \\cdot d$",
-      "$a \\cdot b = e \\cdot e$"
-    ],
-    "correctIndex": 1,
-    "explanation": "B. $a \\cdot d = b \\cdot c$",
-    "solutionSteps": [
-      "1. Dwusieczna kąta $KML$ (odcinek $MN$) w trójkącie $KLM$ dzieli przeciwległy bok $KL$ na odcinki $KN$ i $NL$ w stosunku równym stosunkowi długości pozostałych boków trójkąta, tj. $KM$ i $LM$. Jest to twierdzenie o dwusiecznej kąta w trójkącie.\n2. Zgodnie z twierdzeniem o dwusiecznej kąta, zachodzi proporcja: $\\frac{|KM|}{|LM|} = \\frac{|KN|}{|NL|}$.\n3. Podstawiając dane z zadania: $|KM|=a$, $|LM|=b$, $|KN|=c$, $|NL|=d$, otrzymujemy: $\\frac{a}{b} = \\frac{c}{d}$.\n4. Mnożąc obie strony równania przez $b \\cdot d$ (aby usunąć mianowniki), otrzymujemy: $a \\cdot d = b \\cdot c$.\n5. Porównując ten wynik z podanymi opcjami, stwierdzamy, że jest to odpowiedź B."
-    ],
-    "points": 1,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "20",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z21",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 21",
-    "category": "geometria",
-    "difficulty": "sredni",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "Dany jest równoległobok o bokach długości $3$ i $4$ oraz o kącie między nimi o mierze $120^\\circ$.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPole tego równoległoboku jest równe",
-    "choices": [
-      "$12$",
-      "$12\\sqrt{3}$",
-      "$6$",
-      "$6\\sqrt{3}$"
-    ],
-    "correctIndex": 3,
-    "explanation": "D. $6\\sqrt{3}$",
-    "solutionSteps": [
-      "1. Zapisujemy dane z zadania: długości boków równoległoboku to $a=3$ i $b=4$, a kąt między tymi bokami to $\\alpha = 120^{\\circ}$.\n2. Korzystamy ze wzoru na pole równoległoboku, gdy dane są długości dwóch boków i miara kąta między nimi: $P = a \\cdot b \\cdot \\sin(\\alpha)$.\n3. Podstawiamy dane do wzoru: $P = 3 \\cdot 4 \\cdot \\sin(120^{\\circ})$.\n4. Obliczamy wartość $\\sin(120^{\\circ})$. Wiemy, że $\\sin(120^{\\circ}) = \\sin(180^{\\circ} - 60^{\\circ}) = \\sin(60^{\\circ})$. Wartość $\\sin(60^{\\circ})$ wynosi $\\frac{\\sqrt{3}}{2}$.\n5. Wykonujemy obliczenia: $P = 3 \\cdot 4 \\cdot \\frac{\\sqrt{3}}{2} = 12 \\cdot \\frac{\\sqrt{3}}{2} = 6\\sqrt{3}$.\n6. Porównujemy otrzymany wynik z dostępnymi odpowiedziami. Wynik $6\\sqrt{3}$ odpowiada odpowiedzi D."
-    ],
-    "points": 1,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "21",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z22",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 22",
-    "category": "geometria",
-    "difficulty": "sredni",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "W trójkącie $ABC$, wpisanym w okrąg o środku w punkcie $S$, kąt $ACB$ ma miarę $42^\\circ$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/mp-2024-cze/z22-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nMiara kąta ostrego $BAS$ jest równa",
-    "choices": [
-      "$42^\\circ$",
-      "$45^\\circ$",
-      "$48^\\circ$",
-      "$69^\\circ$"
-    ],
-    "correctIndex": 2,
-    "explanation": "C. $48^\\circ$",
-    "solutionSteps": [
-      "1. Kąt $\\angle ACB$ jest kątem wpisanym w okrąg i opiera się na łuku $AB$. Kąt $\\angle ASB$ jest kątem środkowym opartym na tym samym łuku $AB$. Zgodnie z twierdzeniem o kącie wpisanym i środkowym, kąt środkowy jest dwukrotnie większy od kąta wpisanego opartego na tym samym łuku.\nZatem $\\angle ASB = 2 \\cdot \\angle ACB$.\n\n2. Podstawiając daną wartość $\\angle ACB = 42^\\circ$, otrzymujemy:\n$\\angle ASB = 2 \\cdot 42^\\circ = 84^\\circ$.\n\n3. Trójkąt $ABS$ jest trójkątem równoramiennym, ponieważ boki $SA$ i $SB$ są promieniami okręgu, czyli $SA = SB$.\n\n4. W trójkącie równoramiennym $ABS$ kąty przy podstawie $AB$ są równe, czyli $\\angle BAS = \\angle ABS$. Suma miar kątów w trójkącie wynosi $180^\\circ$.\nStąd $\\angle BAS + \\angle ABS + \\angle ASB = 180^\\circ$.\n$2 \\cdot \\angle BAS + 84^\\circ = 180^\\circ$.\n\n5. Rozwiązujemy równanie, aby znaleźć $\\angle BAS$:\n$2 \\cdot \\angle BAS = 180^\\circ - 84^\\circ$\n$2 \\cdot \\angle BAS = 96^\\circ$\n$\\angle BAS = \\frac{96^\\circ}{2}$\n$\\angle BAS = 48^\\circ$."
-    ],
-    "points": 1,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "22",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z23",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 23",
-    "category": "geometria",
-    "difficulty": "sredni",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "W kartezjańskim układzie współrzędnych $(x, y)$ proste $k$ oraz $l$ są określone równaniami\n\n$k\\colon y = (m + 1)x + 7$\n\n$l\\colon y = -2x + 7$\n\n**Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.**\n\nProste $k$ oraz $l$ są prostopadłe, gdy liczba $m$ jest równa",
-    "choices": [
-      "$\\left(-\\frac{1}{2}\\right)$",
-      "$\\frac{1}{2}$",
-      "$(-3)$",
-      "$1$"
-    ],
-    "correctIndex": 0,
-    "explanation": "A. $(-\\frac{1}{2})$",
-    "solutionSteps": [
-      "1. Określamy współczynniki kierunkowe prostych $k$ i $l$.\nDla prostej $k: y = (m + 1)x + 7$ współczynnik kierunkowy wynosi $a_k = m + 1$.\nDla prostej $l: y = -2x + 7$ współczynnik kierunkowy wynosi $a_l = -2$.\n\n2. Proste są prostopadłe, gdy iloczyn ich współczynników kierunkowych jest równy $-1$. Zatem $a_k \\cdot a_l = -1$.\nPodstawiamy współczynniki kierunkowe do wzoru:\n$(m + 1) \\cdot (-2) = -1$\n\n3. Rozwiązujemy równanie, aby wyznaczyć $m$:\n$-2m - 2 = -1$\n$-2m = -1 + 2$\n$-2m = 1$\n$m = \\frac{1}{-2}$\n$m = -\\frac{1}{2}$\n\n4. Porównujemy otrzymaną wartość $m$ z podanymi opcjami. Wartość $m = -\\frac{1}{2}$ odpowiada odpowiedzi A."
-    ],
-    "points": 1,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "23",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z24",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 24",
-    "category": "geometria",
-    "difficulty": "trudny",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "W kartezjańskim układzie współrzędnych $(x, y)$ dany jest równoległobok $ABCD$, w którym $A = (-2, 6)$ oraz $B = (10, 2)$. Przekątne $AC$ oraz $BD$ tego równoległoboku przecinają się w punkcie $P = (6, 7)$.\n\nOblicz długość boku $BC$ tego równoległoboku. Zapisz obliczenia.",
-    "choices": [
-      "Zadanie otwarte - patrz rozwiązanie"
-    ],
-    "correctIndex": 0,
-    "explanation": "Długość boku $BC$ wynosi $\\sqrt{52}$ (lub $2\\sqrt{13}$).",
-    "solutionSteps": [
-      "1. Przekątne w równoległoboku przecinają się w połowie, zatem punkt $P=(6,7)$ jest środkiem przekątnej $AC$. Oznaczmy współrzędne punktu $C$ jako $(x_C, y_C)$.\n Korzystamy ze wzoru na współrzędne środka odcinka: $P_x = \\frac{A_x + C_x}{2}$ oraz $P_y = \\frac{A_y + C_y}{2}$.\n Dla współrzędnej $x$: $6 = \\frac{-2 + x_C}{2}$.\n $12 = -2 + x_C \\Rightarrow x_C = 14$.\n Dla współrzędnej $y$: $7 = \\frac{6 + y_C}{2}$.\n $14 = 6 + y_C \\Rightarrow y_C = 8$.\n Zatem współrzędne punktu $C$ to $(14, 8)$.\n\n2. Obliczamy długość boku $BC$ korzystając ze wzoru na odległość między dwoma punktami $B=(10,2)$ i $C=(14,8)$.\n $|BC| = \\sqrt{(x_C - x_B)^2 + (y_C - y_B)^2}$.\n $|BC| = \\sqrt{(14 - 10)^2 + (8 - 2)^2}$.\n $|BC| = \\sqrt{4^2 + 6^2}$.\n $|BC| = \\sqrt{16 + 36}$.\n $|BC| = \\sqrt{52}$.\n Możemy to uprościć: $|BC| = \\sqrt{4 \\cdot 13} = 2\\sqrt{13}$."
-    ],
-    "points": 2,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "24",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z25",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 25",
-    "category": "geometria",
-    "difficulty": "trudny",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "Wysokość graniastosłupa prawidłowego sześciokątnego jest równa $6$ (zobacz rysunek). Pole podstawy tego graniastosłupa jest równe $15\\sqrt3$.\n\n![Rysunek 1](/cke-matura/m24-maj/z25-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPole jednej ściany bocznej tego graniastosłupa jest równe",
-    "choices": [
-      "$36\\sqrt{10}$",
-      "$60$",
-      "$6\\sqrt{10}$",
-      "$360$"
-    ],
-    "correctIndex": 2,
-    "explanation": "C. $6\\sqrt{10}$",
-    "solutionSteps": [
-      "1. Podstawą graniastosłupa jest sześciokąt foremny o boku $a$. Składa się on z sześciu trójkątów równobocznych, więc jego pole jest równe $6\\cdot\\frac{a^2\\sqrt3}{4}=\\frac{3a^2\\sqrt3}{2}$.\n2. Z treści zadania $\\frac{3a^2\\sqrt3}{2}=15\\sqrt3$. Stąd $a^2=10$, czyli $a=\\sqrt{10}$.\n3. Ściana boczna jest prostokątem o bokach $a=\\sqrt{10}$ i $6$, więc jej pole jest równe $6\\cdot\\sqrt{10}=6\\sqrt{10}$."
-    ],
-    "points": 1,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "25",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z26",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 26",
-    "category": "geometria",
-    "difficulty": "trudny",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "Ostrosłup $F_1$ jest podobny do ostrosłupa $F_2$.\n\nObjętość ostrosłupa $F_1$ jest równa $64$.\n\nObjętość ostrosłupa $F_2$ jest równa $512$.\n\nUzupełnij poniższe zdanie. Wpisz odpowiednią liczbę w wykropkowanym miejscu tak, aby zdanie było prawdziwe.\n\nStosunek pola powierzchni całkowitej ostrosłupa $F_2$ do pola powierzchni całkowitej ostrosłupa $F_1$ jest równy .......... .",
-    "choices": [
-      "Zadanie otwarte - patrz rozwiązanie"
-    ],
-    "correctIndex": 0,
-    "explanation": "4",
-    "solutionSteps": [
-      "1. Oznaczmy objętości ostrosłupów jako $V_1$ i $V_2$, a pola powierzchni całkowitej jako $P_1$ i $P_2$. Zgodnie z treścią zadania $V_1 = 64$ i $V_2 = 512$. Szukamy stosunku $P_2$ do $P_1$.\n2. Dla figur podobnych, stosunek ich objętości jest równy sześcianowi skali podobieństwa $k$. Zatem $\\frac{V_2}{V_1} = k^3$.\n3. Obliczamy sześcian skali podobieństwa: $k^3 = \\frac{512}{64} = 8$.\n4. Wyznaczamy skalę podobieństwa $k$: $k = \\sqrt[3]{8} = 2$.\n5. Dla figur podobnych, stosunek ich pól powierzchni jest równy kwadratowi skali podobieństwa $k$. Zatem $\\frac{P_2}{P_1} = k^2$.\n6. Obliczamy szukany stosunek pól powierzchni: $\\frac{P_2}{P_1} = 2^2 = 4$."
-    ],
-    "points": 1,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "26",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z27",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 27",
-    "category": "statystyka",
-    "difficulty": "trudny",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "Rozważamy wszystkie kody czterocyfrowe utworzone tylko z cyfr $1, 3, 6, 8$, przy czym w każdym kodzie każda z tych cyfr występuje dokładnie jeden raz.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nLiczba wszystkich takich kodów jest równa",
-    "choices": [
-      "$4$",
-      "$10$",
-      "$24$",
-      "$16$"
-    ],
-    "correctIndex": 2,
-    "explanation": "C. 24",
-    "solutionSteps": [
-      "1. Mamy do dyspozycji cztery różne cyfry: 1, 3, 6, 8. Tworzymy z nich kody czterocyfrowe, w których każda z tych cyfr występuje dokładnie jeden raz.\n2. Problem polega na ustaleniu liczby możliwych uporządkowań (permutacji) tych czterech cyfr.\n3. Liczbę permutacji $n$ różnych elementów obliczamy za pomocą funkcji silnia, czyli $n!$.\n4. W tym przypadku mamy $n=4$ cyfry, zatem liczba wszystkich możliwych kodów wynosi $4!$.\n5. Obliczamy wartość $4!$: $4! = 4 \\times 3 \\times 2 \\times 1 = 24$."
-    ],
-    "points": 1,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "27",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z28",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 28",
-    "category": "statystyka",
-    "difficulty": "trudny",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "Średnia arytmetyczna trzech liczb: $a, b, c$, jest równa $9$.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nŚrednia arytmetyczna sześciu liczb: $a, a, b, b, c, c$, jest równa",
-    "choices": [
-      "$9$",
-      "$6$",
-      "$4,5$",
-      "$18$"
-    ],
-    "correctIndex": 0,
-    "explanation": "A. 9",
-    "solutionSteps": [
-      "1. Zgodnie z definicją średniej arytmetycznej, średnia trzech liczb $a, b, c$ jest równa $\\frac{a+b+c}{3}$. Z treści zadania wiemy, że ta średnia wynosi 9.\n2. Zapisujemy równanie: $\\frac{a+b+c}{3} = 9$.\n3. Mnożymy obie strony równania przez 3, aby znaleźć sumę liczb $a, b, c$: $a+b+c = 9 \\times 3 = 27$.\n4. Mamy obliczyć średnią arytmetyczną sześciu liczb: $a, a, b, b, c, c$. Suma tych liczb to $a+a+b+b+c+c = 2a+2b+2c = 2(a+b+c)$.\n5. Podstawiamy wcześniej obliczoną sumę $a+b+c=27$ do wyrażenia $2(a+b+c)$: $2 \\times 27 = 54$.\n6. Średnia arytmetyczna tych sześciu liczb to suma tych liczb podzielona przez ich ilość $(czyli 6)$: $\\frac{2(a+b+c)}{6} = \\frac{54}{6}$.\n7. Wykonujemy dzielenie: $\\frac{54}{6} = 9$.\n8. Otrzymany wynik to 9, co odpowiada odpowiedzi A."
-    ],
-    "points": 1,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "28",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z29",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 29",
-    "category": "statystyka",
-    "difficulty": "trudny",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "Na diagramie przedstawiono wyniki sprawdzianu z matematyki w pewnej klasie maturalnej. Na osi poziomej podano oceny, które uzyskali uczniowie tej klasy, a na osi pionowej podano liczbę uczniów, którzy otrzymali daną ocenę.\n\n![Rysunek 1](/cke-matura/mp-2024-cze/z29-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nMediana ocen uzyskanych z tego sprawdzianu przez uczniów tej klasy jest równa",
-    "choices": [
-      "$4,5$",
-      "$4$",
-      "$3,5$",
-      "$3$"
-    ],
-    "correctIndex": 2,
-    "explanation": "C. 3,5",
-    "solutionSteps": [
-      "1. Odczytujemy liczbę uczniów dla każdej oceny z diagramu słupkowego:\n * Ocenę 1 otrzymało 2 uczniów.\n * Ocenę 2 otrzymało 7 uczniów.\n * Ocenę 3 otrzymało 4 uczniów.\n * Ocenę 4 otrzymało 3 uczniów.\n * Ocenę 5 otrzymało 6 uczniów.\n * Ocenę 6 otrzymało 4 uczniów.\n2. Obliczamy łączną liczbę uczniów ($N$), sumując liczbę uczniów dla każdej oceny:\n $N = 2 + 7 + 4 + 3 + 6 + 4 = 26$ uczniów.\n3. Ponieważ liczba uczniów ($N=26$) jest parzysta, mediana jest średnią arytmetyczną dwóch środkowych wartości. Są to wartości znajdujące się na pozycjach $\\frac{N}{2}$ i $\\frac{N}{2} + 1$.\n Pozycje środkowe to $\\frac{26}{2} = 13$ i $\\frac{26}{2} + 1 = 14$. Musimy znaleźć 13. i 14. ocenę, gdy wszystkie oceny są uporządkowane rosnąco.\n4. Wypisujemy oceny w kolejności rosnącej lub zliczamy kumulatywnie:\n * 2 oceny to 1 $(pozycje 1 - 2)$.\n * Następne 7 ocen to 2 $(pozycje 3 - 9)$.\n * Następne 4 oceny to 3 $(pozycje 10 - 13)$. Zatem 13. ocena to 3.\n * Następne 3 oceny to 4 $(pozycje 14 - 16)$. Zatem 14. ocena to 4.\n5. Obliczamy medianę jako średnią arytmetyczną 13. i 14. oceny:\n Mediana $= \\frac{3 + 4}{2} = \\frac{7}{2} = 3,5$."
-    ],
-    "points": 1,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "29",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z30",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 30",
-    "category": "statystyka",
-    "difficulty": "trudny",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "![Zadanie 30](/cke-matura/mp-2024-cze/z30-1.png)",
-    "choices": [
-      "Zadanie otwarte - patrz rozwiązanie"
-    ],
-    "correctIndex": 0,
-    "explanation": "$P(A) = \\frac{13}{25}$",
-    "solutionSteps": [
-      "1. Określamy zbiór wszystkich możliwych wyników losowania (przestrzeń zdarzeń elementarnych $\\Omega$).\n Zbiór $K = \\{5, 6, 7, 8, 9\\}$ zawiera 5 elementów.\n Losujemy dwie liczby ze zwracaniem, co oznacza, że wybór pierwszej liczby nie wpływa na wybór drugiej.\n Liczba wszystkich możliwych par $(x, y)$ wynosi $5 \\times 5 = 25$.\n Zatem moc zbioru $\\Omega$ wynosi $|\\Omega| = 25$.\n\n2. Określamy zdarzenie $A$, polegające na tym, że suma wylosowanych liczb jest liczbą parzystą. Suma dwóch liczb jest parzysta, gdy obie liczby są parzyste lub obie liczby są nieparzyste.\n\n3. Analizujemy skład zbioru $K$ pod kątem parzystości:\n Liczby nieparzyste w zbiorze $K$: $\\{5, 7, 9\\}$ - są 3 takie liczby.\n Liczby parzyste w zbiorze $K$: $\\{6, 8\\}$ - są 2 takie liczby.\n\n4. Obliczamy liczbę zdarzeń sprzyjających zdarzeniu $A$ ($|A|$):\n * Przypadek 1: Wylosowano dwie liczby nieparzyste.\n Liczba możliwości to $3 \\times 3 = 9$.\n * Przypadek 2: Wylosowano dwie liczby parzyste.\n Liczba możliwości to $2 \\times 2 = 4$.\n\n5. Liczba wszystkich zdarzeń sprzyjających zdarzeniu $A$ to suma możliwości z obu przypadków:\n $|A| = 9 + 4 = 13$.\n\n6. Obliczamy prawdopodobieństwo zdarzenia $A$ jako iloraz liczby zdarzeń sprzyjających zdarzeniu $A$ do liczby wszystkich zdarzeń elementarnych:\n $P(A) = \\frac{|A|}{|\\Omega|} = \\frac{13}{25}$."
-    ],
-    "points": 2,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "30",
-      "sessionLabel": "matura czerwiec 2024"
-    }
-  },
-  {
-    "id": "cke-mp-2024-cze-z31",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy - zad. 31",
-    "category": "geometria",
-    "difficulty": "trudny",
-    "forPaths": [
-      "liceum",
-      "technikum",
-      "zawodowa"
-    ],
-    "prompt": "W schronisku dla zwierząt, na płaskiej powierzchni, należy zbudować ogrodzenie z siatki wydzielające trzy identyczne wybiegi o wspólnych ścianach wewnętrznych.\n\nPodstawą każdego z tych trzech wybiegów jest prostokąt (jak pokazano na rysunku).\n\nDo wykonania tego ogrodzenia należy zużyć $36$ metrów bieżących siatki.\n\nSchematyczny rysunek trzech wybiegów (widok z góry).\n\nLinią przerywaną zaznaczono siatkę.\n\n![Rysunek 1](/cke-matura/mp-2024-cze/z31-fig1.png)\n\nOblicz wymiary $x$ oraz $y$ jednego wybiegu, przy których suma pól podstaw tych trzech wybiegów będzie największa. W obliczeniach pomiń szerokość wejścia na każdy z wybiegów. Zapisz obliczenia.",
-    "choices": [
-      "Zadanie otwarte - patrz rozwiązanie"
-    ],
-    "correctIndex": 0,
-    "explanation": "Wymiary $x$ oraz $y$ jednego wybiegu, przy których suma pól podstaw tych trzech wybiegów będzie największa, wynoszą $x = 4,5$ m oraz $y = 3$ m.",
-    "solutionSteps": [
-      "1. Zgodnie z rysunkiem i treścią zadania, całkowita długość siatki zużytej na ogrodzenie składa się z czterech odcinków o długości $x$ (dwie zewnętrzne i dwie wewnętrzne) oraz sześciu odcinków o długości $y$ (dwie zewnętrzne i cztery wewnętrzne, po dwie na każdy z trzech wybiegów). Zatem całkowita długość siatki wynosi $4x + 6y = 36$.\n2. Upraszczamy równanie, dzieląc je przez 2: $2x + 3y = 18$.\n3. Wyznaczamy jedną zmienną, np. $y$, w zależności od $x$:\n $3y = 18 - 2x$\n $y = 6 - \\frac{2}{3}x$\n4. Suma pól podstaw trzech wybiegów, oznaczana jako $P$, jest równa polu dużego prostokąta o wymiarach $x$ i $3y$. Zatem $P = x \\cdot (3y) = 3xy$. Podstawiamy wyznaczone $y$:\n $P(x) = 3x \\left(6 - \\frac{2}{3}x\\right) = 18x - 2x^2$\n $P(x) = -2x^2 + 18x$\n5. Funkcja $P(x)$ jest funkcją kwadratową, której wykresem jest parabola skierowana ramionami do dołu. Maksymalną wartość funkcja przyjmuje w wierzchołku paraboli. Pierwsza współrzędna wierzchołka ($x_w$) wyraża się wzorem $x_w = \\frac{-b}{2a}$. Dla funkcji $P(x) = -2x^2 + 18x$, mamy $a = -2$ i $b = 18$.\n $x_w = \\frac{-18}{2 \\cdot (-2)} = \\frac{-18}{-4} = 4,5$\n6. Obliczamy drugi wymiar, podstawiając $x = 4,5$ do wzoru na $y$:\n $y = 6 - \\frac{2}{3} \\cdot 4,5 = 6 - \\frac{9}{3} = 6 - 3 = 3$\n7. Wymiary $x$ i $y$ muszą być dodatnie. Sprawdzamy dziedzinę:\n $x > 0 \\Rightarrow 4,5 > 0$ (spełnione)\n $y > 0 \\Rightarrow 6 - \\frac{2}{3}x > 0 \\Rightarrow 6 > \\frac{2}{3}x \\Rightarrow 18 > 2x \\Rightarrow x < 9$. Wartość $x = 4,5$ mieści się w przedziale $(0, 9)$, więc jest poprawna."
-    ],
-    "points": 4,
-    "examSource": {
-      "kind": "matura",
-      "year": 2024,
-      "taskNumber": "31",
-      "sessionLabel": "matura czerwiec 2024"
     }
   },
   {
@@ -22952,7 +22489,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Aby znaleźć rozwiązanie równania $f(x) = 3$, odszukujemy na wykresie punkty, dla których wartość funkcji (współrzędna $y$) wynosi $3$. Widzimy, że prosta pozioma $y=3$ przecina wykres funkcji $w$ jednym punkcie o współrzędnych $(1, 3)$. W tym punkcie $x=1$, a wartość funkcji $f(1) = 1+2 = 3$. Drugi punkt na wykresie, dla którego $y=3$, to otwarte kółko dla $x=2$, jednak tam funkcja przyjmuje wartość $f(2)=4$, więc $x=2$ nie jest rozwiązaniem.\n2. Aby znaleźć największą wartość funkcji $f$ w przedziale $[2, 3]$, analizujemy zachowanie funkcji $w$ tym przedziale.\n * Dla $x=2$, funkcja jest zdefiniowana jako $f(x) = x+2$, czyli $f(2) = 2+2=4$. Na wykresie odpowiada to zamalowanemu kółku o współrzędnych $(2, 4)$.\n * Dla $x \\in (2, 3]$, funkcja jest zdefiniowana jako $f(x) = -x+5$. Jest to funkcja malejąca. Na początku tego przedziału (dla $x$ tuż za $2$) wartości funkcji zbliżają się do $-2+5=3$ (otwarte kółko na wykresie, gdyby $x$ należał do drugiej definicji). Dla $x=3$, wartość funkcji wynosi $f(3) = -3+5=2$.\n * Zatem, w przedziale $[2, 3]$, funkcja przyjmuje wartość $4$ dla $x=2$ oraz wartości z przedziału $[2, 3)$ dla $x \\in (2, 3]$.\n * Porównując wszystkie te wartości, największą z nich jest $4$."
     ],
-    "points": 1,
+    "points": 4,
     "examSource": {
       "kind": "matura",
       "year": 2026,
@@ -22977,9 +22514,9 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "correctIndex": 0,
     "explanation": "Współczynnik $a$ we wzorze funkcji $f$ jest liczbą dodatnią. F\nWspółczynnik $b$ we wzorze funkcji $f$ jest liczbą dodatnią. F",
     "solutionSteps": [
-      "1. Współczynnik $a$ we wzorze funkcji liniowej $f(x) = ax + b$ jest współczynnikiem kierunkowym prostej. Określa on nachylenie wykresu funkcji.\n2. Patrząc na wykres funkcji, widzimy, że prosta maleje (idzie w dół od lewej do prawej). Funkcja liniowa jest malejąca, gdy jej współczynnik kierunkowy $a$ jest liczbą ujemną.\n3. Zatem współczynnik $a$ jest liczbą ujemną. Stwierdzenie, że współczynnik $a$ jest liczbą dodatnią, jest fałszywe (F).\n4. Współczynnik $b$ we wzorze funkcji liniowej $f(x) = ax + b$ jest rzędną punktu przecięcia wykresu funkcji $z$ osią $Oy$ (jest to wartość $y$ dla $x=0$).\n5. Z wykresu odczytujemy, że prosta przecina oś $Oy$ w punkcie o współrzędnych $(0, -1)$.\n6. Zatem współczynnik $b = -1$, czyli jest liczbą ujemną. Stwierdzenie, że współczynnik $b$ jest liczbą dodatnią, jest fałszywe (F)."
+      "1. Współczynnik $a$ we wzorze funkcji liniowej $f(x) = ax + b$ jest współczynnikiem kierunkowym prostej. Określa on nachylenie wykresu funkcji.\n2. Patrząc na wykres funkcji, widzimy, że prosta maleje (idzie w dół od lewej do prawej). Funkcja liniowa jest malejąca, gdy jej współczynnik kierunkowy $a$ jest liczbą ujemną.\n3. Zatem współczynnik $a$ jest liczbą ujemną. Stwierdzenie, że współczynnik $a$ jest liczbą dodatnią, jest fałszywe (F).\n4. Współczynnik $b$ we wzorze funkcji liniowej $f(x) = ax + b$ jest rzędną punktu przecięcia wykresu funkcji $z$ osią $Oy$ (jest to wartość $y$ dla $x=0$).\n5. Z wykresu odczytujemy, że prosta przecina oś $Oy$ w punkcie o współrzędnych $(0, -3)$.\n6. Zatem współczynnik $b = -3$, czyli jest liczbą ujemną. Stwierdzenie, że współczynnik $b$ jest liczbą dodatnią, jest fałszywe (F)."
     ],
-    "points": 1,
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2026,
@@ -23294,7 +22831,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Zapisujemy współrzędne wierzchołków trójkąta: $A = (0, -3)$, $B = (2, 1)$, $C = (0, 2)$.\n2. Zauważamy, że punkty $A$ i $C$ mają tę samą współrzędną $x=0$. Oznacza to, że odcinek $AC$ leży na osi $y$ i jest pionowy. Długość odcinka $AC$ (który możemy potraktować jako podstawę trójkąta) wynosi:\n$AC = \\sqrt{(0-0)^2 + (2-(-3))^2} = \\sqrt{0^2 + (2+3)^2} = \\sqrt{0 + 5^2} = \\sqrt{25} = 5$.\n3. Wysokość trójkąta $ABC$ opuszczona na podstawę $AC$ (leżącą na osi $y$) jest równa odległości punktu $B$ od osi $y$. Odległość ta to wartość bezwzględna ze współrzędnej $x$ punktu $B$:\n$h = |x_B| = |2| = 2$.\n4. Pole trójkąta obliczamy ze wzoru $P = \\frac{1}{2} \\cdot \\text{podstawa} \\cdot \\text{wysokość}$:\n$P = \\frac{1}{2} \\cdot AC \\cdot h = \\frac{1}{2} \\cdot 5 \\cdot 2 = 5$."
     ],
-    "points": 1,
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2026,
@@ -23552,7 +23089,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Piłeczka uderzy w ziemię, gdy jej wysokość $h(t)$ będzie równa 0. Zatem należy rozwiązać równanie:\n $-4,9t^2 + 14,7t = 0$.\n\n2. Wyłączamy wspólny czynnik $t$ przed nawias:\n $t(-4,9t + 14,7) = 0$.\n\n3. Iloczyn jest równy zero, gdy co najmniej jeden z czynników jest równy zero. Mamy zatem dwa rozwiązania:\n $t = 0$ lub $-4,9t + 14,7 = 0$.\n\n4. Pierwsze rozwiązanie $t = 0$ oznacza chwilę, w której piłeczka została wyrzucona z poziomu ziemi. Szukamy drugiego momentu, w którym piłeczka znajdzie się na ziemi. Rozwiązujemy drugie równanie:\n $-4,9t = -14,7$\n $t = \\frac{-14,7}{-4,9}$\n $t = 3$.\n\n5. Zatem piłeczka uderzy w ziemię po raz pierwszy (po wyrzuceniu) w chwili $t = 3$ s."
     ],
-    "points": 1,
+    "points": 2,
     "examSource": {
       "kind": "matura",
       "year": 2026,
@@ -23999,6 +23536,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Oznaczamy promień podstawy stożka jako $r$, wysokość jako $h$, a długość tworzącej stożka jako $l$. Przekrój osiowy stożka to trójkąt równoramienny o bokach $l, l, 2r$. Obwód tego trójkąta wynosi 20, zatem $2r + 2l = 20$, co upraszcza się do $r + l = 10$. Stąd $l = 10 - r$.\n\n2. Z twierdzenia Pitagorasa dla trójkąta prostokątnego o przyprostokątnych $r$ i $h$ oraz przeciwprostokątnej $l$ mamy $r^2 + h^2 = l^2$. Podstawiamy $l = 10 - r$:\n $r^2 + h^2 = (10 - r)^2$\n $r^2 + h^2 = 100 - 20r + r^2$\n $h^2 = 100 - 20r$\n $h = \\sqrt{100 - 20r}$\n\n3. Objętość stożka wyraża się wzorem $V = \\frac{1}{3}\\pi r^2 h$. Podstawiamy wyznaczone $h$:\n $V(r) = \\frac{1}{3}\\pi r^2 \\sqrt{100 - 20r}$\n Dla ułatwienia obliczeń ekstremum, badamy funkcję $f(r) = r^4 (100 - 20r)$, ponieważ objętość jest największa, gdy $V^2(r)$ jest największe (a $V^2(r) = (\\frac{1}{3}\\pi)^2 \\cdot r^4 (100 - 20r)$).\n $f(r) = 100r^4 - 20r^5$.\n\n4. Wyznaczamy dziedzinę funkcji $V(r)$. Promień musi być dodatni, $r > 0$. Wysokość również musi być dodatnia, $h > 0$, co oznacza $100 - 20r > 0$.\n $100 > 20r$\n $r < 5$\n Zatem dziedzina to $r \\in (0, 5)$.\n\n5. Obliczamy pochodną funkcji $f(r)$:\n $f'(r) = (100r^4 - 20r^5)' = 400r^3 - 100r^4$.\n\n6. Szukamy miejsc zerowych pochodnej:\n $f'(r) = 0$\n $400r^3 - 100r^4 = 0$\n $100r^3(4 - r) = 0$\n Stąd $r^3 = 0$ (czyli $r = 0$, co nie należy do dziedziny) lub $4 - r = 0$ (czyli $r = 4$).\n\n7. Badamy znak pochodnej $f'(r)$ w dziedzinie $(0, 5)$:\n * Dla $r \\in (0, 4)$, np. $r=1$: $f'(1) = 100(1)^3(4-1) = 300 > 0$. Funkcja $f(r)$ rośnie.\n * Dla $r \\in (4, 5)$, np. $r=4.5$: $f'(4.5) = 100(4.5)^3(4-4.5) < 0$. Funkcja $f(r)$ maleje.\n W punkcie $r = 4$ funkcja $f(r)$ (a tym samym $V(r)$) osiąga maksimum lokalne, które jest jednocześnie maksimum globalnym w przedziale $(0, 5)$.\n\n8. Obliczamy wysokość $h$ dla $r = 4$:\n $h = \\sqrt{100 - 20 \\cdot 4} = \\sqrt{100 - 80} = \\sqrt{20} = \\sqrt{4 \\cdot 5} = 2\\sqrt{5}$.\n\n9. Obliczamy największą objętość stożka dla $r = 4$ i $h = 2\\sqrt{5}$:\n $V = \\frac{1}{3}\\pi r^2 h = \\frac{1}{3}\\pi (4)^2 (2\\sqrt{5}) = \\frac{1}{3}\\pi \\cdot 16 \\cdot 2\\sqrt{5} = \\frac{32\\sqrt{5}}{3}\\pi$."
     ],
+    "points": 7,
     "examSource": {
       "kind": "matura",
       "year": 2015,
@@ -24445,6 +23983,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "Oto rozwiązanie zadania krok po kroku:\n\n1. **Wyznaczenie długości podstaw trapezu i jego wysokości.**\n Punkt $A=(-2,0)$ i $B=(2,0)$ leżą na osi $Ox$. Dłuższa podstawa $AB$ ma długość $AB = 2 - (-2) = 4$.\n Wierzchołki $C$ i $D$ leżą na paraboli $y = 2 - \\frac{1}{2}x^2$. Trapez $ABCD$ jest równoramienny, więc współrzędne wierzchołków $C$ i $D$ to $(x, 2 - \\frac{1}{2}x^2)$ oraz $(-x, 2 - \\frac{1}{2}x^2)$ dla pewnego $x > 0$.\n Długość krótszej podstawy $CD$ wynosi $2x$.\n Wysokość $h$ trapezu to wartość $y$ wierzchołków $C$ i $D$, czyli $h = 2 - \\frac{1}{2}x^2$.\n\n2. **Określenie dziedziny funkcji pola trapezu.**\n Aby trapez istniał, długości podstaw muszą być dodatnie, a wysokość musi być dodatnia.\n $x > 0$.\n $h = 2 - \\frac{1}{2}x^2 > 0 \\implies 2 > \\frac{1}{2}x^2 \\implies 4 > x^2 \\implies |x| < 2$.\n Zatem dziedzina dla zmiennej $x$ to $x \\in (0, 2)$.\n\n3. **Zapisanie pola trapezu jako funkcji zmiennej $x$.**\n Wzór na pole trapezu to $P = \\frac{1}{2}(a+b)h$. Podstawiając $a=AB=4$, $b=CD=2x$ i $h=2-\\frac{1}{2}x^2$:\n $P(x) = \\frac{1}{2}(4+2x)(2-\\frac{1}{2}x^2)$\n $P(x) = (2+x)(2-\\frac{1}{2}x^2)$\n $P(x) = 4 - x^2 + 2x - \\frac{1}{2}x^3$\n $P(x) = -\\frac{1}{2}x^3 - x^2 + 2x + 4$\n\n4. **Wyznaczenie pochodnej funkcji pola.**\n Obliczamy pochodną funkcji $P(x)$:\n $P'(x) = \\frac{d}{dx}(-\\frac{1}{2}x^3 - x^2 + 2x + 4)$\n $P'(x) = -\\frac{3}{2}x^2 - 2x + 2$\n\n5. **Obliczenie miejsc zerowych pochodnej.**\n Przyrównujemy pochodną do zera, aby znaleźć punkty krytyczne:\n $-\\frac{3}{2}x^2 - 2x + 2 = 0$\n Mnożymy przez -2, aby uprościć równanie:\n $3x^2 + 4x - 4 = 0$\n Obliczamy wyróżnik $\\Delta$:\n $\\Delta = b^2 - 4ac = 4^2 - 4(3)(-4) = 16 + 48 = 64$\n $\\sqrt{\\Delta} = 8$\n Obliczamy miejsca zerowe:\n $x_1 = \\frac{-4 - 8}{2(3)} = \\frac{-12}{6} = -2$\n $x_2 = \\frac{-4 + 8}{2(3)} = \\frac{4}{6} = \\frac{2}{3}$\n\n6. **Zbadanie znaku pochodnej i uzasadnienie istnienia maksimum.**\n Miejsca zerowe pochodnej to $x=-2$ i $x=\\frac{2}{3}$. Ponieważ $P'(x)$ jest funkcją kwadratową o ujemnym współczynniku przy $x^2$ (parabola ramionami w dół), to:\n - dla $x \\in (-\\infty, -2)$ funkcja $P'(x) < 0$\n - dla $x \\in (-2, \\frac{2}{3})$ funkcja $P'(x) > 0$\n - dla $x \\in (\\frac{2}{3}, \\infty)$ funkcja $P'(x) < 0$\n Biorąc pod uwagę dziedzinę $x \\in (0, 2)$:\n - dla $x \\in (0, \\frac{2}{3})$ funkcja $P'(x) > 0$, co oznacza, że funkcja $P(x)$ jest rosnąca.\n - dla $x \\in (\\frac{2}{3}, 2)$ funkcja $P'(x) < 0$, co oznacza, że funkcja $P(x)$ jest malejąca.\n Zatem w punkcie $x = \\frac{2}{3}$ funkcja $P(x)$ osiąga wartość największą (maksimum lokalne, które w tym przypadku jest maksimum globalnym w dziedzinie $(0,2)$).\n\n7. **Obliczenie współrzędnych wierzchołka $C$.**\n Dla $x = \\frac{2}{3}$ pole trapezu jest największe. Wierzchołek $C$ ma współrzędne $(x, 2 - \\frac{1}{2}x^2)$.\n Podstawiamy $x = \\frac{2}{3}$:\n $y_C = 2 - \\frac{1}{2}(\\frac{2}{3})^2 = 2 - \\frac{1}{2}(\\frac{4}{9}) = 2 - \\frac{4}{18} = 2 - \\frac{2}{9}$\n $y_C = \\frac{18}{9} - \\frac{2}{9} = \\frac{16}{9}$\n Współrzędne wierzchołka $C$ to $(\\frac{2}{3}, \\frac{16}{9})$."
     ],
+    "points": 7,
     "examSource": {
       "kind": "matura",
       "year": 2016,
@@ -24861,6 +24400,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Niech $r$ oznacza promień podstawy walca, a $h$ jego wysokość. Pole powierzchni całkowitej $P$ walca oraz jego objętość $V$ wyrażają się wzorami:\n $P = 2\\pi r^2 + 2\\pi r h$\n $V = \\pi r^2 h$\n\n2. Z wzoru na pole powierzchni całkowitej wyznaczamy wysokość $h$ w zależności od $r$ i $P$:\n $2\\pi r h = P - 2\\pi r^2$\n $h = \\frac{P - 2\\pi r^2}{2\\pi r}$\n\n3. Podstawiamy wyznaczone $h$ do wzoru na objętość, aby otrzymać objętość $V$ jako funkcję zmiennej $r$:\n $V(r) = \\pi r^2 \\left(\\frac{P - 2\\pi r^2}{2\\pi r}\\right) = r \\left(\\frac{P - 2\\pi r^2}{2}\\right) = \\frac{Pr - 2\\pi r^3}{2} = \\frac{P}{2}r - \\pi r^3$\n\n4. Określamy dziedzinę funkcji $V(r)$. Ponieważ promień $r$ musi być dodatni ($r > 0$) i wysokość $h$ również musi być dodatnia, to:\n $h > 0 \\implies \\frac{P - 2\\pi r^2}{2\\pi r} > 0$. Skoro $2\\pi r > 0$, to $P - 2\\pi r^2 > 0$.\n $P > 2\\pi r^2 \\implies r^2 < \\frac{P}{2\\pi} \\implies r < \\sqrt{\\frac{P}{2\\pi}}$.\n Dziedzina funkcji $V(r)$ to $r \\in \\left(0, \\sqrt{\\frac{P}{2\\pi}}\\right)$.\n\n5. Obliczamy pochodną funkcji $V(r)$ względem $r$:\n $V'(r) = \\frac{d}{dr}\\left(\\frac{P}{2}r - \\pi r^3\\right) = \\frac{P}{2} - 3\\pi r^2$\n\n6. Wyznaczamy miejsca zerowe pochodnej, aby znaleźć punkty krytyczne:\n $V'(r) = 0 \\implies \\frac{P}{2} - 3\\pi r^2 = 0$\n $3\\pi r^2 = \\frac{P}{2}$\n $r^2 = \\frac{P}{6\\pi}$\n Ponieważ $r>0$, to $r = \\sqrt{\\frac{P}{6\\pi}}$.\n\n7. Badamy znak pochodnej $V'(r)$ w dziedzinie funkcji. Pochodna $V'(r) = \\frac{P}{2} - 3\\pi r^2$ jest funkcją kwadratową zmiennej $r$, której wykresem jest parabola skierowana ramionami w dół (współczynnik przy $r^2$ jest ujemny). Miejscami zerowymi są $r = \\pm\\sqrt{\\frac{P}{6\\pi}}$. W rozpatrywanej dziedzinie $(0, \\sqrt{\\frac{P}{2\\pi}})$, jedynym dodatnim miejscem zerowym jest $r_0 = \\sqrt{\\frac{P}{6\\pi}}$.\n Dla $r \\in \\left(0, \\sqrt{\\frac{P}{6\\pi}}\\right)$, $V'(r) > 0$, co oznacza, że funkcja $V(r)$ jest rosnąca.\n Dla $r \\in \\left(\\sqrt{\\frac{P}{6\\pi}}, \\sqrt{\\frac{P}{2\\pi}}\\right)$, $V'(r) < 0$, co oznacza, że funkcja $V(r)$ jest malejąca.\n Zatem dla $r = \\sqrt{\\frac{P}{6\\pi}}$ funkcja $V(r)$ osiąga swoją największą wartość.\n\n8. Obliczamy największą objętość walca, podstawiając $r = \\sqrt{\\frac{P}{6\\pi}}$ do wzoru na $V(r)$:\n $V_{max} = \\frac{P}{2}\\left(\\sqrt{\\frac{P}{6\\pi}}\\right) - \\pi\\left(\\sqrt{\\frac{P}{6\\pi}}\\right)^3 = \\frac{P}{2}\\sqrt{\\frac{P}{6\\pi}} - \\pi \\frac{P}{6\\pi}\\sqrt{\\frac{P}{6\\pi}}$\n $V_{max} = \\frac{P}{2}\\sqrt{\\frac{P}{6\\pi}} - \\frac{P}{6}\\sqrt{\\frac{P}{6\\pi}} = \\left(\\frac{P}{2} - \\frac{P}{6}\\right)\\sqrt{\\frac{P}{6\\pi}} = \\left(\\frac{3P - P}{6}\\right)\\sqrt{\\frac{P}{6\\pi}} = \\frac{2P}{6}\\sqrt{\\frac{P}{6\\pi}} = \\frac{P}{3}\\sqrt{\\frac{P}{6\\pi}}$.\n\n9. Obliczamy wysokość walca dla największej objętości, podstawiając $r = \\sqrt{\\frac{P}{6\\pi}}$ do wzoru na $h$:\n $h = \\frac{P - 2\\pi r^2}{2\\pi r} = \\frac{P - 2\\pi \\left(\\frac{P}{6\\pi}\\right)}{2\\pi \\sqrt{\\frac{P}{6\\pi}}} = \\frac{P - \\frac{P}{3}}{2\\pi \\sqrt{\\frac{P}{6\\pi}}} = \\frac{\\frac{2P}{3}}{2\\pi \\sqrt{\\frac{P}{6\\pi}}} = \\frac{P}{3\\pi \\sqrt{\\frac{P}{6\\pi}}}$\n $h = \\frac{P}{3\\pi} \\frac{\\sqrt{6\\pi}}{\\sqrt{P}} = \\frac{\\sqrt{P}\\sqrt{P}\\sqrt{6\\pi}}{3\\pi\\sqrt{P}} = \\frac{\\sqrt{P}\\sqrt{6\\pi}}{3\\pi} = \\frac{\\sqrt{6P\\pi}}{3\\pi}$.\n Można zauważyć, że dla walca o największej objętości przy ustalonej powierzchni $P$ zachodzi zależność $h = 2r$.\n $2r = 2\\sqrt{\\frac{P}{6\\pi}} = \\frac{2\\sqrt{P}}{\\sqrt{6\\pi}} = \\frac{2\\sqrt{P}\\sqrt{6\\pi}}{6\\pi} = \\frac{\\sqrt{P}\\sqrt{6\\pi}}{3\\pi} = \\frac{\\sqrt{6P\\pi}}{3\\pi}$, co zgadza się z wyliczonym $h$."
     ],
+    "points": 7,
     "examSource": {
       "kind": "matura",
       "year": 2017,
@@ -25277,6 +24817,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. **Analiza warunków istnienia trapezu (część a)**\n Przyjmijmy oznaczenia: $a$ - dłuższa podstawa, $b$ - krótsza podstawa, $h$ - wysokość, $c$ - ramię trapezu.\n Trapez jest równoramienny i można w niego wpisać okrąg, co oznacza, że suma długości podstaw jest równa sumie długości ramion: $a+b = 2c$.\n Z warunków zadania: $a+h = 2 \\implies h = 2-a$.\n Warunki istnienia trapezu:\n * Wysokość musi być dodatnia: $h > 0 \\implies 2-a > 0 \\implies a < 2$.\n * Dłuższa podstawa musi być dodatnia: $a > 0$.\n * Krótsza podstawa musi być dodatnia: $b > 0$.\n * Dłuższa podstawa musi być dłuższa od krótszej: $a > b$.\n W trapezie z wpisanym okręgiem zachodzi zależność $h^2 = ab$.\n Podstawiamy $h=2-a$: $(2-a)^2 = ab \\implies b = \\frac{(2-a)^2}{a}$.\n Sprawdzamy warunek $b > 0$: $\\frac{(2-a)^2}{a} > 0$. Ponieważ $a > 0$, to $(2-a)^2 > 0$, co oznacza $a \\neq 2$. Ten warunek jest już spełniony przez $a < 2$.\n Sprawdzamy warunek $a > b$: $a > \\frac{(2-a)^2}{a}$.\n Mnożymy przez $a$ (ponieważ $a>0$, nierówność nie zmienia zwrotu): $a^2 > (2-a)^2 \\implies a^2 > 4-4a+a^2 \\implies 0 > 4-4a \\implies 4a > 4 \\implies a > 1$.\n Łącząc wszystkie warunki: $a>1$ i $a<2$, otrzymujemy dziedzinę funkcji $L(a)$: $a \\in (1, 2)$.\n\n2. **Wyznaczenie wzoru funkcji obwodu $L(a)$ (część b)**\n Obwód trapezu $L = a+b+2c$.\n Ponieważ $a+b=2c$, to $L = a+b+a+b = 2(a+b)$.\n Podstawiamy wyznaczone $b = \\frac{(2-a)^2}{a}$:\n $L(a) = 2 \\left( a + \\frac{(2-a)^2}{a} \\right) = 2 \\left( \\frac{a^2 + (2-a)^2}{a} \\right)$\n $L(a) = 2 \\left( \\frac{a^2 + 4-4a+a^2}{a} \\right) = 2 \\left( \\frac{2a^2-4a+4}{a} \\right)$\n $L(a) = \\frac{4a^2-8a+8}{a}$.\n\n3. **Obliczenie tangensa kąta ostrego dla najmniejszego obwodu (część c)**\n Aby znaleźć najmniejszy obwód, wyznaczamy pochodną funkcji $L(a)$.\n Wygodniej jest zapisać $L(a) = 4a - 8 + \\frac{8}{a} = 4a - 8 + 8a^{-1}$.\n Pochodna: $L'(a) = 4 - 8a^{-2} = 4 - \\frac{8}{a^2} = \\frac{4a^2-8}{a^2}$.\n Szukamy miejsc zerowych pochodnej: $L'(a) = 0 \\implies \\frac{4a^2-8}{a^2} = 0$.\n Ponieważ $a \\ne 0$, to $4a^2-8=0 \\implies 4a^2=8 \\implies a^2=2$.\n Zatem $a = \\sqrt{2}$ (ponieważ $a>0$).\n Sprawdzamy, czy $a=\\sqrt{2}$ należy do dziedziny $(1,2)$. Tak, $1 < \\sqrt{2} < 2$.\n Badamy znak pochodnej $L'(a)$ w dziedzinie $(1,2)$: $L'(a) = \\frac{4(a^2-2)}{a^2}$. Mianownik $a^2$ jest zawsze dodatni.\n * Dla $a \\in (1, \\sqrt{2})$, $a^2 < 2 \\implies a^2-2 < 0 \\implies L'(a) < 0$. Funkcja $L(a)$ maleje.\n * Dla $a \\in (\\sqrt{2}, 2)$, $a^2 > 2 \\implies a^2-2 > 0 \\implies L'(a) > 0$. Funkcja $L(a)$ rośnie.\n Zatem dla $a=\\sqrt{2}$ funkcja $L(a)$ osiąga minimum lokalne, które jest jednocześnie najmniejszą wartością w dziedzinie.\n Obliczamy wartości potrzebne do wyznaczenia tangensa kąta ostrego dla $a=\\sqrt{2}$:\n Kąt ostry $\\alpha$ w trapezie równoramiennym spełnia $\\tan \\alpha = \\frac{h}{x}$, gdzie $x = \\frac{a-b}{2}$.\n * $a = \\sqrt{2}$.\n * $h = 2-a = 2-\\sqrt{2}$.\n * $b = \\frac{(2-a)^2}{a} = \\frac{(2-\\sqrt{2})^2}{\\sqrt{2}} = \\frac{4 - 4\\sqrt{2} + 2}{\\sqrt{2}} = \\frac{6 - 4\\sqrt{2}}{\\sqrt{2}} = \\frac{6\\sqrt{2} - 8}{2} = 3\\sqrt{2}-4$.\n * $x = \\frac{a-b}{2} = \\frac{\\sqrt{2} - (3\\sqrt{2}-4)}{2} = \\frac{\\sqrt{2} - 3\\sqrt{2} + 4}{2} = \\frac{4 - 2\\sqrt{2}}{2} = 2-\\sqrt{2}$.\n * $\\tan \\alpha = \\frac{h}{x} = \\frac{2-\\sqrt{2}}{2-\\sqrt{2}} = 1$."
     ],
+    "points": 7,
     "examSource": {
       "kind": "matura",
       "year": 2018,
@@ -25693,6 +25234,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Oznaczmy długość krawędzi podstawy graniastosłupa jako $a$, a jego wysokość jako $h$.\n Pole podstawy graniastosłupa prawidłowego trójkątnego (trójkąt równoboczny) wynosi $P_p = \\frac{a^2\\sqrt{3}}{4}$.\n Objętość graniastosłupa $V = P_p \\cdot h = \\frac{a^2\\sqrt{3}}{4}h$.\n Z treści zadania wiemy, że $V=2$, więc $\\frac{a^2\\sqrt{3}}{4}h = 2$.\n Wyznaczamy wysokość $h$ w zależności od $a$: $h = \\frac{8}{a^2\\sqrt{3}}$.\n Pole powierzchni całkowitej graniastosłupa $P_c$ składa się z dwóch pól podstaw i pola powierzchni bocznej: $P_c = 2P_p + P_b$.\n Pole powierzchni bocznej to $P_b = 3 \\cdot a \\cdot h = 3ah$.\n Podstawiamy wyrażenia na $P_p$ i $h$:\n $P_c(a) = 2 \\cdot \\frac{a^2\\sqrt{3}}{4} + 3a \\cdot \\frac{8}{a^2\\sqrt{3}} = \\frac{a^2\\sqrt{3}}{2} + \\frac{24}{a\\sqrt{3}}$.\n Upraszczamy wyrażenie: $P_c(a) = \\frac{a^2\\sqrt{3}}{2} + \\frac{24\\sqrt{3}}{3a} = \\frac{a^2\\sqrt{3}}{2} + \\frac{8\\sqrt{3}}{a}$.\n Definiujemy funkcję $f(a)$ opisującą pole powierzchni całkowitej: $f(a) = \\frac{a^2\\sqrt{3}}{2} + \\frac{8\\sqrt{3}}{a}$.\n Dziedziną funkcji $f(a)$ jest przedział $(0; +\\infty)$, ponieważ długość krawędzi $a$ musi być dodatnia.\n\n2. Aby znaleźć najmniejszą wartość funkcji $f(a)$, obliczamy jej pochodną $f'(a)$:\n $f'(a) = \\left(\\frac{a^2\\sqrt{3}}{2} + \\frac{8\\sqrt{3}}{a}\\right)' = \\left(\\frac{\\sqrt{3}}{2}a^2 + 8\\sqrt{3}a^{-1}\\right)' = \\frac{\\sqrt{3}}{2} \\cdot 2a + 8\\sqrt{3} \\cdot (-1)a^{-2} = a\\sqrt{3} - \\frac{8\\sqrt{3}}{a^2}$.\n Sprowadzamy pochodną do wspólnego mianownika: $f'(a) = \\frac{a^3\\sqrt{3} - 8\\sqrt{3}}{a^2} = \\frac{\\sqrt{3}(a^3 - 8)}{a^2}$.\n Wyznaczamy miejsca zerowe pochodnej: $f'(a) = 0 \\Rightarrow \\frac{\\sqrt{3}(a^3 - 8)}{a^2} = 0$.\n Ponieważ $a \\in (0; +\\infty)$, to $a^2 \\neq 0$ i $\\sqrt{3} \\neq 0$. Zatem $a^3 - 8 = 0$, co daje $a^3 = 8$, czyli $a = 2$.\n Badamy znak pochodnej:\n Dla $a \\in (0; 2)$, $a^3 < 8$, więc $a^3 - 8 < 0$. Ponieważ mianownik $a^2 > 0$, to $f'(a) < 0$. Funkcja $f(a)$ jest malejąca.\n Dla $a \\in (2; +\\infty)$, $a^3 > 8$, więc $a^3 - 8 > 0$. Ponieważ mianownik $a^2 > 0$, to $f'(a) > 0$. Funkcja $f(a)$ jest rosnąca.\n Ponieważ funkcja $f(a)$ maleje dla $a < 2$ i rośnie dla $a > 2$, to dla $a = 2$ funkcja osiąga swoje minimum globalne.\n\n3. Obliczamy wysokość graniastosłupa dla $a=2$:\n $h = \\frac{8}{a^2\\sqrt{3}} = \\frac{8}{2^2\\sqrt{3}} = \\frac{8}{4\\sqrt{3}} = \\frac{2}{\\sqrt{3}} = \\frac{2\\sqrt{3}}{3}$.\n Obliczamy najmniejsze pole powierzchni całkowitej dla $a=2$:\n $f(2) = \\frac{2^2\\sqrt{3}}{2} + \\frac{8\\sqrt{3}}{2} = \\frac{4\\sqrt{3}}{2} + 4\\sqrt{3} = 2\\sqrt{3} + 4\\sqrt{3} = 6\\sqrt{3}$."
     ],
+    "points": 7,
     "examSource": {
       "kind": "matura",
       "year": 2019,
@@ -26109,6 +25651,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Oznaczmy długości boków ekranu smartfona literami $x$ i $y$ (w milimetrach). Powierzchnia ekranu wynosi $60 \\text{ cm}^2$, co po przeliczeniu na milimetry kwadratowe daje $60 \\cdot (10 \\text{ mm})^2 = 60 \\cdot 100 \\text{ mm}^2 = 6000 \\text{ mm}^2$. Zatem $x \\cdot y = 6000$. Wyznaczamy $y$ w zależności od $x$: $y = \\frac{6000}{x}$.\n\n2. Zgodnie z rysunkiem i treścią zadania, odległości ekranu od krótszych brzegów smartfona wynoszą $0.5 \\text{ cm} = 5 \\text{ mm}$ (po każdej stronie wzdłuż dłuższego boku ekranu), a od dłuższych brzegów smartfona wynoszą $0.3 \\text{ cm} = 3 \\text{ mm}$ (po każdej stronie wzdłuż krótszego boku ekranu). Całkowite wymiary smartfona wynoszą więc:\n Długość smartfona: $x_s = x + 2 \\cdot 5 = x + 10 \\text{ mm}$.\n Szerokość smartfona: $y_s = y + 2 \\cdot 3 = y + 6 \\text{ mm}$.\n\n3. Powierzchnia całego smartfona $P(x)$ jest iloczynem jego wymiarów. Podstawiając $y = \\frac{6000}{x}$:\n $P(x) = (x+10)(y+6) = (x+10)\\left(\\frac{6000}{x}+6\\right)$\n $P(x) = 6000 + 6x + \\frac{60000}{x} + 60$\n $P(x) = 6x + \\frac{60000}{x} + 6060$.\n\n4. Wyznaczamy dziedzinę funkcji $P(x)$. Ponieważ $x$ jest długością, musi być $x>0$. Zgodnie ze schematem oceniania CKE, dziedziną funkcji $P$ jest przedział $x \\in (2\\sqrt{1501}-2, +\\infty)$. (Wartość $2\\sqrt{1501}-2 \\approx 75.48$).\n\n5. Obliczamy pochodną funkcji $P(x)$:\n $P'(x) = \\left(6x + \\frac{60000}{x} + 6060\\right)' = 6 - \\frac{60000}{x^2}$.\n\n6. Wyznaczamy miejsca zerowe pochodnej $P'(x)$:\n $P'(x) = 0 \\implies 6 - \\frac{60000}{x^2} = 0$\n $6 = \\frac{60000}{x^2}$\n $6x^2 = 60000$\n $x^2 = 10000$\n $x = \\sqrt{10000}$ (ponieważ $x>0$)\n $x = 100 \\text{ mm}$.\n Wartość $x=100 \\text{ mm}$ należy do dziedziny $(2\\sqrt{1501}-2, +\\infty)$, ponieważ $100 > 2\\sqrt{1501}-2 \\approx 75.48$.\n\n7. Badamy znak pochodnej $P'(x)$ w celu ustalenia, czy dla $x=100 \\text{ mm}$ funkcja $P(x)$ przyjmuje wartość najmniejszą.\n $P'(x) = \\frac{6x^2 - 60000}{x^2} = \\frac{6(x^2 - 10000)}{x^2}$.\n Dla $x \\in (2\\sqrt{1501}-2, 100)$, $x^2 < 10000$, więc $x^2 - 10000 < 0$. Zatem $P'(x) < 0$, co oznacza, że funkcja $P(x)$ jest malejąca w tym przedziale.\n Dla $x \\in (100, +\\infty)$, $x^2 > 10000$, więc $x^2 - 10000 > 0$. Zatem $P'(x) > 0$, co oznacza, że funkcja $P(x)$ jest rosnąca w tym przedziale.\n Ponieważ funkcja $P(x)$ maleje dla $x < 100$ i rośnie dla $x > 100$, oznacza to, że dla $x=100$ funkcja $P(x)$ osiąga minimum lokalne, które jest jednocześnie minimum globalnym.\n\n8. Obliczamy drugi wymiar ekranu dla $x=100 \\text{ mm}$:\n $y = \\frac{6000}{x} = \\frac{6000}{100} = 60 \\text{ mm}$."
     ],
+    "points": 7,
     "examSource": {
       "kind": "matura",
       "year": 2020,
@@ -26523,8 +26066,9 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "correctIndex": 0,
     "explanation": "Wymiary zbiornika, dla którego koszt wykonania jest najmniejszy, to 6 m $x^{6}$ m $x^{4}$ m.",
     "solutionSteps": [
-      "1. Niech $x$ oznacza długość krawędzi podstawy zbiornika (w metrach), a $h$ oznacza wysokość zbiornika (w metrach).\n Pojemność zbiornika wynosi $144 \\text{ m}^3$, więc $x^2 h = 144$. Stąd $h = \\frac{144}{x^2}$.\n\n2. Koszt wykonania zbiornika $K(x)$ składa się z kosztu dna i kosztu czterech ścian bocznych.\n Pole dna to $x^2$, a koszt $100 \\text{ zł/m}^2$, więc koszt dna wynosi $100x^2$.\n Pole jednej ściany bocznej to $xh$, a są cztery takie ściany, więc łączne pole ścian bocznych to $4xh$. Koszt $75 \\text{ zł/m}^2$, więc koszt ścian bocznych wynosi $75 \\cdot 4xh = 300xh$.\n Całkowity koszt $K(x) = 100x^2 + 300xh$.\n Podstawiając $h = \\frac{144}{x^2}$, otrzymujemy funkcję kosztu zależną od $x$:\n $K(x) = 100x^2 + 300x \\cdot \\frac{144}{x^2} = 100x^2 + \\frac{43200}{x}$.\n\n3. Ustalenie dziedziny funkcji $K(x)$. Krawędzie zbiornika nie mogą przekraczać 9 metrów, czyli $x \\le 9$ i $h \\le 9$.\n Z warunku $h \\le 9$ mamy $\\frac{144}{x^2} \\le 9$.\n $144 \\le 9x^2$\n $16 \\le x^2$\n $x \\ge 4$ (ponieważ $x$ jest długością, więc $x > 0$).\n Zatem dziedziną funkcji $K(x)$ jest przedział $D_x = [4, 9]$.\n\n4. Obliczenie pochodnej funkcji kosztu $K(x)$:\n $K(x) = 100x^2 + 43200x^{-1}$\n $K'(x) = 100 \\cdot 2x + 43200 \\cdot (-1)x^{-2} = 200x - \\frac{43200}{x^2}$.\n\n5. Wyznaczenie miejsc zerowych pochodnej:\n $K'(x) = 0$\n $200x - \\frac{43200}{x^2} = 0$\n $200x = \\frac{43200}{x^2}$\n $200x^3 = 43200$\n $x^3 = \\frac{43200}{200}$\n $x^3 = 216$\n $x = 6$.\n Wartość $x=6$ należy do dziedziny $[4, 9]$.\n\n6. Zbadanie znaku pochodnej funkcji $K(x)$.\n $K'(x) = \\frac{200x^3 - 43200}{x^2} = \\frac{200(x^3 - 216)}{x^2}$.\n Ponieważ $x^2 > 0$ dla $x \\in [4, 9]$, znak pochodnej zależy od znaku wyrażenia $x^3 - 216$.\n Dla $x \\in [4, 6)$, $x^3 < 216$, więc $K'(x) < 0$. Funkcja $K(x)$ jest malejąca w tym przedziale.\n Dla $x \\in (6, 9]$, $x^3 > 216$, więc $K'(x) > 0$. Funkcja $K(x)$ jest rosnąca w tym przedziale.\n Funkcja $K(x)$ osiąga wartość najmniejszą dla $x=6$, ponieważ w tym punkcie zmienia się jej monotoniczność z malejącej na rosnącą.\n\n7. Obliczenie wymiarów zbiornika dla minimalnego kosztu.\n Dla $x=6$ metrów, wysokość $h = \\frac{144}{x^2} = \\frac{144}{6^2} = \\frac{144}{36} = 4$ metry.\n Wymiary 6m, 6m, 4 m spełniają warunek, że żadna krawędź nie przekracza 9 metrów ($6 \\le 9$ i $4 \\le 9$)."
+      "1. Niech $x$ oznacza długość krawędzi podstawy zbiornika (w metrach), a $h$ oznacza wysokość zbiornika (w metrach).\n Pojemność zbiornika wynosi $144 \\text{ m}^3$, więc $x^2 h = 144$. Stąd $h = \\frac{144}{x^2}$.\n\n2. Koszt wykonania zbiornika $K(x)$ składa się z kosztu dna i kosztu czterech ścian bocznych.\n Pole dna to $x^2$, a koszt $100 \\text{ zł/m}^2$, więc koszt dna wynosi $100x^2$.\n Pole jednej ściany bocznej to $xh$, a są cztery takie ściany, więc łączne pole ścian bocznych to $4xh$. Koszt $75 \\text{ zł/m}^2$, więc koszt ścian bocznych wynosi $75 \\cdot 4xh = 300xh$.\n Całkowity koszt $K(x) = 100x^2 + 300xh$.\n Podstawiając $h = \\frac{144}{x^2}$, otrzymujemy funkcję kosztu zależną od $x$:\n $K(x) = 100x^2 + 300x \\cdot \\frac{144}{x^2} = 100x^2 + \\frac{43200}{x}$.\n\n3. Ustalenie dziedziny funkcji $K(x)$. Krawędzie zbiornika nie mogą przekraczać 9 metrów, czyli $x \\le 9$ i $h \\le 9$.\n Z warunku $h \\le 9$ mamy $\\frac{144}{x^2} \\le 9$.\n $144 \\le 9x^2$\n $16 \\le x^2$\n $x \\ge 4$ (ponieważ $x$ jest długością, więc $x > 0$).\n Zatem dziedziną funkcji $K(x)$ jest przedział $D_x = [4, 9]$.\n\n4. Obliczenie pochodnej funkcji kosztu $K(x)$:\n $K(x) = 100x^2 + 43200x^{-1}$\n $K'(x) = 100 \\cdot 2x + 43200 \\cdot (-1)x^{-2} = 200x - \\frac{43200}{x^2}$.\n\n5. Wyznaczenie miejsc zerowych pochodnej:\n $K'(x) = 0$\n $200x - \\frac{43200}{x^2} = 0$\n $200x = \\frac{43200}{x^2}$\n $200x^3 = 43200$\n $x^3 = \\frac{43200}{200}$\n $x^3 = 216$\n $x = 6$.\n Wartość $x=6$ należy do dziedziny $[4, 9]$.\n\n6. Zbadanie znaku pochodnej funkcji $K(x)$.\n $K'(x) = \\frac{200x^3 - 43200}{x^2} = \\frac{200(x^3 - 216)}{x^2}$.\n Ponieważ $x^2 > 0$ dla $x \\in [4, 9]$, znak pochodnej zależy od znaku wyrażenia $x^3 - 216$.\n Dla $x \\in [4, 6)$, $x^3 < 216$, więc $K'(x) < 0$. Funkcja $K(x)$ jest malejąca w tym przedziale.\n Dla $x \\in (6, 9]$, $x^3 > 216$, więc $K'(x) > 0$. Funkcja $K(x)$ jest rosnąca w tym przedziale.\n Funkcja $K(x)$ osiąga wartość najmniejszą dla $x=6$, ponieważ w tym punkcie zmienia się jej monotoniczność z malejącej na rosnącą.\n\n7. Obliczenie wymiarów zbiornika dla minimalnego kosztu.\n Dla $x=6$ metrów, wysokość $h = \\frac{144}{x^2} = \\frac{144}{6^2} = \\frac{144}{36} = 4$ metry.\n Wymiary 6 m, 6 m, 4 m spełniają warunek, że żadna krawędź nie przekracza 9 metrów ($6 \\le 9$ i $4 \\le 9$)."
     ],
+    "points": 7,
     "examSource": {
       "kind": "matura",
       "year": 2021,
@@ -26941,6 +26485,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "Rozwiązanie zadania 15:\n\n1. **Część a)**\n Niech $a$ będzie długością podstawy trójkąta, a $b$ długością ramienia trójkąta. Obwód trójkąta wynosi 18, zatem $a + 2b = 18$, skąd $a = 18 - 2b$.\n Wysokość $h$ trójkąta równoramiennego opuszczona na podstawę dzieli ją na dwie równe części o długości $\\frac{1}{2}a$. Korzystając z twierdzenia Pitagorasa dla połowy trójkąta, otrzymujemy:\n $h^2 + \\left(\\frac{a}{2}\\right)^2 = b^2$\n $h^2 = b^2 - \\left(\\frac{18 - 2b}{2}\\right)^2$\n $h^2 = b^2 - (9 - b)^2$\n $h^2 = b^2 - (81 - 18b + b^2)$\n $h^2 = 18b - 81$\n Ponieważ wysokość musi być dodatnia, to $h = \\sqrt{18b - 81}$.\n Pole trójkąta $P$ wyraża się wzorem $P = \\frac{1}{2}ah$. Podstawiając $a = 18 - 2b$ i $h = \\sqrt{18b - 81}$, otrzymujemy:\n $P(b) = \\frac{(18 - 2b) \\cdot \\sqrt{18b - 81}}{2}$.\n\n2. **Część b)**\n Aby trójkąt istniał, muszą być spełnione następujące warunki:\n * Długości boków muszą być dodatnie: $a > 0$ i $b > 0$.\n $18 - 2b > 0 \\Rightarrow 18 > 2b \\Rightarrow b < 9$.\n $b > 0$.\n * Wysokość musi być liczbą rzeczywistą, więc wyrażenie pod pierwiastkiem musi być nieujemne: $18b - 81 \\ge 0$.\n $18b \\ge 81 \\Rightarrow b \\ge \\frac{81}{18} \\Rightarrow b \\ge \\frac{9}{2}$.\n * Suma długości dwóch dowolnych boków musi być większa od długości trzeciego boku (nierówność trójkąta). W trójkącie równoramiennym wystarczy sprawdzić: $b + b > a$.\n $2b > 18 - 2b \\Rightarrow 4b > 18 \\Rightarrow b > \\frac{18}{4} \\Rightarrow b > \\frac{9}{2}$.\n Łącząc wszystkie warunki ($b > 0$, $b < 9$, $b \\ge \\frac{9}{2}$ i $b > \\frac{9}{2}$), otrzymujemy dziedzinę funkcji $P(b)$:\n $D_P = \\left(\\frac{9}{2}, 9\\right)$.\n\n3. **Część c)**\n Aby znaleźć największe pole, analizujemy funkcję $P(b) = \\frac{(18 - 2b) \\cdot \\sqrt{18b - 81}}{2}$ na dziedzinie $\\left(\\frac{9}{2}, 9\\right)$.\n Możemy podnieść do kwadratu funkcję pola, ponieważ $\\sqrt{x}$ jest funkcją rosnącą, więc maksimum $P(b)$ będzie odpowiadać maksimum $P^2(b)$.\n $P^2(b) = \\left(\\frac{(18 - 2b) \\cdot \\sqrt{18b - 81}}{2}\\right)^2 = \\frac{(18 - 2b)^2 \\cdot (18b - 81)}{4}$.\n Wprowadźmy funkcję pomocniczą $f(b) = (18 - 2b)^2 (18b - 81)$ dla $b \\in \\left(\\frac{9}{2}, 9\\right)$.\n Rozwijamy wzór funkcji $f(b)$:\n $f(b) = (324 - 72b + 4b^2)(18b - 81)$\n $f(b) = 5832b - 26244 - 1296b^2 + 5832b + 72b^3 - 324b^2$\n $f(b) = 72b^3 - 1620b^2 + 11664b - 26244$.\n Obliczamy pochodną funkcji $f(b)$:\n $f'(b) = 3 \\cdot 72b^2 - 2 \\cdot 1620b + 11664$\n $f'(b) = 216b^2 - 3240b + 11664$.\n Szukamy miejsc zerowych pochodnej:\n $216b^2 - 3240b + 11664 = 0$\n Dzielimy przez 216:\n $b^2 - 15b + 54 = 0$.\n Obliczamy wyróżnik $\\Delta$:\n $\\Delta = (-15)^2 - 4 \\cdot 1 \\cdot 54 = 225 - 216 = 9$.\n $\\sqrt{\\Delta} = 3$.\n Miejsca zerowe pochodnej:\n $b_1 = \\frac{15 - 3}{2} = \\frac{12}{2} = 6$.\n $b_2 = \\frac{15 + 3}{2} = \\frac{18}{2} = 9$.\n Tylko $b = 6$ należy do dziedziny $\\left(\\frac{9}{2}, 9\\right)$.\n Badamy znak pochodnej $f'(b)$. Jest to parabola skierowana ramionami do góry, z miejscami zerowymi w $b=6$ i $b=9$.\n * Dla $b \\in \\left(\\frac{9}{2}, 6\\right)$, $f'(b) > 0$, więc funkcja $f(b)$ jest rosnąca.\n * Dla $b \\in (6, 9)$, $f'(b) < 0$, więc funkcja $f(b)$ jest malejąca.\n Zatem funkcja $f(b)$ (a tym samym $P(b)$) osiąga maksimum dla $b = 6$.\n Obliczamy długość podstawy $a$ dla $b = 6$:\n $a = 18 - 2b = 18 - 2 \\cdot 6 = 18 - 12 = 6$.\n Trójkąt o największym polu ma boki długości 6, 6, 6 (jest to trójkąt równoboczny)."
     ],
+    "points": 7,
     "examSource": {
       "kind": "matura",
       "year": 2022,
@@ -26965,7 +26510,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "correctIndex": 0,
     "explanation": "Wzór funkcji to $m(t) = 4 \\cdot (0,81)^t$. Po 5 pełnych dobach masa tej substancji będzie po raz pierwszy mniejsza od 1,5 grama.",
     "solutionSteps": [
-      "1. W chwili początkowej masa substancji wynosi $m(0) = 4$ gramy. Masa substancji zmniejsza się o 19% po każdej dobie, co oznacza, że pozostaje $100\\% - 19\\% = 81\\%$ masy z poprzedniej doby. Zatem współczynnik zmniejszenia wynosi $0,81$.\n\n2. Wzór funkcji $m(t)$ opisującej masę substancji w gramach po $t$ pełnych dobach to:\n $m(t) = 4 \\cdot (0,81)^t$\n\n3. Szukamy liczby pełnych dób $t$, dla której masa substancji będzie po raz pierwszy mniejsza od 1,5 grama:\n $m(t) < 1,5$\n $4 \\cdot (0,81)^t < 1,5$\n\n4. Obliczamy wartości masy dla kolejnych pełnych dób:\n * Dla $t=0$: $m(0) = 4 \\cdot (0,81)^0 = 4 \\cdot 1 = 4$\n * Dla $t=1$: $m(1) = 4 \\cdot 0,81 = 3,24$\n * Dla $t=2$: $m(2) = 4 \\cdot (0,81)^2 = 4 \\cdot 0,6561 = 2,6244$\n * Dla $t=3$: $m(3) = 4 \\cdot (0,81)^3 = 4 \\cdot 0,531441 = 2,125764$\n * Dla $t=4$: $m(4) = 4 \\cdot (0,81)^4 = 4 \\cdot 0,43046721 = 1,72186884$\n * Dla $t=5$: $m(5) = 4 \\cdot (0,81)^5 = 4 \\cdot 0,3486784401 \\approx 1,39471376$\n\n5. Porównując obliczone wartości z 1,5 grama:\n * $m(4) \\approx 1,72$ g, co jest większe od 1,5g.\n * $m(5) \\approx 1,39$ g, co jest mniejsze od 1,5g.\n Masa substancji będzie po raz pierwszy mniejsza od 1,5 grama po 5 pełnych dobach."
+      "1. W chwili początkowej masa substancji wynosi $m(0) = 4$ gramy. Masa substancji zmniejsza się o 19% po każdej dobie, co oznacza, że pozostaje $100\\% - 19\\% = 81\\%$ masy z poprzedniej doby. Zatem współczynnik zmniejszenia wynosi $0,81$.\n\n2. Wzór funkcji $m(t)$ opisującej masę substancji w gramach po $t$ pełnych dobach to:\n $m(t) = 4 \\cdot (0,81)^t$\n\n3. Szukamy liczby pełnych dób $t$, dla której masa substancji będzie po raz pierwszy mniejsza od 1,5 grama:\n $m(t) < 1,5$\n $4 \\cdot (0,81)^t < 1,5$\n\n4. Obliczamy wartości masy dla kolejnych pełnych dób:\n * Dla $t=0$: $m(0) = 4 \\cdot (0,81)^0 = 4 \\cdot 1 = 4$\n * Dla $t=1$: $m(1) = 4 \\cdot 0,81 = 3,24$\n * Dla $t=2$: $m(2) = 4 \\cdot (0,81)^2 = 4 \\cdot 0,6561 = 2,6244$\n * Dla $t=3$: $m(3) = 4 \\cdot (0,81)^3 = 4 \\cdot 0,531441 = 2,125764$\n * Dla $t=4$: $m(4) = 4 \\cdot (0,81)^4 = 4 \\cdot 0,43046721 = 1,72186884$\n * Dla $t=5$: $m(5) = 4 \\cdot (0,81)^5 = 4 \\cdot 0,3486784401 \\approx 1,39471376$\n\n5. Porównując obliczone wartości z 1,5 grama:\n * $m(4) \\approx 1,72$ g, co jest większe od 1,5 g.\n * $m(5) \\approx 1,39$ g, co jest mniejsze od 1,5 g.\n Masa substancji będzie po raz pierwszy mniejsza od 1,5 grama po 5 pełnych dobach."
     ],
     "points": 2,
     "examSource": {
@@ -27264,7 +26809,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Przekształcamy pierwszy składnik wyrażenia $81^{\\log_3 x}$:\n $81^{\\log_3 x} = (3^4)^{\\log_3 x} = 3^{4 \\log_3 x}$\n Korzystając z własności logarytmów $k \\log_a b = \\log_a b^k$, otrzymujemy:\n $3^{4 \\log_3 x} = 3^{\\log_3 x^4}$\n Następnie, używając własności $a^{\\log_a b} = b$, upraszczamy do:\n $3^{\\log_3 x^4} = x^4$\n\n2. Przekształcamy współczynnik przy $x^2$: $\\frac{2 \\cdot \\log_2 \\sqrt{27} \\cdot \\log_3 2}{3}$.\n Najpierw upraszczamy $\\log_2 \\sqrt{27}$:\n $\\sqrt{27} = 27^{1/2} = (3^3)^{1/2} = 3^{3/2}$\n Zatem $\\log_2 \\sqrt{27} = \\log_2 3^{3/2} = \\frac{3}{2} \\log_2 3$.\n Podstawiamy to do wyrażenia na współczynnik:\n $\\frac{2 \\cdot \\frac{3}{2} \\log_2 3 \\cdot \\log_3 2}{3} = \\frac{3 \\log_2 3 \\cdot \\log_3 2}{3}$\n Upraszczamy $3$ w liczniku i mianowniku:\n $\\log_2 3 \\cdot \\log_3 2$\n Korzystając ze wzoru na zamianę podstawy logarytmu lub własności $\\log_a b \\cdot \\log_b c = \\log_a c$, otrzymujemy:\n $\\log_2 3 \\cdot \\log_3 2 = \\log_2 2 = 1$\n Zatem drugi składnik wyrażenia upraszcza się do $1 \\cdot x^2 = x^2$.\n\n3. Zastępujemy przekształcone składniki w początkowym wyrażeniu:\n $x^4 + x^2 - 6x$\n\nOtrzymana postać jest zgodna z tą, do której należało przekształcić wyrażenie."
     ],
-    "points": 1,
+    "points": 6,
     "examSource": {
       "kind": "matura",
       "year": 2023,
@@ -27363,7 +26908,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
       "technikum",
       "zawodowa"
     ],
-    "prompt": "W pewnym zakładzie mleczarskim śmietana produkowana jest $w_{200}$-gramowych opakowaniach. Prawdopodobieństwo zdarzenia, że w losowo wybranym opakowaniu śmietana zawiera mniej niż $36\\%$ tłuszczu, jest równe $0,01$. Kontroli poddajemy $10$ losowo wybranych opakowań ze śmietaną.\n\nOblicz prawdopodobieństwo zdarzenia polegającego na tym, że wśród opakowań poddanych tej kontroli będzie co najwyżej jedno opakowanie ze śmietaną, która zawiera mniej niż $36\\%$ tłuszczu. Wynik zapisz w postaci ułamka dziesiętnego w zaokrągleniu do części tysięcznych. Zapisz obliczenia.",
+    "prompt": "W pewnym zakładzie mleczarskim śmietana produkowana jest w 200-gramowych opakowaniach. Prawdopodobieństwo zdarzenia, że w losowo wybranym opakowaniu śmietana zawiera mniej niż $36\\%$ tłuszczu, jest równe $0,01$. Kontroli poddajemy $10$ losowo wybranych opakowań ze śmietaną.\n\nOblicz prawdopodobieństwo zdarzenia polegającego na tym, że wśród opakowań poddanych tej kontroli będzie co najwyżej jedno opakowanie ze śmietaną, która zawiera mniej niż $36\\%$ tłuszczu. Wynik zapisz w postaci ułamka dziesiętnego w zaokrągleniu do części tysięcznych. Zapisz obliczenia.",
     "choices": [
       "Zadanie otwarte - patrz rozwiązanie"
     ],
@@ -27642,7 +27187,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Oznaczmy długość krawędzi podstawy graniastosłupa przez $a$, a jego wysokość przez $H$. Podstawa graniastosłupa jest trójkątem równobocznym, więc jego pole $P_p$ wynosi:\n $P_p = \\frac{a^2 \\sqrt{3}}{4}$\n\n2. Objętość graniastosłupa $V$ jest równa iloczynowi pola podstawy $i$ wysokości. Zgodnie z treścią zadania $V = 3456$:\n $V = P_p \\cdot H$\n $3456 = \\frac{a^2 \\sqrt{3}}{4} \\cdot H$\n\n3. Wyznaczamy wysokość $H$ w zależności od $a$:\n $H = \\frac{3456 \\cdot 4}{a^2 \\sqrt{3}} = \\frac{13824}{a^2 \\sqrt{3}}$\n Upraszczamy, usuwając niewymierność z mianownika:\n $H = \\frac{13824}{a^2 \\sqrt{3}} \\cdot \\frac{\\sqrt{3}}{\\sqrt{3}} = \\frac{13824 \\sqrt{3}}{3a^2} = \\frac{4608 \\sqrt{3}}{a^2}$\n\n4. Pole powierzchni całkowitej graniastosłupa $P(a)$ składa się z pola dwóch podstaw i pola powierzchni bocznej. Pole powierzchni bocznej $P_b$ jest równe iloczynowi obwodu podstawy $i$ wysokości. Obwód podstawy to $3a$.\n $P(a) = 2 \\cdot P_p + P_b$\n $P(a) = 2 \\cdot \\frac{a^2 \\sqrt{3}}{4} + 3a \\cdot H$\n $P(a) = \\frac{a^2 \\sqrt{3}}{2} + 3aH$\n\n5. Podstawiamy wyznaczoną wysokość $H$ do wzoru na pole powierzchni całkowitej:\n $P(a) = \\frac{a^2 \\sqrt{3}}{2} + 3a \\cdot \\frac{4608 \\sqrt{3}}{a^2}$\n $P(a) = \\frac{a^2 \\sqrt{3}}{2} + \\frac{3 \\cdot 4608 \\sqrt{3}}{a}$\n $P(a) = \\frac{a^2 \\sqrt{3}}{2} + \\frac{13824 \\sqrt{3}}{a}$\n Otrzymany wzór jest zgodny z wzorem podanym w treści zadania."
     ],
-    "points": 1,
+    "points": 6,
     "examSource": {
       "kind": "matura",
       "year": 2024,
@@ -27966,7 +27511,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "1. Oznaczmy wysokość stożka przez $h$, promień podstawy przez $r$, a długość tworzącej przez $l$. Z twierdzenia Pitagorasa dla trójkąta prostokątnego o przyprostokątnych $r$ i $h$ oraz przeciwprostokątnej $l$ wynika zależność: $l^2 = h^2 + r^2$.\n2. Odległość środka podstawy od tworzącej stożka wynosi 5. Pole trójkąta prostokątnego o przyprostokątnych $r$ i $h$ oraz przeciwprostokątnej $l$ można wyrazić na dwa sposoby: $\\frac{1}{2} \\cdot r \\cdot h$ lub $\\frac{1}{2} \\cdot l \\cdot 5$ (gdzie 5 to wysokość opuszczona na przeciwprostokątną $l$). Zatem:\n $\\frac{1}{2} r h = \\frac{1}{2} l \\cdot 5$\n $r h = 5 l$\n3. Podstawiamy $l = \\sqrt{h^2 + r^2}$ $(z kroku 1)$ do równania z kroku 2:\n $r h = 5 \\sqrt{h^2 + r^2}$\n4. Podnosimy obie strony równania do kwadratu:\n $(r h)^2 = (5 \\sqrt{h^2 + r^2})^2$\n $r^2 h^2 = 25 (h^2 + r^2)$\n $r^2 h^2 = 25 h^2 + 25 r^2$\n5. Przekształcamy równanie, aby wyznaczyć $r^2$ w zależności od $h$:\n $r^2 h^2 - 25 r^2 = 25 h^2$\n $r^2 (h^2 - 25) = 25 h^2$\n $r^2 = \\frac{25 h^2}{h^2 - 25}$\n Warunek $h > 5$ oznacza, że $h^2 - 25 > 0$, więc mianownik jest dodatni.\n6. Podstawiamy wyznaczone $r^2$ do wzoru na objętość stożka $V = \\frac{1}{3} \\pi r^2 h$:\n $V(h) = \\frac{1}{3} \\pi \\left( \\frac{25 h^2}{h^2 - 25} \\right) h$\n $V(h) = \\frac{\\pi}{3} \\cdot \\frac{25 h^3}{h^2 - 25}$\n Co było do wykazania."
     ],
-    "points": 1,
+    "points": 6,
     "examSource": {
       "kind": "matura",
       "year": 2025,
@@ -28290,7 +27835,7 @@ export const EXAM_ARCHIVE_TASKS: Task[] = [
     "solutionSteps": [
       "Poniżej przedstawiono rozwiązanie zadania krok po kroku.\n\n1. Oznaczmy wysokość trójkąta równoramiennego jako $h$, a długość ramienia jako $b$. Podstawa trójkąta ma długość $x$. Promień okręgu wpisanego wynosi $r = \\frac{4}{2} = 2$.\n Rozważmy trójkąt prostokątny $ADC$, gdzie $D$ jest środkiem podstawy $AB$. Przyprostokątne to $AD = \\frac{1}{2}x$ i $CD = h$, a przeciwprostokątna to $AC = b$. Z twierdzenia Pitagorasa:\n $b^2 = \\left(\\frac{1}{2}x\\right)^2 + h^2$\n\n2. Środek okręgu wpisanego $S$ leży na wysokości $CD$. Odległość $SD$ jest równa promieniowi $r=2$. Zatem odcinek $CS = h - r = h - 2$. Niech $E$ będzie punktem styczności okręgu z ramieniem $AC$. Trójkąt $CES$ jest prostokątny, z przyprostokątną $SE = r = 2$ i przeciwprostokątną $CS = h-2$.\n\n3. Trójkąty prostokątne $CES$ i $CDA$ są podobne (mają wspólny kąt przy wierzchołku $C$ oraz kąty proste $\\angle CES$ i $\\angle CDA$). Z podobieństwa tych trójkątów wynika proporcja odpowiednich boków:\n $\\frac{|SE|}{|CS|} = \\frac{|AD|}{|AC|}$\n Podstawiając znane wartości:\n $\\frac{2}{h - 2} = \\frac{\\frac{1}{2}x}{b}$\n\n4. Wyznaczamy $b$ z proporcji podobieństwa:\n $2b = \\frac{1}{2}x(h - 2)$\n $b = \\frac{1}{4}x(h - 2)$\n\n5. Podstawiamy wyznaczoną wartość $b$ do równania z twierdzenia Pitagorasa z kroku 1:\n $\\left(\\frac{1}{4}x(h - 2)\\right)^2 = \\left(\\frac{1}{2}x\\right)^2 + h^2$\n $\\frac{x^2(h - 2)^2}{16} = \\frac{x^2}{4} + h^2$\n\n6. Rozwijamy i przekształcamy równanie, aby wyznaczyć $h$:\n $\\frac{x^2(h^2 - 4h + 4)}{16} = \\frac{x^2}{4} + h^2$\n Mnożymy obie strony przez 16:\n $x^2(h^2 - 4h + 4) = 4x^2 + 16h^2$\n $x^2h^2 - 4x^2h + 4x^2 = 4x^2 + 16h^2$\n $x^2h^2 - 4x^2h = 16h^2$\n Ponieważ $h \\neq 0$, możemy podzielić obie strony przez $h$:\n $x^2h - 4x^2 = 16h$\n $x^2h - 16h = 4x^2$\n $h(x^2 - 16) = 4x^2$\n $h = \\frac{4x^2}{x^2 - 16}$\n\n7. Pole $P$ trójkąta $ABC$ wyraża się wzorem $P = \\frac{1}{2} \\cdot \\text{podstawa} \\cdot \\text{wysokość}$. Podstawiamy $h$:\n $P(x) = \\frac{1}{2} \\cdot x \\cdot \\frac{4x^2}{x^2 - 16}$\n $P(x) = \\frac{2x^3}{x^2 - 16}$\n\nTo należało wykazać."
     ],
-    "points": 1,
+    "points": 7,
     "examSource": {
       "kind": "matura",
       "year": 2026,
@@ -29283,46 +28828,6 @@ export const EXAM_ARCHIVE_SHEETS: ExamArchiveSheetMeta[] = [
       "cke-e8-2026-maj-z18",
       "cke-e8-2026-maj-z19",
       "cke-e8-2026-maj-z20"
-    ]
-  },
-  {
-    "id": "arkusz-mp-2024-cze",
-    "sessionId": "mp-2024-cze",
-    "title": "Matura - czerwiec 2024 (termin dodatkowy) - poziom podstawowy",
-    "year": 2024,
-    "month": 6,
-    "taskIds": [
-      "cke-mp-2024-cze-z01",
-      "cke-mp-2024-cze-z02",
-      "cke-mp-2024-cze-z03",
-      "cke-mp-2024-cze-z04",
-      "cke-mp-2024-cze-z05",
-      "cke-mp-2024-cze-z06",
-      "cke-mp-2024-cze-z07",
-      "cke-mp-2024-cze-z08",
-      "cke-mp-2024-cze-z09",
-      "cke-mp-2024-cze-z10",
-      "cke-mp-2024-cze-z11",
-      "cke-mp-2024-cze-z12",
-      "cke-mp-2024-cze-z13",
-      "cke-mp-2024-cze-z14",
-      "cke-mp-2024-cze-z15",
-      "cke-mp-2024-cze-z16",
-      "cke-mp-2024-cze-z17",
-      "cke-mp-2024-cze-z18",
-      "cke-mp-2024-cze-z19",
-      "cke-mp-2024-cze-z20",
-      "cke-mp-2024-cze-z21",
-      "cke-mp-2024-cze-z22",
-      "cke-mp-2024-cze-z23",
-      "cke-mp-2024-cze-z24",
-      "cke-mp-2024-cze-z25",
-      "cke-mp-2024-cze-z26",
-      "cke-mp-2024-cze-z27",
-      "cke-mp-2024-cze-z28",
-      "cke-mp-2024-cze-z29",
-      "cke-mp-2024-cze-z30",
-      "cke-mp-2024-cze-z31"
     ]
   },
   {

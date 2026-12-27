@@ -1,7 +1,7 @@
 # STATUS - Szybka Matematyka
 
 > Plik generowany przez `npm run status`. Nie edytuj ręcznie.
-> Ostatnia aktualizacja: 2026-12-27 14:39 UTC · branch `cursor/zadania-osmoklasisty-sp-babe` · commit `0681d90`
+> Ostatnia aktualizacja: 2026-12-27 16:00 UTC · branch `cursor/naprawa-bledow-tresci-babe` · commit `14eecff`
 
 Liczby poniżej pochodzą z kodu i danych w repo. Stan bazy Supabase,
 płatności i ruchu nie jest tutaj mierzony - to sprawdza się w panelach.
@@ -9,10 +9,10 @@ płatności i ruchu nie jest tutaj mierzony - to sprawdza się w panelach.
 <!-- STATUS:START -->
 | Co | Wartość | Źródło |
 |---|---:|---|
-| Zadania w katalogu statycznym | 1925 | `lib/baza-zadan/catalog.ts` |
-| Zadania prerenderowane | 1066 | `getPrerenderTaskIds()` |
-| Zadania w archiwum CKE | 986 | `cke-archive.generated.ts` |
-| Sesje CKE | 40 | `EXAM_ARCHIVE_SHEETS` |
+| Zadania w katalogu statycznym | 1895 | `lib/baza-zadan/catalog.ts` |
+| Zadania prerenderowane | 1035 | `getPrerenderTaskIds()` |
+| Zadania w archiwum CKE | 955 | `cke-archive.generated.ts` |
+| Sesje CKE | 39 | `EXAM_ARCHIVE_SHEETS` |
 | Arkusze treningowe | 6 | `exam-sheets.ts` |
 | Tematy teorii | 134 | `theory-index.ts` |
 | Lekcje teorii (seed) | 134 | `materials.ts` |
@@ -23,7 +23,7 @@ płatności i ruchu nie jest tutaj mierzony - to sprawdza się w panelach.
 | Endpointy API | 32 | `app/**/route.ts` |
 | Pliki źródłowe TS/TSX | 671 | bez `node_modules` |
 | Pliki testów jednostkowych | 97 | `tests/*.test.ts` |
-| Asercje `it`/`test` w testach | 596 | statycznie |
+| Asercje `it`/`test` w testach | 604 | statycznie |
 | Pliki E2E | 13 | `e2e/*.spec.ts` |
 | Scenariusze E2E | 86 | statycznie |
 <!-- STATUS:END -->

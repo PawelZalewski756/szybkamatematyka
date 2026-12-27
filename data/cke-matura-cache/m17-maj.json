@@ -11,7 +11,8 @@
       "rozwiazanie": "1. $16^{-2}=(2^4)^{-2}=2^{-8}$.\n2. $5^8\\cdot2^{-8}=\\left(\\frac{5}{2}\\right)^8$.\n\nOdpowiedź: A.",
       "tekst": "Liczba $5^8\\cdot16^{-2}$ jest równa\n\nA) $\\left(\\frac{5}{2}\\right)^8$\nB) $\\frac{5}{2}$\nC) $10^8$\nD) $10$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 2,
@@ -20,7 +21,8 @@
       "rozwiazanie": "1. $\\sqrt[3]{54}=\\sqrt[3]{27\\cdot2}=3\\sqrt[3]{2}$.\n2. $3\\sqrt[3]{2}-\\sqrt[3]{2}=2\\sqrt[3]{2}$.\n\nOdpowiedź: C.",
       "tekst": "Liczba $\\sqrt[3]{54}-\\sqrt[3]{2}$ jest równa\n\nA) $\\sqrt[3]{52}$\nB) $3$\nC) $2\\sqrt[3]{2}$\nD) $2$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 3,
@@ -29,7 +31,8 @@
       "rozwiazanie": "1. $2\\log_2 3-2\\log_2 5=\\log_2 9-\\log_2 25=\\log_2\\frac{9}{25}$.\n\nOdpowiedź: A.",
       "tekst": "Liczba $2\\log_2 3-2\\log_2 5$ jest równa\n\nA) $\\log_2\\frac{9}{25}$\nB) $\\log_2\\frac{3}{5}$\nC) $\\log_2\\frac{9}{5}$\nD) $\\log_2\\frac{6}{25}$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 4,
@@ -38,7 +41,8 @@
       "rozwiazanie": "1. Wzrost o $120\\%$ oznacza $220\\%$ początkowej liczby: $2{,}2x=8910$.\n2. $x=4050$.\n\nOdpowiedź: A.",
       "tekst": "Liczba osobników pewnego zagrożonego wyginięciem gatunku zwierząt wzrosła w stosunku do liczby tych zwierząt z 31 grudnia 2011 r. o $120\\%$ i obecnie jest równa $8910$. Ile zwierząt liczyła populacja tego gatunku w ostatnim dniu 2011 roku?\n\nA) $4050$\nB) $1782$\nC) $7425$\nD) $7128$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 5,
@@ -47,7 +51,8 @@
       "rozwiazanie": "1. Dla $x=-1$: lewa strona $( -\\sqrt{2}-2)^2=(2+\\sqrt{2})^2$, czyli równość zachodzi.\n\nOdpowiedź: C.",
       "tekst": "Równość $(x\\sqrt{2}-2)^2=(2+\\sqrt{2})^2$ jest\n\nA) prawdziwa dla $x=-\\sqrt{2}$\nB) prawdziwa dla $x=\\sqrt{2}$\nC) prawdziwa dla $x=-1$\nD) fałszywa dla każdej liczby $x$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 6,
@@ -56,7 +61,8 @@
       "rozwiazanie": "1. $x^4+1>0$ dla każdego $x$, więc $(x^4+1)(2-x)>0$ wtedy i tylko wtedy, gdy $2-x>0$, czyli $x<2$.\n2. Do zbioru nie należy $3$.\n\nOdpowiedź: D.",
       "tekst": "Do zbioru rozwiązań nierówności $(x^4+1)(2-x)>0$ nie należy liczba\n\nA) $-3$\nB) $-1$\nC) $1$\nD) $3$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 7,
@@ -65,7 +71,8 @@
       "rozwiazanie": "1. $2-3x\\ge4$, więc $-3x\\ge2$ i $x\\le-\\frac{2}{3}$.\n2. Na osi zaznaczamy pełny punkt w $-\\frac{2}{3}$ i strzałkę w lewo.\n\nOdpowiedź: D.",
       "tekst": "Wskaż rysunek, na którym jest przedstawiony zbiór wszystkich rozwiązań nierówności $2-3x\\ge4$.\n\nA) ![Rysunek 1](/cke-matura/m17-maj/z07-fig1.png)\nB) ![Rysunek 2](/cke-matura/m17-maj/z07-fig2.png)\nC) ![Rysunek 3](/cke-matura/m17-maj/z07-fig3.png)\nD) ![Rysunek 4](/cke-matura/m17-maj/z07-fig4.png)",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 8,
@@ -74,7 +81,8 @@
       "rozwiazanie": "1. $x=0$ lub $x^2-4=0$ lub $x^2+4=0$.\n2. Rozwiązania rzeczywiste: $0,2,-2$ - trzy.\n\nOdpowiedź: C.",
       "tekst": "Równanie $x(x^2-4)(x^2+4)=0$ z niewiadomą $x$\n\nA) nie ma rozwiązań w zbiorze liczb rzeczywistych.\nB) ma dokładnie dwa rozwiązania w zbiorze liczb rzeczywistych.\nC) ma dokładnie trzy rozwiązania w zbiorze liczb rzeczywistych.\nD) ma dokładnie pięć rozwiązań w zbiorze liczb rzeczywistych.",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 9,
@@ -83,7 +91,8 @@
       "rozwiazanie": "1. $\\sqrt{3}(x+1)-12=0$, więc $x+1=\\frac{12}{\\sqrt{3}}=4\\sqrt{3}$.\n2. $x=4\\sqrt{3}-1$.\n\nOdpowiedź: C.",
       "tekst": "Miejscem zerowym funkcji liniowej $f(x)=\\sqrt{3}(x+1)-12$ jest liczba\n\nA) $\\sqrt{3}-4$\nB) $-2\\sqrt{3}+1$\nC) $4\\sqrt{3}-1$\nD) $-\\sqrt{3}+12$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 10,
@@ -92,7 +101,8 @@
       "rozwiazanie": "1. Miejsca zerowe $-3$ i $1$ dają $f(x)=a(x+3)(x-1)$.\n2. Z wykresu $c=f(0)=3$.\n\nOdpowiedź: C.",
       "tekst": "Na rysunku przedstawiono fragment wykresu funkcji kwadratowej $f(x)=ax^2+bx+c$, której miejsca zerowe to: $-3$ i $1$.\n\n![Rysunek 1](/cke-matura/m17-maj/z10-fig1.png)\n\nWspółczynnik $c$ we wzorze funkcji $f$ jest równy\n\nA) $1$\nB) $2$\nC) $3$\nD) $4$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 11,
@@ -101,7 +111,8 @@
       "rozwiazanie": "1. $A=(1,2)$ należy do $f(x)=a^x$, więc $a^1=2$.\n2. $a=2$.\n\nOdpowiedź: D.",
       "tekst": "Na rysunku przedstawiono fragment wykresu funkcji wykładniczej $f$ określonej wzorem $f(x)=a^x$. Punkt $A=(1,2)$ należy do tego wykresu funkcji. Podstawa $a$ potęgi jest równa\n\nA) $-\\frac{1}{2}$\nB) $\\frac{1}{2}$\nC) $-2$\nD) $2$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 12,
@@ -110,7 +121,8 @@
       "rozwiazanie": "1. $r=a_2-a_1=11-5=6$.\n2. $a_{12}=5+11\\cdot6=71$.\n\nOdpowiedź: B.",
       "tekst": "W ciągu arytmetycznym $(a_n)$, określonym dla $n\\ge1$, dane są: $a_1=5$, $a_2=11$. Wtedy\n\nA) $a_{14}=71$\nB) $a_{12}=71$\nC) $a_{11}=71$\nD) $a_{10}=71$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 13,
@@ -119,7 +131,8 @@
       "rozwiazanie": "1. $\\frac{6}{24}=\\frac{a-1}{6}$, więc $36=24(a-1)$.\n2. $a-1=\\frac{3}{2}$, czyli $a=\\frac{5}{2}$.\n\nOdpowiedź: A.",
       "tekst": "Dany jest trzywyrazowy ciąg geometryczny $(24,6,a-1)$. Stąd wynika, że\n\nA) $a=\\frac{5}{2}$\nB) $a=\\frac{2}{5}$\nC) $a=\\frac{3}{2}$\nD) $a=\\frac{2}{3}$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 14,
@@ -128,7 +141,8 @@
       "rozwiazanie": "1. $\\sin50^\\circ=\\cos(90^\\circ-50^\\circ)=\\cos40^\\circ$.\n\nOdpowiedź: B.",
       "tekst": "Jeśli $m=\\sin50^\\circ$, to\n\nA) $m=\\sin40^\\circ$\nB) $m=\\cos40^\\circ$\nC) $m=\\cos50^\\circ$\nD) $m=\\operatorname{tg}50^\\circ$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 15,
@@ -137,7 +151,8 @@
       "rozwiazanie": "1. $AB$ jest średnicą, więc $\\angle ACB=90^\\circ$.\n2. Trójkąt $AOC$ jest równoramienny, więc $\\angle OAC=\\angle ACO=56^\\circ$ i $\\angle AOC=68^\\circ$.\n3. $\\alpha=180^\\circ-68^\\circ=112^\\circ$.\n\nOdpowiedź: C.",
       "tekst": "Na okręgu o środku w punkcie $O$ leży punkt $C$ (zobacz rysunek). Odcinek $AB$ jest średnicą tego okręgu. Zaznaczony na rysunku kąt środkowy $\\alpha$ ma miarę\n\n![Rysunek 1](/cke-matura/m17-maj/z15-fig1.png)\n\nA) $116^\\circ$\nB) $114^\\circ$\nC) $112^\\circ$\nD) $110^\\circ$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 16,
@@ -146,7 +161,8 @@
       "rozwiazanie": "1. $\\triangle BDE\\sim\\triangle BCA$ w skali $k=\\frac{|BD|}{|BC|}=\\frac{10}{12}=\\frac{5}{6}$.\n2. $|DE|=\\frac{5}{6}\\cdot24=20$.\n\nOdpowiedź: B.",
       "tekst": "W trójkącie $ABC$ punkt $D$ leży na boku $BC$, a punkt $E$ leży na boku $AB$. Odcinek $DE$ jest równoległy do boku $AC$, a ponadto $|BD|=10$, $|BC|=12$ i $|AC|=24$. Długość odcinka $DE$ jest równa\n\nA) $22$\nB) $20$\nC) $12$\nD) $11$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 17,
@@ -155,7 +171,8 @@
       "rozwiazanie": "1. Kąt przy $A$ ma $30^\\circ$, a przy $B$ jest prosty, więc $|BC|=a$ leży naprzeciw $30^\\circ$ i $|AC|=2a$.\n2. $|AB|=a\\sqrt{3}$.\n3. Obwód: $a+2a+a\\sqrt{3}=(3+\\sqrt{3})a$.\n\nOdpowiedź: C.",
       "tekst": "Obwód trójkąta $ABC$, przedstawionego na rysunku, jest równy\n\n![Rysunek 1](/cke-matura/m17-maj/z17-fig1.png)\n\nA) $\\left(3+\\frac{\\sqrt{3}}{2}\\right)a$\nB) $\\left(2+\\frac{\\sqrt{2}}{2}\\right)a$\nC) $(3+\\sqrt{3})a$\nD) $(2+\\sqrt{2})a$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 18,
@@ -164,7 +181,8 @@
       "rozwiazanie": "1. Prosta przechodzi przez $(0,0)$ i $(2,-3)$, więc $\\operatorname{tg}\\alpha=\\frac{-3}{2}$.\n\nOdpowiedź: B.",
       "tekst": "Na rysunku przedstawiona jest prosta $k$, przechodząca przez punkt $A=(2,-3)$ i przez początek układu współrzędnych, oraz zaznaczony jest kąt $\\alpha$ nachylenia tej prostej do osi $Ox$. Zatem\n\nA) $\\operatorname{tg}\\alpha=-\\frac{2}{3}$\nB) $\\operatorname{tg}\\alpha=-\\frac{3}{2}$\nC) $\\operatorname{tg}\\alpha=\\frac{2}{3}$\nD) $\\operatorname{tg}\\alpha=\\frac{3}{2}$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 19,
@@ -173,7 +191,8 @@
       "rozwiazanie": "1. $a_k=-\\frac{1}{4}$, więc $a_l=4$.\n2. Prosta $l$: $y-4=4(x+2)$, czyli $y=4x+12$.\n\nOdpowiedź: D.",
       "tekst": "Na płaszczyźnie z układem współrzędnych proste $k$ i $l$ przecinają się pod kątem prostym w punkcie $A=(-2,4)$. Prosta $k$ jest określona równaniem $y=-\\frac{1}{4}x+\\frac{7}{2}$. Zatem prostą $l$ opisuje równanie\n\nA) $y=\\frac{1}{4}x+\\frac{7}{2}$\nB) $y=-\\frac{1}{4}x-\\frac{7}{2}$\nC) $y=4x-12$\nD) $y=4x+12$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 20,
@@ -182,7 +201,8 @@
       "rozwiazanie": "1. $|SA|^2=(-1-2)^2+(7-3)^2=9+16=25$, więc $|SA|=5$.\n\nOdpowiedź: A.",
       "tekst": "Dany jest okrąg o środku $S=(2,3)$ i promieniu $r=5$. Który z podanych punktów leży na tym okręgu?\n\nA) $A=(-1,7)$\nB) $B=(2,-3)$\nC) $C=(3,2)$\nD) $D=(5,3)$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 21,
@@ -191,7 +211,8 @@
       "rozwiazanie": "1. $h=3a$, $P_c=2a^2+4a\\cdot3a=14a^2$.\n2. $14a^2=140$, więc $a^2=10$ i $a=\\sqrt{10}$.\n\nOdpowiedź: A.",
       "tekst": "Pole powierzchni całkowitej graniastosłupa prawidłowego czworokątnego, w którym wysokość jest $3$ razy dłuższa od krawędzi podstawy, jest równe $140$. Zatem krawędź podstawy tego graniastosłupa jest równa\n\nA) $\\sqrt{10}$\nB) $3\\sqrt{10}$\nC) $\\sqrt{42}$\nD) $3\\sqrt{42}$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 22,
@@ -200,7 +221,8 @@
       "rozwiazanie": "1. $|AS|=|OS|=r$, więc $|OA|=r\\sqrt{2}$.\n2. $\\sin\\angle OAS=\\frac{|OS|}{|OA|}=\\frac{r}{r\\sqrt{2}}=\\frac{\\sqrt{2}}{2}$.\n\nOdpowiedź: B.",
       "tekst": "Promień $AS$ podstawy walca jest równy wysokości $OS$ tego walca. Sinus kąta $OAS$ (zobacz rysunek) jest równy\n\n![Rysunek 1](/cke-matura/m17-maj/z22-fig1.png)\n\nA) $\\frac{\\sqrt{3}}{2}$\nB) $\\frac{\\sqrt{2}}{2}$\nC) $\\frac{1}{2}$\nD) $1$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 23,
@@ -209,7 +231,8 @@
       "rozwiazanie": "1. $r=6$, $h=4$.\n2. $V=\\frac{1}{3}\\pi\\cdot36\\cdot4=48\\pi$.\n\nOdpowiedź: D.",
       "tekst": "Dany jest stożek o wysokości $4$ i średnicy podstawy $12$. Objętość tego stożka jest równa\n\nA) $576\\pi$\nB) $192\\pi$\nC) $144\\pi$\nD) $48\\pi$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 24,
@@ -218,7 +241,8 @@
       "rozwiazanie": "1. $\\frac{3+5+7+9+x+15+17+19}{8}=11$, więc $75+x=88$.\n2. $x=13$.\n\nOdpowiedź: D.",
       "tekst": "Średnia arytmetyczna ośmiu liczb: $3,5,7,9,x,15,17,19$ jest równa $11$. Wtedy\n\nA) $x=1$\nB) $x=2$\nC) $x=11$\nD) $x=13$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 25,
@@ -227,7 +251,8 @@
       "rozwiazanie": "1. Dzielniki $24$: $1,2,3,4,6,8,12,24$ - jest ich $8$.\n2. $P(A)=\\frac{8}{24}=\\frac{1}{3}$.\n\nOdpowiedź: B.",
       "tekst": "Ze zbioru dwudziestu czterech kolejnych liczb naturalnych od $1$ do $24$ losujemy jedną liczbę. Niech $A$ oznacza zdarzenie, że wylosowana liczba będzie dzielnikiem liczby $24$. Wtedy prawdopodobieństwo zdarzenia $A$ jest równe\n\nA) $\\frac{1}{4}$\nB) $\\frac{1}{3}$\nC) $\\frac{1}{8}$\nD) $\\frac{1}{6}$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 26,
@@ -235,7 +260,8 @@
       "tresc": "Rozwiąż nierówność 8x 2 − 72x ≤ 0 .",
       "rozwiazanie": "1. $8x^2-72x=8x(x-9)\\le0$.\n2. $x\\in\\langle0,9\\rangle$.\n\nOdpowiedź: $x\\in\\langle0,9\\rangle$.",
       "tekst": "Rozwiąż nierówność $8x^2-72x\\le0$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 27,
@@ -243,7 +269,8 @@
       "tresc": "Wykaż, że liczba 4 2017 + 4 2018 + 4 2019 + 4 2020 jest podzielna przez 17.",
       "rozwiazanie": "1. $4^{2017}(1+4+16+64)=4^{2017}\\cdot85=4^{2017}\\cdot5\\cdot17$.\n2. Czynnik $17$ dowodzi podzielności.",
       "tekst": "Wykaż, że liczba $4^{2017}+4^{2018}+4^{2019}+4^{2020}$ jest podzielna przez $17$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 28,
@@ -251,7 +278,8 @@
       "tresc": "Dane są dwa okręgi o środkach w punktach P i R, styczne zewnętrznie w punkcie C. Prosta AB jest styczna do obu okręgów odpowiednio w punktach A i B oraz |&#8738;APC| = α i |&#8738;ABC| = β (zobacz rysunek). Wykaż, że α = 180° − 2β . ![Rysunek do zadania](/cke-matura/m17-maj/z28-1.gif)",
       "rozwiazanie": "1. $AP\\perp AB$ i $BR\\perp AB$, więc $AP\\parallel BR$.\n2. Trójkąt $BRC$ jest równoramienny ($|BR|=|RC|$), więc $\\angle RBC=\\angle BCR$.\n3. $\\angle RBC=90^\\circ-\\beta$, więc $\\angle BCR=90^\\circ-\\beta$ i $\\angle BRC=2\\beta$.\n4. W czworokącie $APRB$: $\\alpha+90^\\circ+90^\\circ+2\\beta=360^\\circ$, więc $\\alpha=180^\\circ-2\\beta$.",
       "tekst": "Dane są dwa okręgi o środkach w punktach $P$ i $R$, styczne zewnętrznie w punkcie $C$. Prosta $AB$ jest styczna do obu okręgów odpowiednio w punktach $A$ i $B$ oraz $|\\angle APC|=\\alpha$ i $|\\angle ABC|=\\beta$ (zobacz rysunek). Wykaż, że $\\alpha=180^\\circ-2\\beta$.\n\n![Rysunek 1](/cke-matura/m17-maj/z28-fig1.png)",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 29,
@@ -259,7 +287,8 @@
       "tresc": "Funkcja kwadratowa ƒ jest określona dla wszystkich liczb rzeczywistych x wzorem ƒ(x) = ax 2 + bx + c . Największa wartość funkcji ƒ jest równa 6 oraz ![Rysunek do zadania](/cke-matura/m17-maj/z29-1.png) Oblicz wartość współczynnika a .",
       "rozwiazanie": "1. Z symetrii $f(-6)=f(0)$ osią paraboli jest $x=-3$, a największa wartość $6$ jest w wierzchołku $W=(-3,6)$.\n2. $f(x)=a(x+3)^2+6$.\n3. $f(0)=9a+6=\\frac{3}{2}$, więc $9a=-\\frac{9}{2}$ i $a=-\\frac{1}{2}$.\n\nOdpowiedź: $a=-\\frac{1}{2}$.",
       "tekst": "Funkcja kwadratowa $f$ jest określona dla wszystkich liczb rzeczywistych $x$ wzorem $f(x)=ax^2+bx+c$. Największa wartość funkcji $f$ jest równa $6$ oraz $f(-6)=f(0)=\\frac{3}{2}$. Oblicz wartość współczynnika $a$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 4
     },
     {
       "numer": 30,
@@ -267,7 +296,8 @@
       "tresc": "Przeciwprostokątna trójkąta prostokątnego ma długość 26 cm, a jedna z przyprostokątnych jest o 14 cm dłuższa od drugiej. Oblicz obwód tego trójkąta.",
       "rozwiazanie": "1. Przyprostokątne $x$ i $x+14$: $x^2+(x+14)^2=26^2$.\n2. $x^2+14x-240=0$, więc $x=10$ (drugie ujemne).\n3. Boki $10,24,26$; obwód $60$.",
       "tekst": "Przeciwprostokątna trójkąta prostokątnego ma długość $26$ cm, a jedna z przyprostokątnych jest o $14$ cm dłuższa od drugiej. Oblicz obwód tego trójkąta.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 31,
@@ -275,7 +305,8 @@
       "tresc": "W ciągu arytmetycznym (a n ), określonym dla n ≥ 1 , dane są: wyraz a 1 = 8 i suma trzech początkowych wyrazów tego ciągu S 3 = 33 . Oblicz różnicę a 16 − a 13 .",
       "rozwiazanie": "1. $S_3=\\frac{a_1+a_3}{2}\\cdot3=33$, więc $a_3=14$.\n2. $r=\\frac{14-8}{2}=3$.\n3. $a_{16}-a_{13}=3r=9$.\n\nOdpowiedź: $9$.",
       "tekst": "W ciągu arytmetycznym $(a_n)$, określonym dla $n\\ge1$, dane są: wyraz $a_1=8$ i suma trzech początkowych wyrazów tego ciągu $S_3=33$. Oblicz różnicę $a_{16}-a_{13}$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 32,
@@ -283,7 +314,8 @@
       "tresc": "Dane są punkty A = (−4,0) i M = (2,9) oraz prosta k o równaniu y = −2x + 10 . Wierzchołek B trójkąta ABC to punkt przecięcia prostej k z osią Ox układu współrzędnych, a wierzchołek C jest punktem przecięcia prostej k z prostą AM. Oblicz pole trójkąta ABC.",
       "rozwiazanie": "1. $B=(5,0)$.\n2. Prosta $AM$: $y=\\frac{3}{2}(x+4)$.\n3. Przecięcie z $k$: $\\frac{3}{2}(x+4)=-2x+10$, więc $x=\\frac{8}{7}$ i $y=\\frac{54}{7}$.\n4. $|AB|=9$, wysokość $\\frac{54}{7}$, więc $P=\\frac{1}{2}\\cdot9\\cdot\\frac{54}{7}=\\frac{243}{7}$.",
       "tekst": "Dane są punkty $A=(-4,0)$ i $M=(2,9)$ oraz prosta $k$ o równaniu $y=-2x+10$. Wierzchołek $B$ trójkąta $ABC$ to punkt przecięcia prostej $k$ z osią $Ox$ układu współrzędnych, a wierzchołek $C$ jest punktem przecięcia prostej $k$ z prostą $AM$. Oblicz pole trójkąta $ABC$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 5
     },
     {
       "numer": 33,
@@ -291,7 +323,8 @@
       "tresc": "Ze zbioru wszystkich liczb naturalnych dwucyfrowych losujemy jedną liczbę. Oblicz prawdopodobieństwo zdarzenia, że wylosujemy liczbę, która jest równocześnie mniejsza od 40 i podzielna przez 3. Wynik zapisz w postaci ułamka zwykłego nieskracalnego.",
       "rozwiazanie": "1. Liczb dwucyfrowych jest $90$.\n2. Liczby mniejsze od $40$ i podzielne przez $3$: $12,15,\\ldots,39$ - jest ich $10$.\n3. $P=\\frac{10}{90}=\\frac{1}{9}$.",
       "tekst": "Ze zbioru wszystkich liczb naturalnych dwucyfrowych losujemy jedną liczbę. Oblicz prawdopodobieństwo zdarzenia, że wylosujemy liczbę, która jest równocześnie mniejsza od $40$ i podzielna przez $3$. Wynik zapisz w postaci ułamka zwykłego nieskracalnego.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 34,
@@ -299,7 +332,8 @@
       "tresc": "W ostrosłupie prawidłowym trójkątnym wysokość ściany bocznej prostopadła do krawędzi podstawy ostrosłupa jest równa ![Rysunek do zadania](/cke-matura/m17-maj/z34-1.png) a pole powierzchni bocznej tego ostrosłupa jest równe ![Rysunek do zadania](/cke-matura/m17-maj/z34-2.png) Oblicz objętość tego ostrosłupa. <ul class=\"",
       "rozwiazanie": "1. $P_b=3\\cdot\\frac{1}{2}a h_s=\\frac{3}{2}a\\cdot\\frac{5\\sqrt{3}}{4}=\\frac{15\\sqrt{3}}{4}$, więc $a=2$.\n2. Wysokość podstawy $h_p=\\sqrt{3}$, a odległość środka podstawy od boku to $\\frac{\\sqrt{3}}{3}$.\n3. $H^2=\\left(\\frac{5\\sqrt{3}}{4}\\right)^2-\\left(\\frac{\\sqrt{3}}{3}\\right)^2=\\frac{209}{48}$, więc $H=\\frac{\\sqrt{627}}{12}$.\n4. $V=\\frac{1}{3}\\cdot\\sqrt{3}\\cdot\\frac{\\sqrt{627}}{12}=\\frac{\\sqrt{209}}{12}$.\n\nOdpowiedź: $\\frac{\\sqrt{209}}{12}$.",
       "tekst": "W ostrosłupie prawidłowym trójkątnym wysokość ściany bocznej prostopadła do krawędzi podstawy ostrosłupa jest równa $\\frac{5\\sqrt{3}}{4}$, a pole powierzchni bocznej tego ostrosłupa jest równe $\\frac{15\\sqrt{3}}{4}$. Oblicz objętość tego ostrosłupa.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 4
     }
   ],
   "fetchedAt": "2026-05-24T14:02:08.756Z"

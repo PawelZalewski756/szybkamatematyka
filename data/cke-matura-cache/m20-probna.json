@@ -11,7 +11,8 @@
       "rozwiazanie": "1. $(-2)^3-3^{-2}=-8-\\frac19$.\n2. $-\\frac{72}{9}-\\frac19=-\\frac{73}{9}$.\n\nOdpowiedź: C.",
       "tekst": "Niech $a=-2$, $b=3$. Wartość wyrażenia $a^b-b^a$ jest równa\n\nA) $\\frac{73}{9}$\nB) $\\frac{71}{9}$\nC) $-\\frac{73}{9}$\nD) $-\\frac{71}{9}$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 2,
@@ -20,7 +21,8 @@
       "rozwiazanie": "1. $81^2=(9^2)^2=9^4$.\n2. $9^9\\cdot9^4=9^{13}$.\n\nOdpowiedź: C.",
       "tekst": "Liczba $9^9\\cdot81^2$ jest równa\n\nA) $81^4$\nB) $81$\nC) $9^{13}$\nD) $9^{36}$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 3,
@@ -29,7 +31,8 @@
       "rozwiazanie": "1. $\\log_4 8=3\\log_4 2$.\n2. $3\\log_4 2+5\\log_4 2=8\\log_4 2=4$.\n\nOdpowiedź: B.",
       "tekst": "Wartość wyrażenia $\\log_4 8+5\\log_4 2$ jest równa\n\nA) $2$\nB) $4$\nC) $2+\\log_4 5$\nD) $1+\\log_4 10$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 4,
@@ -38,7 +41,8 @@
       "rozwiazanie": "1. $r_1=1{,}3r_2$.\n2. $\\frac{P_1}{P_2}=1{,}3^2=1{,}69$, czyli o $69\\%$.\n\nOdpowiedź: D.",
       "tekst": "Dane są dwa koła. Promień pierwszego koła jest większy od promienia drugiego koła o $30\\%$. Wynika stąd, że pole pierwszego koła jest większe od pola drugiego koła\n\nA) o mniej niż $50\\%$, ale więcej niż $40\\%$\nB) o mniej niż $60\\%$, ale więcej niż $50\\%$\nC) dokładnie o $60\\%$\nD) o więcej niż $60\\%$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 5,
@@ -47,7 +51,8 @@
       "rozwiazanie": "1. $((2\\sqrt7-5)(2\\sqrt7+5))^2=(28-25)^2=3^2=9$.\n\nOdpowiedź: A.",
       "tekst": "Liczba $(2\\sqrt7-5)^2\\cdot(2\\sqrt7+5)^2$ jest równa\n\nA) $9$\nB) $3$\nC) $2809$\nD) $28-20\\sqrt7$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 6,
@@ -56,7 +61,8 @@
       "rozwiazanie": "1. $11\\le2x-7\\le15$, więc $18\\le2x\\le22$.\n2. $9\\le x\\le11$, czyli $x\\in\\langle9,11\\rangle$.\n\nOdpowiedź: D.",
       "tekst": "Wskaż rysunek, na którym jest przedstawiony zbiór wszystkich liczb $x$ spełniających warunek $11\\le2x-7\\le15$.\n\nA) $(-\\infty,-11\\rangle\\cup\\langle-9,+\\infty)$\nB) $(-\\infty,9\\rangle\\cup\\langle11,+\\infty)$\nC) $\\langle-11,-9\\rangle$\nD) $\\langle9,11\\rangle$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 7,
@@ -65,7 +71,8 @@
       "rozwiazanie": "1. Obwód: $2(a+b)=60$.\n2. Jeden bok jest o $10$ dłuższy: $a+10=b$ (lub $b+10=a$).\n3. Odpowiada temu układ A.\n\nOdpowiedź: A.",
       "tekst": "Rozważmy treść następującego zadania:\n\nObwód prostokąta o bokach długości $a$ i $b$ jest równy $60$. Jeden z boków tego prostokąta jest o $10$ dłuższy od drugiego. Oblicz długości boków tego prostokąta.\n\nKtóry układ równań opisuje zależności między długościami boków tego prostokąta?\n\nA) $\\begin{cases}2(a+b)=60\\\\a+10=b\\end{cases}$\nB) $\\begin{cases}2a+b=60\\\\10b=a\\end{cases}$\nC) $\\begin{cases}2ab=60\\\\a-b=10\\end{cases}$\nD) $\\begin{cases}2(a+b)=60\\\\10a=b\\end{cases}$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 8,
@@ -74,7 +81,8 @@
       "rozwiazanie": "1. $x+1=3(x+2)$, więc $x+1=3x+6$.\n2. $-2x=5$, czyli $x=-\\frac52$.\n3. $-\\frac52\\in\\langle-5,-2)$.\n\nOdpowiedź: D.",
       "tekst": "Rozwiązaniem równania $\\frac{x+1}{x+2}=3$, gdzie $x\\ne-2$, jest liczba należąca do przedziału\n\nA) $(-2,1)$\nB) $\\langle1,+\\infty)$\nC) $(-\\infty,-5)$\nD) $\\langle-5,-2)$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 9,
@@ -83,7 +91,8 @@
       "rozwiazanie": "1. $3x+4x+5x=100$, więc $x=\\frac{25}{3}$.\n2. Najdłuższa część: $5x=\\frac{125}{3}=41\\frac23$.\n\nOdpowiedź: A.",
       "tekst": "Linię o długości $100$ metrów rozcięto na trzy części, których długości pozostają w stosunku $3:4:5$. Stąd wynika, że najdłuższa z tych części ma długość\n\nA) $41\\frac23$ metra\nB) $33\\frac13$ metra\nC) $60$ metrów\nD) $25$ metrów",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 10,
@@ -92,7 +101,8 @@
       "rozwiazanie": "1. Z wykresu wierzchołek $W=(1,-4)$, więc $f(x)=(x-1)^2-4=x^2-2x-3$.\n2. $b=-2$, $c=-3$, więc $b\\cdot c=6>0$.\n\nOdpowiedź: A.",
       "tekst": "Na rysunku przedstawiono fragment wykresu funkcji kwadratowej $f$ określonej wzorem $f(x)=x^2+bx+c$.\n\n![Rysunek 1](/cke-matura/m20-probna/z10-fig1.png)\n\nWspółczynniki $b$ i $c$ – we wzorze funkcji $f$ – spełniają warunki:\n\nA) $b\\cdot c>0$\nB) $b\\cdot c<0$\nC) $b>0$ i $c>0$\nD) $b>0$ i $c<0$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 11,
@@ -101,7 +111,8 @@
       "rozwiazanie": "1. $r=9-2=7$.\n2. $79=2+(n-1)7$, więc $n-1=11$ i $n=12$.\n\nOdpowiedź: C.",
       "tekst": "Dany jest ciąg arytmetyczny $(a_n)$, określony dla $n\\ge1$, w którym są dane: $a_1=2$ i $a_2=9$. Wtedy $a_n=79$ dla\n\nA) $n=10$\nB) $n=11$\nC) $n=12$\nD) $n=13$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 12,
@@ -110,7 +121,8 @@
       "rozwiazanie": "1. $(3x)^2=81\\cdot4=324$.\n2. $9x^2=324$, więc $x^2=36$ i $x=6$.\n\nOdpowiedź: B.",
       "tekst": "Dany jest trzywyrazowy ciąg geometryczny o wyrazach dodatnich: $(81,3x,4)$. Stąd wynika, że\n\nA) $x=18$\nB) $x=6$\nC) $x=\\frac{85}{6}$\nD) $x=\\frac{6}{85}$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 13,
@@ -119,7 +131,8 @@
       "rozwiazanie": "1. $\\cos^2\\alpha=1-\\frac{24}{49}=\\frac{25}{49}$.\n2. $\\alpha$ jest ostry, więc $\\cos\\alpha=\\frac57$.\n\nOdpowiedź: B.",
       "tekst": "Kąt $\\alpha$ jest ostry i spełniona jest równość $\\sin\\alpha=\\frac{2\\sqrt6}{7}$. Stąd wynika, że\n\nA) $\\cos\\alpha=\\frac{24}{49}$\nB) $\\cos\\alpha=\\frac{5}{7}$\nC) $\\cos\\alpha=\\frac{25}{49}$\nD) $\\cos\\alpha=\\frac{5\\sqrt6}{7}$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 14,
@@ -128,7 +141,8 @@
       "rozwiazanie": "1. $\\angle BAC=\\frac12\\angle BOC=20^\\circ$.\n2. $\\angle ACB=180^\\circ-121^\\circ-20^\\circ=39^\\circ$.\n3. $\\angle AOB=2\\cdot39^\\circ=78^\\circ$.\n\nOdpowiedź: D.",
       "tekst": "Na okręgu o środku w punkcie $O$ leżą punkty $A$, $B$ i $C$ (zobacz rysunek). Kąt $ABC$ ma miarę $121^\\circ$, a kąt $BOC$ ma miarę $40^\\circ$.\n\n![Rysunek 1](/cke-matura/m20-probna/z14-fig1.png)\n\nKąt $AOB$ ma miarę\n\nA) $59^\\circ$\nB) $50^\\circ$\nC) $81^\\circ$\nD) $78^\\circ$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 15,
@@ -137,7 +151,8 @@
       "rozwiazanie": "1. $\\triangle CDE\\sim\\triangle CAB$, więc $\\frac{|CE|}{|CA|}=\\frac{|DE|}{|AB|}=\\frac46=\\frac23$.\n2. $\\frac{|CE|}{|CE|+4}=\\frac23$, więc $3|CE|=2|CE|+8$ i $|CE|=8$.\n\nOdpowiedź: C.",
       "tekst": "W trójkącie $ABC$ punkt $D$ leży na boku $BC$, a punkt $E$ leży na boku $AC$. Odcinek $DE$ jest równoległy do boku $AB$, a ponadto $|AE|=|DE|=4$, $|AB|=6$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m20-probna/z15-fig1.png)\n\nOdcinek $CE$ ma długość\n\nA) $\\frac{16}{3}$\nB) $\\frac{8}{3}$\nC) $8$\nD) $6$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 16,
@@ -146,7 +161,8 @@
       "rozwiazanie": "1. $6\\sqrt3=\\frac{a^2\\sqrt3}{4}$, więc $a^2=24$.\n2. $a=2\\sqrt6$.\n\nOdpowiedź: C.",
       "tekst": "Dany jest trójkąt równoboczny, którego pole powierzchni jest równe $6\\sqrt3$. Bok tego trójkąta ma długość\n\nA) $3\\sqrt2$\nB) $2\\sqrt3$\nC) $2\\sqrt6$\nD) $6\\sqrt2$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 17,
@@ -155,7 +171,8 @@
       "rozwiazanie": "1. $|BC|^2=(5+2)^2+(1-4)^2=49+9=58$.\n2. Pole kwadratu $=58$.\n\nOdpowiedź: C.",
       "tekst": "Punkty $B=(-2,4)$ i $C=(5,1)$ są sąsiednimi wierzchołkami kwadratu $ABCD$. Pole tego kwadratu jest równe\n\nA) $29$\nB) $40$\nC) $58$\nD) $74$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 18,
@@ -164,7 +181,8 @@
       "rozwiazanie": "1. Rzutem $SA$ na podstawę jest $AO$.\n2. Kąt nachylenia to kąt między $SA$ i $AO$, czyli $\\angle SAO$.\n\nOdpowiedź: A.",
       "tekst": "Na rysunku przedstawiono ostrosłup prawidłowy czworokątny $ABCDS$ o podstawie $ABCD$.\n\n![Rysunek 1](/cke-matura/m20-probna/z18-fig1.png)\n\nKąt nachylenia krawędzi bocznej $SA$ ostrosłupa do płaszczyzny podstawy $ABCD$ to\n\nA) $\\angle SAO$\nB) $\\angle SAB$\nC) $\\angle SOA$\nD) $\\angle ASB$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 19,
@@ -173,7 +191,8 @@
       "rozwiazanie": "1. $2n=14$, więc $n=7$.\n2. Liczba krawędzi $=3n=21$.\n\nOdpowiedź: B.",
       "tekst": "Graniastosłup ma $14$ wierzchołków. Liczba wszystkich krawędzi tego graniastosłupa jest równa\n\nA) $14$\nB) $21$\nC) $28$\nD) $26$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 20,
@@ -182,7 +201,8 @@
       "rozwiazanie": "1. Prosta prostopadła do osi $Ox$ ma równanie $x=c$.\n2. Przez $A=(4,-4)$: $x=4$, czyli $x-4=0$.\n\nOdpowiedź: A.",
       "tekst": "Prosta $k$ przechodzi przez punkt $A=(4,-4)$ i jest prostopadła do osi $Ox$. Prosta $k$ ma równanie\n\nA) $x-4=0$\nB) $x-y=0$\nC) $y+4=0$\nD) $x+y=0$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 21,
@@ -191,7 +211,8 @@
       "rozwiazanie": "1. $a=\\operatorname{tg}30^\\circ=\\frac{\\sqrt3}{3}$.\n2. $b=-\\sqrt3$, więc $y=\\frac{\\sqrt3}{3}x-\\sqrt3$.\n\nOdpowiedź: A.",
       "tekst": "Prosta $l$ jest nachylona do osi $Ox$ pod kątem $30^\\circ$ i przecina oś $Oy$ w punkcie $(0,-\\sqrt3)$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m20-probna/z21-fig1.png)\n\nProsta $l$ ma równanie\n\nA) $y=\\frac{\\sqrt3}{3}x-\\sqrt3$\nB) $y=\\frac{\\sqrt3}{3}x+\\sqrt3$\nC) $y=\\frac12x-\\sqrt3$\nD) $y=\\frac12x+\\sqrt3$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 22,
@@ -200,7 +221,8 @@
       "rozwiazanie": "1. $r^2+6^2=(3\\sqrt5)^2=45$, więc $r=3$.\n2. $V=\\frac13\\pi\\cdot9\\cdot6=18\\pi$.\n\nOdpowiedź: B.",
       "tekst": "Dany jest stożek o wysokości $6$ i tworzącej $3\\sqrt5$. Objętość tego stożka jest równa\n\nA) $36\\pi$\nB) $18\\pi$\nC) $108\\pi$\nD) $54\\pi$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 23,
@@ -209,7 +231,8 @@
       "rozwiazanie": "1. $\\frac{x+56}{8}=9$, więc $x=16$.\n2. Po uporządkowaniu: $2,4,6,8,10,12,14,16$; mediana $=\\frac{8+10}{2}=9$.\n\nOdpowiedź: B.",
       "tekst": "Średnia arytmetyczna zestawu ośmiu danych: $x,2,4,6,8,10,12,14$ jest równa $9$. Wtedy mediana tego zestawu danych jest równa\n\nA) $8$\nB) $9$\nC) $10$\nD) $16$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 24,
@@ -218,7 +241,8 @@
       "rozwiazanie": "1. Liczby $1000,1001,\\ldots,2016$.\n2. Jest ich $2016-1000+1=1017$.\n\nOdpowiedź: D.",
       "tekst": "Ile jest wszystkich czterocyfrowych liczb naturalnych mniejszych niż $2017$?\n\nA) $2016$\nB) $2017$\nC) $1016$\nD) $1017$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 25,
@@ -227,7 +251,8 @@
       "rozwiazanie": "1. $\\frac{6}{6+n}=\\frac13$.\n2. $18=6+n$, więc $n=12$.\n\nOdpowiedź: D.",
       "tekst": "Z pudełka, w którym jest tylko $6$ kul białych i $n$ kul czarnych, losujemy jedną kulę. Prawdopodobieństwo wylosowania kuli białej jest równe $\\frac13$. Liczba kul czarnych jest równa\n\nA) $n=9$\nB) $n=2$\nC) $n=18$\nD) $n=12$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 26,
@@ -235,7 +260,8 @@
       "tresc": "Rozwiąż nierówność 2x 2 + x – 6 ≤ 0 .",
       "rozwiazanie": "1. $\\Delta=49$, pierwiastki $x=-2$ i $x=\\frac32$.\n2. Ramiona w górę, więc $x\\in\\left\\langle-2,\\frac32\\right\\rangle$.\n\nOdpowiedź: $x\\in\\left\\langle-2,\\frac32\\right\\rangle$.",
       "tekst": "Rozwiąż nierówność $2x^2+x-6\\le0$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 27,
@@ -243,7 +269,8 @@
       "tresc": "Rozwiąż równanie (x 2 – 6)(3x + 2) = 0 .",
       "rozwiazanie": "1. $x^2-6=0$, więc $x=\\sqrt6$ lub $x=-\\sqrt6$.\n2. $3x+2=0$, więc $x=-\\frac23$.\n3. Rozwiązania: $-\\sqrt6,-\\frac23,\\sqrt6$.",
       "tekst": "Rozwiąż równanie $(x^2-6)(3x+2)=0$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 28,
@@ -251,7 +278,8 @@
       "tresc": "Wykaż, że dla dowolnej dodatniej liczby rzeczywistej x prawdziwa jest nierówność ![Rysunek do zadania](/cke-matura/m20-probna/z28-1.png)",
       "rozwiazanie": "1. $x+\\frac4x-4=\\frac{x^2-4x+4}{x}=\\frac{(x-2)^2}{x}$.\n2. Dla $x>0$ mianownik jest dodatni, a licznik nieujemny, więc ułamek jest $\\ge0$.",
       "tekst": "Wykaż, że dla dowolnej dodatniej liczby rzeczywistej $x$ prawdziwa jest nierówność $x+\\frac4x\\ge4$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 29,
@@ -259,7 +287,8 @@
       "tresc": "Dany jest trójkąt prostokątny ABC, w którym |&#8738;ACB| = 90° i |&#8738;ABC| = 60° . Niech D oznacza punkt wspólny wysokości poprowadzonej z wierzchołka C kąta prostego i przeciwprostokątnej AB tego trójkąta. Wykaż, że |AD| : |DB| = 3 :1 .",
       "rozwiazanie": "1. Kąty trójkąta: $90^\\circ,60^\\circ,30^\\circ$.\n2. Niech $|CD|=h$. W trójkącie $ADC$: $|AD|=h\\sqrt3$; w trójkącie $BDC$: $|DB|=\\frac{h}{\\sqrt3}$.\n3. $\\frac{|AD|}{|DB|}=\\frac{h\\sqrt3}{h/\\sqrt3}=3$.",
       "tekst": "Dany jest trójkąt prostokątny $ABC$, w którym $|\\angle ACB|=90^\\circ$ i $|\\angle ABC|=60^\\circ$. Niech $D$ oznacza punkt wspólny wysokości poprowadzonej z wierzchołka $C$ kąta prostego i przeciwprostokątnej $AB$ tego trójkąta. Wykaż, że $|AD|:|DB|=3:1$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 30,
@@ -267,7 +296,8 @@
       "tresc": "Ze zbioru liczb {1,2,4,5,10} losujemy dwa razy po jednej liczbie ze zwracaniem. Oblicz prawdopodobieństwo zdarzenia A polegającego na tym, że iloraz pierwszej wylosowanej liczby przez drugą wylosowaną liczbę jest liczbą całkowitą.",
       "rozwiazanie": "1. Wszystkich par: $25$.\n2. Iloraz całkowity dla par: $(1,1),(2,1),(4,1),(5,1),(10,1),(2,2),(4,2),(10,2),(4,4),(5,5),(10,10)$ — $11$ par.\n3. $P(A)=\\frac{11}{25}$.",
       "tekst": "Ze zbioru liczb $\\{1,2,4,5,10\\}$ losujemy dwa razy po jednej liczbie ze zwracaniem. Oblicz prawdopodobieństwo zdarzenia $A$ polegającego na tym, że iloraz pierwszej wylosowanej liczby przez drugą wylosowaną liczbę jest liczbą całkowitą.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 31,
@@ -275,7 +305,8 @@
       "tresc": "Dany jest ciąg arytmetyczny ( a n ) , określony dla n ≥ 1 , w którym spełniona jest równość a 21 + a 24 + a 27 + a 30 = 100 . Oblicz sumę a 25 + a 26 .",
       "rozwiazanie": "1. $a_{21}+a_{30}=2a_{25{,}5}$ i $a_{24}+a_{27}=2a_{25{,}5}$.\n2. $4a_{25{,}5}=100$, więc $a_{25{,}5}=25$.\n3. $a_{25}+a_{26}=2a_{25{,}5}=50$.\n\nOdpowiedź: $50$.",
       "tekst": "Dany jest ciąg arytmetyczny $(a_n)$, określony dla $n\\ge1$, w którym spełniona jest równość $a_{21}+a_{24}+a_{27}+a_{30}=100$. Oblicz sumę $a_{25}+a_{26}$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 32,
@@ -283,7 +314,8 @@
       "tresc": "Funkcja kwadratowa &fnof; określona wzorem &fnof;(x) = ax 2 + bx + c ma dwa miejsca zerowe: x 1 = –2 i x 2 = 6 . Wykres funkcji &fnof; przechodzi przez punkt A =(1,–5). Oblicz najmniejszą wartość funkcji &fnof;.",
       "rozwiazanie": "1. $f(x)=a(x+2)(x-6)$.\n2. $-5=a\\cdot3\\cdot(-5)$, więc $a=\\frac13$.\n3. $x_w=2$ i $f(2)=\\frac13\\cdot4\\cdot(-4)=-\\frac{16}{3}$.\n\nOdpowiedź: $-\\frac{16}{3}$.",
       "tekst": "Funkcja kwadratowa $f$ określona wzorem $f(x)=ax^2+bx+c$ ma dwa miejsca zerowe: $x_1=-2$ i $x_2=6$. Wykres funkcji $f$ przechodzi przez punkt $A=(1,-5)$. Oblicz najmniejszą wartość funkcji $f$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 4
     },
     {
       "numer": 33,
@@ -291,7 +323,8 @@
       "tresc": "Punkt C =(0,0) jest wierzchołkiem trójkąta prostokątnego ABC , którego wierzchołek A leży na osi Ox , a wierzchołek B na osi Oy układu współrzędnych. Prosta zawierająca wysokość tego trójkąta opuszczoną z wierzchołka C przecina przeciwprostokątną AB w punkcie D =(3,4). ![Rysunek do zadania](/cke-matura/m20-probna/z33-1.png) Oblicz współrzędne wierzchołków A i B tego trójkąta oraz długość przeciwprostokątnej AB .",
       "rozwiazanie": "1. $CD$: $y=\\frac43x$, więc $AB$ ma współczynnik $-\\frac34$ i przechodzi przez $D=(3,4)$: $y-4=-\\frac34(x-3)$.\n2. $A$ na osi $Ox$: $y=0$, więc $x=\\frac{25}{3}$.\n3. $B$ na osi $Oy$: $x=0$, więc $y=\\frac{25}{4}$.\n4. $|AB|=\\sqrt{\\left(\\frac{25}{3}\\right)^2+\\left(\\frac{25}{4}\\right)^2}=\\frac{125}{12}$.\n\nOdpowiedź: $A=\\left(\\frac{25}{3},0\\right)$, $B=\\left(0,\\frac{25}{4}\\right)$, $|AB|=\\frac{125}{12}$.",
       "tekst": "Punkt $C=(0,0)$ jest wierzchołkiem trójkąta prostokątnego $ABC$, którego wierzchołek $A$ leży na osi $Ox$, a wierzchołek $B$ na osi $Oy$ układu współrzędnych. Prosta zawierająca wysokość tego trójkąta opuszczoną z wierzchołka $C$ przecina przeciwprostokątną $AB$ w punkcie $D=(3,4)$. Oblicz współrzędne wierzchołków $A$ i $B$ tego trójkąta oraz długość przeciwprostokątnej $AB$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 4
     },
     {
       "numer": 34,
@@ -299,7 +332,8 @@
       "tresc": "Podstawą graniastosłupa prostego ABCDEF jest trójkąt prostokątny ABC , w którym |&#8738;ACB| = 90° (zobacz rysunek). Stosunek długości przyprostokątnej AC tego trójkąta do długości przyprostokątnej BC jest równy 4 : 3 . Punkt S jest środkiem okręgu opisanego na trójkącie ABC , a długość odcinka SC jest równa 5. Pole ściany bocznej BEFC graniastosłupa jest równe 48. Oblicz objętość tego graniastosłupa. ![Rysunek do zadania](/cke-matura/m20-probna/z34-1.png) <ul class=\"",
       "rozwiazanie": "1. $|AB|=2|SC|=10$, a $|AC|:|BC|=4:3$, więc $|AC|=8$, $|BC|=6$.\n2. $P_p=\\frac12\\cdot8\\cdot6=24$.\n3. Ściana $BEFC$: $|BC|\\cdot H=48$, więc $6H=48$ i $H=8$.\n4. $V=P_p\\cdot H=24\\cdot8=192$.",
       "tekst": "Podstawą graniastosłupa prostego $ABCDEF$ jest trójkąt prostokątny $ABC$, w którym $|\\angle ACB|=90^\\circ$ (zobacz rysunek). Stosunek długości przyprostokątnej $AC$ tego trójkąta do długości przyprostokątnej $BC$ jest równy $4:3$. Punkt $S$ jest środkiem okręgu opisanego na trójkącie $ABC$, a długość odcinka $SC$ jest równa $5$. Pole ściany bocznej $BEFC$ graniastosłupa jest równe $48$. Oblicz objętość tego graniastosłupa.\n\n![Rysunek 1](/cke-matura/m20-probna/z34-fig1.png)",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 5
     }
   ],
   "fetchedAt": "2026-05-24T14:01:58.977Z"

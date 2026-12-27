@@ -11,7 +11,8 @@
       "rozwiazanie": "1. $100^5=10^{10}$, $(0{,}1)^{-6}=10^6$.\n2. $10^{10}\\cdot10^6=10^{16}$.\n\nOdpowiedź: B.",
       "tekst": "Liczba $100^5\\cdot(0{,}1)^{-6}$ jest równa\n\nA) $10^{13}$\nB) $10^{16}$\nC) $10^{-1}$\nD) $10^{-30}$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 2,
@@ -20,7 +21,8 @@
       "rozwiazanie": "1. $1{,}5c=78$.\n2. $c=52$.\n\nOdpowiedź: B.",
       "tekst": "Liczba $78$ stanowi $150\\%$ liczby $c$. Wtedy liczba $c$ jest równa\n\nA) $60$\nB) $52$\nC) $48$\nD) $39$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 3,
@@ -29,7 +31,8 @@
       "rozwiazanie": "1. Wspólne liczby: $-1\\le x<5$.\n2. Są to $-1,0,1,2,3,4$ — sześć liczb.\n\nOdpowiedź: A.",
       "tekst": "Rozważamy przedziały liczbowe $(-\\infty,5)$ i $\\langle-1,+\\infty)$. Ile jest wszystkich liczb całkowitych, które należą jednocześnie do obu rozważanych przedziałów?\n\nA) $6$\nB) $5$\nC) $4$\nD) $7$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 4,
@@ -38,7 +41,8 @@
       "rozwiazanie": "1. $2\\log\\sqrt{10}=2\\cdot\\frac12=1$.\n2. $\\log10^3=3$, więc suma to $4$.\n\nOdpowiedź: C.",
       "tekst": "Suma $2\\log\\sqrt{10}+\\log 10^3$ jest równa\n\nA) $2$\nB) $3$\nC) $4$\nD) $5$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 5,
@@ -47,7 +51,8 @@
       "rozwiazanie": "1. $0{,}(3)=\\frac13=\\frac{11}{33}$.\n2. $\\frac{11}{33}-\\frac{23}{33}=-\\frac{12}{33}=-\\frac4{11}$.\n\nOdpowiedź: D.",
       "tekst": "Różnica $0{,}(3)-\\frac{23}{33}$ jest równa\n\nA) $-0{,}(39)$\nB) $-\\frac{39}{100}$\nC) $-0{,}36$\nD) $-\\frac{4}{11}$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 6,
@@ -56,7 +61,8 @@
       "rozwiazanie": "1. $\\frac{2-x}{2}-2x\\ge1$, więc $2-x-4x\\ge2$.\n2. $-5x\\ge0$, czyli $x\\le0$.\n\nOdpowiedź: B.",
       "tekst": "Zbiorem wszystkich rozwiązań nierówności $\\frac{2-x}{2}-2x\\ge1$ jest przedział\n\nA) $[0,+\\infty)$\nB) $(-\\infty,0]$\nC) $(-\\infty,5]$\nD) $\\left(-\\infty,1\\frac13\\right]$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 7,
@@ -65,7 +71,8 @@
       "rozwiazanie": "1. Z wykresu $f(2)=0$, więc $g(2)=-2$.\n2. $f(2)+g(2)=0-2=-2$.\n\nOdpowiedź: A.",
       "tekst": "Na poniższym rysunku przedstawiono wykres funkcji $f$ określonej w zbiorze $\\langle-6,5\\rangle$.\n\n![Rysunek 1](/cke-matura/m21-maj/z07-fig1.png)\n\nFunkcja $g$ jest określona wzorem $g(x)=f(x)-2$ dla $x\\in\\langle-6,5\\rangle$. Wskaż zdanie prawdziwe.\n\nA) Liczba $f(2)+g(2)$ jest równa $-2$.\nB) Zbiory wartości funkcji $f$ i $g$ są równe.\nC) Funkcje $f$ i $g$ mają te same miejsca zerowe.\nD) Punkt $P=(0,-2)$ należy do wykresów funkcji $f$ i $g$.",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 8,
@@ -74,7 +81,8 @@
       "rozwiazanie": "1. Proste przecinają się w $(1,2)$.\n2. Układ A: $y=x+1$ i $y=-2x+4$ — oba przechodzą przez $(1,2)$.\n\nOdpowiedź: A.",
       "tekst": "Na rysunku przedstawiono graficzną interpretację jednego z niżej zapisanych układów równań.\n\n![Rysunek 1](/cke-matura/m21-maj/z08-fig1.png)\n\nWskaż ten układ, którego interpretację przedstawiono na rysunku.\n\nA) $\\begin{cases}y=x+1\\\\y=-2x+4\\end{cases}$\nB) $\\begin{cases}y=x-1\\\\y=2x+4\\end{cases}$\nC) $\\begin{cases}y=x-1\\\\y=-2x+4\\end{cases}$\nD) $\\begin{cases}y=x+1\\\\y=2x+4\\end{cases}$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 9,
@@ -83,7 +91,8 @@
       "rozwiazanie": "1. $\\frac{m-3}{2}=3$.\n2. $m-3=6$, więc $m=9$.\n\nOdpowiedź: D.",
       "tekst": "Proste o równaniach $y=3x-5$ oraz $y=\\frac{m-3}{2}x+\\frac92$ są równoległe, gdy\n\nA) $m=1$\nB) $m=3$\nC) $m=6$\nD) $m=9$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 10,
@@ -92,7 +101,8 @@
       "rozwiazanie": "1. $x=\\sqrt3-1$, więc $x^2=4-2\\sqrt3$ i $2x-2=2\\sqrt3-4$.\n2. $\\frac{4-2\\sqrt3}{2\\sqrt3-4}=-1$.\n\nOdpowiedź: B.",
       "tekst": "Funkcja $f$ jest określona wzorem $f(x)=\\frac{x^2}{2x-2}$ dla każdej liczby rzeczywistej $x\\ne1$. Wtedy dla argumentu $x=\\sqrt3-1$ wartość funkcji $f$ jest równa\n\nA) $\\frac{1}{\\sqrt3-1}$\nB) $-1$\nC) $1$\nD) $\\frac{1}{\\sqrt3-2}$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 11,
@@ -101,7 +111,8 @@
       "rozwiazanie": "1. $f(0)=3^0-2=1-2=-1$.\n2. Punkt $(0,-1)$ należy do wykresu.\n\nOdpowiedź: C.",
       "tekst": "Do wykresu funkcji $f$ określonej dla każdej liczby rzeczywistej $x$ wzorem $f(x)=3^x-2$ należy punkt o współrzędnych\n\nA) $(-1,-5)$\nB) $(0,-2)$\nC) $(0,-1)$\nD) $(2,4)$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 12,
@@ -110,7 +121,8 @@
       "rozwiazanie": "1. $f(x)=-2x^2+4x+6$, więc wierzchołek jest w $x=1$ i ramiona w dół.\n2. Funkcja maleje dla $x\\ge1$.\n\nOdpowiedź: A.",
       "tekst": "Funkcja kwadratowa $f$ określona wzorem $f(x)=-2(x+1)(x-3)$ jest malejąca w przedziale\n\nA) $\\langle1,+\\infty)$\nB) $(-\\infty,1\\rangle$\nC) $(-\\infty,-8\\rangle$\nD) $\\langle-8,+\\infty)$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 13,
@@ -119,7 +131,8 @@
       "rozwiazanie": "1. $(3x)^2=15\\cdot\\frac53=25$.\n2. $9x^2=25$, więc $x=\\frac53$ (wyrazy dodatnie).\n\nOdpowiedź: D.",
       "tekst": "Trzywyrazowy ciąg $(15,3x,\\frac53)$ jest geometryczny i wszystkie jego wyrazy są dodatnie. Stąd wynika, że\n\nA) $x=\\frac35$\nB) $x=\\frac45$\nC) $x=1$\nD) $x=\\frac53$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 14,
@@ -128,7 +141,8 @@
       "rozwiazanie": "1. $3n^2-25n\\le0$, więc $n(3n-25)\\le0$.\n2. $1\\le n\\le8$, czyli $8$ wyrazów.\n\nOdpowiedź: D.",
       "tekst": "Ciąg $(b_n)$ jest określony wzorem $b_n=3n^2-25n$ dla każdej liczby naturalnej $n\\ge1$. Liczba niedodatnich wyrazów ciągu $(b_n)$ jest równa\n\nA) $14$\nB) $13$\nC) $9$\nD) $8$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 15,
@@ -137,7 +151,8 @@
       "rozwiazanie": "1. $a_3+a_5=2a_4=58$.\n2. $a_4=29$.\n\nOdpowiedź: B.",
       "tekst": "Ciąg arytmetyczny $(a_n)$ jest określony dla każdej liczby naturalnej $n\\ge1$. Trzeci i piąty wyraz ciągu spełniają warunek $a_3+a_5=58$. Wtedy czwarty wyraz tego ciągu jest równy\n\nA) $28$\nB) $29$\nC) $33$\nD) $40$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 16,
@@ -146,7 +161,8 @@
       "rozwiazanie": "1. $1-\\sin^2\\alpha=\\cos^2\\alpha$, $1-\\cos^2\\alpha=\\sin^2\\alpha$.\n2. Iloczyn: $\\frac{\\cos\\alpha}{\\cos^2\\alpha}\\cdot\\frac{\\sin^2\\alpha}{\\sin\\alpha}=\\operatorname{tg}\\alpha$.\n\nOdpowiedź: B.",
       "tekst": "Dla każdego kąta ostrego $\\alpha$ iloczyn $\\frac{\\cos\\alpha}{1-\\sin^2\\alpha}\\cdot\\frac{1-\\cos^2\\alpha}{\\sin\\alpha}$ jest równy\n\nA) $\\sin\\alpha$\nB) $\\operatorname{tg}\\alpha$\nC) $\\cos\\alpha$\nD) $\\sin2\\alpha$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 17,
@@ -155,7 +171,8 @@
       "rozwiazanie": "1. $\\angle OAB=\\angle OBA=\\frac{180^\\circ-80^\\circ}{2}=50^\\circ$.\n2. $OA\\perp k$, więc $\\angle OAC=90^\\circ$.\n3. $\\angle BAC=90^\\circ-50^\\circ=40^\\circ$.\n\nOdpowiedź: C.",
       "tekst": "Prosta $k$ jest styczna w punkcie $A$ do okręgu o środku $O$. Punkt $B$ leży na tym okręgu i miara kąta $AOB$ jest równa $80^\\circ$. Przez punkty $O$ i $B$ poprowadzono prostą, która przecina prostą $k$ w punkcie $C$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m21-maj/z17-fig1.png)\n\nMiara kąta $BAC$ jest równa\n\nA) $10^\\circ$\nB) $30^\\circ$\nC) $40^\\circ$\nD) $50^\\circ$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 18,
@@ -164,7 +181,8 @@
       "rozwiazanie": "1. $\\frac{|BC|}{8}=\\frac25$, więc $|BC|=\\frac{16}{5}$.\n2. $P=\\frac12\\cdot8\\cdot\\frac{16}{5}=\\frac{64}{5}$.\n\nOdpowiedź: D.",
       "tekst": "Przyprostokątna $AC$ trójkąta prostokątnego $ABC$ ma długość $8$ oraz $\\operatorname{tg}\\alpha=\\frac25$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m21-maj/z18-fig1.png)\n\nPole tego trójkąta jest równe\n\nA) $12$\nB) $\\frac{37}{3}$\nC) $\\frac{62}{5}$\nD) $\\frac{64}{5}$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 19,
@@ -173,7 +191,8 @@
       "rozwiazanie": "1. $\\frac{a^2\\sqrt3}{4}=\\frac{4\\sqrt3}{9}$, więc $a^2=\\frac{16}{9}$ i $a=\\frac43$.\n2. Obwód $=4$.\n\nOdpowiedź: A.",
       "tekst": "Pole pewnego trójkąta równobocznego jest równe $\\frac{4\\sqrt3}{9}$. Obwód tego trójkąta jest równy\n\nA) $4$\nB) $2$\nC) $\\frac43$\nD) $\\frac23$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 20,
@@ -182,7 +201,8 @@
       "rozwiazanie": "1. $|CD|=\\sqrt{13^2-12^2}=5$.\n2. $|AC|=\\sqrt{3^2+5^2}=\\sqrt{34}$.\n\nOdpowiedź: A.",
       "tekst": "W trójkącie $ABC$ bok $BC$ ma długość $13$, a wysokość $CD$ tego trójkąta dzieli bok $AB$ na odcinki o długościach $|AD|=3$ i $|BD|=12$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m21-maj/z20-fig1.png)\n\nDługość boku $AC$ jest równa\n\nA) $\\sqrt{34}$\nB) $\\frac{13}{4}$\nC) $2\\sqrt{14}$\nD) $3\\sqrt{45}$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 21,
@@ -191,7 +211,8 @@
       "rozwiazanie": "1. $\\angle BAD=180^\\circ-110^\\circ=70^\\circ$ oraz $\\angle ABC=90^\\circ$.\n2. $\\angle ABS=30^\\circ$, a trójkąt $ABS$ jest równoramienny, więc $\\angle SAB=30^\\circ$.\n3. $\\alpha=70^\\circ-30^\\circ=40^\\circ$.\n\nOdpowiedź: D.",
       "tekst": "Punkty $A$, $B$, $C$ i $D$ leżą na okręgu o środku $S$. Miary kątów $SBC$, $BCD$, $CDA$ są równe odpowiednio: $|\\angle SBC|=60^\\circ$, $|\\angle BCD|=110^\\circ$, $|\\angle CDA|=90^\\circ$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m21-maj/z21-fig1.png)\n\nWynika stąd, że miara $\\alpha$ kąta $DAS$ jest równa\n\nA) $25^\\circ$\nB) $30^\\circ$\nC) $35^\\circ$\nD) $40^\\circ$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 22,
@@ -200,7 +221,8 @@
       "rozwiazanie": "1. Kąty przeciwległe w równoległoboku są równe, a sąsiednie sumują się do $180^\\circ$.\n2. Kąt $\\beta$ jest ostry i równy $\\alpha$, więc $\\beta=70^\\circ$.\n\nOdpowiedź: B.",
       "tekst": "W równoległoboku $ABCD$, przedstawionym na rysunku, kąt $\\alpha$ ma miarę $70^\\circ$.\n\n![Rysunek 1](/cke-matura/m21-maj/z22-fig1.png)\n\nWtedy kąt $\\beta$ ma miarę\n\nA) $80^\\circ$\nB) $70^\\circ$\nC) $60^\\circ$\nD) $50^\\circ$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 23,
@@ -209,7 +231,8 @@
       "rozwiazanie": "1. $\\frac{n(n-3)}{2}=n+25$.\n2. $n^2-5n-50=0$, więc $n=10$.\n\nOdpowiedź: B.",
       "tekst": "W każdym $n$-kącie wypukłym ($n\\ge3$) liczba przekątnych jest równa $\\frac{n(n-3)}{2}$. Wielokątem wypukłym, w którym liczba przekątnych jest o $25$ większa od liczby boków, jest\n\nA) siedmiokąt.\nB) dziesięciokąt.\nC) dwunastokąt.\nD) piętnastokąt.",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 24,
@@ -218,7 +241,8 @@
       "rozwiazanie": "1. $P_{F_1}=\\pi\\cdot1^2+\\pi\\cdot3^2=10\\pi$.\n2. $P_{F_2}=2\\pi r^2=10\\pi$, więc $r^2=5$ i $r=\\sqrt5$.\n\nOdpowiedź: C.",
       "tekst": "Pole figury $F_1$ złożonej z dwóch stycznych zewnętrznie kół o promieniach $1$ i $3$ jest równe polu figury $F_2$ złożonej z dwóch stycznych zewnętrznie kół o promieniach długości $r$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m21-maj/z24-fig1.png)\n\n![Rysunek 2](/cke-matura/m21-maj/z24-fig2.png)\n\nDługość $r$ promienia jest równa\n\nA) $\\sqrt3$\nB) $2$\nC) $\\sqrt5$\nD) $3$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 25,
@@ -227,7 +251,8 @@
       "rozwiazanie": "1. $|AM|=\\sqrt{2^2+8^2}=\\sqrt{68}=2\\sqrt{17}$.\n2. Przekątna $=4\\sqrt{17}$, bok $=4\\sqrt{17}/\\sqrt2=2\\sqrt{34}$.\n3. Pole $=(2\\sqrt{34})^2=136$.\n\nOdpowiedź: B.",
       "tekst": "Punkt $A=(3,-5)$ jest wierzchołkiem kwadratu $ABCD$, a punkt $M=(1,3)$ jest punktem przecięcia się przekątnych tego kwadratu. Wynika stąd, że pole kwadratu $ABCD$ jest równe\n\nA) $68$\nB) $136$\nC) $2\\sqrt{34}$\nD) $8\\sqrt{34}$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 26,
@@ -236,7 +261,8 @@
       "rozwiazanie": "1. Wszystkich par: $\\binom82=28$.\n2. Przekątnych sześcianu jest $4$.\n3. $P=\\frac4{28}=\\frac17$.\n\nOdpowiedź: A.",
       "tekst": "Z wierzchołków sześcianu $ABCDEFGH$ losujemy jednocześnie dwa różne wierzchołki. Prawdopodobieństwo tego, że wierzchołki te będą końcami przekątnej sześcianu $ABCDEFGH$, jest równe\n\nA) $\\frac17$\nB) $\\frac47$\nC) $\\frac1{14}$\nD) $\\frac37$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 27,
@@ -245,7 +271,8 @@
       "rozwiazanie": "1. Setki: $7,8,9$ — $3$ możliwości.\n2. Dziesiątki: $5$ możliwości, jedności: $4$.\n3. $3\\cdot5\\cdot4=60$.\n\nOdpowiedź: B.",
       "tekst": "Wszystkich liczb naturalnych trzycyfrowych, większych od $700$, w których każda cyfra należy do zbioru $\\{1,2,3,7,8,9\\}$ i żadna cyfra się nie powtarza, jest\n\nA) $108$\nB) $60$\nC) $40$\nD) $299$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 28,
@@ -254,7 +281,8 @@
       "rozwiazanie": "1. Mediana to średnia $2x$ i $x+2$: $\\frac{3x+2}{2}=4$.\n2. $3x+2=8$, więc $x=2$.\n\nOdpowiedź: C.",
       "tekst": "Sześciowyrazowy ciąg liczbowy $(1,2,2x,x+2,5,6)$ jest niemalejący. Mediana wyrazów tego ciągu jest równa $4$. Wynika stąd, że\n\nA) $x=1$\nB) $x=\\frac32$\nC) $x=2$\nD) $x=\\frac83$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 29,
@@ -262,7 +290,8 @@
       "tresc": "Rozwiąż nierówność: x 2 − 5x ≤ 14",
       "rozwiazanie": "1. $x^2-5x-14\\le0$, więc $(x+2)(x-7)\\le0$.\n2. $x\\in\\langle-2,7\\rangle$.\n\nOdpowiedź: $x\\in\\langle-2,7\\rangle$.",
       "tekst": "Rozwiąż nierówność: $x^2-5x\\le14$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 30,
@@ -270,7 +299,8 @@
       "tresc": "Wykaż, że dla każdych trzech dodatnich liczb a, b i c takich, że a , spełniona jest nierówność ![Rysunek do zadania](/cke-matura/m21-maj/z30-1.png)",
       "rozwiazanie": "1. $\\frac{a}{b}<\\frac{a+c}{b+c}$ równoważnie $a(b+c)<b(a+c)$.\n2. $ab+ac<ab+bc$, czyli $ac<bc$.\n3. Dzielimy przez $c>0$: $a<b$, co jest założeniem.",
       "tekst": "Wykaż, że dla każdych trzech dodatnich liczb $a$, $b$ i $c$ takich, że $a<b$, spełniona jest nierówność $\\frac ab<\\frac{a+c}{b+c}$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 31,
@@ -278,7 +308,8 @@
       "tresc": "Funkcja liniowa &fnof; przyjmuje wartość 2 dla argumentu 0, a ponadto &fnof;(4) − &fnof;(2) = 6 . Wyznacz wzór funkcji &fnof;.",
       "rozwiazanie": "1. $f(0)=2$, więc $b=2$.\n2. $f(4)-f(2)=2a=6$, więc $a=3$.\n3. $f(x)=3x+2$.\n\nOdpowiedź: $f(x)=3x+2$.",
       "tekst": "Funkcja liniowa $f$ przyjmuje wartość $2$ dla argumentu $0$, a ponadto $f(4)-f(2)=6$. Wyznacz wzór funkcji $f$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 32,
@@ -286,7 +317,8 @@
       "tresc": "Rozwiąż równanie: ![Rysunek do zadania](/cke-matura/m21-maj/z32-1.png)",
       "rozwiazanie": "1. $3x+2=(4-x)(3x-2)=14x-8-3x^2$.\n2. $3x^2-11x+10=0$, więc $\\Delta=1$ i $x=2$ lub $x=\\frac53$.\n3. Obie wartości spełniają $x\\ne\\frac23$.\n\nOdpowiedź: $x=2$ lub $x=\\frac53$.",
       "tekst": "Rozwiąż równanie $\\frac{3x+2}{3x-2}=4-x$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 33,
@@ -294,7 +326,8 @@
       "tresc": "Trójkąt równoboczny ABC ma pole równe 9√ 3 . Prosta równoległa do boku BC przecina boki AB i AC – odpowiednio – w punktach K i L. Trójkąty ABC i AKL są podobne, a stosunek długości boków tych trójkątów jest równy 3 &frasl; 2 . Oblicz długość boku trójkąta AKL.",
       "rozwiazanie": "1. $9\\sqrt3=\\frac{a^2\\sqrt3}{4}$, więc $a=6$.\n2. $\\frac{|AB|}{|AK|}=\\frac32$, więc $|AK|=4$.\n\nOdpowiedź: $4$.",
       "tekst": "Trójkąt równoboczny $ABC$ ma pole równe $9\\sqrt3$. Prosta równoległa do boku $BC$ przecina boki $AB$ i $AC$ – odpowiednio – w punktach $K$ i $L$. Trójkąty $ABC$ i $AKL$ są podobne, a stosunek długości boków tych trójkątów jest równy $\\frac32$. Oblicz długość boku trójkąta $AKL$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 34,
@@ -302,7 +335,8 @@
       "tresc": "Gracz rzuca dwukrotnie symetryczną sześcienną kostką do gry i oblicza sumę liczb wyrzuconych oczek. Oblicz prawdopodobieństwo zdarzenia A polegającego na tym, że suma liczb wyrzuconych oczek jest równa 4 lub 5, lub 6.",
       "rozwiazanie": "1. Wszystkich par: $36$.\n2. Sumy $4,5,6$: $3+4+5=12$ par.\n3. $P=\\frac{12}{36}=\\frac13$.",
       "tekst": "Gracz rzuca dwukrotnie symetryczną sześcienną kostką do gry i oblicza sumę liczb wyrzuconych oczek. Oblicz prawdopodobieństwo zdarzenia $A$ polegającego na tym, że suma liczb wyrzuconych oczek jest równa $4$ lub $5$, lub $6$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 35,
@@ -310,7 +344,8 @@
       "tresc": "Punkty A = (−20, 12) i B = (7, 3) są wierzchołkami trójkąta równoramiennego ABC, w którym |AC| = |BC|. Wierzchołek C leży na osi Oy układu współrzędnych. Oblicz współrzędne wierzchołka C oraz obwód tego trójkąta. <ul class=\"",
       "rozwiazanie": "1. $C=(0,y)$; $|AC|^2=20^2+(y-12)^2$, $|BC|^2=7^2+(y-3)^2$.\n2. $400+(y-12)^2=49+(y-3)^2$, więc $y=27$.\n3. $|AC|=|BC|=25$, $|AB|=9\\sqrt{10}$.\n4. Obwód $=50+9\\sqrt{10}$.\n\nOdpowiedź: $C=(0,27)$, obwód $50+9\\sqrt{10}$.",
       "tekst": "Punkty $A=(-20,12)$ i $B=(7,3)$ są wierzchołkami trójkąta równoramiennego $ABC$, w którym $|AC|=|BC|$. Wierzchołek $C$ leży na osi $Oy$ układu współrzędnych. Oblicz współrzędne wierzchołka $C$ oraz obwód tego trójkąta.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 5
     }
   ],
   "fetchedAt": "2026-08-07T16:30:26.991Z"

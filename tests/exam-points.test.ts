@@ -92,6 +92,11 @@ describe("examTaskPoints", () => {
     ).toBe(3);
   });
 
+  it("przyjmuje punktację z arkusza, także 7 pkt", () => {
+    expect(examTaskPoints(sample({ points: 7 }))).toBe(7);
+    expect(examTaskPoints(sample({ points: 4 }))).toBe(4);
+  });
+
   it("sumuje arkusz", () => {
     expect(
       examSheetPoints([

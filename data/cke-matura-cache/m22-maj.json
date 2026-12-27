@@ -11,7 +11,8 @@
       "rozwiazanie": "1. $2\\sqrt8=4\\sqrt2$.\n2. $(4\\sqrt2-3\\sqrt2)^2=2$.\n\nOdpowiedź: A.",
       "tekst": "Liczba $(2\\sqrt8-3\\sqrt2)^2$ jest równa\n\nA) $2$\nB) $1$\nC) $26$\nD) $14$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 2,
@@ -20,7 +21,8 @@
       "rozwiazanie": "1. $\\frac{x^2+y^2}{xy}=\\frac{x}{y}+\\frac{y}{x}$.\n2. $\\frac{x}{y}=\\frac32$, więc $\\frac32+\\frac23=\\frac{13}{6}$.\n\nOdpowiedź: B.",
       "tekst": "Dodatnie liczby $x$ i $y$ spełniają warunek $2x=3y$. Wynika stąd, że wartość wyrażenia $\\frac{x^2+y^2}{xy}$ jest równa\n\nA) $\\frac23$\nB) $\\frac{13}{6}$\nC) $\\frac6{13}$\nD) $\\frac32$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 3,
@@ -29,7 +31,8 @@
       "rozwiazanie": "1. $4\\log_4 2=4\\cdot\\frac12=2$.\n2. $2\\log_4 8=2\\cdot\\frac32=3$.\n3. Suma $=5$.\n\nOdpowiedź: C.",
       "tekst": "Liczba $4\\log_4 2+2\\log_4 8$ jest równa\n\nA) $6\\log_4 10$\nB) $16$\nC) $5$\nD) $6\\log_4 16$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 4,
@@ -38,7 +41,8 @@
       "rozwiazanie": "1. $0{,}9\\cdot0{,}9x=0{,}81x$.\n2. $0{,}81x=78\\,732$, więc $x=97\\,200$.\n\nOdpowiedź: B.",
       "tekst": "Cena działki po kolejnych dwóch obniżkach, za każdym razem o $10\\%$ w odniesieniu do ceny obowiązującej w danym momencie, jest równa $78\\,732$ zł. Cena tej działki przed obiema obniżkami była, w zaokrągleniu do $1$ zł, równa\n\nA) $98\\,732$ zł\nB) $97\\,200$ zł\nC) $95\\,266$ zł\nD) $94\\,478$ zł",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 5,
@@ -47,7 +51,8 @@
       "rozwiazanie": "1. $3^{2+1/4}=3^2\\cdot3^{1/4}$.\n2. $3^{1/4}=\\sqrt[4]{3}$.\n\nOdpowiedź: A.",
       "tekst": "Liczba $3^{2+\\frac14}$ jest równa\n\nA) $3^2\\cdot\\sqrt[4]{3}$\nB) $\\sqrt[4]{3^3}$\nC) $3^2+\\sqrt[4]{3}$\nD) $3^2+\\sqrt{3^4}$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 6,
@@ -56,7 +61,8 @@
       "rozwiazanie": "**Krok 1.** Dzielimy pierwsze równanie przez $11$: $x-y=\\frac{1}{11}$.\n**Krok 2.** Dzielimy drugie równanie przez $22$: $x+y=-\\frac{1}{22}$.\n**Krok 3.** Dodajemy równania: $2x=\\frac{1}{11}-\\frac{1}{22}=\\frac{1}{22}$, więc $x=\\frac{1}{44}>0$.\n**Krok 4.** Z drugiego równania: $y=-\\frac{1}{22}-x=-\\frac{1}{22}-\\frac{1}{44}=-\\frac{3}{44}<0$.\n**Krok 5.** Zatem $x_0>0$ i $y_0<0$.\n\n**Odpowiedź:** B, czyli $x_0>0$ i $y_0<0$",
       "tekst": "Rozwiązaniem układu równań\n\n$$11x-11y=1 \\qquad 22x+22y=-1$$\n\njest para liczb: $x=x_0$, $y=y_0$. Wtedy\n\nA) $x_0>0$ i $y_0>0$\nB) $x_0>0$ i $y_0<0$\nC) $x_0<0$ i $y_0<0$\nD) $x_0<0$ i $y_0>0$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 7,
@@ -65,7 +71,8 @@
       "rozwiazanie": "1. $6-5x>3x$, więc $x<\\frac34$.\n\nOdpowiedź: C.",
       "tekst": "Zbiorem wszystkich rozwiązań nierówności $\\frac25-\\frac{x}{3}>\\frac{x}{5}$ jest przedział\n\nA) $(-\\infty,0)$\nB) $(0,+\\infty)$\nC) $\\left(-\\infty,\\frac34\\right)$\nD) $\\left(\\frac34,+\\infty\\right)$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 8,
@@ -74,7 +81,8 @@
       "rozwiazanie": "1. Pierwiastki: $0,3,-3,-1$.\n2. Iloczyn zawiera $0$, więc jest równy $0$.\n\nOdpowiedź: C.",
       "tekst": "Iloczyn wszystkich rozwiązań równania $2x(x^2-9)(x+1)=0$ jest równy\n\nA) $-3$\nB) $3$\nC) $0$\nD) $9$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 9,
@@ -83,7 +91,8 @@
       "rozwiazanie": "1. Z wykresu: $f(-3)=-2$, $f(0)=0$, $f(4)=2$.\n2. Iloczyn zawiera $0$, więc jest równy $0$.\n\nOdpowiedź: C.",
       "tekst": "Na rysunku przedstawiono wykres funkcji $f$.\n\n![Rysunek 1](/cke-matura/m22-maj/z09-fig1.png)\n\nIloczyn $f(-3)\\cdot f(0)\\cdot f(4)$ jest równy\n\nA) $-12$\nB) $-8$\nC) $0$\nD) $16$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 10,
@@ -92,7 +101,8 @@
       "rozwiazanie": "1. Punkt $(0,1)$ funkcji $f$ przechodzi na $(0,3)$ funkcji $g$.\n2. To przesunięcie o $2$ w górę: $g(x)=f(x)+2$.\n\nOdpowiedź: C.",
       "tekst": "Na rysunku 1. przedstawiono wykres funkcji $f$ określonej na zbiorze $[-4,5]$.\n\n![Rysunek 1](/cke-matura/m22-maj/z10-fig1.png)\n\nFunkcję $g$ określono za pomocą funkcji $f$. Wykres funkcji $g$ przedstawiono na rysunku 2.\n\n![Rysunek 2](/cke-matura/m22-maj/z10-fig2.png)\n\nWynika stąd, że\n\nA) $g(x)=f(x)-2$\nB) $g(x)=f(x-2)$\nC) $g(x)=f(x)+2$\nD) $g(x)=f(x+2)$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 11,
@@ -101,7 +111,8 @@
       "rozwiazanie": "1. $-\\frac13(x+3)+5=0$.\n2. $x=12$.\n\nOdpowiedź: D.",
       "tekst": "Miejscem zerowym funkcji liniowej $f$ określonej wzorem $f(x)=-\\frac13(x+3)+5$ jest liczba\n\nA) $-3$\nB) $\\frac92$\nC) $5$\nD) $12$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 12,
@@ -110,7 +121,8 @@
       "rozwiazanie": "1. $a=3$, $p=-3$, $q=2$.\n2. $f(x)=3(x+3)^2+2$.\n\nOdpowiedź: B.",
       "tekst": "Wykresem funkcji kwadratowej $f(x)=3x^2+bx+c$ jest parabola o wierzchołku w punkcie $W=(-3,2)$. Wzór tej funkcji w postaci kanonicznej to\n\nA) $f(x)=3(x-3)^2+2$\nB) $f(x)=3(x+3)^2+2$\nC) $f(x)=(x-3)^2+2$\nD) $f(x)=(x+3)^2+2$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 13,
@@ -119,7 +131,8 @@
       "rozwiazanie": "1. $a_n=2n-30$.\n2. $a_7=14-30=-16$.\n\nOdpowiedź: D.",
       "tekst": "Ciąg $(a_n)$ jest określony wzorem $a_n=\\frac{2n^2-30n}{n}$ dla każdej liczby naturalnej $n\\ge1$. Wtedy $a_7$ jest równy\n\nA) $-196$\nB) $-32$\nC) $-26$\nD) $-16$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 14,
@@ -128,7 +141,8 @@
       "rozwiazanie": "1. $a_{10}-a_5=5r=-35$.\n2. $r=-7$.\n\nOdpowiedź: A.",
       "tekst": "W ciągu arytmetycznym $(a_n)$, określonym dla każdej liczby naturalnej $n\\ge1$, $a_5=-31$ oraz $a_{10}=-66$. Różnica tego ciągu jest równa\n\nA) $-7$\nB) $-19{,}4$\nC) $7$\nD) $19{,}4$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 15,
@@ -137,7 +151,8 @@
       "rozwiazanie": "1. $9a_5=4a_3$, więc $9q^2=4$.\n2. $q>0$, więc $q=\\frac23$.\n\nOdpowiedź: A.",
       "tekst": "Wszystkie wyrazy nieskończonego ciągu geometrycznego $(a_n)$, określonego dla każdej liczby naturalnej $n\\ge1$, są dodatnie i $9a_5=4a_3$. Wtedy iloraz tego ciągu jest równy\n\nA) $\\frac23$\nB) $\\frac32$\nC) $\\frac29$\nD) $\\frac92$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 16,
@@ -146,7 +161,8 @@
       "rozwiazanie": "1. $\\sin(12^\\circ+78^\\circ)=\\sin90^\\circ=1$.\n\nOdpowiedź: D.",
       "tekst": "Liczba $\\cos12^\\circ\\cdot\\sin78^\\circ+\\sin12^\\circ\\cdot\\cos78^\\circ$ jest równa\n\nA) $\\frac12$\nB) $\\frac{\\sqrt2}{2}$\nC) $\\frac{\\sqrt3}{2}$\nD) $1$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 17,
@@ -155,7 +171,8 @@
       "rozwiazanie": "1. $\\angle BAD=\\frac{\\alpha}{2}$ (kąt wpisany oparty na łuku $BC$).\n2. W trójkącie $ABD$: $\\angle ABD=180^\\circ-\\gamma-\\frac{\\alpha}{2}$.\n\nOdpowiedź: B.",
       "tekst": "Punkty $A$, $B$, $C$ leżą na okręgu o środku $S$. Punkt $D$ jest punktem przecięcia cięciwy $AC$ i średnicy okręgu poprowadzonej z punktu $B$. Miara kąta $BSC$ jest równa $\\alpha$, a miara kąta $ADB$ jest równa $\\gamma$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m22-maj/z17-fig1.png)\n\nWtedy kąt $ABD$ ma miarę\n\nA) $\\frac{\\alpha}{2}+\\gamma-180^\\circ$\nB) $180^\\circ-\\frac{\\alpha}{2}-\\gamma$\nC) $180^\\circ-\\alpha-\\gamma$\nD) $\\alpha+\\gamma-180^\\circ$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 18,
@@ -164,7 +181,8 @@
       "rozwiazanie": "1. Kąt $ASB=120^\\circ$ (kąty rombu).\n2. Zakreskowana figura to wycinek koła: $P=\\frac{120^\\circ}{360^\\circ}\\pi\\cdot6^2=12\\pi$.\n\nOdpowiedź: D.",
       "tekst": "Punkty $A$, $B$, $P$ leżą na okręgu o środku $S$ i promieniu $6$. Czworokąt $ASBP$ jest rombem, w którym kąt ostry $PAS$ ma miarę $60^\\circ$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m22-maj/z18-fig1.png)\n\nPole zakreskowanej na rysunku figury jest równe\n\nA) $6\\pi$\nB) $9\\pi$\nC) $10\\pi$\nD) $12\\pi$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 19,
@@ -173,7 +191,8 @@
       "rozwiazanie": "1. $6\\sqrt3=\\frac{a\\sqrt3}{2}$, więc $a=12$.\n2. $P=\\frac{144\\sqrt3}{4}=36\\sqrt3$.\n\nOdpowiedź: D.",
       "tekst": "Wysokość trójkąta równobocznego jest równa $6\\sqrt3$. Pole tego trójkąta jest równe\n\nA) $3\\sqrt3$\nB) $4\\sqrt3$\nC) $27\\sqrt3$\nD) $36\\sqrt3$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 20,
@@ -182,7 +201,8 @@
       "rozwiazanie": "1. Kąt ostry $=60^\\circ$.\n2. $P=6\\cdot10\\cdot\\sin60^\\circ=30\\sqrt3$.\n\nOdpowiedź: A.",
       "tekst": "Boki równoległoboku mają długości $6$ i $10$, a kąt rozwarty między tymi bokami ma miarę $120^\\circ$. Pole tego równoległoboku jest równe\n\nA) $30\\sqrt3$\nB) $30$\nC) $60\\sqrt3$\nD) $60$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 21,
@@ -191,7 +211,8 @@
       "rozwiazanie": "1. Prosta przez $(0,0)$ i $(-2,6)$: $y=-3x$.\n2. Dla $x=3$: $b=-9$.\n\nOdpowiedź: B.",
       "tekst": "Punkty $A=(-2,6)$ oraz $B=(3,b)$ leżą na prostej, która przechodzi przez początek układu współrzędnych. Wtedy $b$ jest równe\n\nA) $9$\nB) $-9$\nC) $-4$\nD) $4$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 22,
@@ -200,7 +221,8 @@
       "rozwiazanie": "1. $a_l=\\frac23$, $a_m=-\\frac32$.\n2. $a_l\\cdot a_m=-1$, więc $l\\perp m$.\n\nOdpowiedź: C.",
       "tekst": "Dane są cztery proste $k$, $l$, $m$, $n$ o równaniach: $k:y=-x+1$, $l:y=\\frac23x+1$, $m:y=-\\frac32x+4$, $n:y=-\\frac23x-1$. Wśród tych prostych prostopadłe są\n\nA) proste $k$ oraz $l$.\nB) proste $k$ oraz $n$.\nC) proste $l$ oraz $m$.\nD) proste $m$ oraz $n$.",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 23,
@@ -209,7 +231,8 @@
       "rozwiazanie": "1. $\\frac{4+b}{2}=-12$.\n2. $4+b=-24$, więc $b=-28$.\n\nOdpowiedź: A.",
       "tekst": "Punkty $K=(4,-10)$ i $L=(b,2)$ są końcami odcinka $KL$. Pierwsza współrzędna środka odcinka $KL$ jest równa $-12$. Wynika stąd, że\n\nA) $b=-28$\nB) $b=-14$\nC) $b=-24$\nD) $b=-10$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 24,
@@ -218,7 +241,8 @@
       "rozwiazanie": "1. $|AB|=\\sqrt{8^2+(-4)^2}=\\sqrt{80}=4\\sqrt5$.\n2. Przekątna $=|AB|\\sqrt2=4\\sqrt{10}$.\n\nOdpowiedź: A.",
       "tekst": "Punkty $A=(-4,4)$ i $B=(4,0)$ są sąsiednimi wierzchołkami kwadratu $ABCD$. Przekątna tego kwadratu ma długość\n\nA) $4\\sqrt{10}$\nB) $4\\sqrt2$\nC) $4\\sqrt5$\nD) $4\\sqrt7$",
       "tekstV": 2,
-      "correctIndex": 0
+      "correctIndex": 0,
+      "punkty": 1
     },
     {
       "numer": 25,
@@ -227,7 +251,8 @@
       "rozwiazanie": "1. $P_p=\\frac12\\cdot7\\cdot10=35$.\n2. $h=10-2=8$.\n3. $V=35\\cdot8=280$.\n\nOdpowiedź: B.",
       "tekst": "Podstawą graniastosłupa prostego jest romb o przekątnych długości $7$ cm i $10$ cm. Wysokość tego graniastosłupa jest krótsza od dłuższej przekątnej rombu o $2$ cm. Wtedy objętość graniastosłupa jest równa\n\nA) $560$ cm$^3$\nB) $280$ cm$^3$\nC) $\\frac{280}{3}$ cm$^3$\nD) $\\frac{560}{3}$ cm$^3$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 26,
@@ -236,7 +261,8 @@
       "rozwiazanie": "1. Podstawa $\\frac12a^2$, dwie ściany po $\\frac12a^2$, ściana $EGB$ ma pole $\\frac{\\sqrt3}{2}a^2$.\n2. Razem $\\frac{3+\\sqrt3}{2}a^2$.\n\nOdpowiedź: D.",
       "tekst": "Dany jest sześcian $ABCDEFGH$ o krawędzi długości $a$. Punkty $E$, $F$, $G$, $B$ są wierzchołkami ostrosłupa $EFGB$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m22-maj/z26-fig1.png)\n\nPole powierzchni całkowitej ostrosłupa $EFGB$ jest równe\n\nA) $a^2$\nB) $\\frac{3\\sqrt3}{2}a^2$\nC) $\\frac32a^2$\nD) $\\frac{3+\\sqrt3}{2}a^2$",
       "tekstV": 2,
-      "correctIndex": 3
+      "correctIndex": 3,
+      "punkty": 1
     },
     {
       "numer": 27,
@@ -245,7 +271,8 @@
       "rozwiazanie": "1. Ostatnia cyfra musi być $5$.\n2. Pierwsza: $9$, dwie środkowe: $10\\cdot10$.\n3. $9\\cdot10\\cdot10\\cdot1$.\n\nOdpowiedź: B.",
       "tekst": "Wszystkich różnych liczb naturalnych czterocyfrowych nieparzystych podzielnych przez $5$ jest\n\nA) $9\\cdot8\\cdot7\\cdot2$\nB) $9\\cdot10\\cdot10\\cdot1$\nC) $9\\cdot10\\cdot10\\cdot2$\nD) $9\\cdot9\\cdot8\\cdot1$",
       "tekstV": 2,
-      "correctIndex": 1
+      "correctIndex": 1,
+      "punkty": 1
     },
     {
       "numer": 28,
@@ -254,7 +281,8 @@
       "rozwiazanie": "1. $\\frac{2x+42}{6}=5$.\n2. $2x+42=30$, więc $x=-6$.\n\nOdpowiedź: C.",
       "tekst": "Średnia arytmetyczna zestawu sześciu liczb: $2x,4,6,8,11,13$, jest równa $5$. Wynika stąd, że\n\nA) $x=-1$\nB) $x=7$\nC) $x=-6$\nD) $x=6$",
       "tekstV": 2,
-      "correctIndex": 2
+      "correctIndex": 2,
+      "punkty": 1
     },
     {
       "numer": 29,
@@ -262,7 +290,8 @@
       "tresc": "Rozwiąż nierówność: 3x 2 − 2x − 9 ≥ 7",
       "rozwiazanie": "1. $3x^2-2x-16\\ge0$.\n2. Pierwiastki: $x=-2$, $x=\\frac83$.\n3. $x\\in(-\\infty,-2\\rangle\\cup\\left\\langle\\frac83,+\\infty\\right)$.\n\nOdpowiedź: $x\\in(-\\infty,-2\\rangle\\cup\\left\\langle\\frac83,+\\infty\\right)$.",
       "tekst": "Rozwiąż nierówność: $3x^2-2x-9\\ge7$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 30,
@@ -270,7 +299,8 @@
       "tresc": "W ciągu arytmetycznym (a n ), określonym dla każdej liczby naturalnej n ≥ 1, a 1 = −1 i a 4 = 8. Oblicz sumę stu początkowych kolejnych wyrazów tego ciągu.",
       "rozwiazanie": "1. $8=-1+3r$, więc $r=3$.\n2. $a_{100}=-1+99\\cdot3=296$.\n3. $S_{100}=\\frac{-1+296}{2}\\cdot100=14\\,750$.\n\nOdpowiedź: $14\\,750$.",
       "tekst": "W ciągu arytmetycznym $(a_n)$, określonym dla każdej liczby naturalnej $n\\ge1$, $a_1=-1$ i $a_4=8$. Oblicz sumę stu początkowych kolejnych wyrazów tego ciągu.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 31,
@@ -278,7 +308,8 @@
       "tresc": "Wykaż, że dla każdej liczby rzeczywistej a i każdej liczby rzeczywistej b takich, że b ≠ a, spełniona jest nierówność ![Rysunek do zadania](/cke-matura/m22-maj/z31-1.png)",
       "rozwiazanie": "1. $\\frac{a^2+b^2}{2}-\\left(\\frac{a+b}{2}\\right)^2=\\frac{2(a^2+b^2)-(a+b)^2}{4}$.\n2. Licznik: $2a^2+2b^2-a^2-2ab-b^2=(a-b)^2$.\n3. $(a-b)^2>0$ dla $a\\ne b$, więc nierówność jest prawdziwa.",
       "tekst": "Wykaż, że dla każdej liczby rzeczywistej $a$ i każdej liczby rzeczywistej $b$ takich, że $b\\ne a$, spełniona jest nierówność $\\frac{a^2+b^2}{2}>\\left(\\frac{a+b}{2}\\right)^2$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 32,
@@ -286,7 +317,8 @@
       "tresc": "Kąt α jest ostry i tg α = 2. Oblicz wartość wyrażenia sin 2 α.",
       "rozwiazanie": "1. $\\sin2\\alpha=\\frac{2\\operatorname{tg}\\alpha}{1+\\operatorname{tg}^2\\alpha}$.\n2. $\\sin2\\alpha=\\frac{4}{1+4}=\\frac45$.\n\nOdpowiedź: $\\frac45$.",
       "tekst": "Kąt $\\alpha$ jest ostry i $\\operatorname{tg}\\alpha=2$. Oblicz wartość wyrażenia $\\sin2\\alpha$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 33,
@@ -294,7 +326,8 @@
       "tresc": "Dany jest trójkąt równoramienny ABC, w którym |AC| = |BC|. Dwusieczna kąta BAC przecina bok BC w takim punkcie D, że trójkąty ABC i BDA są podobne (zobacz rysunek). Oblicz miarę kąta BAC. ![Rysunek do zadania](/cke-matura/m22-maj/z33-1.png)",
       "rozwiazanie": "1. Niech $\\angle BAC=\\angle ABC=x$. Wtedy $\\angle ACB=180^\\circ-2x$.\n2. $AD$ jest dwusieczną, więc $\\angle DAB=\\frac{x}{2}$.\n3. Z podobieństwa $ABC\\sim BDA$: $\\angle BDA=\\angle BAC=x$ i $\\angle ABD=\\angle ACB$.\n4. W trójkącie $ABD$: $\\frac{x}{2}+x+(180^\\circ-2x)=180^\\circ$, więc $x=72^\\circ$.\n\nOdpowiedź: $72^\\circ$.",
       "tekst": "Dany jest trójkąt równoramienny $ABC$, w którym $|AC|=|BC|$. Dwusieczna kąta $BAC$ przecina bok $BC$ w takim punkcie $D$, że trójkąty $ABC$ i $BDA$ są podobne (zobacz rysunek). Oblicz miarę kąta $BAC$.\n\n![Rysunek 1](/cke-matura/m22-maj/z33-fig1.png)",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 34,
@@ -302,7 +335,8 @@
       "tresc": "Ze zbioru dziewięcioelementowego M = {1,2,3,4,5,6,7,8,9} losujemy kolejno ze zwracaniem dwa razy po jednej liczbie. Zdarzenie A polega na wylosowaniu dwóch liczb ze zbioru M, których iloczyn jest równy 24. Oblicz prawdopodobieństwo zdarzenia A.",
       "rozwiazanie": "1. Wszystkich par: $81$.\n2. Iloczyn $24$: $(3,8),(4,6),(6,4),(8,3)$ — $4$ pary.\n3. $P(A)=\\frac4{81}$.",
       "tekst": "Ze zbioru dziewięcioelementowego $M=\\{1,2,3,4,5,6,7,8,9\\}$ losujemy kolejno ze zwracaniem dwa razy po jednej liczbie. Zdarzenie $A$ polega na wylosowaniu dwóch liczb ze zbioru $M$, których iloczyn jest równy $24$. Oblicz prawdopodobieństwo zdarzenia $A$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 2
     },
     {
       "numer": 35,
@@ -310,7 +344,8 @@
       "tresc": "Wykres funkcji kwadratowej &fnof; określonej wzorem &fnof;(x) = ax 2 + bx + c ma z prostą o równaniu y = 6 dokładnie jeden punkt wspólny. Punkty A = (−5,0) i B = (3,0) należą do wykresu funkcji &fnof;. Oblicz wartości współczynników a, b oraz c. <ul class=\"",
       "rozwiazanie": "1. Miejsca zerowe $-5,3$ dają $f(x)=a(x+5)(x-3)$.\n2. Wierzchołek $x=-1$, $f(-1)=-16a=6$, więc $a=-\\frac38$.\n3. $f(x)=-\\frac38x^2-\\frac34x+\\frac{45}{8}$.\n\nOdpowiedź: $a=-\\frac38$, $b=-\\frac34$, $c=\\frac{45}{8}$.",
       "tekst": "Wykres funkcji kwadratowej $f$ określonej wzorem $f(x)=ax^2+bx+c$ ma z prostą o równaniu $y=6$ dokładnie jeden punkt wspólny. Punkty $A=(-5,0)$ i $B=(3,0)$ należą do wykresu funkcji $f$. Oblicz wartości współczynników $a$, $b$ oraz $c$.",
-      "tekstV": 2
+      "tekstV": 2,
+      "punkty": 5
     }
   ],
   "fetchedAt": "2026-08-07T16:30:26.995Z"

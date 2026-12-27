@@ -87,6 +87,38 @@ describe("zadania ósmoklasisty z arkuszy CKE", () => {
   });
 });
 
+describe("poprawki archiwum CKE", () => {
+  it("nie pokazuje drugi raz arkusza z maja 2024 jako czerwca", () => {
+    expect(getAllTasks().some((task) => task.id.startsWith("cke-mp-2024-cze-"))).toBe(
+      false,
+    );
+  });
+
+  it("maj 2023 zadania 1 i 8 mają odpowiedź zgodną ze skanem", () => {
+    expect(byId.get("cke-m23-maj-z01")!.correctIndex).toBe(1);
+    expect(byId.get("cke-m23-maj-z01")!.choices[1]).toContain("1{,}5");
+    expect(byId.get("cke-m23-maj-z08")!.correctIndex).toBe(0);
+    expect(byId.get("cke-m23-maj-z08")!.prompt).toContain("(x+1)");
+    expect(byId.get("cke-m23-maj-z08")!.prompt).not.toContain("2x^2=2");
+  });
+
+  it("arkusz rozszerzony 2026 ma 50 punktów, w tym 7 za ostatnie zadanie", () => {
+    const last = byId.get("cke-mr-2026-maj-z12");
+    expect(last?.points).toBe(7);
+  });
+
+  it("arkusz przykładowy 2015 ma oficjalną punktację CKE", () => {
+    expect(byId.get("cke-m15-przykladowa-z24")?.points).toBe(2);
+    expect(byId.get("cke-m15-przykladowa-z32")?.points).toBe(5);
+    expect(byId.get("cke-m15-przykladowa-z33")?.points).toBe(4);
+    const sheet = [...byId.values()].filter((task) =>
+      task.id.startsWith("cke-m15-przykladowa-"),
+    );
+    expect(sheet).toHaveLength(33);
+    expect(sheet.reduce((sum, task) => sum + (task.points ?? 0), 0)).toBe(50);
+  });
+});
+
 describe("kompletność treści z arkuszy CKE", () => {
   it("zadania 8 i 9 z maja 2021 zawierają wzory, a zadanie 7 już ich nie ma", () => {
     for (const numer of ["08", "09"]) {
