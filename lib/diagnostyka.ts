@@ -143,6 +143,18 @@ export function buildDiagnosticResult(
   };
 }
 
+/**
+ * Działy z co najmniej jednym błędem, od najsłabszego. Przy remisie zostaje
+ * kolejność pytań. Pusta lista oznacza, że nie ma czego wskazać do powtórki.
+ */
+export function getWeakCategories(
+  result: Pick<DiagnosticResult, "categories">,
+): DiagnosticCategoryScore[] {
+  return result.categories
+    .filter((item) => item.total > 0 && item.correct < item.total)
+    .sort((a, b) => a.correct / a.total - b.correct / b.total);
+}
+
 export function saveDiagnosticResult(result: DiagnosticResult): void {
   if (typeof window === "undefined") return;
   try {

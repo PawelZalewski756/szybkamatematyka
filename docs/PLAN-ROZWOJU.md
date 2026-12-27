@@ -121,6 +121,9 @@ albo usunięcia.
 
 ## 5. Dziennik zmian
 
+- **27.12.2026** - diagnoza startowa prowadzi do konkretnego tematu z działu,
+  w którym uczeń popełnił błąd, i przy 100% nie wskazuje już działu do powtórki
+  (to samo w planie tygodnia).
 - **24.11.2026** - ranking na stronie głównej pokazuje prawdziwe top 5
   (XP, minigry, pojedynki). Zniknęły dane przykładowe i plakietka „Podgląd”.
 - **22.11.2026** - audyt strony głównej: brak CTA rejestracji, fejkowy ranking,

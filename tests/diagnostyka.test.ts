@@ -1,8 +1,11 @@
 import { describe, expect, it } from "vitest";
 import {
   buildDiagnosticResult,
+  getWeakCategories,
   selectDiagnosticTasks,
 } from "@/lib/diagnostyka";
+import { diagnosticTopicFor } from "@/lib/diagnostyka-topics";
+import { getTasksForPath } from "@/lib/baza-zadan/catalog";
 import type { Task } from "@/lib/baza-zadan/types";
 
 function task(overrides: Partial<Task> & Pick<Task, "id" | "category">): Task {
@@ -55,5 +58,69 @@ describe("buildDiagnosticResult", () => {
       { category: "arytmetyka", label: "Arytmetyka", correct: 1, total: 1 },
       { category: "ulamki", label: "Ułamki", correct: 0, total: 1 },
     ]);
+  });
+});
+
+describe("getWeakCategories", () => {
+  it("nie wskazuje niczego, gdy wszystkie odpowiedzi są poprawne", () => {
+    expect(
+      getWeakCategories({
+        categories: [
+          { category: "arytmetyka", label: "Arytmetyka", correct: 1, total: 1 },
+          { category: "ulamki", label: "Ułamki", correct: 1, total: 1 },
+        ],
+      }),
+    ).toEqual([]);
+  });
+
+  it("zwraca tylko działy z błędami, od najsłabszego, z zachowaniem kolejności przy remisie", () => {
+    const weak = getWeakCategories({
+      categories: [
+        { category: "arytmetyka", label: "Arytmetyka", correct: 1, total: 2 },
+        { category: "ulamki", label: "Ułamki", correct: 1, total: 1 },
+        { category: "procenty", label: "Procenty", correct: 0, total: 1 },
+        { category: "potegi", label: "Potęgi", correct: 0, total: 1 },
+      ],
+    });
+    expect(weak.map((item) => item.category)).toEqual([
+      "procenty",
+      "potegi",
+      "arytmetyka",
+    ]);
+  });
+});
+
+describe("diagnosticTopicFor", () => {
+  it.each(["sp", "srednia"] as const)(
+    "każdy dział z diagnozy (%s) prowadzi do istniejącego tematu",
+    (path) => {
+      const tasks = selectDiagnosticTasks(getTasksForPath(path));
+      expect(tasks.length).toBeGreaterThan(0);
+      for (const item of tasks) {
+        expect(diagnosticTopicFor(path, item.category), item.category).not.toBeNull();
+      }
+    },
+  );
+
+  it("buduje link do tematu właściwego egzaminu", () => {
+    expect(diagnosticTopicFor("sp", "procenty")).toEqual({
+      href: "/trening/egzamin-osmoklasisty/liczby/procenty",
+      name: "Procenty",
+    });
+    expect(diagnosticTopicFor("srednia", "procenty")).toEqual({
+      href: "/trening/matura/liczby_rzeczywiste/procenty",
+      name: "Procenty i proporcje",
+    });
+  });
+
+  it.each(["logarytmy", "ciagi", "trygonometria", "ulamki"] as const)(
+    "obsługuje na maturze także dział %s, którego dziś nie ma w pytaniach",
+    (category) => {
+      expect(diagnosticTopicFor("srednia", category)).not.toBeNull();
+    },
+  );
+
+  it("zwraca null dla działu spoza zakresu egzaminu", () => {
+    expect(diagnosticTopicFor("sp", "logarytmy")).toBeNull();
   });
 });

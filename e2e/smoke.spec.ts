@@ -303,6 +303,46 @@ test.describe("Smoke", () => {
     );
   });
 
+  test("diagnoza: błąd w dziale prowadzi do konkretnego tematu, a 100% nie wskazuje powtórki", async ({
+    page,
+  }) => {
+    const answers = ["500", "3/5", "1", "100", "10", "10", "x = 6", "22 cm"];
+    const solve = async (wrongIndex: number | null) => {
+      for (const [index, answer] of answers.entries()) {
+        const choices = page.getByTestId("diagnostic-choice");
+        const correct = choices.filter({
+          hasText: new RegExp(`^\\s*${answer}\\s*$`),
+        });
+        const wrong = choices.filter({
+          hasNotText: new RegExp(`^\\s*${answer}\\s*$`),
+        });
+        await (index === wrongIndex ? wrong : correct).first().click();
+        await page.getByTestId("diagnostic-next").click();
+      }
+    };
+
+    await page.goto("/diagnostyka");
+    await page.getByRole("button", { name: "Egzamin ósmoklasisty" }).click();
+    await page.getByRole("button", { name: "Rozpocznij diagnozę" }).click();
+    await solve(null);
+    await expect(page.getByTestId("diagnostic-all-correct")).toBeVisible();
+    await expect(page.getByTestId("diagnostic-weak-topics")).toHaveCount(0);
+    await expect(page.getByTestId("diagnostic-primary-cta")).toHaveAttribute(
+      "href",
+      "/trening",
+    );
+
+    await page.getByRole("button", { name: "Powtórz diagnozę" }).click();
+    await page.getByRole("button", { name: "Rozpocznij diagnozę" }).click();
+    await solve(2);
+    await expect(
+      page.getByTestId("diagnostic-weak-topics").getByRole("link"),
+    ).toHaveCount(1);
+    await page.getByTestId("diagnostic-primary-cta").click();
+    await expect(page).toHaveURL(/\/trening\/egzamin-osmoklasisty\/liczby\/procenty$/);
+    await expect(page.getByRole("heading", { level: 1 })).toContainText("Procenty");
+  });
+
   test("rejestracja nie blokuje się po chwilowej awarii sprawdzania nicku", async ({
     page,
   }) => {
