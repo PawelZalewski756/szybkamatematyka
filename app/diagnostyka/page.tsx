@@ -1,6 +1,6 @@
 import { DiagnosticQuiz } from "@/components/diagnostyka/DiagnosticQuiz";
 import { getTasksForPath } from "@/lib/baza-zadan/catalog";
-import { selectDiagnosticTasks } from "@/lib/diagnostyka";
+import { getDiagnosticTasks } from "@/lib/diagnostyka";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -14,8 +14,8 @@ export default function DiagnostykaPage() {
   return (
     <DiagnosticQuiz
       tasksByPath={{
-        sp: selectDiagnosticTasks(getTasksForPath("sp")),
-        srednia: selectDiagnosticTasks(getTasksForPath("srednia")),
+        sp: getDiagnosticTasks("sp", getTasksForPath("sp")),
+        srednia: getDiagnosticTasks("srednia", getTasksForPath("srednia")),
       }}
     />
   );

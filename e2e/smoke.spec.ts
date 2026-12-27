@@ -343,6 +343,29 @@ test.describe("Smoke", () => {
     await expect(page.getByRole("heading", { level: 1 })).toContainText("Procenty");
   });
 
+  test("diagnoza maturalna: błąd w ciągach prowadzi do ciągu arytmetycznego", async ({
+    page,
+  }) => {
+    // Indeksy poprawnych odpowiedzi; szóste pytanie (ciągi) celowo błędnie.
+    const picks = [2, 1, 1, 3, 3, 1, 3, 3];
+
+    await page.goto("/diagnostyka");
+    await page.getByRole("button", { name: "Matura podstawowa" }).click();
+    await page.getByRole("button", { name: "Rozpocznij diagnozę" }).click();
+    for (const pick of picks) {
+      await page.getByTestId("diagnostic-choice").nth(pick).click();
+      await page.getByTestId("diagnostic-next").click();
+    }
+
+    const weak = page.getByTestId("diagnostic-weak-topics").getByRole("link");
+    await expect(weak).toHaveCount(1);
+    await expect(weak).toContainText("Ciągi");
+    await expect(page.getByTestId("diagnostic-primary-cta")).toHaveAttribute(
+      "href",
+      "/trening/matura/ciagi/ciag_arytmetyczny",
+    );
+  });
+
   test("rejestracja nie blokuje się po chwilowej awarii sprawdzania nicku", async ({
     page,
   }) => {
