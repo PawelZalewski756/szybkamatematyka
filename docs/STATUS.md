@@ -1,7 +1,7 @@
 # STATUS - Szybka Matematyka
 
 > Plik generowany przez `npm run status`. Nie edytuj ręcznie.
-> Ostatnia aktualizacja: 2026-12-27 14:28 UTC · branch `cursor/dzialy-archiwum-cke-babe` · commit `e09271d`
+> Ostatnia aktualizacja: 2026-12-27 14:38 UTC · branch `cursor/zadania-osmoklasisty-sp-babe` · commit `305d974`
 
 Liczby poniżej pochodzą z kodu i danych w repo. Stan bazy Supabase,
 płatności i ruchu nie jest tutaj mierzony - to sprawdza się w panelach.
@@ -21,9 +21,9 @@ płatności i ruchu nie jest tutaj mierzony - to sprawdza się w panelach.
 | Migracje Supabase | 51 | `supabase/migrations` |
 | Strony App Router | 46 | `app/**/page.tsx` |
 | Endpointy API | 32 | `app/**/route.ts` |
-| Pliki źródłowe TS/TSX | 670 | bez `node_modules` |
-| Pliki testów jednostkowych | 96 | `tests/*.test.ts` |
-| Asercje `it`/`test` w testach | 587 | statycznie |
+| Pliki źródłowe TS/TSX | 671 | bez `node_modules` |
+| Pliki testów jednostkowych | 97 | `tests/*.test.ts` |
+| Asercje `it`/`test` w testach | 596 | statycznie |
 | Pliki E2E | 13 | `e2e/*.spec.ts` |
-| Scenariusze E2E | 85 | statycznie |
+| Scenariusze E2E | 86 | statycznie |
 <!-- STATUS:END -->
