@@ -78,9 +78,19 @@ describe("getDiagnosticTasks", () => {
     ]);
   });
 
-  it("ósmoklasista nadal dostaje pytania z automatu", () => {
+  it("ósmoklasista dostaje krótkie pytania z działów, a nie zadania z arkuszy CKE", () => {
     const tasks = getTasksForPath("sp");
-    expect(getDiagnosticTasks("sp", tasks)).toEqual(selectDiagnosticTasks(tasks));
+    expect(tasks.some((item) => item.id.startsWith("cke-e8-"))).toBe(true);
+    expect(getDiagnosticTasks("sp", tasks).map((item) => item.id)).toEqual([
+      "st-073",
+      "st-046",
+      "proc-pct-1",
+      "proc-sq-7",
+      "proc-sqrt-8",
+      "proc-abs-5",
+      "st-006",
+      "st-048",
+    ]);
   });
 });
 

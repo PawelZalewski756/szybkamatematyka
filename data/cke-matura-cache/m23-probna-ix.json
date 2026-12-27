@@ -6,7 +6,7 @@
   "tasks": [
     {
       "numer": 1,
-      "dzial": "Algebra",
+      "dzial": "Potęgi",
       "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Wartość wyrażenia (1 + 3 ⋅ 2 −1 ) −2 jest równa A) 25 ⁄ 4 B) 4 ⁄ 25 C) 36 ⁄ 49 D) 40 ⁄ 9",
       "rozwiazanie": "**Krok 1.** Wykonujemy mnożenie i potęgowanie w nawiasie:\n$$1+3\\cdot2^{-1}=1+3\\cdot\\frac12=1+\\frac32=\\frac52.$$\n**Krok 2.** Podnosimy otrzymaną liczbę do potęgi $-2$, czyli odwracamy ułamek i podnosimy go do kwadratu:\n$$\\left(\\frac52\\right)^{-2}=\\left(\\frac25\\right)^{2}=\\frac{4}{25}.$$\n\n**Odpowiedź:** B, czyli $\\frac{4}{25}$",
       "tekst": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWartość wyrażenia $(1+3\\cdot2^{-1})^{-2}$ jest równa\n\nA) $\\frac{25}{4}$\nB) $\\frac{4}{25}$\nC) $\\frac{36}{49}$\nD) $\\frac{40}{9}$",
@@ -16,7 +16,7 @@
     },
     {
       "numer": 2,
-      "dzial": "Algebra",
+      "dzial": "Logarytmy",
       "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Wartość wyrażenia ![Rysunek do zadania](/cke-matura/m23-probna-ix/z02-1.jpg) jest równa A) 1 B) 5 C) 10 D) 25",
       "rozwiazanie": "**Krok 1.** Korzystamy z własności logarytmów: $\\log_5 5=1$ oraz $\\log_5 625=\\log_5 5^4=4$.\n**Krok 2.** Podstawiamy te wartości do wyrażenia:\n$$2\\log_5 5+1-\\frac12\\log_5 625=2\\cdot1+1-\\frac12\\cdot4=2+1-2=1.$$\n\n**Odpowiedź:** A, czyli $1$",
       "tekst": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWartość wyrażenia $2\\log_5 5+1-\\frac12\\log_5 625$ jest równa\n\nA) $1$\nB) $5$\nC) $10$\nD) $25$",
@@ -74,7 +74,7 @@
     },
     {
       "numer": 8,
-      "dzial": "Algebra",
+      "dzial": "Równania",
       "tresc": "Spośród nierówności A–D wybierz tę, której zbiór wszystkich rozwiązań zaznaczono na osi liczbowej. ![Rysunek do zadania](/cke-matura/m23-probna-ix/z08-1.jpg) A) |x + 2| ≤ 2 B) |x − 2| ≤ 2 C) |x + 2| ≥ 2 D) |x − 2| ≥ 2",
       "rozwiazanie": "**Krok 1.** Z osi liczbowej odczytujemy zbiór rozwiązań: $(-\\infty,-4]\\cup[0,+\\infty)$.\n**Krok 2.** Jest to zbiór liczb, których odległość od liczby $-2$ jest nie mniejsza niż $2$, czyli $|x-(-2)|\\ge2$.\n**Krok 3.** Zapisujemy nierówność w postaci $|x+2|\\ge2$ i sprawdzamy:\n$$|x+2|\\ge2 \\iff x+2\\le-2 \\text{ lub } x+2\\ge2 \\iff x\\le-4 \\text{ lub } x\\ge0,$$\nco zgadza się z rysunkiem.\n\n**Odpowiedź:** C, czyli $|x+2|\\ge2$",
       "tekst": "Spośród nierówności A–D wybierz tę, której zbiór wszystkich rozwiązań zaznaczono na osi liczbowej.\n\n![Rysunek 1](/cke-matura/m23-probna-ix/z08-fig1.png)\n\nA) $|x+2|\\le2$\nB) $|x-2|\\le2$\nC) $|x+2|\\ge2$\nD) $|x-2|\\ge2$",
@@ -84,7 +84,7 @@
     },
     {
       "numer": 9,
-      "dzial": "Algebra",
+      "dzial": "Równania",
       "tresc": "Klient banku wypłacił z bankomatu kwotę 1040 zł. Bankomat wydał kwotę w banknotach o nominałach 20 zł , 50 zł oraz 100 zł . Banknotów 100-złotowych było dwa razy więcej niż 50-złotowych , a banknotów 20-złotowych było o 2 mniej niż 50-złotowych . Niech x oznacza liczbę banknotów 50-złotowych , a y – liczbę banknotów 20-złotowych , które otrzymał ten klient. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Poprawny układ równań prowadzący do obliczenia liczb x i y to A) ![Rysunek do zadania](/cke-matura/m23-probna-ix/z09-1.jpg) B) ![Rysunek do zadania](/cke-matura/m23-probna-ix/z09-2.jpg) C) ![Rysunek do zadania](/cke-matura/m23-probna-ix/z09-3.jpg) D) ![Rysunek do zadania](/cke-matura/m23-probna-ix/z09-4.jpg)",
       "rozwiazanie": "**Krok 1.** $x$ to liczba banknotów $50$-złotowych, a $y$ – liczba banknotów $20$-złotowych. Banknotów $100$-złotowych jest dwa razy więcej niż $50$-złotowych, czyli $2x$, a banknotów $20$-złotowych jest o $2$ mniej niż $50$-złotowych, czyli $y=x-2$.\n**Krok 2.** Suma wartości wszystkich banknotów jest równa $1040$ zł:\n$$50x+20y+100\\cdot2x=1040.$$\n**Krok 3.** Poprawny układ równań ma postać\n$$\\begin{cases}20y+50x+100\\cdot2x=1040\\\\ y=x-2\\end{cases}$$\n\n**Odpowiedź:** A",
       "tekst": "Klient banku wypłacił z bankomatu kwotę $1040$ zł. Bankomat wydał kwotę w banknotach o nominałach $20$ zł, $50$ zł oraz $100$ zł. Banknotów $100$-złotowych było dwa razy więcej niż $50$-złotowych, a banknotów $20$-złotowych było o $2$ mniej niż $50$-złotowych.\n\nNiech $x$ oznacza liczbę banknotów $50$-złotowych, a $y$ – liczbę banknotów $20$-złotowych, które otrzymał ten klient.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPoprawny układ równań prowadzący do obliczenia liczb $x$ i $y$ to\n\nA) $\\begin{cases}20y+50x+100\\cdot2x=1040\\\\ y=x-2\\end{cases}$\nB) $\\begin{cases}20y+50x+50x\\cdot2=1040\\\\ y=x-2\\end{cases}$\nC) $\\begin{cases}20y+50x+100\\cdot2x=1040\\\\ x=y-2\\end{cases}$\nD) $\\begin{cases}20y+50x+50x\\cdot2=1040\\\\ x=y-2\\end{cases}$",
@@ -103,7 +103,7 @@
     },
     {
       "numer": 11,
-      "dzial": "Funkcje",
+      "dzial": "Geometria",
       "tresc": "W kartezjańskim układzie współrzędnych ( x , y ) dane są: punkt A = (8,11) oraz okrąg o równaniu ( x − 3) 2 + ( y + 1) 2 = 25. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Odległość punktu A od środka tego okręgu jest równa A) 25 B) 13 C) √ 125 D) √ 265",
       "rozwiazanie": "**Krok 1.** Z równania okręgu $(x-3)^2+(y+1)^2=25$ odczytujemy współrzędne środka: $S=(3,-1)$.\n**Krok 2.** Obliczamy odległość punktu $A$ od środka okręgu:\n$$|AS|=\\sqrt{(8-3)^2+(11-(-1))^2}=\\sqrt{5^2+12^2}=\\sqrt{25+144}=\\sqrt{169}=13.$$\n\n**Odpowiedź:** B, czyli $13$",
       "tekst": "W kartezjańskim układzie współrzędnych $(x,y)$ dane są: punkt $A=(8,11)$ oraz okrąg o równaniu $(x-3)^2+(y+1)^2=25$.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nOdległość punktu $A$ od środka tego okręgu jest równa\n\nA) $25$\nB) $13$\nC) $\\sqrt{125}$\nD) $\\sqrt{265}$",
@@ -140,7 +140,7 @@
     },
     {
       "numer": 15,
-      "dzial": "Funkcje",
+      "dzial": "Geometria",
       "tresc": "Na płaszczyźnie, w kartezjańskim układzie współrzędnych ( x , y ) , dana jest prosta k o równaniu y = 3 x + b , przechodząca przez punkt A = (−1,3). Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Współczynnik b w równaniu tej prostej jest równy A) 0 B) 6 C) (−10) D) 8",
       "rozwiazanie": "**Krok 1.** Punkt $A=(-1,3)$ należy do prostej $y=3x+b$, więc jego współrzędne spełniają równanie tej prostej:\n$$3=3\\cdot(-1)+b.$$\n**Krok 2.** Stąd $3=-3+b$, czyli $b=6$.\n\n**Odpowiedź:** B, czyli $6$",
       "tekst": "Na płaszczyźnie, w kartezjańskim układzie współrzędnych $(x,y)$, dana jest prosta $k$ o równaniu $y=3x+b$, przechodząca przez punkt $A=(-1,3)$.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWspółczynnik $b$ w równaniu tej prostej jest równy\n\nA) $0$\nB) $6$\nC) $(-10)$\nD) $8$",
@@ -159,7 +159,7 @@
     },
     {
       "numer": 17,
-      "dzial": "Funkcje",
+      "dzial": "Geometria",
       "tresc": "Na płaszczyźnie, w kartezjańskim układzie współrzędnych ( x , y ), dane są: prosta k o równaniu ![Rysunek do zadania](/cke-matura/m23-probna-ix/z17-1.jpg) prosta l o równaniu ![Rysunek do zadania](/cke-matura/m23-probna-ix/z17-2.jpg) Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Proste k i l A) się pokrywają. B) nie mają punktów wspólnych. C) są prostopadłe. D) przecinają się pod kątem 30°.",
       "rozwiazanie": "**Krok 1.** Odczytujemy współczynniki kierunkowe prostych. Prosta $k$: $y=\\frac12x+5$, więc $a_k=\\frac12$. Prostą $l$ zapisujemy w postaci kierunkowej: $y=-2x+1$, więc $a_l=-2$.\n**Krok 2.** Sprawdzamy warunek prostopadłości:\n$$a_k\\cdot a_l=\\frac12\\cdot(-2)=-1.$$\n**Krok 3.** Iloczyn współczynników kierunkowych jest równy $-1$, więc proste są prostopadłe.\n\n**Odpowiedź:** C, czyli są prostopadłe",
       "tekst": "Na płaszczyźnie, w kartezjańskim układzie współrzędnych $(x,y)$, dane są:\n\n• prosta $k$ o równaniu $y=\\frac12x+5$\n\n• prosta $l$ o równaniu $y-1=-2x$.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nProste $k$ i $l$\n\nA) się pokrywają.\nB) nie mają punktów wspólnych.\nC) są prostopadłe.\nD) przecinają się pod kątem $30^\\circ$.",
@@ -189,7 +189,7 @@
     },
     {
       "numer": 20,
-      "dzial": "Trygonometria",
+      "dzial": "Geometria",
       "tresc": "Punkty A , B oraz C leżą na okręgu o środku w punkcie O . Kąt ABO ma miarę 40°, a kąt OBC ma miarę 10° (zobacz rysunek). ![Rysunek do zadania](/cke-matura/m23-probna-ix/z20-1.jpg) Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Miara kąta ACO jest równa A) 30° B) 40° C) 50° D) 60°",
       "rozwiazanie": "**Krok 1.** Odcinki $OA$, $OB$ i $OC$ są promieniami okręgu, więc trójkąty $ABO$, $BCO$ i $ACO$ są równoramienne.\n**Krok 2.** W trójkącie $ABO$ mamy $|\\angle OAB|=|\\angle ABO|=40^\\circ$, więc\n$$|\\angle AOB|=180^\\circ-2\\cdot40^\\circ=100^\\circ.$$\n**Krok 3.** W trójkącie $BCO$ mamy $|\\angle OCB|=|\\angle OBC|=10^\\circ$, więc\n$$|\\angle BOC|=180^\\circ-2\\cdot10^\\circ=160^\\circ.$$\n**Krok 4.** Kąty $AOB$, $BOC$ i $AOC$ tworzą razem kąt pełny, więc\n$$|\\angle AOC|=360^\\circ-(100^\\circ+160^\\circ)=100^\\circ.$$\n**Krok 5.** Trójkąt $ACO$ jest równoramienny, bo $|OA|=|OC|$, zatem\n$$|\\angle ACO|=\\frac{180^\\circ-100^\\circ}{2}=40^\\circ.$$\n\n**Odpowiedź:** B, czyli $40^\\circ$",
       "tekst": "Punkty $A$, $B$ oraz $C$ leżą na okręgu o środku w punkcie $O$. Kąt $ABO$ ma miarę $40^\\circ$, a kąt $OBC$ ma miarę $10^\\circ$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m23-probna-ix/z20-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nMiara kąta $ACO$ jest równa\n\nA) $30^\\circ$\nB) $40^\\circ$\nC) $50^\\circ$\nD) $60^\\circ$",
@@ -208,7 +208,7 @@
     },
     {
       "numer": 22,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "tresc": "W trójkącie ABC bok AB ma długość 4, a bok BC ma długość 4,6. Dwusieczna kąta ABC przecina bok AC w punkcie D takim, że | AD | = 3,2 (zobacz rysunek). ![Rysunek do zadania](/cke-matura/m23-probna-ix/z22-1.jpg) Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Odcinek CD ma długość A) 64 ⁄ 23 B) 16 ⁄ 5 C) 23 ⁄ 4 D) 92 ⁄ 25",
       "rozwiazanie": "**Krok 1.** Korzystamy z twierdzenia o dwusiecznej kąta w trójkącie:\n$$\\frac{|AD|}{|CD|}=\\frac{|AB|}{|BC|}.$$\n**Krok 2.** Podstawiamy dane z zadania:\n$$\\frac{3{,}2}{|CD|}=\\frac{4}{4{,}6}.$$\n**Krok 3.** Stąd\n$$|CD|=\\frac{3{,}2\\cdot4{,}6}{4}=\\frac{14{,}72}{4}=3{,}68=\\frac{92}{25}.$$\n\n**Odpowiedź:** D, czyli $\\frac{92}{25}$",
       "tekst": "W trójkącie $ABC$ bok $AB$ ma długość $4$, a bok $BC$ ma długość $4{,}6$. Dwusieczna kąta $ABC$ przecina bok $AC$ w punkcie $D$ takim, że $|AD|=3{,}2$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m23-probna-ix/z22-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nOdcinek $CD$ ma długość\n\nA) $\\frac{64}{23}$\nB) $\\frac{16}{5}$\nC) $\\frac{23}{4}$\nD) $\\frac{92}{25}$",
@@ -218,7 +218,7 @@
     },
     {
       "numer": 23,
-      "dzial": "Ciągi",
+      "dzial": "Funkcje",
       "tresc": "Rodzinna firma stolarska produkuje małe wiatraki ogrodowe. Na podstawie analizy rzeczywistych wpływów i wydatków stwierdzono, że: przychód P (w złotych) z tygodniowej sprzedaży x wiatraków można opisać funkcją P ( x ) = 251 x koszt K (w złotych) produkcji x wiatraków w ciągu jednego tygodnia można określić funkcją K ( x ) = x 2 + 21 x + 170. Tygodniowo w zakładzie można wyprodukować co najwyżej 150 wiatraków. Oblicz, ile tygodniowo wiatraków należy sprzedać, aby zysk zakładu w ciągu jednego tygodnia był największy. Oblicz ten największy zysk. Zapisz obliczenia. Wskazówka: przyjmij, że zysk jest różnicą przychodu i kosztów.",
       "rozwiazanie": "**Krok 1.** Zysk jest różnicą przychodu i kosztu:\n$$Z(x)=P(x)-K(x)=251x-(x^2+21x+170)=-x^2+230x-170.$$\n**Krok 2.** Tygodniowo można wyprodukować co najwyżej $150$ wiatraków, więc dziedziną funkcji $Z$ jest zbiór liczb całkowitych z przedziału $[0,150]$.\n**Krok 3.** Wykresem funkcji $Z$ jest parabola z ramionami skierowanymi w dół, więc największa wartość jest przyjmowana w wierzchołku:\n$$x_w=-\\frac{b}{2a}=-\\frac{230}{2\\cdot(-1)}=115.$$\n**Krok 4.** Liczba $115$ należy do dziedziny funkcji $Z$.\n**Krok 5.** Obliczamy największy zysk:\n$$Z(115)=-115^2+230\\cdot115-170=-13\\,225+26\\,450-170=13\\,055.$$\n\n**Odpowiedź:** Należy sprzedawać $115$ wiatraków tygodniowo; największy zysk jest równy $13\\,055$ zł",
       "tekst": "Rodzinna firma stolarska produkuje małe wiatraki ogrodowe. Na podstawie analizy rzeczywistych wpływów i wydatków stwierdzono, że:\n\n• przychód $P$ (w złotych) z tygodniowej sprzedaży $x$ wiatraków można opisać funkcją $P(x)=251x$\n\n• koszt $K$ (w złotych) produkcji $x$ wiatraków w ciągu jednego tygodnia można określić funkcją $K(x)=x^2+21x+170$.\n\nTygodniowo w zakładzie można wyprodukować co najwyżej $150$ wiatraków.\n\nOblicz, ile tygodniowo wiatraków należy sprzedać, aby zysk zakładu w ciągu jednego tygodnia był największy. Oblicz ten największy zysk. Zapisz obliczenia.\n\nWskazówka: przyjmij, że zysk jest różnicą przychodu i kosztów.",

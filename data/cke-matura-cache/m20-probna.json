@@ -6,7 +6,7 @@
   "tasks": [
     {
       "numer": 1,
-      "dzial": "Algebra",
+      "dzial": "Potęgi",
       "tresc": "Niech a = −2 , b = 3. Wartość wyrażenia a b − b a jest równa A) 73 ⁄ 9 B) 71 &frasl; 9 C) − 73 &frasl; 9 D) − 71 &frasl; 9",
       "rozwiazanie": "1. $(-2)^3-3^{-2}=-8-\\frac19$.\n2. $-\\frac{72}{9}-\\frac19=-\\frac{73}{9}$.\n\nOdpowiedź: C.",
       "tekst": "Niech $a=-2$, $b=3$. Wartość wyrażenia $a^b-b^a$ jest równa\n\nA) $\\frac{73}{9}$\nB) $\\frac{71}{9}$\nC) $-\\frac{73}{9}$\nD) $-\\frac{71}{9}$",
@@ -15,7 +15,7 @@
     },
     {
       "numer": 2,
-      "dzial": "Algebra",
+      "dzial": "Potęgi",
       "tresc": "Liczba 9 9 ∙ 81 2 jest równa A) 81 4 B) 81 C) 9 13 D) 9 36",
       "rozwiazanie": "1. $81^2=(9^2)^2=9^4$.\n2. $9^9\\cdot9^4=9^{13}$.\n\nOdpowiedź: C.",
       "tekst": "Liczba $9^9\\cdot81^2$ jest równa\n\nA) $81^4$\nB) $81$\nC) $9^{13}$\nD) $9^{36}$",
@@ -24,7 +24,7 @@
     },
     {
       "numer": 3,
-      "dzial": "Potęgi",
+      "dzial": "Logarytmy",
       "tresc": "Wartość wyrażenia log 4 8 + 5log 4 2 jest równa A) 2 B) 4 C) 2 + log 4 5 D) 1 + log 4 10",
       "rozwiazanie": "1. $\\log_4 8=3\\log_4 2$.\n2. $3\\log_4 2+5\\log_4 2=8\\log_4 2=4$.\n\nOdpowiedź: B.",
       "tekst": "Wartość wyrażenia $\\log_4 8+5\\log_4 2$ jest równa\n\nA) $2$\nB) $4$\nC) $2+\\log_4 5$\nD) $1+\\log_4 10$",
@@ -33,7 +33,7 @@
     },
     {
       "numer": 4,
-      "dzial": "Geometria",
+      "dzial": "Procenty",
       "tresc": "Dane są dwa koła. Promień pierwszego koła jest większy od promienia drugiego koła o 30%. Wynika stąd, że pole pierwszego koła jest większe od pola drugiego koła A) o mniej niż 50%, ale więcej niż 40% B) o mniej niż 60% , ale więcej niż 50% C) dokładnie o 60% D) o więcej niż 60%",
       "rozwiazanie": "1. $r_1=1{,}3r_2$.\n2. $\\frac{P_1}{P_2}=1{,}3^2=1{,}69$, czyli o $69\\%$.\n\nOdpowiedź: D.",
       "tekst": "Dane są dwa koła. Promień pierwszego koła jest większy od promienia drugiego koła o $30\\%$. Wynika stąd, że pole pierwszego koła jest większe od pola drugiego koła\n\nA) o mniej niż $50\\%$, ale więcej niż $40\\%$\nB) o mniej niż $60\\%$, ale więcej niż $50\\%$\nC) dokładnie o $60\\%$\nD) o więcej niż $60\\%$",
@@ -42,7 +42,7 @@
     },
     {
       "numer": 5,
-      "dzial": "Algebra",
+      "dzial": "Pierwiastki",
       "tresc": "Liczba (2√ 7 − 5) 2 · (2√ 7 + 5) 2 jest równa A) 9 B) 3 C) 2809 D) 28 − 20√ 7",
       "rozwiazanie": "1. $((2\\sqrt7-5)(2\\sqrt7+5))^2=(28-25)^2=3^2=9$.\n\nOdpowiedź: A.",
       "tekst": "Liczba $(2\\sqrt7-5)^2\\cdot(2\\sqrt7+5)^2$ jest równa\n\nA) $9$\nB) $3$\nC) $2809$\nD) $28-20\\sqrt7$",
@@ -51,7 +51,7 @@
     },
     {
       "numer": 6,
-      "dzial": "Algebra",
+      "dzial": "Równania",
       "tresc": "Wskaż rysunek, na którym jest przedstawiony zbiór wszystkich liczb x spełniających warunek: 11 ≤ 2x−7 ≤ 15 . A) ![Rysunek do zadania](/cke-matura/m20-probna/z06-1.png) B) ![Rysunek do zadania](/cke-matura/m20-probna/z06-2.png) C) ![Rysunek do zadania](/cke-matura/m20-probna/z06-3.png) D) ![Rysunek do zadania](/cke-matura/m20-probna/z06-4.png)",
       "rozwiazanie": "1. $11\\le2x-7\\le15$, więc $18\\le2x\\le22$.\n2. $9\\le x\\le11$, czyli $x\\in\\langle9,11\\rangle$.\n\nOdpowiedź: D.",
       "tekst": "Wskaż rysunek, na którym jest przedstawiony zbiór wszystkich liczb $x$ spełniających warunek $11\\le2x-7\\le15$.\n\nA) $(-\\infty,-11\\rangle\\cup\\langle-9,+\\infty)$\nB) $(-\\infty,9\\rangle\\cup\\langle11,+\\infty)$\nC) $\\langle-11,-9\\rangle$\nD) $\\langle9,11\\rangle$",
@@ -60,7 +60,7 @@
     },
     {
       "numer": 7,
-      "dzial": "Algebra",
+      "dzial": "Równania",
       "tresc": "Rozważmy treść następującego zadania: Obwód prostokąta o bokach długości a i b jest równy 60. Jeden z boków tego prostokąta jest o 10 dłuższy od drugiego. Oblicz długości boków tego prostokąta. Który układ równań opisuje zależności między długościami boków tego prostokąta? A) ![Rysunek do zadania](/cke-matura/m20-probna/z07-1.png) B) ![Rysunek do zadania](/cke-matura/m20-probna/z07-2.png) C) ![Rysunek do zadania](/cke-matura/m20-probna/z07-3.png) D) ![Rysunek do zadania](/cke-matura/m20-probna/z07-4.png)",
       "rozwiazanie": "1. Obwód: $2(a+b)=60$.\n2. Jeden bok jest o $10$ dłuższy: $a+10=b$ (lub $b+10=a$).\n3. Odpowiada temu układ A.\n\nOdpowiedź: A.",
       "tekst": "Rozważmy treść następującego zadania:\n\nObwód prostokąta o bokach długości $a$ i $b$ jest równy $60$. Jeden z boków tego prostokąta jest o $10$ dłuższy od drugiego. Oblicz długości boków tego prostokąta.\n\nKtóry układ równań opisuje zależności między długościami boków tego prostokąta?\n\nA) $\\begin{cases}2(a+b)=60\\\\a+10=b\\end{cases}$\nB) $\\begin{cases}2a+b=60\\\\10b=a\\end{cases}$\nC) $\\begin{cases}2ab=60\\\\a-b=10\\end{cases}$\nD) $\\begin{cases}2(a+b)=60\\\\10a=b\\end{cases}$",
@@ -78,7 +78,7 @@
     },
     {
       "numer": 9,
-      "dzial": "Algebra",
+      "dzial": "Arytmetyka",
       "tresc": "Linę o długości 100 metrów rozcięto na trzy części, których długości pozostają w stosunku 3 : 4 : 5 . Stąd wynika, że najdłuższa z tych części ma długość A) 41 2 &frasl; 3 metra B) 33 1 &frasl; 3 metra C) 60 metrów D) 25 metrów",
       "rozwiazanie": "1. $3x+4x+5x=100$, więc $x=\\frac{25}{3}$.\n2. Najdłuższa część: $5x=\\frac{125}{3}=41\\frac23$.\n\nOdpowiedź: A.",
       "tekst": "Linię o długości $100$ metrów rozcięto na trzy części, których długości pozostają w stosunku $3:4:5$. Stąd wynika, że najdłuższa z tych części ma długość\n\nA) $41\\frac23$ metra\nB) $33\\frac13$ metra\nC) $60$ metrów\nD) $25$ metrów",
@@ -123,7 +123,7 @@
     },
     {
       "numer": 14,
-      "dzial": "Trygonometria",
+      "dzial": "Geometria",
       "tresc": "Na okręgu o środku w punkcie O leżą punkty A, B i C (zobacz rysunek). Kąt ABC ma miarę 121° , a kąt BOC ma miarę 40°. ![Rysunek do zadania](/cke-matura/m20-probna/z14-1.png) Kąt AOB ma miarę A) 59° B) 50° C) 81° D) 78°",
       "rozwiazanie": "1. $\\angle BAC=\\frac12\\angle BOC=20^\\circ$.\n2. $\\angle ACB=180^\\circ-121^\\circ-20^\\circ=39^\\circ$.\n3. $\\angle AOB=2\\cdot39^\\circ=78^\\circ$.\n\nOdpowiedź: D.",
       "tekst": "Na okręgu o środku w punkcie $O$ leżą punkty $A$, $B$ i $C$ (zobacz rysunek). Kąt $ABC$ ma miarę $121^\\circ$, a kąt $BOC$ ma miarę $40^\\circ$.\n\n![Rysunek 1](/cke-matura/m20-probna/z14-fig1.png)\n\nKąt $AOB$ ma miarę\n\nA) $59^\\circ$\nB) $50^\\circ$\nC) $81^\\circ$\nD) $78^\\circ$",
@@ -132,7 +132,7 @@
     },
     {
       "numer": 15,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "tresc": "W trójkącie ABC punkt D leży na boku BC, a punkt E leży na boku AC. Odcinek DE jest równoległy do boku AB, a ponadto |AE| = |DE| = 4 , |AB| = 6 (zobacz rysunek). ![Rysunek do zadania](/cke-matura/m20-probna/z15-1.png) Odcinek CE ma długość A) 16 &frasl; 3 B) 8 &frasl; 3 C) 8 D) 6",
       "rozwiazanie": "1. $\\triangle CDE\\sim\\triangle CAB$, więc $\\frac{|CE|}{|CA|}=\\frac{|DE|}{|AB|}=\\frac46=\\frac23$.\n2. $\\frac{|CE|}{|CE|+4}=\\frac23$, więc $3|CE|=2|CE|+8$ i $|CE|=8$.\n\nOdpowiedź: C.",
       "tekst": "W trójkącie $ABC$ punkt $D$ leży na boku $BC$, a punkt $E$ leży na boku $AC$. Odcinek $DE$ jest równoległy do boku $AB$, a ponadto $|AE|=|DE|=4$, $|AB|=6$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m20-probna/z15-fig1.png)\n\nOdcinek $CE$ ma długość\n\nA) $\\frac{16}{3}$\nB) $\\frac{8}{3}$\nC) $8$\nD) $6$",
@@ -177,7 +177,7 @@
     },
     {
       "numer": 20,
-      "dzial": "Równania",
+      "dzial": "Geometria",
       "tresc": "Prosta k przechodzi przez punkt A = (4,–4) i jest prostopadła do osi Ox . Prosta k ma równanie A) x – 4 = 0 B) x – y = 0 C) y + 4 = 0 D) x + y = 0",
       "rozwiazanie": "1. Prosta prostopadła do osi $Ox$ ma równanie $x=c$.\n2. Przez $A=(4,-4)$: $x=4$, czyli $x-4=0$.\n\nOdpowiedź: A.",
       "tekst": "Prosta $k$ przechodzi przez punkt $A=(4,-4)$ i jest prostopadła do osi $Ox$. Prosta $k$ ma równanie\n\nA) $x-4=0$\nB) $x-y=0$\nC) $y+4=0$\nD) $x+y=0$",
@@ -186,7 +186,7 @@
     },
     {
       "numer": 21,
-      "dzial": "Równania",
+      "dzial": "Geometria",
       "tresc": "Prosta l jest nachylona do osi Ox pod kątem 30° i przecina oś Oy w punkcie (0,– √ 3 ) (zobacz rysunek). ![Rysunek do zadania](/cke-matura/m20-probna/z21-1.png) Prosta l ma równanie A) y = √ 3 &frasl; 3 x – √ 3 B) y = √ 3 &frasl; 3 x + √ 3 C) y = 1 &frasl; 2 x – √ 3 D) y = 1 &frasl; 2 x + √ 3",
       "rozwiazanie": "1. $a=\\operatorname{tg}30^\\circ=\\frac{\\sqrt3}{3}$.\n2. $b=-\\sqrt3$, więc $y=\\frac{\\sqrt3}{3}x-\\sqrt3$.\n\nOdpowiedź: A.",
       "tekst": "Prosta $l$ jest nachylona do osi $Ox$ pod kątem $30^\\circ$ i przecina oś $Oy$ w punkcie $(0,-\\sqrt3)$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m20-probna/z21-fig1.png)\n\nProsta $l$ ma równanie\n\nA) $y=\\frac{\\sqrt3}{3}x-\\sqrt3$\nB) $y=\\frac{\\sqrt3}{3}x+\\sqrt3$\nC) $y=\\frac12x-\\sqrt3$\nD) $y=\\frac12x+\\sqrt3$",
@@ -195,7 +195,7 @@
     },
     {
       "numer": 22,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "tresc": "Dany jest stożek o wysokości 6 i tworzącej 3√ 5 . Objętość tego stożka jest równa A) 36π B) 18π C) 108π D) 54π",
       "rozwiazanie": "1. $r^2+6^2=(3\\sqrt5)^2=45$, więc $r=3$.\n2. $V=\\frac13\\pi\\cdot9\\cdot6=18\\pi$.\n\nOdpowiedź: B.",
       "tekst": "Dany jest stożek o wysokości $6$ i tworzącej $3\\sqrt5$. Objętość tego stożka jest równa\n\nA) $36\\pi$\nB) $18\\pi$\nC) $108\\pi$\nD) $54\\pi$",
@@ -247,7 +247,7 @@
     },
     {
       "numer": 28,
-      "dzial": "Algebra",
+      "dzial": "Równania",
       "tresc": "Wykaż, że dla dowolnej dodatniej liczby rzeczywistej x prawdziwa jest nierówność ![Rysunek do zadania](/cke-matura/m20-probna/z28-1.png)",
       "rozwiazanie": "1. $x+\\frac4x-4=\\frac{x^2-4x+4}{x}=\\frac{(x-2)^2}{x}$.\n2. Dla $x>0$ mianownik jest dodatni, a licznik nieujemny, więc ułamek jest $\\ge0$.",
       "tekst": "Wykaż, że dla dowolnej dodatniej liczby rzeczywistej $x$ prawdziwa jest nierówność $x+\\frac4x\\ge4$.",
@@ -255,7 +255,7 @@
     },
     {
       "numer": 29,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "tresc": "Dany jest trójkąt prostokątny ABC, w którym |&#8738;ACB| = 90° i |&#8738;ABC| = 60° . Niech D oznacza punkt wspólny wysokości poprowadzonej z wierzchołka C kąta prostego i przeciwprostokątnej AB tego trójkąta. Wykaż, że |AD| : |DB| = 3 :1 .",
       "rozwiazanie": "1. Kąty trójkąta: $90^\\circ,60^\\circ,30^\\circ$.\n2. Niech $|CD|=h$. W trójkącie $ADC$: $|AD|=h\\sqrt3$; w trójkącie $BDC$: $|DB|=\\frac{h}{\\sqrt3}$.\n3. $\\frac{|AD|}{|DB|}=\\frac{h\\sqrt3}{h/\\sqrt3}=3$.",
       "tekst": "Dany jest trójkąt prostokątny $ABC$, w którym $|\\angle ACB|=90^\\circ$ i $|\\angle ABC|=60^\\circ$. Niech $D$ oznacza punkt wspólny wysokości poprowadzonej z wierzchołka $C$ kąta prostego i przeciwprostokątnej $AB$ tego trójkąta. Wykaż, że $|AD|:|DB|=3:1$.",
@@ -287,7 +287,7 @@
     },
     {
       "numer": 33,
-      "dzial": "Funkcje",
+      "dzial": "Geometria",
       "tresc": "Punkt C =(0,0) jest wierzchołkiem trójkąta prostokątnego ABC , którego wierzchołek A leży na osi Ox , a wierzchołek B na osi Oy układu współrzędnych. Prosta zawierająca wysokość tego trójkąta opuszczoną z wierzchołka C przecina przeciwprostokątną AB w punkcie D =(3,4). ![Rysunek do zadania](/cke-matura/m20-probna/z33-1.png) Oblicz współrzędne wierzchołków A i B tego trójkąta oraz długość przeciwprostokątnej AB .",
       "rozwiazanie": "1. $CD$: $y=\\frac43x$, więc $AB$ ma współczynnik $-\\frac34$ i przechodzi przez $D=(3,4)$: $y-4=-\\frac34(x-3)$.\n2. $A$ na osi $Ox$: $y=0$, więc $x=\\frac{25}{3}$.\n3. $B$ na osi $Oy$: $x=0$, więc $y=\\frac{25}{4}$.\n4. $|AB|=\\sqrt{\\left(\\frac{25}{3}\\right)^2+\\left(\\frac{25}{4}\\right)^2}=\\frac{125}{12}$.\n\nOdpowiedź: $A=\\left(\\frac{25}{3},0\\right)$, $B=\\left(0,\\frac{25}{4}\\right)$, $|AB|=\\frac{125}{12}$.",
       "tekst": "Punkt $C=(0,0)$ jest wierzchołkiem trójkąta prostokątnego $ABC$, którego wierzchołek $A$ leży na osi $Ox$, a wierzchołek $B$ na osi $Oy$ układu współrzędnych. Prosta zawierająca wysokość tego trójkąta opuszczoną z wierzchołka $C$ przecina przeciwprostokątną $AB$ w punkcie $D=(3,4)$. Oblicz współrzędne wierzchołków $A$ i $B$ tego trójkąta oraz długość przeciwprostokątnej $AB$.",

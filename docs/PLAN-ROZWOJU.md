@@ -121,6 +121,19 @@ albo usunięcia.
 
 ## 5. Dziennik zmian
 
+- **27.12.2026** - zadania ósmoklasisty z arkuszy CKE (159) są w bazie zadań
+  w „Szkole podstawowej”, a nie w „Szkole średniej”. Poprawione 5 odpowiedzi
+  niezgodnych z kluczem CKE (`e8-2020-maj` 9, `e8-2022-maj` 10, `e8-2023-maj` 13,
+  `e8-2024-maj` 13, `e8-2025-maj` 12) i rozwiązania oparte na zgadywanej treści
+  (`e8-2021-maj` 8, 9, 12, `mp-2024-cze` 14, 25). Zadania „A albo B oraz C albo D”
+  pokazują całą treść z opcjami. Zgodności z kluczem pilnuje
+  `tests/cke-e8-archiwum.test.ts`. Te same zadania w bazie danych poprawia
+  `docs/tresci-arkuszy-cke-2026-12-27.sql`.
+- **27.12.2026** - poprawione działy w archiwum CKE: 473 z 986 zadań było
+  w złym dziale (logarytmy w „Potęgach”, bryły i procenty w „Algebrze”).
+  Działy są zapisane w `data/cke-*-cache` (pole `dzial`). Nowy dział
+  „Statystyka i prawdopodobieństwo” w bazie zadań. Etykiety na kartach arkuszy
+  w bazie danych poprawia `docs/dzialy-archiwum-cke-2026-12-27.sql`.
 - **27.12.2026** - diagnoza startowa prowadzi do konkretnego tematu z działu,
   w którym uczeń popełnił błąd, i przy 100% nie wskazuje już działu do powtórki
   (to samo w planie tygodnia). Diagnoza maturalna ma teraz 8 ręcznie wybranych

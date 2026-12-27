@@ -6,7 +6,7 @@
   "tasks": [
     {
       "numer": 1,
-      "dzial": "Algebra",
+      "dzial": "Pierwiastki",
       "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Liczba (√ 32 − √ 2 ) 2 jest równa A) 16 B) 18 C) 30 D) 34",
       "rozwiazanie": "**Krok 1.** Zastosuj wzór skróconego mnożenia $(a-b)^2 = a^2 - 2ab + b^2$, gdzie $a = \\sqrt{32}$ i $b = \\sqrt{2}$. Otrzymujemy $(\\sqrt{32})^2 - 2 \\cdot \\sqrt{32} \\cdot \\sqrt{2} + (\\sqrt{2})^2$.\n**Krok 2.** Uprość wyrażenie: $32 - 2 \\cdot \\sqrt{32 \\cdot 2} + 2 = 32 - 2 \\cdot \\sqrt{64} + 2$.\n**Krok 3.** Oblicz wartość pierwiastka i dokończ obliczenia: $32 - 2 \\cdot 8 + 2 = 32 - 16 + 2 = 16 + 2 = 18$.\n\n**Odpowiedź:** B, czyli 18",
       "tekst": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nLiczba $(\\sqrt{32}-\\sqrt{2})^2$ jest równa\n\nA) $16$\nB) $18$\nC) $30$\nD) $34$",
@@ -15,7 +15,7 @@
     },
     {
       "numer": 2,
-      "dzial": "Algebra",
+      "dzial": "Potęgi",
       "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Liczba ![Rysunek do zadania](/cke-matura/m25-maj/z02-1.png) jest równa A) 30 B) 31 C) 5 12 D) 5 27",
       "rozwiazanie": "**Krok 1.** Wyłącz wspólny czynnik $5^{12}$ w liczniku: $\\frac{5^{12}+5^{13}+5^{14}}{5^{12}}=\\frac{5^{12}\\left(1+5+25\\right)}{5^{12}}$.\n**Krok 2.** Skróć ułamek przez $5^{12}$ – zostaje $1+5+25$.\n**Krok 3.** Oblicz wartość wyrażenia: $1+5+25=31$.\n\n**Odpowiedź:** B, czyli $31$",
       "tekst": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nLiczba $\\frac{5^{12}+5^{13}+5^{14}}{5^{12}}$ jest równa\n\nA) $30$\nB) $31$\nC) $5^{12}$\nD) $5^{27}$",
@@ -24,7 +24,7 @@
     },
     {
       "numer": 3,
-      "dzial": "Potęgi",
+      "dzial": "Logarytmy",
       "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Liczba log 3 108 − 2log 3 2 jest równa A) 3 B) 9 C) log 3 104 D) 2log 3 54",
       "rozwiazanie": "**Krok 1.** Zamień $2\\log_3 2$ na logarytm potęgi: $2\\log_3 2=\\log_3\\left(2^2\\right)=\\log_3 4$.\n**Krok 2.** Skorzystaj z różnicy logarytmów o tej samej podstawie: $\\log_3 108-\\log_3 4=\\log_3\\frac{108}{4}=\\log_3 27$.\n**Krok 3.** Oblicz $\\log_3 27=3$, ponieważ $3^3=27$.\n\n**Odpowiedź:** A, czyli $3$",
       "tekst": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nLiczba $\\log_3 108-2\\log_3 2$ jest równa\n\nA) $3$\nB) $9$\nC) $\\log_3 104$\nD) $2\\log_3 54$",
@@ -77,7 +77,7 @@
     },
     {
       "numer": 9,
-      "dzial": "Algebra",
+      "dzial": "Równania",
       "tresc": "Zarząd firmy wydzielił z budżetu kwotę 1 200 000 złotych łącznie na projekty badawcze dla dwóch zespołów: A i B. W pierwszym półroczu realizacji tych projektów oba zespoły wykorzystały łącznie 146 700 złotych – zespół A wykorzystał 13% przyznanych mu środków, a zespół B wykorzystał 11% przyznanych mu środków. Oblicz kwotę przyznaną zespołowi A na realizację projektu badawczego. Zapisz obliczenia.",
       "rozwiazanie": "**Krok 1.** Oznacz przez $A$ kwotę przyznaną zespołowi A, a przez $B$ kwotę przyznaną zespołowi B. Z treści zadania: $A+B=1\\,200\\,000$.\n**Krok 2.** Zespół A wykorzystał $0{,}13A$, a zespół B – $0{,}11B$. Łącznie wykorzystano $146\\,700$ zł, więc $0{,}13A+0{,}11B=146\\,700$.\n**Krok 3.** Wyznacz $B=1\\,200\\,000-A$ i podstaw do drugiego równania: $0{,}13A+0{,}11(1\\,200\\,000-A)=146\\,700$.\n**Krok 4.** Rozwiąż równanie: $0{,}13A+132\\,000-0{,}11A=146\\,700$, czyli $0{,}02A=14\\,700$, skąd $A=\\frac{14\\,700}{0{,}02}=735\\,000$.\n\n**Odpowiedź:** Zespołowi A przyznano $735\\,000$ zł.",
       "tekst": "Zarząd firmy wydzielił z budżetu kwotę $1\\,200\\,000$ złotych łącznie na projekty badawcze dla dwóch zespołów: A i B. W pierwszym półroczu realizacji tych projektów oba zespoły wykorzystały łącznie $146\\,700$ złotych – zespół A wykorzystał $13\\%$ przyznanych mu środków, a zespół B wykorzystał $11\\%$ przyznanych mu środków. Oblicz kwotę przyznaną zespołowi A na realizację projektu badawczego. Zapisz obliczenia.",
@@ -152,7 +152,7 @@
     },
     {
       "numer": 18,
-      "dzial": "Geometria",
+      "dzial": "Trygonometria",
       "tresc": "Dany jest trójkąt prostokątny 𝐴𝐵𝐶, w którym bok 𝐵𝐶 jest przeciwprostokątną, przyprostokątna 𝐴𝐵 ma długość 6, a środkowa 𝐶𝐷 ma długość 5. Oznaczmy kąt 𝐴𝐷𝐶 przez 𝛼, natomiast kąt 𝐴𝐵𝐶 – przez 𝛽 (zobacz rysunek). ![Rysunek do zadania](/cke-matura/m25-maj/z18-1.png)",
       "rozwiazanie": "**Krok 1.** Środkowa $CD$ łączy wierzchołek $C$ ze środkiem $D$ boku $AB$, więc $|AD|=|DB|=\\frac{1}{2}|AB|=3$.\n**Krok 2.** Trójkąt $ADC$ jest prostokątny (kąt prosty przy $A$), więc z twierdzenia Pitagorasa: $|AC|=\\sqrt{|CD|^2-|AD|^2}=\\sqrt{25-9}=\\sqrt{16}=4$.\n**Krok 3.** W trójkącie $ADC$: $\\operatorname{tg}\\alpha=\\frac{|AC|}{|AD|}=\\frac{4}{3}$, czyli odpowiedź D w części 18.1.\n**Krok 4.** Przeciwprostokątna $|BC|=\\sqrt{|AB|^2+|AC|^2}=\\sqrt{36+16}=\\sqrt{52}=2\\sqrt{13}$. W trójkącie $ABC$: $\\sin\\beta=\\frac{|AC|}{|BC|}=\\frac{4}{2\\sqrt{13}}=\\frac{2}{\\sqrt{13}}$, czyli odpowiedź A w części 18.2.\n\n**Odpowiedź:** 18.1: D, czyli $\\frac{4}{3}$; 18.2: A, czyli $\\frac{2}{\\sqrt{13}}$",
       "tekst": "Dany jest trójkąt prostokątny $ABC$, w którym bok $BC$ jest przeciwprostokątną, przyprostokątna $AB$ ma długość $6$, a środkowa $CD$ ma długość $5$. Oznaczmy kąt $ADC$ przez $\\alpha$, natomiast kąt $ABC$ – przez $\\beta$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m25-maj/z18-fig1.png)\n\n**Zadanie 18.1.** Tangens kąta $\\alpha$ jest równy\n\nA) $\\frac{2}{3}$\nB) $\\frac{3}{4}$\nC) $\\frac{4}{5}$\nD) $\\frac{4}{3}$\n\n**Zadanie 18.2.** Sinus kąta $\\beta$ jest równy\n\nA) $\\frac{2}{\\sqrt{13}}$\nB) $\\frac{3}{\\sqrt{13}}$\nC) $\\frac{5}{2\\sqrt{13}}$\nD) $\\frac{4}{5}$",
@@ -160,7 +160,7 @@
     },
     {
       "numer": 19,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "tresc": "Punkty 𝐴, 𝐵 oraz 𝐶 leżą na okręgu o środku w punkcie 𝑂. Miara kąta 𝐵𝐶𝐴 jest równa 50° (zobacz rysunek). ![Rysunek do zadania](/cke-matura/m25-maj/z19-1.png) Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Miara kąta ostrego 𝐴𝐵𝑂 jest równa A) 20° B) 35° C) 40° D) 50°",
       "rozwiazanie": "**Krok 1.** Kąt wpisany $BCA$ opiera się na łuku $AB$, więc kąt środkowy $AOB$ jest dwa razy większy: $|\\angle AOB|=2\\cdot 50^\\circ=100^\\circ$.\n**Krok 2.** Trójkąt $AOB$ jest równoramienny, bo $|OA|=|OB|$ (promienie okręgu). Kąty przy podstawie $AB$ są równe: $|\\angle ABO|=|\\angle BAO|=\\frac{180^\\circ-100^\\circ}{2}=40^\\circ$.\n\n**Odpowiedź:** C, czyli $40^\\circ$",
       "tekst": "Punkty $A$, $B$ oraz $C$ leżą na okręgu o środku w punkcie $O$. Miara kąta $BCA$ jest równa $50^\\circ$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m25-maj/z19-fig1.png)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nMiara kąta ostrego $ABO$ jest równa\n\nA) $20^\\circ$\nB) $35^\\circ$\nC) $40^\\circ$\nD) $50^\\circ$",
@@ -186,7 +186,7 @@
     },
     {
       "numer": 22,
-      "dzial": "Funkcje",
+      "dzial": "Geometria",
       "tresc": "W kartezjańskim układzie współrzędnych (𝑥,𝑦) dany jest kwadrat 𝐴𝐵𝐶𝐷, w którym 𝐴 = (4,−1). Przekątne tego kwadratu przecinają się w punkcie 𝑆 = (1,3). Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Przekątna kwadratu 𝐴𝐵𝐶𝐷 ma długość A) 5 B) 7 C) 10 D) 14",
       "rozwiazanie": "**Krok 1.** Punkt przecięcia przekątnych $S$ jest środkiem każdej z przekątnych, więc długość przekątnej jest dwa razy większa od $|AS|$.\n**Krok 2.** Oblicz $|AS|=\\sqrt{(1-4)^2+(3-(-1))^2}=\\sqrt{(-3)^2+4^2}=\\sqrt{9+16}=5$.\n**Krok 3.** Długość przekątnej wynosi $2\\cdot 5=10$.\n\n**Odpowiedź:** C, czyli $10$",
       "tekst": "W kartezjańskim układzie współrzędnych $(x,y)$ dany jest kwadrat $ABCD$, w którym $A=(4,-1)$. Przekątne tego kwadratu przecinają się w punkcie $S=(1,3)$. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPrzekątna kwadratu $ABCD$ ma długość\n\nA) $5$\nB) $7$\nC) $10$\nD) $14$",
@@ -195,7 +195,7 @@
     },
     {
       "numer": 23,
-      "dzial": "Funkcje",
+      "dzial": "Geometria",
       "tresc": "W kartezjańskim układzie współrzędnych (𝑥,𝑦) proste 𝑘 oraz 𝑙 są określone równaniami 𝑘: 𝑦 = (𝑚−2)𝑥 + 5 𝑙: 𝑦 = −4𝑥 + (𝑚 + 3) Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Proste 𝑘 oraz 𝑙 są równoległe, gdy liczba 𝑚 jest równa A) (−4) B) (−2) C) 2 D) 5",
       "rozwiazanie": "**Krok 1.** Dwie proste w postaci kierunkowej są równoległe, gdy mają równe współczynniki kierunkowe.\n**Krok 2.** Współczynnik kierunkowy prostej $k$ to $m-2$, a prostej $l$ to $-4$. Zatem $m-2=-4$.\n**Krok 3.** Rozwiąż równanie: $m=-4+2=-2$.\n\n**Odpowiedź:** B, czyli $m=-2$",
       "tekst": "W kartezjańskim układzie współrzędnych $(x,y)$ proste $k$ oraz $l$ są określone równaniami\n\n$$k:\\ y=(m-2)x+5 \\qquad l:\\ y=-4x+(m+3)$$\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nProste $k$ oraz $l$ są równoległe, gdy liczba $m$ jest równa\n\nA) $-4$\nB) $-2$\nC) $2$\nD) $5$",
@@ -204,7 +204,7 @@
     },
     {
       "numer": 24,
-      "dzial": "Funkcje",
+      "dzial": "Geometria",
       "tresc": "W kartezjańskim układzie współrzędnych (𝑥,𝑦) punkt 𝑃 = (0,0) leży na okręgu 𝒪 o środku w punkcie 𝑆 = (2,4). Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Okrąg 𝒪 jest określony równaniem A) A. (𝑥 − 2) 2 + (𝑦 − 4) 2 = 2√ 5 B) B. (𝑥 − 2) 2 + (𝑦 − 4) 2 = 20 C) C. (𝑥 + 2) 2 + (𝑦 + 4) 2 = 2√ 5 D) D. (𝑥 + 2) 2 + (𝑦 + 4) 2 = 20",
       "rozwiazanie": "**Krok 1.** Równanie okręgu o środku $(a,b)$ i promieniu $r$ ma postać $(x-a)^2+(y-b)^2=r^2$. Dla $S=(2,4)$ mamy $(x-2)^2+(y-4)^2=r^2$.\n**Krok 2.** Promień to odległość $|SP|$: $r=\\sqrt{(0-2)^2+(0-4)^2}=\\sqrt{4+16}=\\sqrt{20}$.\n**Krok 3.** Podnieś promień do kwadratu: $r^2=20$. Równanie okręgu to $(x-2)^2+(y-4)^2=20$.\n\n**Odpowiedź:** B, czyli $(x-2)^2+(y-4)^2=20$",
       "tekst": "W kartezjańskim układzie współrzędnych $(x,y)$ punkt $P=(0,0)$ leży na okręgu $\\mathcal{O}$ o środku w punkcie $S=(2,4)$. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nOkrąg $\\mathcal{O}$ jest określony równaniem\n\nA) $(x-2)^2+(y-4)^2=2\\sqrt{5}$\nB) $(x-2)^2+(y-4)^2=20$\nC) $(x+2)^2+(y+4)^2=2\\sqrt{5}$\nD) $(x+2)^2+(y+4)^2=20$",
@@ -213,7 +213,7 @@
     },
     {
       "numer": 25,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "tresc": "Tworząca stożka ma długość 8. Kąt rozwarcia tego stożka ma miarę 120°. Oblicz objętość tego stożka. Zapisz obliczenia.",
       "rozwiazanie": "**Krok 1.** W przekroju osiowym stożka otrzymujemy trójkąt równoramienny o ramionach $l=8$. Kąt między ramionami to kąt rozwarcia $120^\\circ$, więc kąt między tworzącą a wysokością stożka wynosi $60^\\circ$.\n**Krok 2.** Oblicz promień podstawy oraz wysokość stożka: $r=l\\cdot\\sin 60^\\circ=8\\cdot\\frac{\\sqrt{3}}{2}=4\\sqrt{3}$ oraz $H=l\\cdot\\cos 60^\\circ=8\\cdot\\frac{1}{2}=4$.\n**Krok 3.** Oblicz objętość: $V=\\frac{1}{3}\\pi r^2H=\\frac{1}{3}\\pi\\cdot\\left(4\\sqrt{3}\\right)^2\\cdot 4=\\frac{1}{3}\\pi\\cdot 48\\cdot 4=64\\pi$.\n\n**Odpowiedź:** $V=64\\pi$",
       "tekst": "Tworząca stożka ma długość $8$. Kąt rozwarcia tego stożka ma miarę $120^\\circ$. Oblicz objętość tego stożka. Zapisz obliczenia.",
@@ -221,7 +221,7 @@
     },
     {
       "numer": 26,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "tresc": "Objętość sześcianu jest równa 729. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Długość przekątnej tego sześcianu jest równa A) 9√ 3 B) 9√ 2 C) 3√ 3 D) 3√ 2",
       "rozwiazanie": "**Krok 1.** Objętość sześcianu to $V=a^3$, więc $a^3=729$, skąd $a=\\sqrt[3]{729}=9$.\n**Krok 2.** Przekątna sześcianu ma długość $d=a\\sqrt{3}$.\n**Krok 3.** Podstaw $a=9$: $d=9\\sqrt{3}$.\n\n**Odpowiedź:** A, czyli $9\\sqrt{3}$",
       "tekst": "Objętość sześcianu jest równa $729$. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nDługość przekątnej tego sześcianu jest równa\n\nA) $9\\sqrt{3}$\nB) $9\\sqrt{2}$\nC) $3\\sqrt{3}$\nD) $3\\sqrt{2}$",
@@ -265,7 +265,7 @@
     },
     {
       "numer": 31,
-      "dzial": "Funkcje",
+      "dzial": "Geometria",
       "tresc": "Rozważamy wszystkie prostopadłościany 𝐴𝐵𝐶𝐷𝐸𝐹𝐺𝐻, w których krawędź 𝐵𝐶 ma długość 4 oraz suma długości wszystkich krawędzi wychodzących z wierzchołka 𝐵 jest równa 15 (zobacz rysunek). Niech 𝑃(𝑥) oznacza funkcję pola powierzchni całkowitej takiego prostopadłościanu w zależności od długości 𝑥 krawędzi 𝐴𝐵. ![Rysunek do zadania](/cke-matura/m25-maj/z31-1.png) Wyznacz wzór i dziedzinę funkcji 𝑷 . Oblicz długość 𝒙 krawędzi 𝑨𝑩 tego z rozważanych prostopadłościanów, którego pole powierzchni całkowitej jest największe. Zapisz obliczenia. <ul class=\"",
       "rozwiazanie": "**Krok 1.** Oznacz krawędzie wychodzące z wierzchołka $B$: $|BC|=4$, $|AB|=x$ oraz $|BF|=y$. Z warunku zadania $x+4+y=15$, więc $y=11-x$.\n**Krok 2.** Pole powierzchni całkowitej: $P(x)=2(4x+xy+4y)$. Po podstawieniu $y=11-x$ otrzymujemy $P(x)=2\\left(4x+x(11-x)+4(11-x)\\right)=2\\left(-x^2+11x+44\\right)=-2x^2+22x+88$.\n**Krok 3.** Dziedzina: długości krawędzi muszą być dodatnie, więc $x>0$ oraz $y=11-x>0$, czyli $x\\in(0,11)$.\n**Krok 4.** Funkcja $P(x)=-2x^2+22x+88$ jest funkcją kwadratową o ramionach skierowanych w dół, więc największą wartość przyjmuje w wierzchołku: $x=\\frac{-22}{2\\cdot(-2)}=\\frac{22}{4}=5{,}5$. Liczba $5{,}5$ należy do dziedziny $(0,11)$.\n\n**Odpowiedź:** $P(x)=-2x^2+22x+88$, dziedzina $x\\in(0,11)$; pole jest największe dla $x=5{,}5$.",
       "tekst": "Rozważamy wszystkie prostopadłościany $ABCDEFGH$, w których krawędź $BC$ ma długość $4$ oraz suma długości wszystkich krawędzi wychodzących z wierzchołka $B$ jest równa $15$ (zobacz rysunek). Niech $P(x)$ oznacza funkcję pola powierzchni całkowitej takiego prostopadłościanu w zależności od długości $x$ krawędzi $AB$.\n\n![Rysunek 1](/cke-matura/m25-maj/z31-fig1.png)\n\nWyznacz wzór i dziedzinę funkcji $P$. Oblicz długość $x$ krawędzi $AB$ tego z rozważanych prostopadłościanów, którego pole powierzchni całkowitej jest największe. Zapisz obliczenia.",

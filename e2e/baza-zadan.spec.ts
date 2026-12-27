@@ -56,6 +56,42 @@ test.describe("Baza zadań", () => {
     expect(firstTitle.toLowerCase()).toContain("procent");
   });
 
+  test("statystyka i prawdopodobieństwo to osobny temat", async ({ page }) => {
+    await page.addInitScript(() => {
+      localStorage.setItem("szybka-matma-school-class", "liceum-3");
+      localStorage.setItem("szybka-matma-learning-path", "srednia");
+    });
+    await page.goto("/baza-zadan");
+    await page
+      .getByRole("button", { name: /^Statystyka i prawdopodobieństwo/ })
+      .click();
+
+    await expect(
+      page.getByRole("heading", {
+        level: 2,
+        name: "Statystyka i prawdopodobieństwo",
+      }),
+    ).toBeVisible();
+    await expect(
+      page.getByRole("list", { name: "Wyniki zadań" }).getByRole("link").first(),
+    ).toBeVisible();
+  });
+
+  test("szkoła podstawowa ma zadania ósmoklasisty z arkuszy CKE z pełną treścią", async ({
+    page,
+  }) => {
+    await page.goto("/baza-zadan");
+    await page
+      .getByLabel("Szukaj po tytule lub treści")
+      .fill("trójkami pitagorejskimi");
+    await page.locator('a[href*="/baza-zadan/cke-e8-2021-maj-z08"]').first().click();
+
+    const main = page.getByRole("main");
+    await expect(main).toContainText("nazywamy trójkami pitagorejskimi");
+    await expect(main).toContainText("nieparzysta");
+    await expect(main).toContainText("różnią się o");
+  });
+
   test("filtr trudności zawęża listę zadań", async ({ page }) => {
     await page.goto("/baza-zadan");
     await page.getByRole("button", { name: /^Procenty/ }).first().click();

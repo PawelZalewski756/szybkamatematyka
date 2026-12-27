@@ -974,7 +974,7 @@ async function sync(only?: string): Promise<void> {
         dzial:
           t.dzial ??
           (sheet.typ === "matura"
-            ? inferDzialMatura(t.tekst ?? t.tresc, t.numer)
+            ? inferDzialMatura(t.tekst ?? t.tresc)
             : "Egzamin ósmoklasisty"),
         tresc: t.tekst ?? t.tresc,
         rozwiazanie: t.rozwiazanie,

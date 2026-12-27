@@ -1,5 +1,6 @@
 /** Parsowanie listy zadań z publicznej strony arkusza (HTML). */
 
+import type { DzialMatematyki } from "../dzialy";
 import { formatCkeMathText } from "./format-cke-math";
 import { injectImagesIntoHtmlChunk } from "./matura-images";
 
@@ -128,20 +129,45 @@ function parseLegacyPlain(html: string): ParsedMaturaTask[] {
   return tasks;
 }
 
-/** Heurystyka działu na podstawie treści zadania maturalnego. */
-export function inferDzialMatura(tresc: string, numer: number): string {
-  const t = tresc.toLowerCase();
-  if (/wykaż|dowód|dzieli.*przez/.test(t)) return "Algebra";
-  if (/prawdopodobieństw|losuj|wylosow/.test(t)) return "Prawdopodobieństwo";
-  if (/mediana|średnia|diagram|ocen/.test(t)) return "Statystyka";
-  if (/ciąg|wyraz ciągu|arytmetyczn|geometryczn/.test(t)) return "Ciągi";
-  if (/sin|cos|tg|kąt\s+\w+\s+ma\s+miarę/.test(t)) return "Trygonometria";
-  if (/funkcj|parabol|wykres|współrzędn|prosta\s+\w+:/.test(t)) return "Funkcje";
-  if (/trójkąt|okrąg|równoległobok|ostrosłup|graniastosłup|pole\s+/.test(t))
-    return "Geometria";
-  if (/log|potęg|\^\d|2\^/.test(t)) return numer <= 4 ? "Potęgi" : "Algebra";
-  if (/równan|nierówność|wielomian/.test(t)) return "Równania";
-  if (/kod|cyfr|permutac/.test(t)) return "Kombinatoryka";
-  if (/procent|drzew|sad/.test(t)) return "Procenty";
-  return "Algebra";
+const SOLIDS =
+  /graniastosłup|ostrosłup|stoż(?:ek|ka|kiem|ku)|wal(?:ec|ca|cem|cu)(?!\p{L})|sześcian|prostopadłościan|(?<!\p{L})kul(?:a|i|ę) o|brył|czworościan/u;
+const PLANE =
+  /trójkąt|okrąg|okręg|(?<!\p{L})ko(?:ło|ła|łem|le)(?!\p{L})|romb|kwadrat(?!ow)|prostokąt|trapez|równoległobok|deltoid|(?:wielo|pięcio|sześcio|cztero|czworo)kąt|(?<!\p{L})kąt|przekątn|odcin(?:ek|ka|ku|kiem|ki)|dwusieczn|symetraln|symetri|prostopadł|równoległ|(?<!\p{L})prost(?:a|e|ą|ej) \$|prosta przechodząca|współrzędnych (?:dan|punkt)|(?<!\p{L})punkt(?:y|ów)? \$/u;
+
+/**
+ * Heurystyka działu na podstawie treści zadania. Kolejność ma znaczenie: od
+ * najbardziej jednoznacznych tematów do ogólnej algebry. Wynik dla archiwum
+ * jest zapisany w cache (`dzial`) i ma pierwszeństwo przed tą funkcją.
+ */
+export function inferDzialMatura(tresc: string): DzialMatematyki {
+  const t = tresc
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, " ")
+    .toLowerCase()
+    .replace(/\s+/g, " ");
+
+  if (/prawdopodobie|losujemy|losowo|wylosowan/.test(t)) return "Prawdopodobieństwo";
+  if (/median|dominant|odchyleni|średni(?:a|ą|ej) (?:arytmetyczn|ważon|ocen)|zestaw\p{L}* .{0,20}danych/u.test(t))
+    return "Statystyka";
+  if (/ile jest .{0,60}(?:liczb|kod|cyfr)|wszystkich .{0,80}cyfrow|na ile (?:różnych )?sposobów|uścisk|(?<!\p{L})kod(?:y|ów)(?!\p{L})/u.test(t))
+    return "Kombinatoryka";
+  if (/\\lim/.test(t)) return /n\s*\\to/.test(t) ? "Ciągi" : "Funkcje";
+  if (SOLIDS.test(t)) return "Geometria";
+  if (/(?<!\p{L})ciąg(?:u|i|iem|ów|ach)?(?!\p{L})/u.test(t) && /arytmetyczn|geometryczn|wyraz|a_n|a_\{?\d/.test(t))
+    return "Ciągi";
+  if (/\\sin|\\cos|\\tg|\\operatorname\{c?tg\}|(?<!\p{L})(?:co)?sinus|tangens/u.test(t))
+    return "Trygonometria";
+  if (/funkcj|parabol|wykres/.test(t)) return "Funkcje";
+  if (/\\log/.test(t)) return "Logarytmy";
+  if (/układ(?:u|em|ów)? równań/.test(t)) return "Równania";
+  if (/%|procent|odsetk|lokat/.test(t)) return "Procenty";
+  if (PLANE.test(t)) return "Geometria";
+  if (/równani|nierówno|rozwiązani(?:a|em|e|ami) /.test(t)) return "Równania";
+
+  // Zmienne poza nazwami komend LaTeX oznaczają wyrażenie algebraiczne.
+  const math = (t.match(/\$[^$]+\$/g) ?? []).join(" ").replace(/\\[a-z]+/g, " ");
+  if (/[a-z]/.test(math) || /wielomian|wyrażeni/.test(t)) return "Algebra";
+  if (/\\sqrt/.test(t)) return "Pierwiastki";
+  if (/\^/.test(t)) return "Potęgi";
+  if (/\\d?frac|ułam/.test(t)) return "Ułamki";
+  return "Arytmetyka";
 }

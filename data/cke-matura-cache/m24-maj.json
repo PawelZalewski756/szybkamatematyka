@@ -7,7 +7,7 @@
   "tasks": [
     {
       "numer": 1,
-      "dzial": "Algebra",
+      "dzial": "Równania",
       "punkty": 1,
       "tresc": "Dana jest nierówność |𝑥 − 1|≥ 3 Na którym rysunku poprawnie zaznaczono na osi liczbowej zbiór wszystkich liczb rzeczywistych spełniających powyższą nierówność? Wybierz właściwą odpowiedź spośród podanych. A) ![Rysunek do zadania](/cke-matura/m24-maj/z01-1.png) B) ![Rysunek do zadania](/cke-matura/m24-maj/z01-2.png) C) ![Rysunek do zadania](/cke-matura/m24-maj/z01-3.png) D) ![Rysunek do zadania](/cke-matura/m24-maj/z01-4.png)",
       "rozwiazanie": "**Krok 1.** Nierówność $|x-1|\\ge3$ oznacza, że odległość liczby $x$ od liczby $1$ jest nie mniejsza niż $3$.\n\n**Krok 2.** Rozpisujemy wartość bezwzględną: $x-1\\ge3$ lub $x-1\\le-3$.\n\n**Krok 3.** Stąd $x\\ge4$ lub $x\\le-2$, czyli $x\\in(-\\infty,-2]\\cup[4,+\\infty)$.\n\n**Krok 4.** Na osi liczbowej zaznaczamy dwa promienie: na lewo od $-2$ i na prawo od $4$, z zamalowanymi końcami (nierówność nieostra). Odpowiada to rysunkowi B.\n\n**Odpowiedź:** B",
@@ -104,7 +104,7 @@
     },
     {
       "numer": 11,
-      "dzial": "Geometria",
+      "dzial": "Równania",
       "punkty": 1,
       "tresc": "Na rysunku, w kartezjańskim układzie współrzędnych (𝑥,𝑦), przedstawiono dwie proste równoległe, które są interpretacją geometryczną jednego z poniższych układów równań A–D. ![Rysunek do zadania](/cke-matura/m24-maj/z11-1.png) Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Układem równań, którego interpretację geometryczną przedstawiono na rysunku, jest A) ![Rysunek do zadania](/cke-matura/m24-maj/z11-2.png) B) ![Rysunek do zadania](/cke-matura/m24-maj/z11-3.png) C) ![Rysunek do zadania](/cke-matura/m24-maj/z11-4.png) D) ![Rysunek do zadania](/cke-matura/m24-maj/z11-5.png)",
       "rozwiazanie": "**Krok 1.** Na rysunku widoczne są dwie proste równoległe, więc mają one jednakowy współczynnik kierunkowy i różne wyrazy wolne.\n\n**Krok 2.** Sprawdzamy współczynniki kierunkowe w podanych układach. W układzie A obie proste mają współczynnik $-\\frac32$, a wyrazy wolne są różne ($3$ i $-1$).\n\n**Krok 3.** W układach B, C i D proste mają różne współczynniki kierunkowe (więc przecinają się) albo są rosnące, podczas gdy na rysunku obie proste są opadające. Warunki zadania spełnia układ A.\n\n**Odpowiedź:** A",

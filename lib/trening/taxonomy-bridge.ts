@@ -18,6 +18,7 @@ export const BAZA_CATEGORY_TO_TRAINING_CATEGORY: Partial<
   logarytmy: "funkcje",
   ciagi: "funkcje",
   trygonometria: "funkcje",
+  statystyka: "algebra",
   "egzamin-8": "liczby",
   matura: "algebra",
 };
@@ -60,9 +61,9 @@ export const CMS_DZIAL_TO_BAZA_CATEGORY: Partial<
   Logarytmy: "logarytmy",
   Ciągi: "ciagi",
   Trygonometria: "trygonometria",
-  Kombinatoryka: "algebra",
-  Prawdopodobieństwo: "algebra",
-  Statystyka: "arytmetyka",
+  Kombinatoryka: "statystyka",
+  Prawdopodobieństwo: "statystyka",
+  Statystyka: "statystyka",
   Inne: "matura",
 };
 

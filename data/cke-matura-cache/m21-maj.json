@@ -6,7 +6,7 @@
   "tasks": [
     {
       "numer": 1,
-      "dzial": "Algebra",
+      "dzial": "Potęgi",
       "tresc": "Liczba 100 5 ⋅ (0,1) –6 jest równa A) 10 13 B) 10 16 C) 10 –1 D) 10 –30 pokaż wskazówkę &raquo;",
       "rozwiazanie": "1. $100^5=10^{10}$, $(0{,}1)^{-6}=10^6$.\n2. $10^{10}\\cdot10^6=10^{16}$.\n\nOdpowiedź: B.",
       "tekst": "Liczba $100^5\\cdot(0{,}1)^{-6}$ jest równa\n\nA) $10^{13}$\nB) $10^{16}$\nC) $10^{-1}$\nD) $10^{-30}$",
@@ -15,7 +15,7 @@
     },
     {
       "numer": 2,
-      "dzial": "Algebra",
+      "dzial": "Procenty",
       "tresc": "Liczba 78 stanowi 150% liczby c. Wtedy liczba c jest równa A) 60 B) 52 C) 48 D) 39",
       "rozwiazanie": "1. $1{,}5c=78$.\n2. $c=52$.\n\nOdpowiedź: B.",
       "tekst": "Liczba $78$ stanowi $150\\%$ liczby $c$. Wtedy liczba $c$ jest równa\n\nA) $60$\nB) $52$\nC) $48$\nD) $39$",
@@ -24,7 +24,7 @@
     },
     {
       "numer": 3,
-      "dzial": "Algebra",
+      "dzial": "Arytmetyka",
       "tresc": "Rozważamy przedziały liczbowe (−∞, 5) i ⟨−1, +∞). Ile jest wszystkich liczb całkowitych, które należą jednocześnie do obu rozważanych przedziałów? A) 6 B) 5 C) 4 D) 7",
       "rozwiazanie": "1. Wspólne liczby: $-1\\le x<5$.\n2. Są to $-1,0,1,2,3,4$ — sześć liczb.\n\nOdpowiedź: A.",
       "tekst": "Rozważamy przedziały liczbowe $(-\\infty,5)$ i $\\langle-1,+\\infty)$. Ile jest wszystkich liczb całkowitych, które należą jednocześnie do obu rozważanych przedziałów?\n\nA) $6$\nB) $5$\nC) $4$\nD) $7$",
@@ -33,7 +33,7 @@
     },
     {
       "numer": 4,
-      "dzial": "Potęgi",
+      "dzial": "Logarytmy",
       "tresc": "Suma 2 log √ 10 + log 10 3 jest równa A) 2 B) 3 C) 4 D) 5 pokaż wskazówkę &raquo;",
       "rozwiazanie": "1. $2\\log\\sqrt{10}=2\\cdot\\frac12=1$.\n2. $\\log10^3=3$, więc suma to $4$.\n\nOdpowiedź: C.",
       "tekst": "Suma $2\\log\\sqrt{10}+\\log 10^3$ jest równa\n\nA) $2$\nB) $3$\nC) $4$\nD) $5$",
@@ -42,7 +42,7 @@
     },
     {
       "numer": 5,
-      "dzial": "Algebra",
+      "dzial": "Ułamki",
       "tresc": "Różnica 0,(3) – 23 &frasl; 33 jest równa A) − 0,(39) B) – 39 &frasl; 100 C) − 0,36 D) – 4 &frasl; 11",
       "rozwiazanie": "1. $0{,}(3)=\\frac13=\\frac{11}{33}$.\n2. $\\frac{11}{33}-\\frac{23}{33}=-\\frac{12}{33}=-\\frac4{11}$.\n\nOdpowiedź: D.",
       "tekst": "Różnica $0{,}(3)-\\frac{23}{33}$ jest równa\n\nA) $-0{,}(39)$\nB) $-\\frac{39}{100}$\nC) $-0{,}36$\nD) $-\\frac{4}{11}$",
@@ -51,7 +51,7 @@
     },
     {
       "numer": 6,
-      "dzial": "Algebra",
+      "dzial": "Równania",
       "tresc": "Zbiorem wszystkich rozwiązań nierówności ![Rysunek do zadania](/cke-matura/m21-maj/z06-1.png) jest przedział A) ⟨0, +∞) B) (−∞, 0⟩ C) (−∞, 5⟩ D) (−∞, 1 1 &frasl; 3 &rang;",
       "rozwiazanie": "1. $\\frac{2-x}{2}-2x\\ge1$, więc $2-x-4x\\ge2$.\n2. $-5x\\ge0$, czyli $x\\le0$.\n\nOdpowiedź: B.",
       "tekst": "Zbiorem wszystkich rozwiązań nierówności $\\frac{2-x}{2}-2x\\ge1$ jest przedział\n\nA) $[0,+\\infty)$\nB) $(-\\infty,0]$\nC) $(-\\infty,5]$\nD) $\\left(-\\infty,1\\frac13\\right]$",
@@ -69,7 +69,7 @@
     },
     {
       "numer": 8,
-      "dzial": "Ciągi",
+      "dzial": "Równania",
       "tresc": "Na rysunku przedstawiono geometryczną interpretację jednego z niżej zapisanych układów równań. Wskaż ten układ, którego geometryczną interpretację przedstawiono na rysunku. ![Rysunek do zadania](/cke-matura/m21-maj/z08-1.gif) A) ![Rysunek do zadania](/cke-matura/m21-maj/z08-2.png) B) ![Rysunek do zadania](/cke-matura/m21-maj/z08-3.png) C) ![Rysunek do zadania](/cke-matura/m21-maj/z08-4.png) D) ![Rysunek do zadania](/cke-matura/m21-maj/z08-5.png) pokaż wskazówkę &raquo;",
       "rozwiazanie": "1. Proste przecinają się w $(1,2)$.\n2. Układ A: $y=x+1$ i $y=-2x+4$ — oba przechodzą przez $(1,2)$.\n\nOdpowiedź: A.",
       "tekst": "Na rysunku przedstawiono graficzną interpretację jednego z niżej zapisanych układów równań.\n\n![Rysunek 1](/cke-matura/m21-maj/z08-fig1.png)\n\nWskaż ten układ, którego interpretację przedstawiono na rysunku.\n\nA) $\\begin{cases}y=x+1\\\\y=-2x+4\\end{cases}$\nB) $\\begin{cases}y=x-1\\\\y=2x+4\\end{cases}$\nC) $\\begin{cases}y=x-1\\\\y=-2x+4\\end{cases}$\nD) $\\begin{cases}y=x+1\\\\y=2x+4\\end{cases}$",
@@ -78,7 +78,7 @@
     },
     {
       "numer": 9,
-      "dzial": "Równania",
+      "dzial": "Geometria",
       "tresc": "Proste o równaniach y = 3x − 5 oraz ![Rysunek do zadania](/cke-matura/m21-maj/z09-1.png) są równoległe, gdy A) m = 1 B) m = 3 C) m = 6 D) m = 9 pokaż wskazówkę &raquo;",
       "rozwiazanie": "1. $\\frac{m-3}{2}=3$.\n2. $m-3=6$, więc $m=9$.\n\nOdpowiedź: D.",
       "tekst": "Proste o równaniach $y=3x-5$ oraz $y=\\frac{m-3}{2}x+\\frac92$ są równoległe, gdy\n\nA) $m=1$\nB) $m=3$\nC) $m=6$\nD) $m=9$",
@@ -150,7 +150,7 @@
     },
     {
       "numer": 17,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "tresc": "Prosta k jest styczna w punkcie A do okręgu o środku O . Punkt B leży na tym okręgu i miara kąta AOB jest równa 80°. Przez punkty O i B poprowadzono prostą, która przecina prostą k w punkcie C (zobacz rysunek). ![Rysunek do zadania](/cke-matura/m21-maj/z17-1.gif) Miara kąta BAC jest równa A) 10° B) 30° C) 40° D) 50° pokaż wskazówkę &raquo;",
       "rozwiazanie": "1. $\\angle OAB=\\angle OBA=\\frac{180^\\circ-80^\\circ}{2}=50^\\circ$.\n2. $OA\\perp k$, więc $\\angle OAC=90^\\circ$.\n3. $\\angle BAC=90^\\circ-50^\\circ=40^\\circ$.\n\nOdpowiedź: C.",
       "tekst": "Prosta $k$ jest styczna w punkcie $A$ do okręgu o środku $O$. Punkt $B$ leży na tym okręgu i miara kąta $AOB$ jest równa $80^\\circ$. Przez punkty $O$ i $B$ poprowadzono prostą, która przecina prostą $k$ w punkcie $C$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m21-maj/z17-fig1.png)\n\nMiara kąta $BAC$ jest równa\n\nA) $10^\\circ$\nB) $30^\\circ$\nC) $40^\\circ$\nD) $50^\\circ$",
@@ -186,7 +186,7 @@
     },
     {
       "numer": 21,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "tresc": "Punkty A, B, C i D leżą na okręgu o środku S. Miary kątów SBC, BCD, CDA są równe odpowiednio: |∡SBC| = 60° , |∡BCD| = 110° , |∡CDA| = 90° (zobacz rysunek). ![Rysunek do zadania](/cke-matura/m21-maj/z21-1.png) Wynika stąd, że miara α kąta DAS jest równa A) 25° B) 30° C) 35° D) 40°",
       "rozwiazanie": "1. $\\angle BAD=180^\\circ-110^\\circ=70^\\circ$ oraz $\\angle ABC=90^\\circ$.\n2. $\\angle ABS=30^\\circ$, a trójkąt $ABS$ jest równoramienny, więc $\\angle SAB=30^\\circ$.\n3. $\\alpha=70^\\circ-30^\\circ=40^\\circ$.\n\nOdpowiedź: D.",
       "tekst": "Punkty $A$, $B$, $C$ i $D$ leżą na okręgu o środku $S$. Miary kątów $SBC$, $BCD$, $CDA$ są równe odpowiednio: $|\\angle SBC|=60^\\circ$, $|\\angle BCD|=110^\\circ$, $|\\angle CDA|=90^\\circ$ (zobacz rysunek).\n\n![Rysunek 1](/cke-matura/m21-maj/z21-fig1.png)\n\nWynika stąd, że miara $\\alpha$ kąta $DAS$ jest równa\n\nA) $25^\\circ$\nB) $30^\\circ$\nC) $35^\\circ$\nD) $40^\\circ$",
@@ -204,7 +204,7 @@
     },
     {
       "numer": 23,
-      "dzial": "Algebra",
+      "dzial": "Geometria",
       "tresc": "W każdym n–kącie wypukłym (n ≥ 3) liczba przekątnych jest równa ![Rysunek do zadania](/cke-matura/m21-maj/z23-1.png) . Wielokątem wypukłym, w którym liczba przekątnych jest o 25 większa od liczby boków, jest A) siedmiokąt. B) dziesięciokąt. C) dwunastokąt. D) piętnastokąt.",
       "rozwiazanie": "1. $\\frac{n(n-3)}{2}=n+25$.\n2. $n^2-5n-50=0$, więc $n=10$.\n\nOdpowiedź: B.",
       "tekst": "W każdym $n$-kącie wypukłym ($n\\ge3$) liczba przekątnych jest równa $\\frac{n(n-3)}{2}$. Wielokątem wypukłym, w którym liczba przekątnych jest o $25$ większa od liczby boków, jest\n\nA) siedmiokąt.\nB) dziesięciokąt.\nC) dwunastokąt.\nD) piętnastokąt.",
@@ -266,7 +266,7 @@
     },
     {
       "numer": 30,
-      "dzial": "Algebra",
+      "dzial": "Równania",
       "tresc": "Wykaż, że dla każdych trzech dodatnich liczb a, b i c takich, że a , spełniona jest nierówność ![Rysunek do zadania](/cke-matura/m21-maj/z30-1.png)",
       "rozwiazanie": "1. $\\frac{a}{b}<\\frac{a+c}{b+c}$ równoważnie $a(b+c)<b(a+c)$.\n2. $ab+ac<ab+bc$, czyli $ac<bc$.\n3. Dzielimy przez $c>0$: $a<b$, co jest założeniem.",
       "tekst": "Wykaż, że dla każdych trzech dodatnich liczb $a$, $b$ i $c$ takich, że $a<b$, spełniona jest nierówność $\\frac ab<\\frac{a+c}{b+c}$.",
@@ -306,7 +306,7 @@
     },
     {
       "numer": 35,
-      "dzial": "Funkcje",
+      "dzial": "Geometria",
       "tresc": "Punkty A = (−20, 12) i B = (7, 3) są wierzchołkami trójkąta równoramiennego ABC, w którym |AC| = |BC|. Wierzchołek C leży na osi Oy układu współrzędnych. Oblicz współrzędne wierzchołka C oraz obwód tego trójkąta. <ul class=\"",
       "rozwiazanie": "1. $C=(0,y)$; $|AC|^2=20^2+(y-12)^2$, $|BC|^2=7^2+(y-3)^2$.\n2. $400+(y-12)^2=49+(y-3)^2$, więc $y=27$.\n3. $|AC|=|BC|=25$, $|AB|=9\\sqrt{10}$.\n4. Obwód $=50+9\\sqrt{10}$.\n\nOdpowiedź: $C=(0,27)$, obwód $50+9\\sqrt{10}$.",
       "tekst": "Punkty $A=(-20,12)$ i $B=(7,3)$ są wierzchołkami trójkąta równoramiennego $ABC$, w którym $|AC|=|BC|$. Wierzchołek $C$ leży na osi $Oy$ układu współrzędnych. Oblicz współrzędne wierzchołka $C$ oraz obwód tego trójkąta.",

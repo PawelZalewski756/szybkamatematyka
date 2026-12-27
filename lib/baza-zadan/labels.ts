@@ -13,6 +13,7 @@ export const CATEGORY_LABELS: Record<TaskCategory, string> = {
   logarytmy: "Logarytmy",
   ciagi: "Ciągi",
   trygonometria: "Trygonometria",
+  statystyka: "Statystyka i prawdopodobieństwo",
   "egzamin-8": "Egzamin 8-klasisty",
   matura: "Matura",
 };

@@ -116,9 +116,8 @@ export function selectDiagnosticTasks(
 /**
  * Pytania diagnozy maturalnej, po jednym na dział, wybrane ręcznie z arkuszy CKE.
  *
- * Automat się tu nie sprawdza: ścieżka `srednia` zawiera też zadania
- * ósmoklasisty, a działy w archiwum są przybliżone (np. logarytmy mają kategorię
- * `potegi`). Dlatego dział podajemy tutaj, zamiast brać go z zadania.
+ * Automat się tu nie sprawdza: w wielu działach brałby najprostsze zadania
+ * treningowe zamiast maturalnych.
  * Tematy w `diagnostyka-topics.ts` odpowiadają treści tych pytań.
  */
 export const MATURA_DIAGNOSTIC_PICKS: readonly {
@@ -135,12 +134,19 @@ export const MATURA_DIAGNOSTIC_PICKS: readonly {
   { category: "geometria", taskId: "cke-m22-maj-z19" },
 ];
 
-/** Pytania diagnozy dla ścieżki: ręczny zestaw na maturę, automat dla SP. */
+/**
+ * Pytania diagnozy dla ścieżki: ręczny zestaw na maturę, automat dla SP.
+ *
+ * Automat pomija archiwum CKE (`cke-*`). Każde zamknięte zadanie z arkusza ma tam
+ * poziom „łatwy”, więc wypierałoby krótkie pytania z poszczególnych działów.
+ */
 export function getDiagnosticTasks(
   path: LearningPath,
   tasks: readonly Task[],
 ): DiagnosticTask[] {
-  if (path === "sp") return selectDiagnosticTasks(tasks);
+  if (path === "sp") {
+    return selectDiagnosticTasks(tasks.filter((task) => !task.id.startsWith("cke-")));
+  }
 
   const byId = new Map(tasks.map((task) => [task.id, task]));
   return MATURA_DIAGNOSTIC_PICKS.flatMap(({ category, taskId }) => {
